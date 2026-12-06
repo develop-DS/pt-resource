@@ -5,6 +5,7 @@
       "label": "Sopot AS",
       "longitude": 20.5771405162,
       "latitude": 44.5224768498,
+      "expected_arrival_seconds": 0,
       "stop_code": "27093"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Ropočevo",
       "longitude": 20.5632318019,
       "latitude": 44.525345,
+      "expected_arrival_seconds": 120,
       "stop_code": "27016"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Aminac",
       "longitude": 20.5611696184,
       "latitude": 44.5303412637,
+      "expected_arrival_seconds": 180,
       "stop_code": "27025"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Žuto brdo",
       "longitude": 20.558504889,
       "latitude": 44.53608515,
+      "expected_arrival_seconds": 300,
       "stop_code": "28586"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Babe - raskrsnica",
       "longitude": 20.543249,
       "latitude": 44.538196,
+      "expected_arrival_seconds": 420,
       "stop_code": "27001"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Babe - Bazen",
       "longitude": 20.537009,
       "latitude": 44.5487,
+      "expected_arrival_seconds": 540,
       "stop_code": "29670"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Groblje (Parcani)",
       "longitude": 20.5183734203,
       "latitude": 44.5631406366,
+      "expected_arrival_seconds": 660,
       "stop_code": "27039"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Parcani - Brđani - Okretnica",
       "longitude": 20.5132852,
       "latitude": 44.5651552,
+      "expected_arrival_seconds": 780,
       "stop_code": "28074"
     }
   ],

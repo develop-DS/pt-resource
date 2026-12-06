@@ -5,6 +5,7 @@
       "label": "Sopot AS",
       "longitude": 20.5771405162,
       "latitude": 44.5224768498,
+      "expected_arrival_seconds": 0,
       "stop_code": "27093"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Crveni krst",
       "longitude": 20.5750040516,
       "latitude": 44.5225241037,
+      "expected_arrival_seconds": 120,
       "stop_code": "27064"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Veterinarska stanica",
       "longitude": 20.5758,
       "latitude": 44.52474,
+      "expected_arrival_seconds": 180,
       "stop_code": "27105"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Groblje",
       "longitude": 20.5750858601,
       "latitude": 44.5273549856,
+      "expected_arrival_seconds": 300,
       "stop_code": "27062"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Most",
       "longitude": 20.5711286185,
       "latitude": 44.5332113855,
+      "expected_arrival_seconds": 360,
       "stop_code": "27073"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Ropočevo venac",
       "longitude": 20.572554411,
       "latitude": 44.5349524716,
+      "expected_arrival_seconds": 480,
       "stop_code": "27075"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Slavkovića put",
       "longitude": 20.57114,
       "latitude": 44.538618,
+      "expected_arrival_seconds": 540,
       "stop_code": "27077"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Trifunovića kuća",
       "longitude": 20.57094,
       "latitude": 44.544896,
+      "expected_arrival_seconds": 660,
       "stop_code": "27108"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Orovac trafo",
       "longitude": 20.567681,
       "latitude": 44.556781,
+      "expected_arrival_seconds": 720,
       "stop_code": "27110"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Pavlovići",
       "longitude": 20.563625,
       "latitude": 44.562983,
+      "expected_arrival_seconds": 840,
       "stop_code": "27112"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Ralja - Železnička stanica.",
       "longitude": 20.5600343938,
       "latitude": 44.5677809109,
+      "expected_arrival_seconds": 960,
       "stop_code": "27182"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Ralja (centar)",
       "longitude": 20.558486,
       "latitude": 44.573905,
+      "expected_arrival_seconds": 1020,
       "stop_code": "22552"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Livnica",
       "longitude": 20.564958,
       "latitude": 44.576765,
+      "expected_arrival_seconds": 1140,
       "stop_code": "27038"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Ralja (centar)",
       "longitude": 20.558103,
       "latitude": 44.573805,
+      "expected_arrival_seconds": 1200,
       "stop_code": "22551"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Ralja (Robna kuća)",
       "longitude": 20.561641,
       "latitude": 44.572058,
+      "expected_arrival_seconds": 1320,
       "stop_code": "27185"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Ralja (trafo)",
       "longitude": 20.5707090675,
       "latitude": 44.5699405727,
+      "expected_arrival_seconds": 1380,
       "stop_code": "22518"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Ralja (Drumine)",
       "longitude": 20.581239,
       "latitude": 44.560526,
+      "expected_arrival_seconds": 1500,
       "stop_code": "22567"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Ralja (Drumine)",
       "longitude": 20.579641,
       "latitude": 44.561854,
+      "expected_arrival_seconds": 1560,
       "stop_code": "22568"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Kragujevački put",
       "longitude": 20.57437,
       "latitude": 44.5666,
+      "expected_arrival_seconds": 1680,
       "stop_code": "27126"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Ralja (groblje)",
       "longitude": 20.56565,
       "latitude": 44.56502,
+      "expected_arrival_seconds": 1740,
       "stop_code": "27128"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Save Kovačevića",
       "longitude": 20.5619,
       "latitude": 44.56455,
+      "expected_arrival_seconds": 1860,
       "stop_code": "27129"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Pavlovići",
       "longitude": 20.563661,
       "latitude": 44.562933,
+      "expected_arrival_seconds": 1980,
       "stop_code": "27113"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Orovac trafo",
       "longitude": 20.567751,
       "latitude": 44.556751,
+      "expected_arrival_seconds": 2040,
       "stop_code": "27111"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Trifunovića kuća",
       "longitude": 20.571041,
       "latitude": 44.544666,
+      "expected_arrival_seconds": 2160,
       "stop_code": "27109"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Slavkovića put",
       "longitude": 20.57109,
       "latitude": 44.538553,
+      "expected_arrival_seconds": 2220,
       "stop_code": "27078"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Ropočevo venac",
       "longitude": 20.572525,
       "latitude": 44.534865,
+      "expected_arrival_seconds": 2340,
       "stop_code": "27076"
     },
     {
@@ -187,6 +213,7 @@
       "label": "Most",
       "longitude": 20.570801,
       "latitude": 44.533336,
+      "expected_arrival_seconds": 2400,
       "stop_code": "27074"
     },
     {
@@ -194,6 +221,7 @@
       "label": "Groblje",
       "longitude": 20.5749205176,
       "latitude": 44.5273678985,
+      "expected_arrival_seconds": 2520,
       "stop_code": "27063"
     },
     {
@@ -201,6 +229,7 @@
       "label": "Veterinarska stanica",
       "longitude": 20.57561,
       "latitude": 44.52487,
+      "expected_arrival_seconds": 2580,
       "stop_code": "27058"
     },
     {
@@ -208,6 +237,7 @@
       "label": "Sopot AS",
       "longitude": 20.5768761982,
       "latitude": 44.5223363651,
+      "expected_arrival_seconds": 2700,
       "stop_code": "27094"
     }
   ],

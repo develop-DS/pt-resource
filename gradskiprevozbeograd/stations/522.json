@@ -5,6 +5,7 @@
       "label": "Novi Železnik",
       "longitude": 20.379758,
       "latitude": 44.732101,
+      "expected_arrival_seconds": 0,
       "stop_code": "20999"
     },
     {
@@ -12,6 +13,7 @@
       "label": "MZ Novi Železnik",
       "longitude": 20.382889,
       "latitude": 44.729229,
+      "expected_arrival_seconds": 120,
       "stop_code": "20997"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Avalska",
       "longitude": 20.3833752534,
       "latitude": 44.7286689998,
+      "expected_arrival_seconds": 180,
       "stop_code": "20956"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Novo naselje",
       "longitude": 20.392086,
       "latitude": 44.725499,
+      "expected_arrival_seconds": 300,
       "stop_code": "20954"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Naselje vinogradi",
       "longitude": 20.399563,
       "latitude": 44.722616,
+      "expected_arrival_seconds": 420,
       "stop_code": "22136"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Petra Drapšina (prilaz)",
       "longitude": 20.3998,
       "latitude": 44.72097,
+      "expected_arrival_seconds": 480,
       "stop_code": "22929"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Petra Drapšina",
       "longitude": 20.39718,
       "latitude": 44.72091,
+      "expected_arrival_seconds": 600,
       "stop_code": "22930"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Petra Drapšina 2",
       "longitude": 20.39354,
       "latitude": 44.72178,
+      "expected_arrival_seconds": 720,
       "stop_code": "22931"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Petra Drapšina 3",
       "longitude": 20.39075,
       "latitude": 44.72348,
+      "expected_arrival_seconds": 780,
       "stop_code": "22932"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Čede Zlatanovića",
       "longitude": 20.386423,
       "latitude": 44.7249614,
+      "expected_arrival_seconds": 900,
       "stop_code": "22596"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Branka Radičevića",
       "longitude": 20.383238,
       "latitude": 44.723208,
+      "expected_arrival_seconds": 1020,
       "stop_code": "22597"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Milorada Ćirića",
       "longitude": 20.3797767,
       "latitude": 44.72441,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22598"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Ilije Čalića",
       "longitude": 20.3766067,
       "latitude": 44.7249517,
+      "expected_arrival_seconds": 1200,
       "stop_code": "22599"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Milana Praizovića",
       "longitude": 20.373893,
       "latitude": 44.724563,
+      "expected_arrival_seconds": 1320,
       "stop_code": "22600"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Svete Milutinovića",
       "longitude": 20.369468,
       "latitude": 44.72688,
+      "expected_arrival_seconds": 1380,
       "stop_code": "22225"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Pijaca",
       "longitude": 20.374049,
       "latitude": 44.727205,
+      "expected_arrival_seconds": 1500,
       "stop_code": "20959"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Železnik (centar)",
       "longitude": 20.376397,
       "latitude": 44.72855,
+      "expected_arrival_seconds": 1620,
       "stop_code": "20958"
     },
     {
@@ -124,6 +141,7 @@
       "label": "MZ Novi Železnik",
       "longitude": 20.382953,
       "latitude": 44.729814,
+      "expected_arrival_seconds": 1680,
       "stop_code": "20996"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Novi Železnik",
       "longitude": 20.380313,
       "latitude": 44.731948,
+      "expected_arrival_seconds": 1800,
       "stop_code": "20998"
     }
   ],

@@ -5,6 +5,7 @@
       "label": "Opština",
       "longitude": 20.6941052534,
       "latitude": 44.4398030969,
+      "expected_arrival_seconds": 0,
       "stop_code": "28368"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Mladenovac (centar)",
       "longitude": 20.695695,
       "latitude": 44.4402983,
+      "expected_arrival_seconds": 60,
       "stop_code": "28284"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Obdanište",
       "longitude": 20.6998229,
       "latitude": 44.4391927,
+      "expected_arrival_seconds": 120,
       "stop_code": "28361"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Dedinje-Pumpa",
       "longitude": 20.6999883,
       "latitude": 44.43766,
+      "expected_arrival_seconds": 240,
       "stop_code": "28145"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Ornice",
       "longitude": 20.709765,
       "latitude": 44.4404567,
+      "expected_arrival_seconds": 300,
       "stop_code": "28369"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Jaruga",
       "longitude": 20.7117833,
       "latitude": 44.444255,
+      "expected_arrival_seconds": 360,
       "stop_code": "28225"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Granice - Škola",
       "longitude": 20.7161873399,
       "latitude": 44.4475017416,
+      "expected_arrival_seconds": 420,
       "stop_code": "28135"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Mlekara",
       "longitude": 20.71827,
       "latitude": 44.45134,
+      "expected_arrival_seconds": 480,
       "stop_code": "28153"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Granice - Okretnica",
       "longitude": 20.719588,
       "latitude": 44.4546083,
+      "expected_arrival_seconds": 600,
       "stop_code": "28133"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Zapis stari hrast",
       "longitude": 20.726063,
       "latitude": 44.45849,
+      "expected_arrival_seconds": 660,
       "stop_code": "28480"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Granice (vinogradi)",
       "longitude": 20.729849,
       "latitude": 44.463559,
+      "expected_arrival_seconds": 720,
       "stop_code": "27988"
     }
   ],
@@ -84,6 +95,7 @@
       "label": "Granice (vinogradi)",
       "longitude": 20.729849,
       "latitude": 44.463559,
+      "expected_arrival_seconds": 0,
       "stop_code": "27988"
     },
     {
@@ -91,6 +103,7 @@
       "label": "Zapis stari hrast",
       "longitude": 20.72601,
       "latitude": 44.45843,
+      "expected_arrival_seconds": 120,
       "stop_code": "28479"
     },
     {
@@ -98,6 +111,7 @@
       "label": "Granice - Okretnica",
       "longitude": 20.7195933,
       "latitude": 44.4544133,
+      "expected_arrival_seconds": 180,
       "stop_code": "28134"
     },
     {
@@ -105,6 +119,7 @@
       "label": "Mlekara",
       "longitude": 20.71813,
       "latitude": 44.45109,
+      "expected_arrival_seconds": 300,
       "stop_code": "28154"
     },
     {
@@ -112,6 +127,7 @@
       "label": "Granice - Škola",
       "longitude": 20.7161237286,
       "latitude": 44.4474850014,
+      "expected_arrival_seconds": 360,
       "stop_code": "28136"
     },
     {
@@ -119,6 +135,7 @@
       "label": "Jaruga",
       "longitude": 20.7117358888,
       "latitude": 44.4442937175,
+      "expected_arrival_seconds": 480,
       "stop_code": "28226"
     },
     {
@@ -126,6 +143,7 @@
       "label": "Ornice",
       "longitude": 20.7097777139,
       "latitude": 44.4404404262,
+      "expected_arrival_seconds": 540,
       "stop_code": "28370"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Dedinje-Pumpa",
       "longitude": 20.7001767,
       "latitude": 44.437605,
+      "expected_arrival_seconds": 660,
       "stop_code": "28146"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Obdanište",
       "longitude": 20.7000042,
       "latitude": 44.4393619,
+      "expected_arrival_seconds": 720,
       "stop_code": "28362"
     }
   ]

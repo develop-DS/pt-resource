@@ -5,6 +5,7 @@
       "label": "Barajevo AS",
       "longitude": 20.4132448879,
       "latitude": 44.5798895322,
+      "expected_arrival_seconds": 0,
       "stop_code": "27655"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Barajevo - Centar",
       "longitude": 20.4156100056,
       "latitude": 44.5780039369,
+      "expected_arrival_seconds": 60,
       "stop_code": "27651"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Barajevo (Miodraga Vukovića)",
       "longitude": 20.4224083,
       "latitude": 44.5823067,
+      "expected_arrival_seconds": 180,
       "stop_code": "27653"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Karaula R",
       "longitude": 20.4287259476,
       "latitude": 44.5886381451,
+      "expected_arrival_seconds": 240,
       "stop_code": "27804"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Srednji kraj",
       "longitude": 20.4288633,
       "latitude": 44.59144,
+      "expected_arrival_seconds": 360,
       "stop_code": "27963"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Srednji kraj - Ulaz",
       "longitude": 20.434287,
       "latitude": 44.594317,
+      "expected_arrival_seconds": 420,
       "stop_code": "27956"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Srednji kraj - Šuma",
       "longitude": 20.4409483,
       "latitude": 44.59838,
+      "expected_arrival_seconds": 480,
       "stop_code": "27960"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Crkva Sv.Nikole",
       "longitude": 20.44712,
       "latitude": 44.59916,
+      "expected_arrival_seconds": 600,
       "stop_code": "27975"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Srednji kraj - Škola",
       "longitude": 20.44953,
       "latitude": 44.6002883,
+      "expected_arrival_seconds": 660,
       "stop_code": "27958"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Srednji kraj - Okretnica",
       "longitude": 20.4543817,
       "latitude": 44.6009583,
+      "expected_arrival_seconds": 780,
       "stop_code": "27955"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Auto servis Neša",
       "longitude": 20.4678467,
       "latitude": 44.600345,
+      "expected_arrival_seconds": 840,
       "stop_code": "27646"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Stražarija brdo",
       "longitude": 20.4639983,
       "latitude": 44.59675,
+      "expected_arrival_seconds": 900,
       "stop_code": "27978"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Stražarija - Mlekara",
       "longitude": 20.4619167,
       "latitude": 44.5940467,
+      "expected_arrival_seconds": 1020,
       "stop_code": "27977"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Stražarija",
       "longitude": 20.4524517,
       "latitude": 44.590335,
+      "expected_arrival_seconds": 1080,
       "stop_code": "27981"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Karaula - Ivkovića kraj",
       "longitude": 20.4482133,
       "latitude": 44.5889183,
+      "expected_arrival_seconds": 1140,
       "stop_code": "27801"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Karaula - Ulaz",
       "longitude": 20.443085,
       "latitude": 44.5877867,
+      "expected_arrival_seconds": 1260,
       "stop_code": "27803"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Put za jezero",
       "longitude": 20.43416,
       "latitude": 44.58824,
+      "expected_arrival_seconds": 1320,
       "stop_code": "27840"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Karaula R",
       "longitude": 20.4287259476,
       "latitude": 44.5886381451,
+      "expected_arrival_seconds": 1440,
       "stop_code": "27804"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Srednji kraj",
       "longitude": 20.42882,
       "latitude": 44.59192,
+      "expected_arrival_seconds": 1500,
       "stop_code": "22698"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Taborište",
       "longitude": 20.431216,
       "latitude": 44.60146,
+      "expected_arrival_seconds": 1560,
       "stop_code": "22694"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Glumčevo brdo 2",
       "longitude": 20.434021,
       "latitude": 44.604768,
+      "expected_arrival_seconds": 1680,
       "stop_code": "22615"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Glumčevo brdo 3",
       "longitude": 20.440229,
       "latitude": 44.608614,
+      "expected_arrival_seconds": 1740,
       "stop_code": "22616"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Stevančevića kraj",
       "longitude": 20.444427,
       "latitude": 44.611405,
+      "expected_arrival_seconds": 1860,
       "stop_code": "22617"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Glumčevo brdo (škola)",
       "longitude": 20.447209,
       "latitude": 44.613891,
+      "expected_arrival_seconds": 1920,
       "stop_code": "22618"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Glumčevo brdo",
       "longitude": 20.455049,
       "latitude": 44.615109,
+      "expected_arrival_seconds": 1980,
       "stop_code": "22032"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Glumčevo brdo 1",
       "longitude": 20.4611836485,
       "latitude": 44.6175764105,
+      "expected_arrival_seconds": 2100,
       "stop_code": "22246"
     },
     {
@@ -187,6 +213,7 @@
       "label": "Glumčevo brdo (Gorčinac)",
       "longitude": 20.4661217595,
       "latitude": 44.6182115687,
+      "expected_arrival_seconds": 2160,
       "stop_code": "22031"
     },
     {
@@ -194,6 +221,7 @@
       "label": "Brđanska",
       "longitude": 20.468608,
       "latitude": 44.623194,
+      "expected_arrival_seconds": 2280,
       "stop_code": "22607"
     },
     {
@@ -201,6 +229,7 @@
       "label": "Lipovački put",
       "longitude": 20.4668648889,
       "latitude": 44.6298189724,
+      "expected_arrival_seconds": 2340,
       "stop_code": "22331"
     },
     {
@@ -208,6 +237,7 @@
       "label": "Timočki put",
       "longitude": 20.461941,
       "latitude": 44.634782,
+      "expected_arrival_seconds": 2400,
       "stop_code": "22333"
     },
     {
@@ -215,6 +245,7 @@
       "label": "Drenjak",
       "longitude": 20.4572698474,
       "latitude": 44.6382863484,
+      "expected_arrival_seconds": 2520,
       "stop_code": "22335"
     },
     {
@@ -222,6 +253,7 @@
       "label": "Lipovački put 4 deo",
       "longitude": 20.4534349999,
       "latitude": 44.6443456122,
+      "expected_arrival_seconds": 2580,
       "stop_code": "22337"
     },
     {
@@ -229,6 +261,7 @@
       "label": "Stara Lipovica",
       "longitude": 20.4458291733,
       "latitude": 44.6444662543,
+      "expected_arrival_seconds": 2640,
       "stop_code": "22339"
     },
     {
@@ -236,6 +269,7 @@
       "label": "Prvomajska",
       "longitude": 20.436433,
       "latitude": 44.646965,
+      "expected_arrival_seconds": 2760,
       "stop_code": "22341"
     },
     {
@@ -243,6 +277,7 @@
       "label": "Trebež",
       "longitude": 20.430568,
       "latitude": 44.648998,
+      "expected_arrival_seconds": 2820,
       "stop_code": "22411"
     },
     {
@@ -250,6 +285,7 @@
       "label": "Trebež",
       "longitude": 20.430769,
       "latitude": 44.648824,
+      "expected_arrival_seconds": 2940,
       "stop_code": "22343"
     },
     {
@@ -257,6 +293,7 @@
       "label": "Prvomajska",
       "longitude": 20.436726,
       "latitude": 44.646793,
+      "expected_arrival_seconds": 3000,
       "stop_code": "22342"
     },
     {
@@ -264,6 +301,7 @@
       "label": "Stara Lipovica",
       "longitude": 20.445981,
       "latitude": 44.644412,
+      "expected_arrival_seconds": 3060,
       "stop_code": "22340"
     },
     {
@@ -271,6 +309,7 @@
       "label": "Lipovački put 4 deo",
       "longitude": 20.453487,
       "latitude": 44.644035,
+      "expected_arrival_seconds": 3180,
       "stop_code": "22338"
     },
     {
@@ -278,6 +317,7 @@
       "label": "Drenjak",
       "longitude": 20.45684,
       "latitude": 44.63854,
+      "expected_arrival_seconds": 3240,
       "stop_code": "22336"
     },
     {
@@ -285,6 +325,7 @@
       "label": "Timočki put",
       "longitude": 20.462498,
       "latitude": 44.634264,
+      "expected_arrival_seconds": 3360,
       "stop_code": "22334"
     },
     {
@@ -292,6 +333,7 @@
       "label": "Lipovački put",
       "longitude": 20.466461,
       "latitude": 44.630055,
+      "expected_arrival_seconds": 3420,
       "stop_code": "22332"
     },
     {
@@ -299,6 +341,7 @@
       "label": "Brđanska",
       "longitude": 20.468715,
       "latitude": 44.62316,
+      "expected_arrival_seconds": 3480,
       "stop_code": "27909"
     },
     {
@@ -306,6 +349,7 @@
       "label": "Glumčevo brdo (Gorčinac)",
       "longitude": 20.466039,
       "latitude": 44.61827,
+      "expected_arrival_seconds": 3600,
       "stop_code": "22030"
     },
     {
@@ -313,6 +357,7 @@
       "label": "Glumčevo brdo 1",
       "longitude": 20.461126,
       "latitude": 44.617845,
+      "expected_arrival_seconds": 3660,
       "stop_code": "22245"
     },
     {
@@ -320,6 +365,7 @@
       "label": "Glumčevo brdo - Dom",
       "longitude": 20.4547583,
       "latitude": 44.615255,
+      "expected_arrival_seconds": 3780,
       "stop_code": "27739"
     },
     {
@@ -327,6 +373,7 @@
       "label": "Glumčevo brdo - Škola",
       "longitude": 20.4474967,
       "latitude": 44.6141533,
+      "expected_arrival_seconds": 3840,
       "stop_code": "27741"
     },
     {
@@ -334,6 +381,7 @@
       "label": "Stevančević kraj",
       "longitude": 20.4443033,
       "latitude": 44.6113933,
+      "expected_arrival_seconds": 3900,
       "stop_code": "28027"
     },
     {
@@ -341,6 +389,7 @@
       "label": "Groblje",
       "longitude": 20.4367183,
       "latitude": 44.6071383,
+      "expected_arrival_seconds": 4020,
       "stop_code": "27743"
     },
     {
@@ -348,6 +397,7 @@
       "label": "Taborište",
       "longitude": 20.4306233,
       "latitude": 44.6011067,
+      "expected_arrival_seconds": 4080,
       "stop_code": "27983"
     },
     {
@@ -355,6 +405,7 @@
       "label": "Srednji kraj",
       "longitude": 20.428701,
       "latitude": 44.591139,
+      "expected_arrival_seconds": 4140,
       "stop_code": "22697"
     },
     {
@@ -362,6 +413,7 @@
       "label": "Karaula",
       "longitude": 20.428713,
       "latitude": 44.588896,
+      "expected_arrival_seconds": 4260,
       "stop_code": "22699"
     },
     {
@@ -369,6 +421,7 @@
       "label": "Barajevo (Miodraga Vukovića)",
       "longitude": 20.4226217,
       "latitude": 44.5825067,
+      "expected_arrival_seconds": 4320,
       "stop_code": "27654"
     },
     {
@@ -376,6 +429,7 @@
       "label": "Barajevo - Centar",
       "longitude": 20.4151861282,
       "latitude": 44.5780030448,
+      "expected_arrival_seconds": 4440,
       "stop_code": "27652"
     },
     {
@@ -383,6 +437,7 @@
       "label": "Barajevo AS",
       "longitude": 20.4133623218,
       "latitude": 44.5799487351,
+      "expected_arrival_seconds": 4500,
       "stop_code": "27656"
     }
   ],

@@ -5,6 +5,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.6928965449,
       "latitude": 44.4393496306,
+      "expected_arrival_seconds": 0,
       "stop_code": "29208"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Selters 2",
       "longitude": 20.6838836644,
       "latitude": 44.4306696843,
+      "expected_arrival_seconds": 120,
       "stop_code": "28444"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Strelište",
       "longitude": 20.6755991601,
       "latitude": 44.4318859677,
+      "expected_arrival_seconds": 240,
       "stop_code": "28463"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Koraćička banja",
       "longitude": 20.6631683,
       "latitude": 44.4301817,
+      "expected_arrival_seconds": 420,
       "stop_code": "28273"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Kamenica",
       "longitude": 20.6532651221,
       "latitude": 44.4316452219,
+      "expected_arrival_seconds": 540,
       "stop_code": "28233"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Ćirkovići",
       "longitude": 20.6464259767,
       "latitude": 44.4298866039,
+      "expected_arrival_seconds": 660,
       "stop_code": "28493"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Paljevina",
       "longitude": 20.637445111,
       "latitude": 44.431558938,
+      "expected_arrival_seconds": 780,
       "stop_code": "28342"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Grobić - kosmajski put",
       "longitude": 20.6296987755,
       "latitude": 44.434997025,
+      "expected_arrival_seconds": 900,
       "stop_code": "29050"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Ilići",
       "longitude": 20.6197531834,
       "latitude": 44.4375277695,
+      "expected_arrival_seconds": 1080,
       "stop_code": "28198"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Ekonomija",
       "longitude": 20.612571411,
       "latitude": 44.4399000232,
+      "expected_arrival_seconds": 1200,
       "stop_code": "28168"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Petkaći - Most",
       "longitude": 20.6066634327,
       "latitude": 44.4384140316,
+      "expected_arrival_seconds": 1320,
       "stop_code": "28392"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Petkaći - Okretnica",
       "longitude": 20.6022877,
       "latitude": 44.434208,
+      "expected_arrival_seconds": 1440,
       "stop_code": "28394"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Petkaći - Most",
       "longitude": 20.606745,
       "latitude": 44.4384017,
+      "expected_arrival_seconds": 1560,
       "stop_code": "28393"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Koraćica - Zadruga",
       "longitude": 20.6069628043,
       "latitude": 44.4444631513,
+      "expected_arrival_seconds": 1680,
       "stop_code": "28218"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Grab",
       "longitude": 20.6039215687,
       "latitude": 44.4480156994,
+      "expected_arrival_seconds": 1860,
       "stop_code": "28129"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Pavlovac",
       "longitude": 20.6012632331,
       "latitude": 44.4531921292,
+      "expected_arrival_seconds": 1980,
       "stop_code": "28371"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Koraćica - Zmajevac",
       "longitude": 20.5996534196,
       "latitude": 44.4581176578,
+      "expected_arrival_seconds": 2100,
       "stop_code": "28271"
     }
   ],
@@ -126,6 +143,7 @@
       "label": "Koraćica - Zmajevac",
       "longitude": 20.5994433294,
       "latitude": 44.4582737265,
+      "expected_arrival_seconds": 0,
       "stop_code": "28272"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Pavlovac",
       "longitude": 20.60118,
       "latitude": 44.4531583,
+      "expected_arrival_seconds": 120,
       "stop_code": "28372"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Grab",
       "longitude": 20.6041586644,
       "latitude": 44.4478588296,
+      "expected_arrival_seconds": 300,
       "stop_code": "28130"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Koraćica - Zadruga",
       "longitude": 20.606897,
       "latitude": 44.444395,
+      "expected_arrival_seconds": 420,
       "stop_code": "28270"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Ekonomija",
       "longitude": 20.6126883178,
       "latitude": 44.4397214891,
+      "expected_arrival_seconds": 540,
       "stop_code": "28169"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Ilići",
       "longitude": 20.6202417,
       "latitude": 44.4374183,
+      "expected_arrival_seconds": 720,
       "stop_code": "28201"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Grobić - kosmajski put",
       "longitude": 20.629669665,
       "latitude": 44.4349335087,
+      "expected_arrival_seconds": 840,
       "stop_code": "29051"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Paljevina",
       "longitude": 20.6374317,
       "latitude": 44.4314787,
+      "expected_arrival_seconds": 960,
       "stop_code": "28375"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Ćirkovići",
       "longitude": 20.6472290288,
       "latitude": 44.4298354076,
+      "expected_arrival_seconds": 1080,
       "stop_code": "28494"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Kamenica",
       "longitude": 20.6558592043,
       "latitude": 44.4312368006,
+      "expected_arrival_seconds": 1260,
       "stop_code": "28234"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Koraćička banja",
       "longitude": 20.6629813356,
       "latitude": 44.4301668077,
+      "expected_arrival_seconds": 1380,
       "stop_code": "28274"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Strelište",
       "longitude": 20.6757593933,
       "latitude": 44.4318448791,
+      "expected_arrival_seconds": 1500,
       "stop_code": "28464"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Selters 2",
       "longitude": 20.6839458896,
       "latitude": 44.4305829695,
+      "expected_arrival_seconds": 1680,
       "stop_code": "28445"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.6927721715,
       "latitude": 44.4389660336,
+      "expected_arrival_seconds": 1800,
       "stop_code": "29209"
     }
   ]

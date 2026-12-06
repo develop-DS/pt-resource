@@ -5,6 +5,7 @@
       "label": "Železnička stanica Lazarevac",
       "longitude": 20.245785,
       "latitude": 44.384794,
+      "expected_arrival_seconds": 0,
       "stop_code": "27474"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Lazarevac - Rampa",
       "longitude": 20.253844408,
       "latitude": 44.3866537072,
+      "expected_arrival_seconds": 120,
       "stop_code": "27466"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Lazarevac (centar)",
       "longitude": 20.2594535951,
       "latitude": 44.3803917215,
+      "expected_arrival_seconds": 180,
       "stop_code": "27452"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Lazarevac AS",
       "longitude": 20.2645948393,
       "latitude": 44.3790981385,
+      "expected_arrival_seconds": 300,
       "stop_code": "27468"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Lazarevac - Vrtić",
       "longitude": 20.272623635,
       "latitude": 44.3822793993,
+      "expected_arrival_seconds": 360,
       "stop_code": "27455"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Njegoševa",
       "longitude": 20.2652270466,
       "latitude": 44.3858021683,
+      "expected_arrival_seconds": 480,
       "stop_code": "27476"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Lazarevac - Rampa",
       "longitude": 20.253844408,
       "latitude": 44.3866537072,
+      "expected_arrival_seconds": 540,
       "stop_code": "27466"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Železnička stanica Lazarevac",
       "longitude": 20.245785,
       "latitude": 44.384794,
+      "expected_arrival_seconds": 660,
       "stop_code": "27474"
     }
   ],

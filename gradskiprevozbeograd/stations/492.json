@@ -5,6 +5,7 @@
       "label": "Šumice",
       "longitude": 20.5004567,
       "latitude": 44.7837483,
+      "expected_arrival_seconds": 0,
       "stop_code": "29735"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Mali Požarevac - Naplatna rampa",
       "longitude": 20.6688884264,
       "latitude": 44.5612917364,
+      "expected_arrival_seconds": 1260,
       "stop_code": "28618"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Stanojevac",
       "longitude": 20.6573532804,
       "latitude": 44.4899505466,
+      "expected_arrival_seconds": 1560,
       "stop_code": "29662"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Vlaško polje - Železnička stanica",
       "longitude": 20.6606504865,
       "latitude": 44.4810441808,
+      "expected_arrival_seconds": 1680,
       "stop_code": "29361"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Vlaško polje (centar)",
       "longitude": 20.6654447669,
       "latitude": 44.4742509275,
+      "expected_arrival_seconds": 1740,
       "stop_code": "28346"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Stanoja Bugarskog",
       "longitude": 20.6711322243,
       "latitude": 44.4606444515,
+      "expected_arrival_seconds": 1800,
       "stop_code": "28468"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Petar Drapšin",
       "longitude": 20.6866908896,
       "latitude": 44.4481184029,
+      "expected_arrival_seconds": 1860,
       "stop_code": "29591"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.6920445245,
       "latitude": 44.4398051069,
+      "expected_arrival_seconds": 1920,
       "stop_code": "28344"
     }
   ],
@@ -63,6 +71,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.692476,
       "latitude": 44.439839,
+      "expected_arrival_seconds": 0,
       "stop_code": "28343"
     },
     {
@@ -70,6 +79,7 @@
       "label": "Petar Drapšin",
       "longitude": 20.686711443,
       "latitude": 44.448419155,
+      "expected_arrival_seconds": 120,
       "stop_code": "28390"
     },
     {
@@ -77,6 +87,7 @@
       "label": "Stanoja Bugarskog",
       "longitude": 20.6702999663,
       "latitude": 44.4613755435,
+      "expected_arrival_seconds": 240,
       "stop_code": "28469"
     },
     {
@@ -84,6 +95,7 @@
       "label": "Vlaško polje (centar)",
       "longitude": 20.6655411,
       "latitude": 44.47441,
+      "expected_arrival_seconds": 300,
       "stop_code": "28345"
     },
     {
@@ -91,6 +103,7 @@
       "label": "Vlaško polje - Železnička stanica",
       "longitude": 20.6607923123,
       "latitude": 44.4810284879,
+      "expected_arrival_seconds": 360,
       "stop_code": "29360"
     },
     {
@@ -98,6 +111,7 @@
       "label": "Stanojevac",
       "longitude": 20.657453327,
       "latitude": 44.4909857739,
+      "expected_arrival_seconds": 480,
       "stop_code": "29663"
     },
     {
@@ -105,6 +119,7 @@
       "label": "Mali Požarevac - Naplatna rampa",
       "longitude": 20.6692140663,
       "latitude": 44.5614155446,
+      "expected_arrival_seconds": 780,
       "stop_code": "29533"
     },
     {
@@ -112,6 +127,7 @@
       "label": "Šumice",
       "longitude": 20.5004567,
       "latitude": 44.7837483,
+      "expected_arrival_seconds": 2040,
       "stop_code": "29735"
     }
   ]

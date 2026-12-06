@@ -5,6 +5,7 @@
       "label": "Banovo brdo",
       "longitude": 20.413888,
       "latitude": 44.76861,
+      "expected_arrival_seconds": 0,
       "stop_code": "22129"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Trebevićka",
       "longitude": 20.414326,
       "latitude": 44.771524,
+      "expected_arrival_seconds": 240,
       "stop_code": "20188"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Kijevska",
       "longitude": 20.4138221332,
       "latitude": 44.775816381,
+      "expected_arrival_seconds": 480,
       "stop_code": "20186"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Dom zdravlja",
       "longitude": 20.415941,
       "latitude": 44.779039,
+      "expected_arrival_seconds": 660,
       "stop_code": "20184"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Škola Josif Pančić",
       "longitude": 20.417828,
       "latitude": 44.78154,
+      "expected_arrival_seconds": 900,
       "stop_code": "20182"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Šumarski fakultet",
       "longitude": 20.4226938871,
       "latitude": 44.7834294073,
+      "expected_arrival_seconds": 1140,
       "stop_code": "20180"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Petlja Radnička",
       "longitude": 20.427398,
       "latitude": 44.791391,
+      "expected_arrival_seconds": 1380,
       "stop_code": "23026"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Dr Agostina Neta",
       "longitude": 20.405942,
       "latitude": 44.811747,
+      "expected_arrival_seconds": 1560,
       "stop_code": "23215"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Blok 65",
       "longitude": 20.401403,
       "latitude": 44.81366,
+      "expected_arrival_seconds": 1800,
       "stop_code": "23213"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Železnička stanica Tošin bunar",
       "longitude": 20.397787,
       "latitude": 44.815321,
+      "expected_arrival_seconds": 2040,
       "stop_code": "23211"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Generala Nedeljkovića",
       "longitude": 20.388995,
       "latitude": 44.817029,
+      "expected_arrival_seconds": 2280,
       "stop_code": "21200"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Nikole Dobrovića",
       "longitude": 20.386004,
       "latitude": 44.819126,
+      "expected_arrival_seconds": 2460,
       "stop_code": "21188"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Stojana Aralice",
       "longitude": 20.388241,
       "latitude": 44.822095,
+      "expected_arrival_seconds": 2700,
       "stop_code": "21186"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Bežanijska kosa",
       "longitude": 20.388845,
       "latitude": 44.82707,
+      "expected_arrival_seconds": 2940,
       "stop_code": "21852"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Naselje Radiofar",
       "longitude": 20.309796,
       "latitude": 44.834483,
+      "expected_arrival_seconds": 3180,
       "stop_code": "22553"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Aerodrom Nikola Tesla (polasci)",
       "longitude": 20.2910514405,
       "latitude": 44.8199455015,
+      "expected_arrival_seconds": 3360,
       "stop_code": "21045"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Aerodrom Nikola Tesla (dolasci)",
       "longitude": 20.2903080225,
       "latitude": 44.8203982299,
+      "expected_arrival_seconds": 3600,
       "stop_code": "22303"
     }
   ],
@@ -126,6 +143,7 @@
       "label": "Aerodrom Nikola Tesla (dolasci)",
       "longitude": 20.2903080225,
       "latitude": 44.8203982299,
+      "expected_arrival_seconds": 0,
       "stop_code": "22303"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Naselje Radiofar",
       "longitude": 20.312075,
       "latitude": 44.834235,
+      "expected_arrival_seconds": 240,
       "stop_code": "21860"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Bežanijska kosa",
       "longitude": 20.388801,
       "latitude": 44.826524,
+      "expected_arrival_seconds": 480,
       "stop_code": "21853"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Stojana Aralice",
       "longitude": 20.388504,
       "latitude": 44.822745,
+      "expected_arrival_seconds": 660,
       "stop_code": "21185"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Nikole Dobrovića",
       "longitude": 20.38627,
       "latitude": 44.818006,
+      "expected_arrival_seconds": 900,
       "stop_code": "21187"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Generala Nedeljkovića",
       "longitude": 20.3890721638,
       "latitude": 44.8167280015,
+      "expected_arrival_seconds": 1140,
       "stop_code": "21201"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Železnička stanica Tošin bunar",
       "longitude": 20.396224,
       "latitude": 44.815753,
+      "expected_arrival_seconds": 1380,
       "stop_code": "23210"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Blok 65",
       "longitude": 20.399763,
       "latitude": 44.814157,
+      "expected_arrival_seconds": 1560,
       "stop_code": "23212"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Omladinskih brigada",
       "longitude": 20.40425,
       "latitude": 44.812122,
+      "expected_arrival_seconds": 1800,
       "stop_code": "23214"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Dr Agostina Neta",
       "longitude": 20.408544,
       "latitude": 44.810454,
+      "expected_arrival_seconds": 2040,
       "stop_code": "23216"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Petlja Radnička",
       "longitude": 20.4271,
       "latitude": 44.791008,
+      "expected_arrival_seconds": 2280,
       "stop_code": "23025"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Šumarski fakultet",
       "longitude": 20.421064,
       "latitude": 44.783044,
+      "expected_arrival_seconds": 2460,
       "stop_code": "20179"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Škola Josif Pančić",
       "longitude": 20.417185,
       "latitude": 44.780991,
+      "expected_arrival_seconds": 2700,
       "stop_code": "20181"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Dom zdravlja",
       "longitude": 20.4145009809,
       "latitude": 44.7777267163,
+      "expected_arrival_seconds": 2940,
       "stop_code": "20183"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Kijevska",
       "longitude": 20.413588,
       "latitude": 44.775349,
+      "expected_arrival_seconds": 3180,
       "stop_code": "20185"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Trebevićka",
       "longitude": 20.414137,
       "latitude": 44.771236,
+      "expected_arrival_seconds": 3360,
       "stop_code": "20187"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Banovo brdo",
       "longitude": 20.413888,
       "latitude": 44.76861,
+      "expected_arrival_seconds": 3600,
       "stop_code": "22129"
     }
   ]

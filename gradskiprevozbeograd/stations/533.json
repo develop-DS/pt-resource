@@ -5,6 +5,7 @@
       "label": "Banovo brdo",
       "longitude": 20.413788,
       "latitude": 44.768196,
+      "expected_arrival_seconds": 0,
       "stop_code": "21027"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Julino brdo",
       "longitude": 20.414078,
       "latitude": 44.762429,
+      "expected_arrival_seconds": 180,
       "stop_code": "20722"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Žarkovo",
       "longitude": 20.415127,
       "latitude": 44.7585,
+      "expected_arrival_seconds": 360,
       "stop_code": "20914"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Braće Vučković",
       "longitude": 20.413568,
       "latitude": 44.753444,
+      "expected_arrival_seconds": 540,
       "stop_code": "20915"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Jablanička",
       "longitude": 20.411803,
       "latitude": 44.747984,
+      "expected_arrival_seconds": 780,
       "stop_code": "21009"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Kneževac",
       "longitude": 20.419523,
       "latitude": 44.733576,
+      "expected_arrival_seconds": 960,
       "stop_code": "21011"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Naselje Petlovo brdo",
       "longitude": 20.417518,
       "latitude": 44.723522,
+      "expected_arrival_seconds": 1140,
       "stop_code": "21692"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Orlovača (ulaz)",
       "longitude": 20.412375,
       "latitude": 44.70721,
+      "expected_arrival_seconds": 1320,
       "stop_code": "22243"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Orlovača groblje",
       "longitude": 20.41261,
       "latitude": 44.709501,
+      "expected_arrival_seconds": 1500,
       "stop_code": "22257"
     }
   ],
@@ -70,6 +79,7 @@
       "label": "Orlovača groblje",
       "longitude": 20.411639,
       "latitude": 44.709394,
+      "expected_arrival_seconds": 0,
       "stop_code": "21716"
     },
     {
@@ -77,6 +87,7 @@
       "label": "Orlovača (izlaz)",
       "longitude": 20.412219,
       "latitude": 44.707,
+      "expected_arrival_seconds": 180,
       "stop_code": "22244"
     },
     {
@@ -84,6 +95,7 @@
       "label": "Naselje Petlovo brdo",
       "longitude": 20.41827,
       "latitude": 44.724228,
+      "expected_arrival_seconds": 360,
       "stop_code": "21693"
     },
     {
@@ -91,6 +103,7 @@
       "label": "Kneževac",
       "longitude": 20.419357,
       "latitude": 44.735228,
+      "expected_arrival_seconds": 540,
       "stop_code": "21012"
     },
     {
@@ -98,6 +111,7 @@
       "label": "Jablanička",
       "longitude": 20.412295,
       "latitude": 44.749764,
+      "expected_arrival_seconds": 780,
       "stop_code": "21010"
     },
     {
@@ -105,6 +119,7 @@
       "label": "Braće Vučković",
       "longitude": 20.414722511,
       "latitude": 44.7546649267,
+      "expected_arrival_seconds": 960,
       "stop_code": "20916"
     },
     {
@@ -112,6 +127,7 @@
       "label": "Žarkovo",
       "longitude": 20.415476,
       "latitude": 44.759554,
+      "expected_arrival_seconds": 1140,
       "stop_code": "20725"
     },
     {
@@ -119,6 +135,7 @@
       "label": "Julino brdo",
       "longitude": 20.413928,
       "latitude": 44.763709,
+      "expected_arrival_seconds": 1320,
       "stop_code": "20723"
     },
     {
@@ -126,6 +143,7 @@
       "label": "Banovo brdo",
       "longitude": 20.413788,
       "latitude": 44.768196,
+      "expected_arrival_seconds": 1500,
       "stop_code": "21027"
     }
   ]

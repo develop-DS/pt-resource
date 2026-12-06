@@ -5,6 +5,7 @@
       "label": "Obrenovac AS",
       "longitude": 20.1980820281,
       "latitude": 44.656226339,
+      "expected_arrival_seconds": 0,
       "stop_code": "29086"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Cara Lazara",
       "longitude": 20.1890833,
       "latitude": 44.6481917,
+      "expected_arrival_seconds": 60,
       "stop_code": "29081"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Filipovića kraj",
       "longitude": 20.184765,
       "latitude": 44.644315,
+      "expected_arrival_seconds": 180,
       "stop_code": "29246"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Cveja puškara",
       "longitude": 20.1823533,
       "latitude": 44.6361667,
+      "expected_arrival_seconds": 240,
       "stop_code": "29250"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Zvečka - Čivija",
       "longitude": 20.1785383,
       "latitude": 44.6280066,
+      "expected_arrival_seconds": 300,
       "stop_code": "29255"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Zvečka - rampa",
       "longitude": 20.1732286534,
       "latitude": 44.6223490272,
+      "expected_arrival_seconds": 420,
       "stop_code": "28935"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Veliko polje - R (Gornji kraj)",
       "longitude": 20.170595,
       "latitude": 44.6193483,
+      "expected_arrival_seconds": 480,
       "stop_code": "28805"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Veliko polje - Prodavnica",
       "longitude": 20.1759882778,
       "latitude": 44.6132336822,
+      "expected_arrival_seconds": 540,
       "stop_code": "28858"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Veliko polje (Trafo-Novi put)",
       "longitude": 20.1784267,
       "latitude": 44.6116267,
+      "expected_arrival_seconds": 660,
       "stop_code": "28821"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Veliko polje (Stepići - Novi put)",
       "longitude": 20.1743283,
       "latitude": 44.6069917,
+      "expected_arrival_seconds": 720,
       "stop_code": "29187"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Veliko polje (Izlaz na srednji kraj-Novi put)",
       "longitude": 20.1716950228,
       "latitude": 44.6044942872,
+      "expected_arrival_seconds": 780,
       "stop_code": "28820"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Veliko polje - Stara pruga",
       "longitude": 20.1676483,
       "latitude": 44.6092567,
+      "expected_arrival_seconds": 840,
       "stop_code": "28815"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Pavići srednji kraj",
       "longitude": 20.163225,
       "latitude": 44.614475,
+      "expected_arrival_seconds": 960,
       "stop_code": "29111"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Zvečka - rampa",
       "longitude": 20.1743476822,
       "latitude": 44.6232008912,
+      "expected_arrival_seconds": 1020,
       "stop_code": "28936"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Zvečka - Čivija",
       "longitude": 20.1791574288,
       "latitude": 44.6286744823,
+      "expected_arrival_seconds": 1080,
       "stop_code": "29256"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Cveja puškara",
       "longitude": 20.182227587,
       "latitude": 44.635314001,
+      "expected_arrival_seconds": 1200,
       "stop_code": "29251"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Filipovića kraj",
       "longitude": 20.1860181632,
       "latitude": 44.6451497335,
+      "expected_arrival_seconds": 1260,
       "stop_code": "29247"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Cara Lazara",
       "longitude": 20.1891742509,
       "latitude": 44.6480795527,
+      "expected_arrival_seconds": 1320,
       "stop_code": "29082"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Stočna pijaca",
       "longitude": 20.1913741875,
       "latitude": 44.649685718,
+      "expected_arrival_seconds": 1440,
       "stop_code": "29193"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Obrenovac AS",
       "longitude": 20.1957961137,
       "latitude": 44.6552555931,
+      "expected_arrival_seconds": 1500,
       "stop_code": "29087"
     }
   ],

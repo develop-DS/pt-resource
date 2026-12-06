@@ -5,6 +5,7 @@
       "label": "Trg Republike",
       "longitude": 20.4618063,
       "latitude": 44.8166709,
+      "expected_arrival_seconds": 0,
       "stop_code": "20546"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Džordža Vašingtona",
       "longitude": 20.470027,
       "latitude": 44.816815,
+      "expected_arrival_seconds": 180,
       "stop_code": "20356"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Cvijićeva",
       "longitude": 20.47775,
       "latitude": 44.817132,
+      "expected_arrival_seconds": 360,
       "stop_code": "20354"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Centar za kulturu Vlada Divljan",
       "longitude": 20.4831829399,
       "latitude": 44.8174014569,
+      "expected_arrival_seconds": 540,
       "stop_code": "20351"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Pančevački most",
       "longitude": 20.488524,
       "latitude": 44.817869,
+      "expected_arrival_seconds": 720,
       "stop_code": "20349"
     },
     {
@@ -40,6 +45,7 @@
       "label": "MZ Krnjača",
       "longitude": 20.494057,
       "latitude": 44.837731,
+      "expected_arrival_seconds": 900,
       "stop_code": "20769"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Blok Branko Momirov",
       "longitude": 20.490967,
       "latitude": 44.841412,
+      "expected_arrival_seconds": 1020,
       "stop_code": "20768"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Partizanski blok",
       "longitude": 20.48826,
       "latitude": 44.84642,
+      "expected_arrival_seconds": 1200,
       "stop_code": "20766"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Blok Sutjeska",
       "longitude": 20.486353,
       "latitude": 44.849473,
+      "expected_arrival_seconds": 1380,
       "stop_code": "20764"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Put za Kotež",
       "longitude": 20.478551813,
       "latitude": 44.8520247544,
+      "expected_arrival_seconds": 1560,
       "stop_code": "21723"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Augusta Šenoe",
       "longitude": 20.471325,
       "latitude": 44.853155,
+      "expected_arrival_seconds": 1740,
       "stop_code": "21721"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Kotež",
       "longitude": 20.467009,
       "latitude": 44.851517,
+      "expected_arrival_seconds": 1920,
       "stop_code": "21937"
     }
   ],
@@ -91,6 +103,7 @@
       "label": "Kotež",
       "longitude": 20.467009,
       "latitude": 44.851517,
+      "expected_arrival_seconds": 0,
       "stop_code": "21937"
     },
     {
@@ -98,6 +111,7 @@
       "label": "Olge Jovičić",
       "longitude": 20.467404,
       "latitude": 44.849719,
+      "expected_arrival_seconds": 120,
       "stop_code": "21717"
     },
     {
@@ -105,6 +119,7 @@
       "label": "Milana Zečara",
       "longitude": 20.4712726712,
       "latitude": 44.8487235614,
+      "expected_arrival_seconds": 300,
       "stop_code": "21719"
     },
     {
@@ -112,6 +127,7 @@
       "label": "Augusta Šenoe",
       "longitude": 20.473047,
       "latitude": 44.852719,
+      "expected_arrival_seconds": 420,
       "stop_code": "21720"
     },
     {
@@ -119,6 +135,7 @@
       "label": "Put za Kotež",
       "longitude": 20.479663,
       "latitude": 44.851664,
+      "expected_arrival_seconds": 540,
       "stop_code": "21722"
     },
     {
@@ -126,6 +143,7 @@
       "label": "Blok Sutjeska",
       "longitude": 20.486756,
       "latitude": 44.848414,
+      "expected_arrival_seconds": 720,
       "stop_code": "21906"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Partizanski blok",
       "longitude": 20.48823,
       "latitude": 44.845902,
+      "expected_arrival_seconds": 840,
       "stop_code": "20765"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Blok Branko Momirov",
       "longitude": 20.490842,
       "latitude": 44.841051,
+      "expected_arrival_seconds": 960,
       "stop_code": "20767"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Pančevački most",
       "longitude": 20.4879717325,
       "latitude": 44.818095383,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20348"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Centar za kulturu Vlada Divljan",
       "longitude": 20.484466,
       "latitude": 44.817683,
+      "expected_arrival_seconds": 1260,
       "stop_code": "20350"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Jovana Avakumovića",
       "longitude": 20.479479,
       "latitude": 44.817352,
+      "expected_arrival_seconds": 1380,
       "stop_code": "20352"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Cvijićeva",
       "longitude": 20.475888,
       "latitude": 44.817189,
+      "expected_arrival_seconds": 1500,
       "stop_code": "20353"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Džordža Vašingtona",
       "longitude": 20.4698412816,
       "latitude": 44.8169444932,
+      "expected_arrival_seconds": 1680,
       "stop_code": "20355"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Trg Republike",
       "longitude": 20.4618063,
       "latitude": 44.8166709,
+      "expected_arrival_seconds": 1800,
       "stop_code": "20546"
     }
   ]

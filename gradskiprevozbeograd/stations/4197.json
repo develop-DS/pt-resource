@@ -5,6 +5,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.6928965449,
       "latitude": 44.4393496306,
+      "expected_arrival_seconds": 0,
       "stop_code": "29208"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Minel",
       "longitude": 20.6918665104,
       "latitude": 44.4339584102,
+      "expected_arrival_seconds": 60,
       "stop_code": "28336"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Selters",
       "longitude": 20.6877811172,
       "latitude": 44.4298843578,
+      "expected_arrival_seconds": 120,
       "stop_code": "28446"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Veterinarska",
       "longitude": 20.6825876969,
       "latitude": 44.4243871425,
+      "expected_arrival_seconds": 240,
       "stop_code": "28104"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Karaula",
       "longitude": 20.6793531815,
       "latitude": 44.4150241632,
+      "expected_arrival_seconds": 360,
       "stop_code": "28235"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Međuluški put II",
       "longitude": 20.6762752828,
       "latitude": 44.409253186,
+      "expected_arrival_seconds": 420,
       "stop_code": "28320"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Pavlovići",
       "longitude": 20.6826471957,
       "latitude": 44.4075747552,
+      "expected_arrival_seconds": 480,
       "stop_code": "28376"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Međulužje - Dom",
       "longitude": 20.6877974288,
       "latitude": 44.4077674325,
+      "expected_arrival_seconds": 540,
       "stop_code": "28318"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Blažići",
       "longitude": 20.691283,
       "latitude": 44.4129943,
+      "expected_arrival_seconds": 600,
       "stop_code": "28377"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Mali prolaz",
       "longitude": 20.6892654527,
       "latitude": 44.41628866,
+      "expected_arrival_seconds": 660,
       "stop_code": "28307"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Međuluški put",
       "longitude": 20.6822033,
       "latitude": 44.41902,
+      "expected_arrival_seconds": 720,
       "stop_code": "28324"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Veterinarska",
       "longitude": 20.6830995245,
       "latitude": 44.4247830535,
+      "expected_arrival_seconds": 780,
       "stop_code": "28106"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Selters",
       "longitude": 20.688242808,
       "latitude": 44.4299531846,
+      "expected_arrival_seconds": 840,
       "stop_code": "28447"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Minel",
       "longitude": 20.6920717,
       "latitude": 44.433945,
+      "expected_arrival_seconds": 900,
       "stop_code": "28338"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Opština",
       "longitude": 20.6941052534,
       "latitude": 44.4398030969,
+      "expected_arrival_seconds": 960,
       "stop_code": "28368"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Pijaca",
       "longitude": 20.6946569,
       "latitude": 44.4403761,
+      "expected_arrival_seconds": 1020,
       "stop_code": "28264"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Vladimira Ćorovića",
       "longitude": 20.690042,
       "latitude": 44.445209,
+      "expected_arrival_seconds": 1080,
       "stop_code": "28246"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Petar Drapšin",
       "longitude": 20.686711443,
       "latitude": 44.448419155,
+      "expected_arrival_seconds": 1140,
       "stop_code": "28390"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Razvitak",
       "longitude": 20.6860129,
       "latitude": 44.4517825,
+      "expected_arrival_seconds": 1200,
       "stop_code": "28044"
     }
   ],

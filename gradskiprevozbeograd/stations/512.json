@@ -5,6 +5,7 @@
       "label": "Banovo brdo",
       "longitude": 20.413788,
       "latitude": 44.768196,
+      "expected_arrival_seconds": 0,
       "stop_code": "21027"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Julino brdo",
       "longitude": 20.410799,
       "latitude": 44.763108,
+      "expected_arrival_seconds": 120,
       "stop_code": "21035"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Ilije Đuričića",
       "longitude": 20.406918,
       "latitude": 44.759952,
+      "expected_arrival_seconds": 240,
       "stop_code": "21037"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Bele vode",
       "longitude": 20.4043742147,
       "latitude": 44.7556050622,
+      "expected_arrival_seconds": 300,
       "stop_code": "21039"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Železnički tunel",
       "longitude": 20.399973,
       "latitude": 44.749142,
+      "expected_arrival_seconds": 420,
       "stop_code": "20982"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Makiške terase",
       "longitude": 20.396004,
       "latitude": 44.746173,
+      "expected_arrival_seconds": 540,
       "stop_code": "20984"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Savska terasa",
       "longitude": 20.3920459201,
       "latitude": 44.7433899242,
+      "expected_arrival_seconds": 660,
       "stop_code": "22469"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Put za ŽTP",
       "longitude": 20.389295,
       "latitude": 44.740883,
+      "expected_arrival_seconds": 780,
       "stop_code": "20986"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Ranžirna stanica",
       "longitude": 20.385631,
       "latitude": 44.737907,
+      "expected_arrival_seconds": 840,
       "stop_code": "20988"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Železnik (ulaz)",
       "longitude": 20.3802686822,
       "latitude": 44.7353446122,
+      "expected_arrival_seconds": 960,
       "stop_code": "20990"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Zlatanovići",
       "longitude": 20.3766303675,
       "latitude": 44.7339912062,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22226"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Radnih akcija",
       "longitude": 20.374669,
       "latitude": 44.729436,
+      "expected_arrival_seconds": 1200,
       "stop_code": "22228"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Pijaca",
       "longitude": 20.373165,
       "latitude": 44.727066,
+      "expected_arrival_seconds": 1320,
       "stop_code": "20467"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Svete Milutinovića",
       "longitude": 20.369872,
       "latitude": 44.726093,
+      "expected_arrival_seconds": 1440,
       "stop_code": "22224"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Nićiforovićeva",
       "longitude": 20.368816,
       "latitude": 44.723258,
+      "expected_arrival_seconds": 1500,
       "stop_code": "21657"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Železnička rampa",
       "longitude": 20.367482,
       "latitude": 44.72029,
+      "expected_arrival_seconds": 1620,
       "stop_code": "21659"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Stevana Filipovića",
       "longitude": 20.3681984196,
       "latitude": 44.7166256456,
+      "expected_arrival_seconds": 1740,
       "stop_code": "21661"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Žikice Jovanovića",
       "longitude": 20.3682079153,
       "latitude": 44.7146807403,
+      "expected_arrival_seconds": 1860,
       "stop_code": "21663"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Sare Bernar",
       "longitude": 20.3783548564,
       "latitude": 44.6966311073,
+      "expected_arrival_seconds": 1980,
       "stop_code": "21665"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Gorica",
       "longitude": 20.380539,
       "latitude": 44.692134,
+      "expected_arrival_seconds": 2040,
       "stop_code": "21387"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Sremčica (ulaz)",
       "longitude": 20.3819827,
       "latitude": 44.6880445,
+      "expected_arrival_seconds": 2160,
       "stop_code": "22208"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Sremčica (Naselje Gorica)",
       "longitude": 20.384725,
       "latitude": 44.68926,
+      "expected_arrival_seconds": 2280,
       "stop_code": "22209"
     }
   ],
@@ -161,6 +183,7 @@
       "label": "Sremčica (Naselje Gorica)",
       "longitude": 20.384725,
       "latitude": 44.68926,
+      "expected_arrival_seconds": 0,
       "stop_code": "22209"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Sremčica (ulaz)",
       "longitude": 20.381602,
       "latitude": 44.688651,
+      "expected_arrival_seconds": 120,
       "stop_code": "21669"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Gorica",
       "longitude": 20.38041,
       "latitude": 44.693243,
+      "expected_arrival_seconds": 240,
       "stop_code": "21667"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Sare Bernar",
       "longitude": 20.378303,
       "latitude": 44.697291,
+      "expected_arrival_seconds": 300,
       "stop_code": "21666"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Žikice Jovanovića",
       "longitude": 20.368245,
       "latitude": 44.714104,
+      "expected_arrival_seconds": 420,
       "stop_code": "21664"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Stevana Filipovića",
       "longitude": 20.3682193877,
       "latitude": 44.7176340716,
+      "expected_arrival_seconds": 540,
       "stop_code": "21662"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Železnička rampa",
       "longitude": 20.367315,
       "latitude": 44.720711,
+      "expected_arrival_seconds": 660,
       "stop_code": "21660"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Nićiforovićeva",
       "longitude": 20.368867,
       "latitude": 44.723122,
+      "expected_arrival_seconds": 780,
       "stop_code": "21658"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Svete Milutinovića",
       "longitude": 20.369468,
       "latitude": 44.72688,
+      "expected_arrival_seconds": 840,
       "stop_code": "22225"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Pijaca",
       "longitude": 20.374049,
       "latitude": 44.727205,
+      "expected_arrival_seconds": 960,
       "stop_code": "20959"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Radnih akcija",
       "longitude": 20.37482,
       "latitude": 44.730939,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22229"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Zlatanovići",
       "longitude": 20.3767377159,
       "latitude": 44.7339003522,
+      "expected_arrival_seconds": 1200,
       "stop_code": "22227"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Železnik (ulaz)",
       "longitude": 20.3811085994,
       "latitude": 44.7355389978,
+      "expected_arrival_seconds": 1320,
       "stop_code": "20991"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Ranžirna stanica",
       "longitude": 20.3853004375,
       "latitude": 44.7375463673,
+      "expected_arrival_seconds": 1440,
       "stop_code": "20989"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Put za ŽTP",
       "longitude": 20.390875,
       "latitude": 44.741855,
+      "expected_arrival_seconds": 1500,
       "stop_code": "20987"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Savska terasa",
       "longitude": 20.3933862871,
       "latitude": 44.7442305635,
+      "expected_arrival_seconds": 1620,
       "stop_code": "22470"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Makiške terase",
       "longitude": 20.397097,
       "latitude": 44.746668,
+      "expected_arrival_seconds": 1740,
       "stop_code": "20985"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Železnički tunel",
       "longitude": 20.400505,
       "latitude": 44.749518,
+      "expected_arrival_seconds": 1860,
       "stop_code": "20983"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Bele vode",
       "longitude": 20.404351,
       "latitude": 44.755322,
+      "expected_arrival_seconds": 1980,
       "stop_code": "21040"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Ilije Đuričića",
       "longitude": 20.406795,
       "latitude": 44.759693,
+      "expected_arrival_seconds": 2040,
       "stop_code": "21038"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Julino brdo",
       "longitude": 20.41148,
       "latitude": 44.763493,
+      "expected_arrival_seconds": 2160,
       "stop_code": "21036"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Banovo brdo",
       "longitude": 20.413788,
       "latitude": 44.768196,
+      "expected_arrival_seconds": 2280,
       "stop_code": "21027"
     }
   ]

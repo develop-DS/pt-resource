@@ -5,6 +5,7 @@
       "label": "Belo polje - Okretnica",
       "longitude": 20.1966150963,
       "latitude": 44.6381164115,
+      "expected_arrival_seconds": 0,
       "stop_code": "28776"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Boškovići",
       "longitude": 20.1983751221,
       "latitude": 44.6401719288,
+      "expected_arrival_seconds": 120,
       "stop_code": "28783"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Kružni put 22",
       "longitude": 20.19407,
       "latitude": 44.64214,
+      "expected_arrival_seconds": 180,
       "stop_code": "28989"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Boškovići",
       "longitude": 20.1923583,
       "latitude": 44.6393667,
+      "expected_arrival_seconds": 300,
       "stop_code": "28782"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Belo polje - Okretnica",
       "longitude": 20.1966150963,
       "latitude": 44.6381164115,
+      "expected_arrival_seconds": 360,
       "stop_code": "28776"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Boškovići",
       "longitude": 20.1983751221,
       "latitude": 44.6401719288,
+      "expected_arrival_seconds": 480,
       "stop_code": "28783"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Trafo stanica 69",
       "longitude": 20.1980320755,
       "latitude": 44.6429816587,
+      "expected_arrival_seconds": 600,
       "stop_code": "29219"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Elektrodistribucija - Strela",
       "longitude": 20.1977668019,
       "latitude": 44.6472002815,
+      "expected_arrival_seconds": 660,
       "stop_code": "28917"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Bora Kečić",
       "longitude": 20.194998,
       "latitude": 44.651192,
+      "expected_arrival_seconds": 780,
       "stop_code": "28779"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Gimnazija",
       "longitude": 20.1995929154,
       "latitude": 44.6525556895,
+      "expected_arrival_seconds": 840,
       "stop_code": "28854"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Biblioteka",
       "longitude": 20.2036192472,
       "latitude": 44.6543306434,
+      "expected_arrival_seconds": 960,
       "stop_code": "28972"
     },
     {
@@ -82,6 +93,7 @@
       "label": "O.Š. Posavski partizani",
       "longitude": 20.203878,
       "latitude": 44.662346,
+      "expected_arrival_seconds": 1020,
       "stop_code": "29106"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Zabrežje - Rasadnik",
       "longitude": 20.203352,
       "latitude": 44.668557,
+      "expected_arrival_seconds": 1140,
       "stop_code": "29136"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Zabrežje - Asfaltna baza",
       "longitude": 20.2027770755,
       "latitude": 44.6752726537,
+      "expected_arrival_seconds": 1260,
       "stop_code": "28738"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Zabrežje - Bora Marković",
       "longitude": 20.2024967,
       "latitude": 44.678785,
+      "expected_arrival_seconds": 1320,
       "stop_code": "28780"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Zabrežje - pošta",
       "longitude": 20.2021467,
       "latitude": 44.682675,
+      "expected_arrival_seconds": 1440,
       "stop_code": "28926"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Zabrežje - Rajina prodavnica",
       "longitude": 20.210251589,
       "latitude": 44.6828234846,
+      "expected_arrival_seconds": 1500,
       "stop_code": "29132"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Zabrežje - okretnica",
       "longitude": 20.2180572154,
       "latitude": 44.6817295482,
+      "expected_arrival_seconds": 1620,
       "stop_code": "28924"
     }
   ],
@@ -133,6 +151,7 @@
       "label": "Zabrežje - okretnica",
       "longitude": 20.2180276,
       "latitude": 44.6818081,
+      "expected_arrival_seconds": 0,
       "stop_code": "28925"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Zabrežje - Rajina prodavnica",
       "longitude": 20.2101952626,
       "latitude": 44.6828816505,
+      "expected_arrival_seconds": 60,
       "stop_code": "29133"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Zabrežje - pošta",
       "longitude": 20.2020967,
       "latitude": 44.6827283,
+      "expected_arrival_seconds": 120,
       "stop_code": "28927"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Zabrežje - Bora Marković",
       "longitude": 20.2024175748,
       "latitude": 44.6788851285,
+      "expected_arrival_seconds": 180,
       "stop_code": "28781"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Zabrežje - Asfaltna baza",
       "longitude": 20.202678892,
       "latitude": 44.6753170509,
+      "expected_arrival_seconds": 240,
       "stop_code": "28739"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Zabrežje - Rasadnik",
       "longitude": 20.2032468687,
       "latitude": 44.6682959076,
+      "expected_arrival_seconds": 300,
       "stop_code": "29137"
     },
     {
@@ -175,6 +199,7 @@
       "label": "O.Š. Posavski partizani",
       "longitude": 20.203675,
       "latitude": 44.662793,
+      "expected_arrival_seconds": 360,
       "stop_code": "29107"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Vuka Karadžića",
       "longitude": 20.2038939067,
       "latitude": 44.6573345856,
+      "expected_arrival_seconds": 480,
       "stop_code": "29248"
     },
     {
@@ -189,6 +215,7 @@
       "label": "GO Obrenovac",
       "longitude": 20.2002691546,
       "latitude": 44.654986426,
+      "expected_arrival_seconds": 540,
       "stop_code": "28867"
     },
     {
@@ -196,6 +223,7 @@
       "label": "OŠ - J.J. Zmaj",
       "longitude": 20.1936383,
       "latitude": 44.6516883,
+      "expected_arrival_seconds": 600,
       "stop_code": "28939"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Elektrodistribucija - Strela",
       "longitude": 20.1975629245,
       "latitude": 44.6473723516,
+      "expected_arrival_seconds": 660,
       "stop_code": "28916"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Trafo stanica 69",
       "longitude": 20.197950592,
       "latitude": 44.6429616206,
+      "expected_arrival_seconds": 720,
       "stop_code": "29218"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Kružni put 22",
       "longitude": 20.19407,
       "latitude": 44.64214,
+      "expected_arrival_seconds": 780,
       "stop_code": "28989"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Boškovići",
       "longitude": 20.1923583,
       "latitude": 44.6393667,
+      "expected_arrival_seconds": 840,
       "stop_code": "28782"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Belo polje - Okretnica",
       "longitude": 20.1966150963,
       "latitude": 44.6381164115,
+      "expected_arrival_seconds": 900,
       "stop_code": "28776"
     }
   ]

@@ -5,6 +5,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.6928965449,
       "latitude": 44.4393496306,
+      "expected_arrival_seconds": 0,
       "stop_code": "29208"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Veterinarska",
       "longitude": 20.6825876969,
       "latitude": 44.4243871425,
+      "expected_arrival_seconds": 120,
       "stop_code": "28104"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Karaula",
       "longitude": 20.6793531815,
       "latitude": 44.4150241632,
+      "expected_arrival_seconds": 240,
       "stop_code": "28235"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Međuluški put",
       "longitude": 20.6760038252,
       "latitude": 44.409538574,
+      "expected_arrival_seconds": 300,
       "stop_code": "28676"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Miločer",
       "longitude": 20.6698483,
       "latitude": 44.40322,
+      "expected_arrival_seconds": 420,
       "stop_code": "28330"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Mića",
       "longitude": 20.6680863558,
       "latitude": 44.3971584645,
+      "expected_arrival_seconds": 540,
       "stop_code": "28340"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Crkvinački put",
       "longitude": 20.6689425656,
       "latitude": 44.3915179238,
+      "expected_arrival_seconds": 660,
       "stop_code": "28503"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Kozarica",
       "longitude": 20.6690789215,
       "latitude": 44.3876621273,
+      "expected_arrival_seconds": 780,
       "stop_code": "28268"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Lekići",
       "longitude": 20.6610867,
       "latitude": 44.380445,
+      "expected_arrival_seconds": 900,
       "stop_code": "29750"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Markovac - Škola",
       "longitude": 20.6491257,
       "latitude": 44.37262,
+      "expected_arrival_seconds": 960,
       "stop_code": "28310"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Gvozdenova kapija",
       "longitude": 20.64341,
       "latitude": 44.3737317,
+      "expected_arrival_seconds": 1080,
       "stop_code": "28122"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Belovača - Okretnica",
       "longitude": 20.639515173,
       "latitude": 44.3736759584,
+      "expected_arrival_seconds": 1200,
       "stop_code": "28060"
     }
   ],
@@ -91,6 +103,7 @@
       "label": "Belovača - Okretnica",
       "longitude": 20.639515173,
       "latitude": 44.3736759584,
+      "expected_arrival_seconds": 0,
       "stop_code": "28060"
     },
     {
@@ -98,6 +111,7 @@
       "label": "Gvozdenova kapija",
       "longitude": 20.6437783,
       "latitude": 44.3737154036,
+      "expected_arrival_seconds": 120,
       "stop_code": "28123"
     },
     {
@@ -105,6 +119,7 @@
       "label": "Markovac - Škola",
       "longitude": 20.6488707,
       "latitude": 44.372389,
+      "expected_arrival_seconds": 240,
       "stop_code": "28311"
     },
     {
@@ -112,6 +127,7 @@
       "label": "Lekići",
       "longitude": 20.6610284055,
       "latitude": 44.3803207108,
+      "expected_arrival_seconds": 300,
       "stop_code": "29751"
     },
     {
@@ -119,6 +135,7 @@
       "label": "Kozarica",
       "longitude": 20.6692419767,
       "latitude": 44.3873738269,
+      "expected_arrival_seconds": 420,
       "stop_code": "28269"
     },
     {
@@ -126,6 +143,7 @@
       "label": "Crkvinački put",
       "longitude": 20.6690707062,
       "latitude": 44.3915436443,
+      "expected_arrival_seconds": 540,
       "stop_code": "28504"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Mića",
       "longitude": 20.6686441691,
       "latitude": 44.3965156536,
+      "expected_arrival_seconds": 660,
       "stop_code": "28341"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Miločer",
       "longitude": 20.6700042994,
       "latitude": 44.4032425147,
+      "expected_arrival_seconds": 780,
       "stop_code": "28332"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Međuluški put",
       "longitude": 20.6761427,
       "latitude": 44.40951,
+      "expected_arrival_seconds": 900,
       "stop_code": "28677"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Karaula",
       "longitude": 20.6799533,
       "latitude": 44.416,
+      "expected_arrival_seconds": 960,
       "stop_code": "28237"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Veterinarska",
       "longitude": 20.6830995245,
       "latitude": 44.4247830535,
+      "expected_arrival_seconds": 1080,
       "stop_code": "28106"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.6927721715,
       "latitude": 44.4389660336,
+      "expected_arrival_seconds": 1200,
       "stop_code": "29209"
     }
   ]

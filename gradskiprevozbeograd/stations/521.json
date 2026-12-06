@@ -5,6 +5,7 @@
       "label": "Vidikovac",
       "longitude": 20.420666,
       "latitude": 44.731551,
+      "expected_arrival_seconds": 0,
       "stop_code": "21690"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Naselje Petlovo brdo",
       "longitude": 20.417518,
       "latitude": 44.723522,
+      "expected_arrival_seconds": 120,
       "stop_code": "21692"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Kružni put",
       "longitude": 20.413806,
       "latitude": 44.71922,
+      "expected_arrival_seconds": 180,
       "stop_code": "22298"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Naselje vinogradi",
       "longitude": 20.399801,
       "latitude": 44.722631,
+      "expected_arrival_seconds": 300,
       "stop_code": "22135"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Novo naselje",
       "longitude": 20.391251,
       "latitude": 44.725966,
+      "expected_arrival_seconds": 420,
       "stop_code": "20953"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Avalska",
       "longitude": 20.382525,
       "latitude": 44.728739,
+      "expected_arrival_seconds": 480,
       "stop_code": "20955"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Železnik (centar)",
       "longitude": 20.375517,
       "latitude": 44.728656,
+      "expected_arrival_seconds": 600,
       "stop_code": "20957"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Pijaca",
       "longitude": 20.373165,
       "latitude": 44.727066,
+      "expected_arrival_seconds": 720,
       "stop_code": "20467"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Svete Milutinovića",
       "longitude": 20.369872,
       "latitude": 44.726093,
+      "expected_arrival_seconds": 780,
       "stop_code": "22224"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Nićiforovićeva",
       "longitude": 20.368816,
       "latitude": 44.723258,
+      "expected_arrival_seconds": 900,
       "stop_code": "21657"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Železnička rampa",
       "longitude": 20.367482,
       "latitude": 44.72029,
+      "expected_arrival_seconds": 1020,
       "stop_code": "21659"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Stevana Filipovića",
       "longitude": 20.3681984196,
       "latitude": 44.7166256456,
+      "expected_arrival_seconds": 1080,
       "stop_code": "21661"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Žikice Jovanovića",
       "longitude": 20.3682079153,
       "latitude": 44.7146807403,
+      "expected_arrival_seconds": 1200,
       "stop_code": "21663"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Đure Jakšića",
       "longitude": 20.373749,
       "latitude": 44.714679,
+      "expected_arrival_seconds": 1320,
       "stop_code": "22593"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Gradine",
       "longitude": 20.376225,
       "latitude": 44.713783,
+      "expected_arrival_seconds": 1380,
       "stop_code": "22605"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Železnik (Tariš)",
       "longitude": 20.378735,
       "latitude": 44.71301,
+      "expected_arrival_seconds": 1500,
       "stop_code": "22207"
     }
   ],
@@ -119,6 +135,7 @@
       "label": "Železnik (Tariš)",
       "longitude": 20.378516,
       "latitude": 44.71318,
+      "expected_arrival_seconds": 0,
       "stop_code": "22592"
     },
     {
@@ -126,6 +143,7 @@
       "label": "Gradine",
       "longitude": 20.37536261,
       "latitude": 44.71418311,
+      "expected_arrival_seconds": 180,
       "stop_code": "22606"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Đure Jakšića",
       "longitude": 20.37340279,
       "latitude": 44.71483765,
+      "expected_arrival_seconds": 300,
       "stop_code": "22594"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Žikice Jovanovića",
       "longitude": 20.36871139,
       "latitude": 44.71435028,
+      "expected_arrival_seconds": 480,
       "stop_code": "22619"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Stevana Filipovića",
       "longitude": 20.3682193877,
       "latitude": 44.7176340716,
+      "expected_arrival_seconds": 600,
       "stop_code": "21662"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Železnička rampa",
       "longitude": 20.367315,
       "latitude": 44.720711,
+      "expected_arrival_seconds": 780,
       "stop_code": "21660"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Nićiforovićeva",
       "longitude": 20.368867,
       "latitude": 44.723122,
+      "expected_arrival_seconds": 900,
       "stop_code": "21658"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Svete Milutinovića",
       "longitude": 20.369468,
       "latitude": 44.72688,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22225"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Pijaca",
       "longitude": 20.374049,
       "latitude": 44.727205,
+      "expected_arrival_seconds": 1200,
       "stop_code": "20959"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Železnik (centar)",
       "longitude": 20.376397,
       "latitude": 44.72855,
+      "expected_arrival_seconds": 1380,
       "stop_code": "20958"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Avalska",
       "longitude": 20.3833752534,
       "latitude": 44.7286689998,
+      "expected_arrival_seconds": 1500,
       "stop_code": "20956"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Novo naselje",
       "longitude": 20.392086,
       "latitude": 44.725499,
+      "expected_arrival_seconds": 1680,
       "stop_code": "20954"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Naselje vinogradi",
       "longitude": 20.399563,
       "latitude": 44.722616,
+      "expected_arrival_seconds": 1800,
       "stop_code": "22136"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Naselje Petlovo brdo",
       "longitude": 20.41827,
       "latitude": 44.724228,
+      "expected_arrival_seconds": 1980,
       "stop_code": "21693"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Vidikovac",
       "longitude": 20.4204629169,
       "latitude": 44.7319388756,
+      "expected_arrival_seconds": 2100,
       "stop_code": "20822"
     }
   ]

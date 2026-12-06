@@ -5,6 +5,7 @@
       "label": "Voždovac",
       "longitude": 20.4838843,
       "latitude": 44.7608941,
+      "expected_arrival_seconds": 0,
       "stop_code": "21597"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Baštovanska",
       "longitude": 20.476894,
       "latitude": 44.75628,
+      "expected_arrival_seconds": 120,
       "stop_code": "20291"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Kragujevačkih đaka",
       "longitude": 20.4775579994,
       "latitude": 44.7540821242,
+      "expected_arrival_seconds": 240,
       "stop_code": "20293"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Banjica 2",
       "longitude": 20.48031371,
       "latitude": 44.75176114,
+      "expected_arrival_seconds": 300,
       "stop_code": "21599"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Riste Stefanovića",
       "longitude": 20.479464,
       "latitude": 44.750208,
+      "expected_arrival_seconds": 420,
       "stop_code": "21601"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Voje Radića",
       "longitude": 20.47697,
       "latitude": 44.746755,
+      "expected_arrival_seconds": 540,
       "stop_code": "21603"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Save Jovanovića",
       "longitude": 20.483385,
       "latitude": 44.742495,
+      "expected_arrival_seconds": 660,
       "stop_code": "21952"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Jajinci (Dom zdravlja)",
       "longitude": 20.486217,
       "latitude": 44.740136,
+      "expected_arrival_seconds": 720,
       "stop_code": "21605"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Milutina Miljkovića",
       "longitude": 20.483842,
       "latitude": 44.735296,
+      "expected_arrival_seconds": 840,
       "stop_code": "21607"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Kefalonijska",
       "longitude": 20.483233,
       "latitude": 44.730462,
+      "expected_arrival_seconds": 960,
       "stop_code": "21563"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Spomen park Jajinci",
       "longitude": 20.486418,
       "latitude": 44.727217,
+      "expected_arrival_seconds": 1080,
       "stop_code": "21609"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Rakovica selo (spomen česma)",
       "longitude": 20.4950693067,
       "latitude": 44.7265098329,
+      "expected_arrival_seconds": 1140,
       "stop_code": "21611"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Rakovica selo",
       "longitude": 20.498225,
       "latitude": 44.72161,
+      "expected_arrival_seconds": 1260,
       "stop_code": "21613"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Kružni put",
       "longitude": 20.503986,
       "latitude": 44.718743,
+      "expected_arrival_seconds": 1380,
       "stop_code": "21615"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Dugo polje",
       "longitude": 20.492925,
       "latitude": 44.71581,
+      "expected_arrival_seconds": 1500,
       "stop_code": "22297"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Resnik (ulaz)",
       "longitude": 20.464343,
       "latitude": 44.716108,
+      "expected_arrival_seconds": 1620,
       "stop_code": "20887"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Podavalska (izlaz)",
       "longitude": 20.45968,
       "latitude": 44.71506,
+      "expected_arrival_seconds": 1680,
       "stop_code": "22886"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Brđanska",
       "longitude": 20.457194,
       "latitude": 44.71667,
+      "expected_arrival_seconds": 1800,
       "stop_code": "22146"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Put za jezero",
       "longitude": 20.4534982,
       "latitude": 44.7196547,
+      "expected_arrival_seconds": 1920,
       "stop_code": "22288"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Josipa Telarevića",
       "longitude": 20.451616,
       "latitude": 44.718647,
+      "expected_arrival_seconds": 1980,
       "stop_code": "22144"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Palih boraca",
       "longitude": 20.4484352644,
       "latitude": 44.7173916534,
+      "expected_arrival_seconds": 2100,
       "stop_code": "21650"
     },
     {
@@ -152,6 +173,7 @@
       "label": "MZ Resnik",
       "longitude": 20.452326,
       "latitude": 44.713791,
+      "expected_arrival_seconds": 2220,
       "stop_code": "22888"
     },
     {
@@ -159,6 +181,7 @@
       "label": "13. oktobra",
       "longitude": 20.45258928,
       "latitude": 44.71055511,
+      "expected_arrival_seconds": 2340,
       "stop_code": "20893"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Aleksandra Vojinovića",
       "longitude": 20.451232,
       "latitude": 44.706848,
+      "expected_arrival_seconds": 2400,
       "stop_code": "20895"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Železnička stanica Resnik",
       "longitude": 20.4493698,
       "latitude": 44.7044394,
+      "expected_arrival_seconds": 2520,
       "stop_code": "20897"
     }
   ],
@@ -182,6 +207,7 @@
       "label": "Železnička stanica Resnik",
       "longitude": 20.449672,
       "latitude": 44.704614,
+      "expected_arrival_seconds": 0,
       "stop_code": "20898"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Aleksandra Vojinovića",
       "longitude": 20.451127,
       "latitude": 44.706584,
+      "expected_arrival_seconds": 120,
       "stop_code": "20896"
     },
     {
@@ -196,6 +223,7 @@
       "label": "13. oktobra",
       "longitude": 20.45295,
       "latitude": 44.710626,
+      "expected_arrival_seconds": 240,
       "stop_code": "20894"
     },
     {
@@ -203,6 +231,7 @@
       "label": "MZ Resnik",
       "longitude": 20.453093,
       "latitude": 44.713436,
+      "expected_arrival_seconds": 300,
       "stop_code": "22889"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Palih boraca",
       "longitude": 20.448325189,
       "latitude": 44.7172884211,
+      "expected_arrival_seconds": 420,
       "stop_code": "20686"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Josipa Telarevića",
       "longitude": 20.452128,
       "latitude": 44.718992,
+      "expected_arrival_seconds": 540,
       "stop_code": "22143"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Put za jezero",
       "longitude": 20.4536389,
       "latitude": 44.719378,
+      "expected_arrival_seconds": 660,
       "stop_code": "22454"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Brđanska",
       "longitude": 20.457218,
       "latitude": 44.716518,
+      "expected_arrival_seconds": 720,
       "stop_code": "22145"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Podavalska (izlaz)",
       "longitude": 20.459313,
       "latitude": 44.715203,
+      "expected_arrival_seconds": 840,
       "stop_code": "22887"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Resnik (ulaz)",
       "longitude": 20.465411,
       "latitude": 44.716517,
+      "expected_arrival_seconds": 960,
       "stop_code": "20888"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Dugo polje",
       "longitude": 20.493703,
       "latitude": 44.715823,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22300"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Kružni put",
       "longitude": 20.504165,
       "latitude": 44.719265,
+      "expected_arrival_seconds": 1140,
       "stop_code": "21616"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Rakovica selo",
       "longitude": 20.497447,
       "latitude": 44.721967,
+      "expected_arrival_seconds": 1260,
       "stop_code": "21614"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Rakovica selo (spomen česma)",
       "longitude": 20.4943901979,
       "latitude": 44.7264296865,
+      "expected_arrival_seconds": 1380,
       "stop_code": "21612"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Spomen park Jajinci",
       "longitude": 20.484277,
       "latitude": 44.729571,
+      "expected_arrival_seconds": 1500,
       "stop_code": "21610"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Milutina Miljkovića",
       "longitude": 20.483843,
       "latitude": 44.73506,
+      "expected_arrival_seconds": 1560,
       "stop_code": "21608"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Jajinci (Dom zdravlja)",
       "longitude": 20.485251,
       "latitude": 44.741255,
+      "expected_arrival_seconds": 1680,
       "stop_code": "21606"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Save Jovanovića",
       "longitude": 20.483178,
       "latitude": 44.742635,
+      "expected_arrival_seconds": 1800,
       "stop_code": "22130"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Voje Radića",
       "longitude": 20.477307,
       "latitude": 44.746316,
+      "expected_arrival_seconds": 1920,
       "stop_code": "21604"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Riste Stefanovića",
       "longitude": 20.480635,
       "latitude": 44.749943,
+      "expected_arrival_seconds": 1980,
       "stop_code": "21602"
     },
     {
@@ -322,6 +367,7 @@
       "label": "Banjica 2",
       "longitude": 20.480258,
       "latitude": 44.752034,
+      "expected_arrival_seconds": 2100,
       "stop_code": "21600"
     },
     {
@@ -329,6 +375,7 @@
       "label": "Kragujevačkih đaka",
       "longitude": 20.477005,
       "latitude": 44.754857,
+      "expected_arrival_seconds": 2220,
       "stop_code": "20294"
     },
     {
@@ -336,6 +383,7 @@
       "label": "Baštovanska",
       "longitude": 20.477211,
       "latitude": 44.757101,
+      "expected_arrival_seconds": 2340,
       "stop_code": "20292"
     },
     {
@@ -343,6 +391,7 @@
       "label": "Paunova",
       "longitude": 20.476944,
       "latitude": 44.760877,
+      "expected_arrival_seconds": 2400,
       "stop_code": "20856"
     },
     {
@@ -350,6 +399,7 @@
       "label": "Trošarina",
       "longitude": 20.483172,
       "latitude": 44.761298,
+      "expected_arrival_seconds": 2520,
       "stop_code": "20910"
     },
     {
@@ -357,6 +407,7 @@
       "label": "Voždovac",
       "longitude": 20.4838843,
       "latitude": 44.7608941,
+      "expected_arrival_seconds": 2640,
       "stop_code": "21597"
     }
   ]

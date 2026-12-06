@@ -5,6 +5,7 @@
       "label": "Omladinski stadion",
       "longitude": 20.490265,
       "latitude": 44.814082,
+      "expected_arrival_seconds": 0,
       "stop_code": "20550"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Vatrogasna komanda",
       "longitude": 20.487876,
       "latitude": 44.811979,
+      "expected_arrival_seconds": 180,
       "stop_code": "20077"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Novo groblje",
       "longitude": 20.484683,
       "latitude": 44.809761,
+      "expected_arrival_seconds": 300,
       "stop_code": "20079"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Dalmatinska",
       "longitude": 20.480414,
       "latitude": 44.807063,
+      "expected_arrival_seconds": 480,
       "stop_code": "20551"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Vukov spomenik",
       "longitude": 20.477927,
       "latitude": 44.805481,
+      "expected_arrival_seconds": 600,
       "stop_code": "20063"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Pravni fakultet",
       "longitude": 20.470905,
       "latitude": 44.807548,
+      "expected_arrival_seconds": 780,
       "stop_code": "20109"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Tašmajdan",
       "longitude": 20.466771,
       "latitude": 44.808696,
+      "expected_arrival_seconds": 900,
       "stop_code": "20111"
     },
     {
@@ -54,6 +61,7 @@
       "label": "RK Beograđanka",
       "longitude": 20.463736,
       "latitude": 44.806186,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20113"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Savski trg",
       "longitude": 20.457282,
       "latitude": 44.807624,
+      "expected_arrival_seconds": 1260,
       "stop_code": "20069"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Savski trg",
       "longitude": 20.45513,
       "latitude": 44.806882,
+      "expected_arrival_seconds": 1380,
       "stop_code": "20012"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Palata pravde",
       "longitude": 20.452994,
       "latitude": 44.804311,
+      "expected_arrival_seconds": 1560,
       "stop_code": "20014"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Mostar",
       "longitude": 20.448546,
       "latitude": 44.798616,
+      "expected_arrival_seconds": 1680,
       "stop_code": "20016"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Sajam",
       "longitude": 20.442649,
       "latitude": 44.796509,
+      "expected_arrival_seconds": 1860,
       "stop_code": "20018"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Ruska",
       "longitude": 20.4382570088,
       "latitude": 44.7952963094,
+      "expected_arrival_seconds": 1980,
       "stop_code": "20020"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Gospodarska mehana",
       "longitude": 20.431189,
       "latitude": 44.79373,
+      "expected_arrival_seconds": 2160,
       "stop_code": "20022"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Hipodrom",
       "longitude": 20.423957,
       "latitude": 44.78766,
+      "expected_arrival_seconds": 2340,
       "stop_code": "20177"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Šumarski fakultet",
       "longitude": 20.421064,
       "latitude": 44.783044,
+      "expected_arrival_seconds": 2460,
       "stop_code": "20179"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Škola Josif Pančić",
       "longitude": 20.417185,
       "latitude": 44.780991,
+      "expected_arrival_seconds": 2640,
       "stop_code": "20181"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Dom zdravlja",
       "longitude": 20.4145009809,
       "latitude": 44.7777267163,
+      "expected_arrival_seconds": 2760,
       "stop_code": "20183"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Kijevska",
       "longitude": 20.413588,
       "latitude": 44.775349,
+      "expected_arrival_seconds": 2940,
       "stop_code": "20185"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Trebevićka",
       "longitude": 20.414137,
       "latitude": 44.771236,
+      "expected_arrival_seconds": 3060,
       "stop_code": "20187"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Banovo brdo",
       "longitude": 20.413747,
       "latitude": 44.768022,
+      "expected_arrival_seconds": 3240,
       "stop_code": "20110"
     }
   ],
@@ -161,6 +183,7 @@
       "label": "Banovo brdo",
       "longitude": 20.413467,
       "latitude": 44.768601,
+      "expected_arrival_seconds": 0,
       "stop_code": "20189"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Trebevićka",
       "longitude": 20.414326,
       "latitude": 44.771524,
+      "expected_arrival_seconds": 120,
       "stop_code": "20188"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Kijevska",
       "longitude": 20.4138221332,
       "latitude": 44.775816381,
+      "expected_arrival_seconds": 300,
       "stop_code": "20186"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Dom zdravlja",
       "longitude": 20.415941,
       "latitude": 44.779039,
+      "expected_arrival_seconds": 420,
       "stop_code": "20184"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Škola Josif Pančić",
       "longitude": 20.417828,
       "latitude": 44.78154,
+      "expected_arrival_seconds": 600,
       "stop_code": "20182"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Šumarski fakultet",
       "longitude": 20.4226938871,
       "latitude": 44.7834294073,
+      "expected_arrival_seconds": 720,
       "stop_code": "20180"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Hipodrom",
       "longitude": 20.424427,
       "latitude": 44.787812,
+      "expected_arrival_seconds": 840,
       "stop_code": "20178"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Gospodarska mehana",
       "longitude": 20.431399,
       "latitude": 44.793754,
+      "expected_arrival_seconds": 1020,
       "stop_code": "20023"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Ruska",
       "longitude": 20.437785,
       "latitude": 44.795119,
+      "expected_arrival_seconds": 1140,
       "stop_code": "20021"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Sajam",
       "longitude": 20.442836,
       "latitude": 44.79645,
+      "expected_arrival_seconds": 1260,
       "stop_code": "20019"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Mostar",
       "longitude": 20.4488534,
       "latitude": 44.7987781,
+      "expected_arrival_seconds": 1440,
       "stop_code": "20017"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Palata pravde",
       "longitude": 20.453356,
       "latitude": 44.804614,
+      "expected_arrival_seconds": 1560,
       "stop_code": "20015"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Savski trg",
       "longitude": 20.4555010368,
       "latitude": 44.807265449,
+      "expected_arrival_seconds": 1740,
       "stop_code": "20013"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Savski trg",
       "longitude": 20.457834,
       "latitude": 44.807172,
+      "expected_arrival_seconds": 1860,
       "stop_code": "20070"
     },
     {
@@ -259,6 +295,7 @@
       "label": "RK Beograđanka",
       "longitude": 20.464229,
       "latitude": 44.806473,
+      "expected_arrival_seconds": 1980,
       "stop_code": "20114"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Tašmajdan",
       "longitude": 20.4674696914,
       "latitude": 44.8092728563,
+      "expected_arrival_seconds": 2160,
       "stop_code": "20112"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Pravni fakultet",
       "longitude": 20.473268,
       "latitude": 44.806329,
+      "expected_arrival_seconds": 2280,
       "stop_code": "20066"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Vukov spomenik",
       "longitude": 20.478398,
       "latitude": 44.805572,
+      "expected_arrival_seconds": 2400,
       "stop_code": "20064"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Dalmatinska",
       "longitude": 20.480231,
       "latitude": 44.806754,
+      "expected_arrival_seconds": 2580,
       "stop_code": "20553"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Novo groblje",
       "longitude": 20.486763,
       "latitude": 44.810889,
+      "expected_arrival_seconds": 2700,
       "stop_code": "20080"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Vatrogasna komanda",
       "longitude": 20.489438,
       "latitude": 44.813133,
+      "expected_arrival_seconds": 2880,
       "stop_code": "20078"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Omladinski stadion",
       "longitude": 20.490999,
       "latitude": 44.814525,
+      "expected_arrival_seconds": 3000,
       "stop_code": "20076"
     }
   ]

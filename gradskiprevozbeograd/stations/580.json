@@ -5,6 +5,7 @@
       "label": "BAS",
       "longitude": 20.413308,
       "latitude": 44.805762,
+      "expected_arrival_seconds": 0,
       "stop_code": "29559"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Čukarica",
       "longitude": 20.414389,
       "latitude": 44.786331,
+      "expected_arrival_seconds": 780,
       "stop_code": "21652"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Žarkovo",
       "longitude": 20.415127,
       "latitude": 44.7585,
+      "expected_arrival_seconds": 1500,
       "stop_code": "20914"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Stepojevac",
       "longitude": 20.2945661827,
       "latitude": 44.5129989159,
+      "expected_arrival_seconds": 2700,
       "stop_code": "29268"
     },
     {
@@ -33,6 +37,7 @@
       "label": "O.Š. Dule Karaklajić",
       "longitude": 20.254602,
       "latitude": 44.383784,
+      "expected_arrival_seconds": 3300,
       "stop_code": "27487"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Lazarevac (centar)",
       "longitude": 20.2594535951,
       "latitude": 44.3803917215,
+      "expected_arrival_seconds": 3780,
       "stop_code": "27452"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Lazarevac AS",
       "longitude": 20.2645948393,
       "latitude": 44.3790981385,
+      "expected_arrival_seconds": 4500,
       "stop_code": "27468"
     }
   ],
@@ -56,6 +63,7 @@
       "label": "Lazarevac AS",
       "longitude": 20.2644309822,
       "latitude": 44.3791319545,
+      "expected_arrival_seconds": 0,
       "stop_code": "27467"
     },
     {
@@ -63,6 +71,7 @@
       "label": "Lazarevac (centar)",
       "longitude": 20.2594119184,
       "latitude": 44.380584447,
+      "expected_arrival_seconds": 780,
       "stop_code": "27451"
     },
     {
@@ -70,6 +79,7 @@
       "label": "O.Š. Dule Karaklajić",
       "longitude": 20.25464,
       "latitude": 44.383836,
+      "expected_arrival_seconds": 1500,
       "stop_code": "27488"
     },
     {
@@ -77,6 +87,7 @@
       "label": "Stepojevac",
       "longitude": 20.2943103264,
       "latitude": 44.5143020535,
+      "expected_arrival_seconds": 2280,
       "stop_code": "29271"
     },
     {
@@ -84,6 +95,7 @@
       "label": "Žarkovo",
       "longitude": 20.415476,
       "latitude": 44.759554,
+      "expected_arrival_seconds": 3480,
       "stop_code": "20725"
     },
     {
@@ -91,6 +103,7 @@
       "label": "Ada Ciganlija",
       "longitude": 20.4200184945,
       "latitude": 44.7884938958,
+      "expected_arrival_seconds": 3900,
       "stop_code": "20503"
     },
     {
@@ -98,6 +111,7 @@
       "label": "BAS",
       "longitude": 20.413308,
       "latitude": 44.805762,
+      "expected_arrival_seconds": 4500,
       "stop_code": "29559"
     }
   ]

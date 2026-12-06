@@ -5,6 +5,7 @@
       "label": "Lazarevac AS",
       "longitude": 20.2644309822,
       "latitude": 44.3791319545,
+      "expected_arrival_seconds": 0,
       "stop_code": "27467"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Lazarevac (centar)",
       "longitude": 20.2594119184,
       "latitude": 44.380584447,
+      "expected_arrival_seconds": 180,
       "stop_code": "27451"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Lazarevac - Ineks",
       "longitude": 20.2493901914,
       "latitude": 44.3848161824,
+      "expected_arrival_seconds": 300,
       "stop_code": "27459"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Petka I",
       "longitude": 20.2418147669,
       "latitude": 44.3793915527,
+      "expected_arrival_seconds": 480,
       "stop_code": "27542"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Petka - Dom",
       "longitude": 20.2318513558,
       "latitude": 44.3737762306,
+      "expected_arrival_seconds": 600,
       "stop_code": "27536"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Petka II",
       "longitude": 20.2191732165,
       "latitude": 44.3702610162,
+      "expected_arrival_seconds": 780,
       "stop_code": "27540"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Petka - Magistrala",
       "longitude": 20.2131136644,
       "latitude": 44.3693237497,
+      "expected_arrival_seconds": 900,
       "stop_code": "27538"
     }
   ],
@@ -56,6 +63,7 @@
       "label": "Petka - Magistrala",
       "longitude": 20.2114757288,
       "latitude": 44.3691308262,
+      "expected_arrival_seconds": 0,
       "stop_code": "27539"
     },
     {
@@ -63,6 +71,7 @@
       "label": "Petka II",
       "longitude": 20.2197127344,
       "latitude": 44.3702706774,
+      "expected_arrival_seconds": 180,
       "stop_code": "27541"
     },
     {
@@ -70,6 +79,7 @@
       "label": "Petka - Dom",
       "longitude": 20.2321132209,
       "latitude": 44.3737758928,
+      "expected_arrival_seconds": 300,
       "stop_code": "27537"
     },
     {
@@ -77,6 +87,7 @@
       "label": "Petka I",
       "longitude": 20.2414608307,
       "latitude": 44.3789223221,
+      "expected_arrival_seconds": 480,
       "stop_code": "27543"
     },
     {
@@ -84,6 +95,7 @@
       "label": "Lazarevac - Ineks",
       "longitude": 20.249183727,
       "latitude": 44.384583959,
+      "expected_arrival_seconds": 600,
       "stop_code": "27460"
     },
     {
@@ -91,6 +103,7 @@
       "label": "Lazarevac (centar)",
       "longitude": 20.2594535951,
       "latitude": 44.3803917215,
+      "expected_arrival_seconds": 780,
       "stop_code": "27452"
     },
     {
@@ -98,6 +111,7 @@
       "label": "Lazarevac AS",
       "longitude": 20.2645948393,
       "latitude": 44.3790981385,
+      "expected_arrival_seconds": 900,
       "stop_code": "27468"
     }
   ]

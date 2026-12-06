@@ -5,6 +5,7 @@
       "label": "Pristanište 1",
       "longitude": 20.4492928,
       "latitude": 44.819832,
+      "expected_arrival_seconds": 0,
       "stop_code": "23597"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Kalemegdan",
       "longitude": 20.454102,
       "latitude": 44.820867,
+      "expected_arrival_seconds": 180,
       "stop_code": "20005"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Braće Baruh",
       "longitude": 20.457614,
       "latitude": 44.824606,
+      "expected_arrival_seconds": 360,
       "stop_code": "20071"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Kralja Petra",
       "longitude": 20.46043,
       "latitude": 44.823107,
+      "expected_arrival_seconds": 600,
       "stop_code": "20073"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Dorćol (Kneginje Ljubice)",
       "longitude": 20.464221,
       "latitude": 44.821037,
+      "expected_arrival_seconds": 780,
       "stop_code": "20052"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Pijaca Skadarlija",
       "longitude": 20.4673329689,
       "latitude": 44.817993289,
+      "expected_arrival_seconds": 960,
       "stop_code": "20054"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Bulevar despota Stefana",
       "longitude": 20.469422,
       "latitude": 44.816322,
+      "expected_arrival_seconds": 1140,
       "stop_code": "20056"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Takovska",
       "longitude": 20.47195,
       "latitude": 44.813523,
+      "expected_arrival_seconds": 1380,
       "stop_code": "20058"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Palilulska pijaca",
       "longitude": 20.474561,
       "latitude": 44.810392,
+      "expected_arrival_seconds": 1560,
       "stop_code": "20743"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Mašinski fakultet",
       "longitude": 20.476978,
       "latitude": 44.807686,
+      "expected_arrival_seconds": 1740,
       "stop_code": "20085"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Vukov spomenik",
       "longitude": 20.477927,
       "latitude": 44.805481,
+      "expected_arrival_seconds": 1920,
       "stop_code": "20063"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Pravni fakultet",
       "longitude": 20.471177,
       "latitude": 44.806776,
+      "expected_arrival_seconds": 2160,
       "stop_code": "20065"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Trg Slavija (Nemanjina)",
       "longitude": 20.464055,
       "latitude": 44.803494,
+      "expected_arrival_seconds": 2340,
       "stop_code": "20067"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Savski trg",
       "longitude": 20.457282,
       "latitude": 44.807624,
+      "expected_arrival_seconds": 2520,
       "stop_code": "20069"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Palata pravde",
       "longitude": 20.452994,
       "latitude": 44.804311,
+      "expected_arrival_seconds": 2700,
       "stop_code": "20014"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Mostar",
       "longitude": 20.448546,
       "latitude": 44.798616,
+      "expected_arrival_seconds": 2940,
       "stop_code": "20016"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Sajam",
       "longitude": 20.442649,
       "latitude": 44.796509,
+      "expected_arrival_seconds": 3120,
       "stop_code": "20018"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Ruska",
       "longitude": 20.4382570088,
       "latitude": 44.7952963094,
+      "expected_arrival_seconds": 3300,
       "stop_code": "20020"
     }
   ],
@@ -133,6 +151,7 @@
       "label": "Ruska",
       "longitude": 20.437785,
       "latitude": 44.795119,
+      "expected_arrival_seconds": 0,
       "stop_code": "20021"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Sajam",
       "longitude": 20.442836,
       "latitude": 44.79645,
+      "expected_arrival_seconds": 180,
       "stop_code": "20019"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Mostar",
       "longitude": 20.4488534,
       "latitude": 44.7987781,
+      "expected_arrival_seconds": 360,
       "stop_code": "20017"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Palata pravde",
       "longitude": 20.453356,
       "latitude": 44.804614,
+      "expected_arrival_seconds": 600,
       "stop_code": "20015"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Savski trg",
       "longitude": 20.457834,
       "latitude": 44.807172,
+      "expected_arrival_seconds": 780,
       "stop_code": "20070"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Trg Slavija (Nemanjina)",
       "longitude": 20.464338,
       "latitude": 44.803196,
+      "expected_arrival_seconds": 960,
       "stop_code": "20068"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Pravni fakultet",
       "longitude": 20.473268,
       "latitude": 44.806329,
+      "expected_arrival_seconds": 1140,
       "stop_code": "20066"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Vukov spomenik",
       "longitude": 20.478398,
       "latitude": 44.805572,
+      "expected_arrival_seconds": 1380,
       "stop_code": "20064"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Mašinski fakultet",
       "longitude": 20.477246,
       "latitude": 44.807658,
+      "expected_arrival_seconds": 1560,
       "stop_code": "20062"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Palilulska pijaca",
       "longitude": 20.4747484624,
       "latitude": 44.8104408816,
+      "expected_arrival_seconds": 1740,
       "stop_code": "20061"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Takovska",
       "longitude": 20.472615,
       "latitude": 44.812989,
+      "expected_arrival_seconds": 1920,
       "stop_code": "20059"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Bulevar despota Stefana",
       "longitude": 20.46942,
       "latitude": 44.816573,
+      "expected_arrival_seconds": 2160,
       "stop_code": "20057"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Pijaca Skadarlija",
       "longitude": 20.466954,
       "latitude": 44.818624,
+      "expected_arrival_seconds": 2340,
       "stop_code": "20055"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Dorćol (Kneginje Ljubice)",
       "longitude": 20.463999,
       "latitude": 44.821395,
+      "expected_arrival_seconds": 2520,
       "stop_code": "20053"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Kralja Petra",
       "longitude": 20.46019,
       "latitude": 44.823421,
+      "expected_arrival_seconds": 2700,
       "stop_code": "20074"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Braće Baruh",
       "longitude": 20.457045,
       "latitude": 44.825144,
+      "expected_arrival_seconds": 2940,
       "stop_code": "20072"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Kalemegdan",
       "longitude": 20.45329,
       "latitude": 44.820295,
+      "expected_arrival_seconds": 3120,
       "stop_code": "20004"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Pristanište 1",
       "longitude": 20.4492928,
       "latitude": 44.819832,
+      "expected_arrival_seconds": 3300,
       "stop_code": "23597"
     }
   ]

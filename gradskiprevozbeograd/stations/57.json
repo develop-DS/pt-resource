@@ -5,6 +5,7 @@
       "label": "Banovo brdo",
       "longitude": 20.413888,
       "latitude": 44.76861,
+      "expected_arrival_seconds": 0,
       "stop_code": "22129"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Trebevićka",
       "longitude": 20.414326,
       "latitude": 44.771524,
+      "expected_arrival_seconds": 120,
       "stop_code": "20188"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Kijevska",
       "longitude": 20.4138221332,
       "latitude": 44.775816381,
+      "expected_arrival_seconds": 240,
       "stop_code": "20186"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Dom zdravlja",
       "longitude": 20.415941,
       "latitude": 44.779039,
+      "expected_arrival_seconds": 360,
       "stop_code": "20184"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Škola Josif Pančić",
       "longitude": 20.417828,
       "latitude": 44.78154,
+      "expected_arrival_seconds": 480,
       "stop_code": "20182"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Šumarski fakultet",
       "longitude": 20.4206001,
       "latitude": 44.7827285,
+      "expected_arrival_seconds": 540,
       "stop_code": "22234"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Naselje Golf",
       "longitude": 20.422164,
       "latitude": 44.776412,
+      "expected_arrival_seconds": 660,
       "stop_code": "22235"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Petra Martinovića",
       "longitude": 20.41903,
       "latitude": 44.773988,
+      "expected_arrival_seconds": 780,
       "stop_code": "22236"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Žarkovačka",
       "longitude": 20.420994,
       "latitude": 44.77088,
+      "expected_arrival_seconds": 900,
       "stop_code": "22237"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Kraljice Katarine",
       "longitude": 20.420402,
       "latitude": 44.769169,
+      "expected_arrival_seconds": 1020,
       "stop_code": "22238"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Vrtić Bajka",
       "longitude": 20.41937,
       "latitude": 44.76532,
+      "expected_arrival_seconds": 1140,
       "stop_code": "22482"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Mile Jevtović",
       "longitude": 20.418902,
       "latitude": 44.762097,
+      "expected_arrival_seconds": 1260,
       "stop_code": "22483"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Jovana Mikića",
       "longitude": 20.420933,
       "latitude": 44.758063,
+      "expected_arrival_seconds": 1380,
       "stop_code": "22378"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Milovana Čelebića",
       "longitude": 20.4241146,
       "latitude": 44.7549349,
+      "expected_arrival_seconds": 1440,
       "stop_code": "22376"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Ratka Mitrovića",
       "longitude": 20.42519,
       "latitude": 44.752806,
+      "expected_arrival_seconds": 1560,
       "stop_code": "20728"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Ane Ahmatove",
       "longitude": 20.428025,
       "latitude": 44.749733,
+      "expected_arrival_seconds": 1680,
       "stop_code": "22125"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Ratka Mitrovića",
       "longitude": 20.4307435344,
       "latitude": 44.7480153903,
+      "expected_arrival_seconds": 1800,
       "stop_code": "20519"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Ilije Stojadinovića",
       "longitude": 20.432341,
       "latitude": 44.750257,
+      "expected_arrival_seconds": 1920,
       "stop_code": "22344"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Miloja Zakića",
       "longitude": 20.429875,
       "latitude": 44.755022,
+      "expected_arrival_seconds": 2040,
       "stop_code": "22379"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Dimitrija Avramovića",
       "longitude": 20.4270152,
       "latitude": 44.7586983,
+      "expected_arrival_seconds": 2160,
       "stop_code": "22380"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Vrtić Košuta",
       "longitude": 20.423368,
       "latitude": 44.757508,
+      "expected_arrival_seconds": 2280,
       "stop_code": "22239"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Jovana Mikića",
       "longitude": 20.4214985,
       "latitude": 44.7577087,
+      "expected_arrival_seconds": 2340,
       "stop_code": "22377"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Mile Jevtović",
       "longitude": 20.419103,
       "latitude": 44.761562,
+      "expected_arrival_seconds": 2460,
       "stop_code": "22240"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Krajiške brigade",
       "longitude": 20.4165172486,
       "latitude": 44.7644374368,
+      "expected_arrival_seconds": 2580,
       "stop_code": "22381"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Banovo brdo",
       "longitude": 20.413888,
       "latitude": 44.76861,
+      "expected_arrival_seconds": 2700,
       "stop_code": "22129"
     }
   ],

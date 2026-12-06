@@ -5,6 +5,7 @@
       "label": "Šumadijska",
       "longitude": 20.7162556411,
       "latitude": 44.6736039315,
+      "expected_arrival_seconds": 0,
       "stop_code": "21478"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Alaska koliba",
       "longitude": 20.7350708,
       "latitude": 44.6622188,
+      "expected_arrival_seconds": 120,
       "stop_code": "29304"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Brestovik - Vikend naselje",
       "longitude": 20.7457883,
       "latitude": 44.6559417,
+      "expected_arrival_seconds": 180,
       "stop_code": "29326"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Brestovik R",
       "longitude": 20.7584983,
       "latitude": 44.6475017,
+      "expected_arrival_seconds": 300,
       "stop_code": "29334"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Brestovik - Ulaz",
       "longitude": 20.763075,
       "latitude": 44.6450966,
+      "expected_arrival_seconds": 420,
       "stop_code": "29328"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Brestovik centar - Okretnica",
       "longitude": 20.7670044,
       "latitude": 44.6451567,
+      "expected_arrival_seconds": 480,
       "stop_code": "29336"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Brestovik - Izlaz",
       "longitude": 20.76311407,
       "latitude": 44.6451594365,
+      "expected_arrival_seconds": 600,
       "stop_code": "29329"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Brestovik R",
       "longitude": 20.7585983,
       "latitude": 44.647475,
+      "expected_arrival_seconds": 720,
       "stop_code": "29335"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Institut",
       "longitude": 20.7512583,
       "latitude": 44.64224,
+      "expected_arrival_seconds": 780,
       "stop_code": "29489"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Bukovača 2",
       "longitude": 20.7422617,
       "latitude": 44.6215783,
+      "expected_arrival_seconds": 900,
       "stop_code": "29340"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Trajna jaruga - Okretnica",
       "longitude": 20.7653259189,
       "latitude": 44.6224104972,
+      "expected_arrival_seconds": 1020,
       "stop_code": "29694"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Kamendol - Centar",
       "longitude": 20.7554017,
       "latitude": 44.6139833,
+      "expected_arrival_seconds": 1080,
       "stop_code": "29502"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Kamendol - Izlaz - Pesak",
       "longitude": 20.7456597669,
       "latitude": 44.6108069417,
+      "expected_arrival_seconds": 1200,
       "stop_code": "29500"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Kamendol R",
       "longitude": 20.7279615993,
       "latitude": 44.6149538012,
+      "expected_arrival_seconds": 1320,
       "stop_code": "29505"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Pudarci - Trafo",
       "longitude": 20.7240033,
       "latitude": 44.61313,
+      "expected_arrival_seconds": 1380,
       "stop_code": "29608"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Pudarci - Prodavnica",
       "longitude": 20.7248633,
       "latitude": 44.6077917,
+      "expected_arrival_seconds": 1500,
       "stop_code": "29605"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Pudarci čokanj",
       "longitude": 20.72566,
       "latitude": 44.5995417,
+      "expected_arrival_seconds": 1620,
       "stop_code": "29610"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Umčari - Čekerac",
       "longitude": 20.7279317,
       "latitude": 44.59271,
+      "expected_arrival_seconds": 1680,
       "stop_code": "29718"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Umčari centar odlazna",
       "longitude": 20.7360830652,
       "latitude": 44.5830609857,
+      "expected_arrival_seconds": 1800,
       "stop_code": "29725"
     }
   ],

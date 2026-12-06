@@ -5,6 +5,7 @@
       "label": "Studentski trg",
       "longitude": 20.458164,
       "latitude": 44.818341,
+      "expected_arrival_seconds": 0,
       "stop_code": "20082"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Trg Republike",
       "longitude": 20.45983,
       "latitude": 44.817026,
+      "expected_arrival_seconds": 180,
       "stop_code": "20193"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Terazije",
       "longitude": 20.461043,
       "latitude": 44.812661,
+      "expected_arrival_seconds": 300,
       "stop_code": "20195"
     },
     {
@@ -26,6 +29,7 @@
       "label": "RK Beograđanka",
       "longitude": 20.464024,
       "latitude": 44.80719,
+      "expected_arrival_seconds": 480,
       "stop_code": "20197"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Trg Slavija",
       "longitude": 20.466204,
       "latitude": 44.803201,
+      "expected_arrival_seconds": 600,
       "stop_code": "20199"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Karađorđev park",
       "longitude": 20.465223,
       "latitude": 44.79692,
+      "expected_arrival_seconds": 780,
       "stop_code": "20148"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Južni bulevar",
       "longitude": 20.4685989896,
       "latitude": 44.7913664184,
+      "expected_arrival_seconds": 900,
       "stop_code": "20390"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Stratimirovićeva",
       "longitude": 20.475628,
       "latitude": 44.787884,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20389"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Dušanovac (pošta)",
       "longitude": 20.479963,
       "latitude": 44.786401,
+      "expected_arrival_seconds": 1260,
       "stop_code": "20386"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Grčića Milenka",
       "longitude": 20.4868,
       "latitude": 44.784212,
+      "expected_arrival_seconds": 1380,
       "stop_code": "20384"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Dom zdravlja Šumice",
       "longitude": 20.4918976828,
       "latitude": 44.7839471924,
+      "expected_arrival_seconds": 1560,
       "stop_code": "20653"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Hotel Srbija",
       "longitude": 20.496167,
       "latitude": 44.783954,
+      "expected_arrival_seconds": 1680,
       "stop_code": "20382"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Šumice",
       "longitude": 20.502294,
       "latitude": 44.783154,
+      "expected_arrival_seconds": 1860,
       "stop_code": "20217"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Petrinjska",
       "longitude": 20.507253,
       "latitude": 44.782565,
+      "expected_arrival_seconds": 1980,
       "stop_code": "20219"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Konjarnik",
       "longitude": 20.511325,
       "latitude": 44.782079,
+      "expected_arrival_seconds": 2160,
       "stop_code": "20221"
     }
   ],
@@ -112,6 +127,7 @@
       "label": "Konjarnik",
       "longitude": 20.510447,
       "latitude": 44.782352,
+      "expected_arrival_seconds": 0,
       "stop_code": "20781"
     },
     {
@@ -119,6 +135,7 @@
       "label": "Petrinjska",
       "longitude": 20.505603,
       "latitude": 44.782976,
+      "expected_arrival_seconds": 120,
       "stop_code": "20220"
     },
     {
@@ -126,6 +143,7 @@
       "label": "Šumice",
       "longitude": 20.49984,
       "latitude": 44.783669,
+      "expected_arrival_seconds": 300,
       "stop_code": "20380"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Hotel Srbija",
       "longitude": 20.493723,
       "latitude": 44.784151,
+      "expected_arrival_seconds": 420,
       "stop_code": "20381"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Grčića Milenka",
       "longitude": 20.486416,
       "latitude": 44.784387,
+      "expected_arrival_seconds": 600,
       "stop_code": "20383"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Dušanovac (pošta)",
       "longitude": 20.481396,
       "latitude": 44.785993,
+      "expected_arrival_seconds": 720,
       "stop_code": "20643"
     },
     {
@@ -154,6 +175,7 @@
       "label": "GO Voždovac",
       "longitude": 20.478204,
       "latitude": 44.787232,
+      "expected_arrival_seconds": 840,
       "stop_code": "20642"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Stratimirovićeva",
       "longitude": 20.472073,
       "latitude": 44.789464,
+      "expected_arrival_seconds": 1020,
       "stop_code": "20641"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Južni bulevar",
       "longitude": 20.469907,
       "latitude": 44.790657,
+      "expected_arrival_seconds": 1140,
       "stop_code": "20640"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Franše DEperea",
       "longitude": 20.4667019669,
       "latitude": 44.7928012933,
+      "expected_arrival_seconds": 1320,
       "stop_code": "20639"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Karađorđev park",
       "longitude": 20.465748,
       "latitude": 44.798342,
+      "expected_arrival_seconds": 1440,
       "stop_code": "20149"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Trg Slavija",
       "longitude": 20.466221,
       "latitude": 44.803593,
+      "expected_arrival_seconds": 1560,
       "stop_code": "20200"
     },
     {
@@ -196,6 +223,7 @@
       "label": "RK Beograđanka",
       "longitude": 20.463974,
       "latitude": 44.807689,
+      "expected_arrival_seconds": 1740,
       "stop_code": "20198"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Terazije",
       "longitude": 20.4610353,
       "latitude": 44.8133684,
+      "expected_arrival_seconds": 1860,
       "stop_code": "20196"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Trg Republike",
       "longitude": 20.459935,
       "latitude": 44.817117,
+      "expected_arrival_seconds": 2040,
       "stop_code": "20194"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Studentski trg",
       "longitude": 20.457747,
       "latitude": 44.819036,
+      "expected_arrival_seconds": 2160,
       "stop_code": "20650"
     }
   ]

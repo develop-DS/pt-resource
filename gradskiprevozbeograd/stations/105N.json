@@ -5,6 +5,7 @@
       "label": "Studentski trg",
       "longitude": 20.458164,
       "latitude": 44.818341,
+      "expected_arrival_seconds": 0,
       "stop_code": "20082"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Trg Republike",
       "longitude": 20.45983,
       "latitude": 44.817026,
+      "expected_arrival_seconds": 60,
       "stop_code": "20193"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Džordža Vašingtona",
       "longitude": 20.470027,
       "latitude": 44.816815,
+      "expected_arrival_seconds": 180,
       "stop_code": "20356"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Cvijićeva",
       "longitude": 20.47775,
       "latitude": 44.817132,
+      "expected_arrival_seconds": 240,
       "stop_code": "20354"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Centar za kulturu Vlada Divljan",
       "longitude": 20.4831829399,
       "latitude": 44.8174014569,
+      "expected_arrival_seconds": 360,
       "stop_code": "20351"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Pančevački most",
       "longitude": 20.488524,
       "latitude": 44.817869,
+      "expected_arrival_seconds": 420,
       "stop_code": "20349"
     },
     {
@@ -47,6 +53,7 @@
       "label": "MZ Krnjača",
       "longitude": 20.494057,
       "latitude": 44.837731,
+      "expected_arrival_seconds": 540,
       "stop_code": "20769"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Blok Branko Momirov",
       "longitude": 20.490967,
       "latitude": 44.841412,
+      "expected_arrival_seconds": 600,
       "stop_code": "20768"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Partizanski blok",
       "longitude": 20.48826,
       "latitude": 44.84642,
+      "expected_arrival_seconds": 720,
       "stop_code": "20766"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Blok Sutjeska",
       "longitude": 20.486353,
       "latitude": 44.849473,
+      "expected_arrival_seconds": 780,
       "stop_code": "20764"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Put za Kotež",
       "longitude": 20.478551813,
       "latitude": 44.8520247544,
+      "expected_arrival_seconds": 900,
       "stop_code": "21723"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Augusta Šenoe",
       "longitude": 20.471325,
       "latitude": 44.853155,
+      "expected_arrival_seconds": 960,
       "stop_code": "21721"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Kotež",
       "longitude": 20.467009,
       "latitude": 44.851517,
+      "expected_arrival_seconds": 1080,
       "stop_code": "21937"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Olge Jovičić",
       "longitude": 20.467404,
       "latitude": 44.849719,
+      "expected_arrival_seconds": 1140,
       "stop_code": "21717"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Milana Zečara",
       "longitude": 20.4712726712,
       "latitude": 44.8487235614,
+      "expected_arrival_seconds": 1260,
       "stop_code": "21719"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Augusta Šenoe",
       "longitude": 20.473047,
       "latitude": 44.852719,
+      "expected_arrival_seconds": 1320,
       "stop_code": "21720"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Put za Kotež",
       "longitude": 20.479663,
       "latitude": 44.851664,
+      "expected_arrival_seconds": 1440,
       "stop_code": "21722"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Pirotsko naselje",
       "longitude": 20.483606,
       "latitude": 44.853642,
+      "expected_arrival_seconds": 1500,
       "stop_code": "21260"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Pakračka",
       "longitude": 20.480354,
       "latitude": 44.858503,
+      "expected_arrival_seconds": 1560,
       "stop_code": "21258"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Sebeš suvi",
       "longitude": 20.47812,
       "latitude": 44.86185,
+      "expected_arrival_seconds": 1680,
       "stop_code": "21256"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Sebeška reka",
       "longitude": 20.473747,
       "latitude": 44.868384,
+      "expected_arrival_seconds": 1740,
       "stop_code": "21254"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Sebeš mokri",
       "longitude": 20.4713382479,
       "latitude": 44.8720167765,
+      "expected_arrival_seconds": 1860,
       "stop_code": "21252"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Borča raskršće",
       "longitude": 20.467532,
       "latitude": 44.877622,
+      "expected_arrival_seconds": 1920,
       "stop_code": "21250"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Popova bara",
       "longitude": 20.46785,
       "latitude": 44.87963,
+      "expected_arrival_seconds": 2040,
       "stop_code": "22241"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Mihaila Petrovića",
       "longitude": 20.472932,
       "latitude": 44.881528,
+      "expected_arrival_seconds": 2100,
       "stop_code": "22859"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Put za Ovču",
       "longitude": 20.476885,
       "latitude": 44.881268,
+      "expected_arrival_seconds": 2220,
       "stop_code": "21331"
     },
     {
@@ -187,6 +213,7 @@
       "label": "Mirgorodska",
       "longitude": 20.482849,
       "latitude": 44.881368,
+      "expected_arrival_seconds": 2280,
       "stop_code": "21335"
     },
     {
@@ -194,6 +221,7 @@
       "label": "Branislava Cige Jerinića",
       "longitude": 20.491876,
       "latitude": 44.882114,
+      "expected_arrival_seconds": 2400,
       "stop_code": "21333"
     },
     {
@@ -201,6 +229,7 @@
       "label": "Efeska",
       "longitude": 20.496795,
       "latitude": 44.882634,
+      "expected_arrival_seconds": 2460,
       "stop_code": "21988"
     },
     {
@@ -208,6 +237,7 @@
       "label": "Vojvođanski salaši",
       "longitude": 20.504425,
       "latitude": 44.883599,
+      "expected_arrival_seconds": 2580,
       "stop_code": "22147"
     },
     {
@@ -215,6 +245,7 @@
       "label": "Atovi",
       "longitude": 20.510754,
       "latitude": 44.884439,
+      "expected_arrival_seconds": 2640,
       "stop_code": "21337"
     },
     {
@@ -222,6 +253,7 @@
       "label": "Agro-koka",
       "longitude": 20.515565,
       "latitude": 44.885028,
+      "expected_arrival_seconds": 2760,
       "stop_code": "20675"
     },
     {
@@ -229,6 +261,7 @@
       "label": "Ovča (izlaz)",
       "longitude": 20.523401,
       "latitude": 44.886388,
+      "expected_arrival_seconds": 2820,
       "stop_code": "22149"
     },
     {
@@ -236,6 +269,7 @@
       "label": "Ovča (ulaz)",
       "longitude": 20.530202,
       "latitude": 44.887045,
+      "expected_arrival_seconds": 2940,
       "stop_code": "21339"
     },
     {
@@ -243,6 +277,7 @@
       "label": "Ovča (centar)",
       "longitude": 20.535273,
       "latitude": 44.887968,
+      "expected_arrival_seconds": 3000,
       "stop_code": "21341"
     }
   ],
@@ -252,6 +287,7 @@
       "label": "Ovča (centar)",
       "longitude": 20.535273,
       "latitude": 44.887968,
+      "expected_arrival_seconds": 0,
       "stop_code": "21341"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Bolja",
       "longitude": 20.538872,
       "latitude": 44.887536,
+      "expected_arrival_seconds": 60,
       "stop_code": "22191"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Nicu Rada",
       "longitude": 20.542153,
       "latitude": 44.888357,
+      "expected_arrival_seconds": 120,
       "stop_code": "22192"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Ovča (Beogradska)",
       "longitude": 20.542699,
       "latitude": 44.890221,
+      "expected_arrival_seconds": 180,
       "stop_code": "21346"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Žarka Zrenjanina",
       "longitude": 20.538321,
       "latitude": 44.889136,
+      "expected_arrival_seconds": 240,
       "stop_code": "21344"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Ovča (centar)",
       "longitude": 20.534657,
       "latitude": 44.88822,
+      "expected_arrival_seconds": 360,
       "stop_code": "21342"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Ovča (ulaz)",
       "longitude": 20.529488,
       "latitude": 44.886923,
+      "expected_arrival_seconds": 420,
       "stop_code": "21340"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Ovča (izlaz)",
       "longitude": 20.522754,
       "latitude": 44.886424,
+      "expected_arrival_seconds": 480,
       "stop_code": "22150"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Preduzeće Agro-koka",
       "longitude": 20.515897,
       "latitude": 44.885218,
+      "expected_arrival_seconds": 540,
       "stop_code": "22183"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Atovi",
       "longitude": 20.509514,
       "latitude": 44.884343,
+      "expected_arrival_seconds": 600,
       "stop_code": "21338"
     },
     {
@@ -322,6 +367,7 @@
       "label": "Vojvođanski salaši",
       "longitude": 20.503619,
       "latitude": 44.883581,
+      "expected_arrival_seconds": 660,
       "stop_code": "22148"
     },
     {
@@ -329,6 +375,7 @@
       "label": "Efeska",
       "longitude": 20.497227,
       "latitude": 44.882786,
+      "expected_arrival_seconds": 720,
       "stop_code": "21989"
     },
     {
@@ -336,6 +383,7 @@
       "label": "Branislava Cige Jerinića",
       "longitude": 20.491078,
       "latitude": 44.882149,
+      "expected_arrival_seconds": 780,
       "stop_code": "21334"
     },
     {
@@ -343,6 +391,7 @@
       "label": "Mirgorodska",
       "longitude": 20.482122,
       "latitude": 44.881327,
+      "expected_arrival_seconds": 840,
       "stop_code": "21336"
     },
     {
@@ -350,6 +399,7 @@
       "label": "Put za Ovču",
       "longitude": 20.476409,
       "latitude": 44.881387,
+      "expected_arrival_seconds": 900,
       "stop_code": "21332"
     },
     {
@@ -357,6 +407,7 @@
       "label": "Mihaila Petrovića",
       "longitude": 20.471572,
       "latitude": 44.881781,
+      "expected_arrival_seconds": 1020,
       "stop_code": "22868"
     },
     {
@@ -364,6 +415,7 @@
       "label": "Popova bara",
       "longitude": 20.46882,
       "latitude": 44.880636,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22242"
     },
     {
@@ -371,6 +423,7 @@
       "label": "Borča raskršće",
       "longitude": 20.467574,
       "latitude": 44.877155,
+      "expected_arrival_seconds": 1140,
       "stop_code": "21249"
     },
     {
@@ -378,6 +431,7 @@
       "label": "Sebeš mokri",
       "longitude": 20.470574,
       "latitude": 44.872648,
+      "expected_arrival_seconds": 1200,
       "stop_code": "21251"
     },
     {
@@ -385,6 +439,7 @@
       "label": "Sebeška reka",
       "longitude": 20.473657,
       "latitude": 44.868053,
+      "expected_arrival_seconds": 1260,
       "stop_code": "21253"
     },
     {
@@ -392,6 +447,7 @@
       "label": "Sebeš suvi",
       "longitude": 20.478654,
       "latitude": 44.86059,
+      "expected_arrival_seconds": 1320,
       "stop_code": "21255"
     },
     {
@@ -399,6 +455,7 @@
       "label": "Pakračka",
       "longitude": 20.4808235098,
       "latitude": 44.8573815414,
+      "expected_arrival_seconds": 1380,
       "stop_code": "21257"
     },
     {
@@ -406,6 +463,7 @@
       "label": "Pirotsko naselje",
       "longitude": 20.484113,
       "latitude": 44.852394,
+      "expected_arrival_seconds": 1440,
       "stop_code": "21259"
     },
     {
@@ -413,6 +471,7 @@
       "label": "Put za Kotež",
       "longitude": 20.478551813,
       "latitude": 44.8520247544,
+      "expected_arrival_seconds": 1500,
       "stop_code": "21723"
     },
     {
@@ -420,6 +479,7 @@
       "label": "Augusta Šenoe",
       "longitude": 20.471325,
       "latitude": 44.853155,
+      "expected_arrival_seconds": 1560,
       "stop_code": "21721"
     },
     {
@@ -427,6 +487,7 @@
       "label": "Kotež",
       "longitude": 20.467009,
       "latitude": 44.851517,
+      "expected_arrival_seconds": 1680,
       "stop_code": "21937"
     },
     {
@@ -434,6 +495,7 @@
       "label": "Olge Jovičić",
       "longitude": 20.467404,
       "latitude": 44.849719,
+      "expected_arrival_seconds": 1740,
       "stop_code": "21717"
     },
     {
@@ -441,6 +503,7 @@
       "label": "Milana Zečara",
       "longitude": 20.4712726712,
       "latitude": 44.8487235614,
+      "expected_arrival_seconds": 1800,
       "stop_code": "21719"
     },
     {
@@ -448,6 +511,7 @@
       "label": "Augusta Šenoe",
       "longitude": 20.473047,
       "latitude": 44.852719,
+      "expected_arrival_seconds": 1860,
       "stop_code": "21720"
     },
     {
@@ -455,6 +519,7 @@
       "label": "Put za Kotež",
       "longitude": 20.479663,
       "latitude": 44.851664,
+      "expected_arrival_seconds": 1920,
       "stop_code": "21722"
     },
     {
@@ -462,6 +527,7 @@
       "label": "Blok Sutjeska",
       "longitude": 20.486756,
       "latitude": 44.848414,
+      "expected_arrival_seconds": 1980,
       "stop_code": "21906"
     },
     {
@@ -469,6 +535,7 @@
       "label": "Partizanski blok",
       "longitude": 20.48823,
       "latitude": 44.845902,
+      "expected_arrival_seconds": 2040,
       "stop_code": "20765"
     },
     {
@@ -476,6 +543,7 @@
       "label": "Blok Branko Momirov",
       "longitude": 20.490842,
       "latitude": 44.841051,
+      "expected_arrival_seconds": 2100,
       "stop_code": "20767"
     },
     {
@@ -483,6 +551,7 @@
       "label": "Pančevački most",
       "longitude": 20.4879717325,
       "latitude": 44.818095383,
+      "expected_arrival_seconds": 2220,
       "stop_code": "20348"
     },
     {
@@ -490,6 +559,7 @@
       "label": "Centar za kulturu Vlada Divljan",
       "longitude": 20.484466,
       "latitude": 44.817683,
+      "expected_arrival_seconds": 2280,
       "stop_code": "20350"
     },
     {
@@ -497,6 +567,7 @@
       "label": "Jovana Avakumovića",
       "longitude": 20.479479,
       "latitude": 44.817352,
+      "expected_arrival_seconds": 2340,
       "stop_code": "20352"
     },
     {
@@ -504,6 +575,7 @@
       "label": "Cvijićeva",
       "longitude": 20.475888,
       "latitude": 44.817189,
+      "expected_arrival_seconds": 2400,
       "stop_code": "20353"
     },
     {
@@ -511,6 +583,7 @@
       "label": "Džordža Vašingtona",
       "longitude": 20.4698412816,
       "latitude": 44.8169444932,
+      "expected_arrival_seconds": 2460,
       "stop_code": "20355"
     },
     {
@@ -518,6 +591,7 @@
       "label": "Trg Republike",
       "longitude": 20.459935,
       "latitude": 44.817117,
+      "expected_arrival_seconds": 2520,
       "stop_code": "20194"
     },
     {
@@ -525,6 +599,7 @@
       "label": "Studentski trg",
       "longitude": 20.457747,
       "latitude": 44.819036,
+      "expected_arrival_seconds": 2580,
       "stop_code": "20650"
     }
   ]

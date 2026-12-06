@@ -5,6 +5,7 @@
       "label": "Beograd na vodi",
       "longitude": 20.444206,
       "latitude": 44.800753,
+      "expected_arrival_seconds": 0,
       "stop_code": "23117"
     },
     {
@@ -12,6 +13,7 @@
       "label": "TC Galerija",
       "longitude": 20.4465,
       "latitude": 44.801699,
+      "expected_arrival_seconds": 120,
       "stop_code": "23109"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Kula Beograd",
       "longitude": 20.449217,
       "latitude": 44.803314,
+      "expected_arrival_seconds": 240,
       "stop_code": "23107"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Durmitorska",
       "longitude": 20.451025,
       "latitude": 44.8021285,
+      "expected_arrival_seconds": 300,
       "stop_code": "21219"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Sajam",
       "longitude": 20.44137,
       "latitude": 44.796413,
+      "expected_arrival_seconds": 420,
       "stop_code": "20495"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Ruska",
       "longitude": 20.435928,
       "latitude": 44.795092,
+      "expected_arrival_seconds": 540,
       "stop_code": "20497"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Careva ćuprija",
       "longitude": 20.431622,
       "latitude": 44.786439,
+      "expected_arrival_seconds": 660,
       "stop_code": "23699"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Topčiderski park",
       "longitude": 20.441443,
       "latitude": 44.781761,
+      "expected_arrival_seconds": 720,
       "stop_code": "22583"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Dom garde 1",
       "longitude": 20.4398967,
       "latitude": 44.7765457,
+      "expected_arrival_seconds": 840,
       "stop_code": "23997"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Topčiderska okretnica",
       "longitude": 20.4379585,
       "latitude": 44.7740687,
+      "expected_arrival_seconds": 960,
       "stop_code": "23783"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Patrijarha Pavla",
       "longitude": 20.443659,
       "latitude": 44.766155,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22455"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Košutnjak",
       "longitude": 20.445997,
       "latitude": 44.756745,
+      "expected_arrival_seconds": 1140,
       "stop_code": "22459"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Vareška",
       "longitude": 20.4457299728,
       "latitude": 44.7504168785,
+      "expected_arrival_seconds": 1260,
       "stop_code": "22909"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Železnička stanica Rakovica",
       "longitude": 20.4436985908,
       "latitude": 44.7469431239,
+      "expected_arrival_seconds": 1380,
       "stop_code": "21385"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Miška Kranjca",
       "longitude": 20.4412423,
       "latitude": 44.7435385,
+      "expected_arrival_seconds": 1500,
       "stop_code": "22461"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Ulica Oslobođenja",
       "longitude": 20.438593,
       "latitude": 44.739033,
+      "expected_arrival_seconds": 1560,
       "stop_code": "20941"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Slavka Rodića",
       "longitude": 20.434126,
       "latitude": 44.738989,
+      "expected_arrival_seconds": 1680,
       "stop_code": "22829"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Kneževac",
       "longitude": 20.432359,
       "latitude": 44.73434,
+      "expected_arrival_seconds": 1800,
       "stop_code": "22124"
     }
   ],
@@ -133,6 +151,7 @@
       "label": "Kneževac",
       "longitude": 20.432359,
       "latitude": 44.73434,
+      "expected_arrival_seconds": 0,
       "stop_code": "22124"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Slavka Rodića",
       "longitude": 20.43421,
       "latitude": 44.738999,
+      "expected_arrival_seconds": 120,
       "stop_code": "22463"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Ulica Oslobođenja",
       "longitude": 20.437559,
       "latitude": 44.738577,
+      "expected_arrival_seconds": 300,
       "stop_code": "20942"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Miška Kranjca",
       "longitude": 20.4410476,
       "latitude": 44.7422391,
+      "expected_arrival_seconds": 420,
       "stop_code": "22462"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Železnička stanica Rakovica",
       "longitude": 20.443939,
       "latitude": 44.747006,
+      "expected_arrival_seconds": 540,
       "stop_code": "21386"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Vareška",
       "longitude": 20.445911708,
       "latitude": 44.7504644329,
+      "expected_arrival_seconds": 720,
       "stop_code": "22910"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Košutnjak",
       "longitude": 20.44633169,
       "latitude": 44.75787204,
+      "expected_arrival_seconds": 840,
       "stop_code": "22460"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Patrijarha Pavla",
       "longitude": 20.443676,
       "latitude": 44.766303,
+      "expected_arrival_seconds": 960,
       "stop_code": "22456"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Topčiderska okretnica",
       "longitude": 20.4376863,
       "latitude": 44.774371,
+      "expected_arrival_seconds": 1140,
       "stop_code": "23694"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Železnička stanica Topčider",
       "longitude": 20.437105,
       "latitude": 44.77695,
+      "expected_arrival_seconds": 1260,
       "stop_code": "23018"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Topčiderski park",
       "longitude": 20.438821,
       "latitude": 44.781121,
+      "expected_arrival_seconds": 1440,
       "stop_code": "22689"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Careva ćuprija",
       "longitude": 20.431733,
       "latitude": 44.786552,
+      "expected_arrival_seconds": 1560,
       "stop_code": "23700"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Gospodarska mehana",
       "longitude": 20.433663,
       "latitude": 44.794482,
+      "expected_arrival_seconds": 1680,
       "stop_code": "20499"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Ruska",
       "longitude": 20.43821,
       "latitude": 44.795291,
+      "expected_arrival_seconds": 1860,
       "stop_code": "20498"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Sajam",
       "longitude": 20.4421144469,
       "latitude": 44.7963526039,
+      "expected_arrival_seconds": 1980,
       "stop_code": "20496"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Durmitorska",
       "longitude": 20.451601,
       "latitude": 44.802245,
+      "expected_arrival_seconds": 2100,
       "stop_code": "22498"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Kula Beograd",
       "longitude": 20.448056,
       "latitude": 44.80299,
+      "expected_arrival_seconds": 2280,
       "stop_code": "23106"
     },
     {
@@ -252,6 +287,7 @@
       "label": "TC Galerija",
       "longitude": 20.445412,
       "latitude": 44.801245,
+      "expected_arrival_seconds": 2400,
       "stop_code": "23108"
     }
   ]

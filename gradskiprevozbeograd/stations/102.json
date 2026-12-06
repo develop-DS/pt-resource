@@ -5,6 +5,7 @@
       "label": "Padinska skela",
       "longitude": 20.4246081457,
       "latitude": 44.9450593247,
+      "expected_arrival_seconds": 0,
       "stop_code": "21298"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Ratomira Stojadinovića",
       "longitude": 20.428416,
       "latitude": 44.941776,
+      "expected_arrival_seconds": 120,
       "stop_code": "21296"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Marije Ilić Agapove",
       "longitude": 20.4323384185,
       "latitude": 44.9371814334,
+      "expected_arrival_seconds": 300,
       "stop_code": "21294"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Naselje Tovilište",
       "longitude": 20.435594,
       "latitude": 44.93534,
+      "expected_arrival_seconds": 420,
       "stop_code": "22141"
     },
     {
@@ -33,6 +37,7 @@
       "label": "KP dom",
       "longitude": 20.428242,
       "latitude": 44.95412,
+      "expected_arrival_seconds": 540,
       "stop_code": "21301"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Sefkereški kanal",
       "longitude": 20.418393,
       "latitude": 44.972212,
+      "expected_arrival_seconds": 660,
       "stop_code": "21303"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Put za Vrbovski",
       "longitude": 20.41235,
       "latitude": 44.992654,
+      "expected_arrival_seconds": 840,
       "stop_code": "21305"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Besni fok",
       "longitude": 20.4072906,
       "latitude": 44.9946345,
+      "expected_arrival_seconds": 960,
       "stop_code": "21307"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Ambulanta",
       "longitude": 20.3969867755,
       "latitude": 44.9938336085,
+      "expected_arrival_seconds": 1080,
       "stop_code": "21309"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Vodovodna stanica",
       "longitude": 20.3643,
       "latitude": 44.982095,
+      "expected_arrival_seconds": 1200,
       "stop_code": "21311"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Vrbovski (ulaz)",
       "longitude": 20.358977,
       "latitude": 44.979893,
+      "expected_arrival_seconds": 1380,
       "stop_code": "21313"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Vrbovski",
       "longitude": 20.356262,
       "latitude": 44.97806,
+      "expected_arrival_seconds": 1500,
       "stop_code": "21315"
     }
   ],
@@ -91,6 +103,7 @@
       "label": "Vrbovski",
       "longitude": 20.356262,
       "latitude": 44.97806,
+      "expected_arrival_seconds": 0,
       "stop_code": "21315"
     },
     {
@@ -98,6 +111,7 @@
       "label": "Vrbovski (ulaz)",
       "longitude": 20.359051,
       "latitude": 44.97983,
+      "expected_arrival_seconds": 180,
       "stop_code": "21314"
     },
     {
@@ -105,6 +119,7 @@
       "label": "Vodovodna stanica",
       "longitude": 20.364654,
       "latitude": 44.982067,
+      "expected_arrival_seconds": 360,
       "stop_code": "21312"
     },
     {
@@ -112,6 +127,7 @@
       "label": "Ambulanta",
       "longitude": 20.397293,
       "latitude": 44.993812,
+      "expected_arrival_seconds": 540,
       "stop_code": "21310"
     },
     {
@@ -119,6 +135,7 @@
       "label": "Besni fok",
       "longitude": 20.407363,
       "latitude": 44.994526,
+      "expected_arrival_seconds": 720,
       "stop_code": "21308"
     },
     {
@@ -126,6 +143,7 @@
       "label": "Put za Vrbovski",
       "longitude": 20.412227,
       "latitude": 44.991849,
+      "expected_arrival_seconds": 900,
       "stop_code": "21306"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Sefkereški kanal",
       "longitude": 20.4179421374,
       "latitude": 44.9728986075,
+      "expected_arrival_seconds": 1080,
       "stop_code": "21304"
     },
     {
@@ -140,6 +159,7 @@
       "label": "KP dom",
       "longitude": 20.427314,
       "latitude": 44.954598,
+      "expected_arrival_seconds": 1320,
       "stop_code": "21302"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Naselje Tovilište",
       "longitude": 20.436061,
       "latitude": 44.935232,
+      "expected_arrival_seconds": 1500,
       "stop_code": "21291"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Marije Ilić Agapove",
       "longitude": 20.432072,
       "latitude": 44.937751,
+      "expected_arrival_seconds": 1680,
       "stop_code": "21293"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Ratomira Stojadinovića",
       "longitude": 20.428697,
       "latitude": 44.941736,
+      "expected_arrival_seconds": 1860,
       "stop_code": "21295"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Padinska skela 1",
       "longitude": 20.42449,
       "latitude": 44.945526,
+      "expected_arrival_seconds": 2040,
       "stop_code": "21639"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Široka greda",
       "longitude": 20.387841,
       "latitude": 44.957164,
+      "expected_arrival_seconds": 2220,
       "stop_code": "22127"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Padinska skela",
       "longitude": 20.424905065,
       "latitude": 44.9448267808,
+      "expected_arrival_seconds": 2400,
       "stop_code": "21297"
     }
   ]

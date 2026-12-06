@@ -6,6 +6,7 @@
       "label": "Rašića kraj",
       "longitude": 20.29746,
       "latitude": 44.5915433,
+      "expected_arrival_seconds": 0,
       "stop_code": "27906"
     },
     {
@@ -13,6 +14,7 @@
       "label": "Vranić centar",
       "longitude": 20.3097881871,
       "latitude": 44.5944256255,
+      "expected_arrival_seconds": 420,
       "stop_code": "27735"
     },
     {
@@ -20,6 +22,7 @@
       "label": "Đoinčevića kuće",
       "longitude": 20.3185031632,
       "latitude": 44.5981030211,
+      "expected_arrival_seconds": 780,
       "stop_code": "27789"
     },
     {
@@ -27,6 +30,7 @@
       "label": "Dom Zdravlja",
       "longitude": 20.3251153497,
       "latitude": 44.6004812847,
+      "expected_arrival_seconds": 1200,
       "stop_code": "27770"
     },
     {
@@ -34,6 +38,7 @@
       "label": "Velike Gunjice",
       "longitude": 20.3327526877,
       "latitude": 44.5997692019,
+      "expected_arrival_seconds": 1620,
       "stop_code": "27712"
     },
     {
@@ -41,6 +46,7 @@
       "label": "Male Gunjice",
       "longitude": 20.3432048834,
       "latitude": 44.601339444,
+      "expected_arrival_seconds": 1980,
       "stop_code": "27836"
     },
     {
@@ -48,6 +54,7 @@
       "label": "Jozića kraj",
       "longitude": 20.3485940031,
       "latitude": 44.604740333,
+      "expected_arrival_seconds": 2400,
       "stop_code": "27799"
     },
     {
@@ -55,6 +62,7 @@
       "label": "Vranić R",
       "longitude": 20.3554180147,
       "latitude": 44.6069527356,
+      "expected_arrival_seconds": 2820,
       "stop_code": "27733"
     },
     {
@@ -62,6 +70,7 @@
       "label": "Baćevac R Ibarska",
       "longitude": 20.3599032244,
       "latitude": 44.6105684697,
+      "expected_arrival_seconds": 3180,
       "stop_code": "27672"
     },
     {
@@ -69,6 +78,7 @@
       "label": "Meljak",
       "longitude": 20.3724924204,
       "latitude": 44.6249659164,
+      "expected_arrival_seconds": 3600,
       "stop_code": "29546"
     },
     {
@@ -76,6 +86,7 @@
       "label": "Velika Moštanica (r)",
       "longitude": 20.3809732859,
       "latitude": 44.6317494327,
+      "expected_arrival_seconds": 4020,
       "stop_code": "29353"
     },
     {
@@ -83,6 +94,7 @@
       "label": "Lipovica (policija)",
       "longitude": 20.412086,
       "latitude": 44.637097,
+      "expected_arrival_seconds": 4380,
       "stop_code": "22824"
     },
     {
@@ -90,6 +102,7 @@
       "label": "Lipovica zavod",
       "longitude": 20.416200765,
       "latitude": 44.6460231103,
+      "expected_arrival_seconds": 4800,
       "stop_code": "29524"
     },
     {
@@ -97,6 +110,7 @@
       "label": "Lipovica",
       "longitude": 20.42303,
       "latitude": 44.64874,
+      "expected_arrival_seconds": 5220,
       "stop_code": "29633"
     },
     {
@@ -104,6 +118,7 @@
       "label": "Naselje Petlovo brdo",
       "longitude": 20.41827,
       "latitude": 44.724228,
+      "expected_arrival_seconds": 5580,
       "stop_code": "21693"
     },
     {
@@ -111,6 +126,7 @@
       "label": "Kneževac",
       "longitude": 20.419357,
       "latitude": 44.735228,
+      "expected_arrival_seconds": 6000,
       "stop_code": "21012"
     },
     {
@@ -118,6 +134,7 @@
       "label": "Jablanička",
       "longitude": 20.412295,
       "latitude": 44.749764,
+      "expected_arrival_seconds": 6420,
       "stop_code": "21010"
     },
     {
@@ -125,6 +142,7 @@
       "label": "Žarkovo",
       "longitude": 20.415476,
       "latitude": 44.759554,
+      "expected_arrival_seconds": 6780,
       "stop_code": "20725"
     },
     {
@@ -132,6 +150,7 @@
       "label": "Banovo brdo",
       "longitude": 20.4135236209,
       "latitude": 44.7681500524,
+      "expected_arrival_seconds": 7200,
       "stop_code": "29313"
     }
   ]

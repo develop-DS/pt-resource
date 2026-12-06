@@ -5,6 +5,7 @@
       "label": "Trajna jaruga - Okretnica",
       "longitude": 20.7653259189,
       "latitude": 44.6224104972,
+      "expected_arrival_seconds": 0,
       "stop_code": "29694"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Kamendol - Centar",
       "longitude": 20.7554017,
       "latitude": 44.6139833,
+      "expected_arrival_seconds": 120,
       "stop_code": "29502"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Kamendol - Izlaz - Pesak",
       "longitude": 20.7456597669,
       "latitude": 44.6108069417,
+      "expected_arrival_seconds": 240,
       "stop_code": "29500"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Kamendol R",
       "longitude": 20.7279615993,
       "latitude": 44.6149538012,
+      "expected_arrival_seconds": 360,
       "stop_code": "29505"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Pudarci - Trafo 2",
       "longitude": 20.7238717,
       "latitude": 44.6132617,
+      "expected_arrival_seconds": 480,
       "stop_code": "29768"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Ilinski kraj - Ulaz",
       "longitude": 20.71928,
       "latitude": 44.6100321,
+      "expected_arrival_seconds": 600,
       "stop_code": "29488"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Ilinski kraj - Okretnica",
       "longitude": 20.7128617,
       "latitude": 44.5970083,
+      "expected_arrival_seconds": 720,
       "stop_code": "29483"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Ilinski kraj - Stara okretnica",
       "longitude": 20.7135345393,
       "latitude": 44.6016401737,
+      "expected_arrival_seconds": 840,
       "stop_code": "29485"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Ilinski kraj - ulaz",
       "longitude": 20.7194452681,
       "latitude": 44.6099934768,
+      "expected_arrival_seconds": 960,
       "stop_code": "29482"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Pudarci - Prodavnica",
       "longitude": 20.7248633,
       "latitude": 44.6077917,
+      "expected_arrival_seconds": 1080,
       "stop_code": "29605"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Pudarci čokanj",
       "longitude": 20.72566,
       "latitude": 44.5995417,
+      "expected_arrival_seconds": 1200,
       "stop_code": "29610"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Umčari - Čekerac",
       "longitude": 20.7279317,
       "latitude": 44.59271,
+      "expected_arrival_seconds": 1320,
       "stop_code": "29718"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Umčari centar odlazna",
       "longitude": 20.7360830652,
       "latitude": 44.5830609857,
+      "expected_arrival_seconds": 1440,
       "stop_code": "29725"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Umčari - Ambulanta",
       "longitude": 20.7389533,
       "latitude": 44.5794217,
+      "expected_arrival_seconds": 1560,
       "stop_code": "29712"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Umčari R AP",
       "longitude": 20.7446841197,
       "latitude": 44.5755696448,
+      "expected_arrival_seconds": 1680,
       "stop_code": "29723"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Šumice",
       "longitude": 20.5004567,
       "latitude": 44.7837483,
+      "expected_arrival_seconds": 3000,
       "stop_code": "29735"
     }
   ],

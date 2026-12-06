@@ -5,6 +5,7 @@
       "label": "Obrenovac AS",
       "longitude": 20.1980820281,
       "latitude": 44.656226339,
+      "expected_arrival_seconds": 0,
       "stop_code": "29086"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Cara Lazara",
       "longitude": 20.1890833,
       "latitude": 44.6481917,
+      "expected_arrival_seconds": 120,
       "stop_code": "29081"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Filipovića kraj",
       "longitude": 20.184765,
       "latitude": 44.644315,
+      "expected_arrival_seconds": 180,
       "stop_code": "29246"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Cveja puškara",
       "longitude": 20.1823533,
       "latitude": 44.6361667,
+      "expected_arrival_seconds": 300,
       "stop_code": "29250"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Zvečka - Čivija",
       "longitude": 20.1785383,
       "latitude": 44.6280066,
+      "expected_arrival_seconds": 420,
       "stop_code": "29255"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Zvečka - rampa",
       "longitude": 20.1732286534,
       "latitude": 44.6223490272,
+      "expected_arrival_seconds": 540,
       "stop_code": "28935"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Stubline - Magacin",
       "longitude": 20.1625483,
       "latitude": 44.614285,
+      "expected_arrival_seconds": 600,
       "stop_code": "29199"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Stubline - Sremčevići",
       "longitude": 20.148225,
       "latitude": 44.6010833,
+      "expected_arrival_seconds": 720,
       "stop_code": "29180"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Stubline - Jadrani",
       "longitude": 20.1472878,
       "latitude": 44.5919659,
+      "expected_arrival_seconds": 840,
       "stop_code": "28946"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Stubline - Vojna ekonomija",
       "longitude": 20.1497433,
       "latitude": 44.5865883,
+      "expected_arrival_seconds": 960,
       "stop_code": "29195"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Stubline - Ekonomija",
       "longitude": 20.1526583,
       "latitude": 44.5791233,
+      "expected_arrival_seconds": 1020,
       "stop_code": "29197"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Stubline - Centar",
       "longitude": 20.1509902,
       "latitude": 44.57186,
+      "expected_arrival_seconds": 1140,
       "stop_code": "29204"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Stubline - Radio stanica",
       "longitude": 20.1478067,
       "latitude": 44.5623033,
+      "expected_arrival_seconds": 1260,
       "stop_code": "29202"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Piroman - Keserovići",
       "longitude": 20.1451617,
       "latitude": 44.553075,
+      "expected_arrival_seconds": 1380,
       "stop_code": "28984"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Piroman - Centar",
       "longitude": 20.138638411,
       "latitude": 44.5487806352,
+      "expected_arrival_seconds": 1440,
       "stop_code": "29120"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Trstenica - Vrabac",
       "longitude": 20.1306667,
       "latitude": 44.5528,
+      "expected_arrival_seconds": 1560,
       "stop_code": "29224"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Trstenica (trafo)",
       "longitude": 20.12432,
       "latitude": 44.55676,
+      "expected_arrival_seconds": 1680,
       "stop_code": "29276"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Trstenica - Živanovići",
       "longitude": 20.1179967,
       "latitude": 44.5591383,
+      "expected_arrival_seconds": 1800,
       "stop_code": "29228"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Trstenica - Dom",
       "longitude": 20.1107983,
       "latitude": 44.56123,
+      "expected_arrival_seconds": 1860,
       "stop_code": "29226"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Trstenica (Kalinčevići)",
       "longitude": 20.108898,
       "latitude": 44.563799,
+      "expected_arrival_seconds": 1980,
       "stop_code": "29270"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Trstenica - Karići",
       "longitude": 20.1014967,
       "latitude": 44.56469,
+      "expected_arrival_seconds": 2100,
       "stop_code": "29230"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Trstenica - O desno",
       "longitude": 20.0927067,
       "latitude": 44.5662067,
+      "expected_arrival_seconds": 2220,
       "stop_code": "29231"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Trstenica - O pravo",
       "longitude": 20.0833433,
       "latitude": 44.5609167,
+      "expected_arrival_seconds": 2280,
       "stop_code": "29232"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Trstenica - Vićentići",
       "longitude": 20.0961933,
       "latitude": 44.5600685,
+      "expected_arrival_seconds": 2400,
       "stop_code": "29223"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Trstenica - Dom",
       "longitude": 20.1112483,
       "latitude": 44.5610083,
+      "expected_arrival_seconds": 2520,
       "stop_code": "29227"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Trstenica - Živanovići",
       "longitude": 20.11809,
       "latitude": 44.5590533,
+      "expected_arrival_seconds": 2640,
       "stop_code": "29229"
     },
     {
@@ -187,6 +213,7 @@
       "label": "Trstenica (trafo)",
       "longitude": 20.1239464,
       "latitude": 44.5568695,
+      "expected_arrival_seconds": 2700,
       "stop_code": "29277"
     },
     {
@@ -194,6 +221,7 @@
       "label": "Trstenica - Vrabac",
       "longitude": 20.1306817,
       "latitude": 44.5527533,
+      "expected_arrival_seconds": 2820,
       "stop_code": "29225"
     },
     {
@@ -201,6 +229,7 @@
       "label": "Piroman - centar",
       "longitude": 20.1386839597,
       "latitude": 44.5486541842,
+      "expected_arrival_seconds": 2940,
       "stop_code": "29114"
     },
     {
@@ -208,6 +237,7 @@
       "label": "Piroman - Keserovići",
       "longitude": 20.14607,
       "latitude": 44.553665,
+      "expected_arrival_seconds": 3060,
       "stop_code": "28985"
     },
     {
@@ -215,6 +245,7 @@
       "label": "Stubline - Radio stanica",
       "longitude": 20.1480066,
       "latitude": 44.5629166,
+      "expected_arrival_seconds": 3120,
       "stop_code": "29203"
     },
     {
@@ -222,6 +253,7 @@
       "label": "Stubline - Centar",
       "longitude": 20.1510661098,
       "latitude": 44.5717263678,
+      "expected_arrival_seconds": 3240,
       "stop_code": "29205"
     },
     {
@@ -229,6 +261,7 @@
       "label": "Stubline - Ekonomija",
       "longitude": 20.1523346264,
       "latitude": 44.5802626284,
+      "expected_arrival_seconds": 3360,
       "stop_code": "29198"
     },
     {
@@ -236,6 +269,7 @@
       "label": "Stubline - Vojna ekonomija",
       "longitude": 20.1498786494,
       "latitude": 44.5864625102,
+      "expected_arrival_seconds": 3480,
       "stop_code": "29196"
     },
     {
@@ -243,6 +277,7 @@
       "label": "Stubline - Jadrani",
       "longitude": 20.1471014,
       "latitude": 44.5923429,
+      "expected_arrival_seconds": 3540,
       "stop_code": "28947"
     },
     {
@@ -250,6 +285,7 @@
       "label": "Stubline - Sremčevići",
       "longitude": 20.1487433,
       "latitude": 44.60189,
+      "expected_arrival_seconds": 3660,
       "stop_code": "29181"
     },
     {
@@ -257,6 +293,7 @@
       "label": "Stubline - Magacin",
       "longitude": 20.1616329245,
       "latitude": 44.6136075237,
+      "expected_arrival_seconds": 3780,
       "stop_code": "29201"
     },
     {
@@ -264,6 +301,7 @@
       "label": "Zvečka - rampa",
       "longitude": 20.1743476822,
       "latitude": 44.6232008912,
+      "expected_arrival_seconds": 3900,
       "stop_code": "28936"
     },
     {
@@ -271,6 +309,7 @@
       "label": "Zvečka - Čivija",
       "longitude": 20.1791574288,
       "latitude": 44.6286744823,
+      "expected_arrival_seconds": 3960,
       "stop_code": "29256"
     },
     {
@@ -278,6 +317,7 @@
       "label": "Cveja puškara",
       "longitude": 20.182227587,
       "latitude": 44.635314001,
+      "expected_arrival_seconds": 4080,
       "stop_code": "29251"
     },
     {
@@ -285,6 +325,7 @@
       "label": "Filipovića kraj",
       "longitude": 20.1860181632,
       "latitude": 44.6451497335,
+      "expected_arrival_seconds": 4200,
       "stop_code": "29247"
     },
     {
@@ -292,6 +333,7 @@
       "label": "Cara Lazara",
       "longitude": 20.1891742509,
       "latitude": 44.6480795527,
+      "expected_arrival_seconds": 4320,
       "stop_code": "29082"
     },
     {
@@ -299,6 +341,7 @@
       "label": "Stočna pijaca",
       "longitude": 20.1913741875,
       "latitude": 44.649685718,
+      "expected_arrival_seconds": 4380,
       "stop_code": "29193"
     },
     {
@@ -306,6 +349,7 @@
       "label": "Obrenovac AS",
       "longitude": 20.1957961137,
       "latitude": 44.6552555931,
+      "expected_arrival_seconds": 4500,
       "stop_code": "29087"
     }
   ],

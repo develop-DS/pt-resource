@@ -203,6 +203,7 @@
       "label": "Mladost - PKB farma",
       "longitude": 20.1206019914,
       "latitude": 44.6920447302,
+      "expected_arrival_seconds": 0,
       "stop_code": "29076"
     },
     {
@@ -210,6 +211,7 @@
       "label": "Mladost - okretnica",
       "longitude": 20.12459,
       "latitude": 44.6914133,
+      "expected_arrival_seconds": 120,
       "stop_code": "29074"
     },
     {
@@ -217,6 +219,7 @@
       "label": "Krtinska (Trnjaci)",
       "longitude": 20.1317059865,
       "latitude": 44.6895290451,
+      "expected_arrival_seconds": 240,
       "stop_code": "27124"
     },
     {
@@ -224,6 +227,7 @@
       "label": "Krtinska - krivina",
       "longitude": 20.13836,
       "latitude": 44.6866467,
+      "expected_arrival_seconds": 360,
       "stop_code": "29006"
     },
     {
@@ -231,6 +235,7 @@
       "label": "Krtinska - raskrsnica",
       "longitude": 20.143499889,
       "latitude": 44.6801204642,
+      "expected_arrival_seconds": 480,
       "stop_code": "29010"
     },
     {
@@ -238,6 +243,7 @@
       "label": "Krtinska - Centar",
       "longitude": 20.13644,
       "latitude": 44.675505,
+      "expected_arrival_seconds": 540,
       "stop_code": "27003"
     },
     {
@@ -245,6 +251,7 @@
       "label": "Urovci - Arsenovići",
       "longitude": 20.1317133,
       "latitude": 44.671875,
+      "expected_arrival_seconds": 660,
       "stop_code": "29004"
     },
     {
@@ -252,6 +259,7 @@
       "label": "Urovci - Veljanski",
       "longitude": 20.133375,
       "latitude": 44.667025,
+      "expected_arrival_seconds": 780,
       "stop_code": "28823"
     },
     {
@@ -259,6 +267,7 @@
       "label": "Urovci - Aleksandrići - Groblje",
       "longitude": 20.135013289,
       "latitude": 44.6592813597,
+      "expected_arrival_seconds": 900,
       "stop_code": "28731"
     },
     {
@@ -266,6 +275,7 @@
       "label": "Urovci - Aleksandrići - Centar",
       "longitude": 20.1415010988,
       "latitude": 44.6624142683,
+      "expected_arrival_seconds": 1020,
       "stop_code": "28733"
     },
     {
@@ -273,6 +283,7 @@
       "label": "Urovci - Aleksandrići",
       "longitude": 20.1467187755,
       "latitude": 44.6651456694,
+      "expected_arrival_seconds": 1140,
       "stop_code": "28735"
     },
     {
@@ -280,6 +291,7 @@
       "label": "Urovci - Raskrsnica",
       "longitude": 20.1518231699,
       "latitude": 44.6719526256,
+      "expected_arrival_seconds": 1260,
       "stop_code": "29236"
     },
     {
@@ -287,6 +299,7 @@
       "label": "Tent A (Izlaz za mladost)",
       "longitude": 20.16084,
       "latitude": 44.66617,
+      "expected_arrival_seconds": 1380,
       "stop_code": "29213"
     },
     {
@@ -294,6 +307,7 @@
       "label": "Barake",
       "longitude": 20.172320111,
       "latitude": 44.6666814239,
+      "expected_arrival_seconds": 1440,
       "stop_code": "28757"
     },
     {
@@ -301,6 +315,7 @@
       "label": "Uljarice",
       "longitude": 20.1788952387,
       "latitude": 44.6673146862,
+      "expected_arrival_seconds": 1560,
       "stop_code": "29234"
     },
     {
@@ -308,6 +323,7 @@
       "label": "Kasarna",
       "longitude": 20.1858899853,
       "latitude": 44.6685585311,
+      "expected_arrival_seconds": 1680,
       "stop_code": "28852"
     },
     {
@@ -315,6 +331,7 @@
       "label": "Gaj",
       "longitude": 20.1938160933,
       "latitude": 44.6672651482,
+      "expected_arrival_seconds": 1800,
       "stop_code": "28413"
     },
     {
@@ -322,6 +339,7 @@
       "label": "Naselje Sava",
       "longitude": 20.1945143878,
       "latitude": 44.671089603,
+      "expected_arrival_seconds": 1920,
       "stop_code": "29156"
     },
     {
@@ -329,6 +347,7 @@
       "label": "Rojkovac",
       "longitude": 20.1987435479,
       "latitude": 44.6677852901,
+      "expected_arrival_seconds": 2040,
       "stop_code": "29146"
     },
     {
@@ -336,6 +355,7 @@
       "label": "Groblje",
       "longitude": 20.1985749945,
       "latitude": 44.6646485308,
+      "expected_arrival_seconds": 2160,
       "stop_code": "28987"
     },
     {
@@ -343,6 +363,7 @@
       "label": "Nemanjina",
       "longitude": 20.2031652773,
       "latitude": 44.6609749681,
+      "expected_arrival_seconds": 2280,
       "stop_code": "28872"
     },
     {
@@ -350,6 +371,7 @@
       "label": "Vuka Karadžića",
       "longitude": 20.2038939067,
       "latitude": 44.6573345856,
+      "expected_arrival_seconds": 2340,
       "stop_code": "29248"
     },
     {
@@ -357,6 +379,7 @@
       "label": "GO Obrenovac",
       "longitude": 20.2002691546,
       "latitude": 44.654986426,
+      "expected_arrival_seconds": 2460,
       "stop_code": "28867"
     },
     {
@@ -364,6 +387,7 @@
       "label": "OŠ - J.J. Zmaj",
       "longitude": 20.1936383,
       "latitude": 44.6516883,
+      "expected_arrival_seconds": 2580,
       "stop_code": "28939"
     },
     {
@@ -371,6 +395,7 @@
       "label": "Bora Kečić",
       "longitude": 20.1940998,
       "latitude": 44.6507467,
+      "expected_arrival_seconds": 2700,
       "stop_code": "28778"
     }
   ]

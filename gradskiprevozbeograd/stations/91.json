@@ -5,6 +5,7 @@
       "label": "Beograd na vodi",
       "longitude": 20.444206,
       "latitude": 44.800753,
+      "expected_arrival_seconds": 0,
       "stop_code": "23117"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Sajam",
       "longitude": 20.44137,
       "latitude": 44.796413,
+      "expected_arrival_seconds": 120,
       "stop_code": "20495"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Čukarica",
       "longitude": 20.414389,
       "latitude": 44.786331,
+      "expected_arrival_seconds": 300,
       "stop_code": "21652"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Železnik R",
       "longitude": 20.3588764227,
       "latitude": 44.7421904627,
+      "expected_arrival_seconds": 540,
       "stop_code": "20911"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Železnički nadvožnjak",
       "longitude": 20.321395,
       "latitude": 44.735478,
+      "expected_arrival_seconds": 660,
       "stop_code": "22370"
     },
     {
@@ -40,6 +45,7 @@
       "label": "MZ Ostružnica",
       "longitude": 20.3148311031,
       "latitude": 44.7315406507,
+      "expected_arrival_seconds": 720,
       "stop_code": "22164"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Ostružnica (centar)",
       "longitude": 20.31832,
       "latitude": 44.728908,
+      "expected_arrival_seconds": 840,
       "stop_code": "22372"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Crkva",
       "longitude": 20.321492,
       "latitude": 44.728136,
+      "expected_arrival_seconds": 960,
       "stop_code": "22166"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Ljube Rankovića",
       "longitude": 20.324116,
       "latitude": 44.725158,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22168"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Petrovića brdo",
       "longitude": 20.326232,
       "latitude": 44.722047,
+      "expected_arrival_seconds": 1200,
       "stop_code": "22231"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Ostružnička reka",
       "longitude": 20.327611,
       "latitude": 44.718731,
+      "expected_arrival_seconds": 1380,
       "stop_code": "23247"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Okretnica (česma)",
       "longitude": 20.332459,
       "latitude": 44.71781,
+      "expected_arrival_seconds": 1500,
       "stop_code": "22269"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Ostružnička reka",
       "longitude": 20.327915,
       "latitude": 44.718637,
+      "expected_arrival_seconds": 1620,
       "stop_code": "23248"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Petrovića brdo",
       "longitude": 20.326309,
       "latitude": 44.722111,
+      "expected_arrival_seconds": 1740,
       "stop_code": "22268"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Ljube Rankovića",
       "longitude": 20.324207,
       "latitude": 44.72539,
+      "expected_arrival_seconds": 1920,
       "stop_code": "22169"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Crkva",
       "longitude": 20.321259,
       "latitude": 44.728288,
+      "expected_arrival_seconds": 2040,
       "stop_code": "22167"
     },
     {
@@ -117,6 +133,7 @@
       "label": "OŠ Karađorđe",
       "longitude": 20.3201926006,
       "latitude": 44.7262828678,
+      "expected_arrival_seconds": 2160,
       "stop_code": "22270"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Stare barake",
       "longitude": 20.321097,
       "latitude": 44.722273,
+      "expected_arrival_seconds": 2280,
       "stop_code": "22272"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Novo naselje (ulaz)",
       "longitude": 20.320498,
       "latitude": 44.718245,
+      "expected_arrival_seconds": 2460,
       "stop_code": "22274"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Kosmajska",
       "longitude": 20.322723,
       "latitude": 44.714997,
+      "expected_arrival_seconds": 2580,
       "stop_code": "20843"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Ostružnica (Novo naselje)",
       "longitude": 20.319862,
       "latitude": 44.713632,
+      "expected_arrival_seconds": 2700,
       "stop_code": "22276"
     }
   ],
@@ -154,6 +175,7 @@
       "label": "Ostružnica (Novo naselje)",
       "longitude": 20.319862,
       "latitude": 44.713632,
+      "expected_arrival_seconds": 0,
       "stop_code": "22276"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Kosmajska",
       "longitude": 20.322479,
       "latitude": 44.715541,
+      "expected_arrival_seconds": 180,
       "stop_code": "20935"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Novo naselje (ulaz)",
       "longitude": 20.320634,
       "latitude": 44.718267,
+      "expected_arrival_seconds": 360,
       "stop_code": "22275"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Stare barake",
       "longitude": 20.32116,
       "latitude": 44.722375,
+      "expected_arrival_seconds": 600,
       "stop_code": "22273"
     },
     {
@@ -182,6 +207,7 @@
       "label": "OŠ Karađorđe",
       "longitude": 20.320008,
       "latitude": 44.726648,
+      "expected_arrival_seconds": 780,
       "stop_code": "22271"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Ostružnica (centar)",
       "longitude": 20.317866,
       "latitude": 44.729505,
+      "expected_arrival_seconds": 960,
       "stop_code": "22373"
     },
     {
@@ -196,6 +223,7 @@
       "label": "MZ Ostružnica",
       "longitude": 20.314969,
       "latitude": 44.731455,
+      "expected_arrival_seconds": 1140,
       "stop_code": "22165"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Železnički nadvožnjak",
       "longitude": 20.321743,
       "latitude": 44.735592,
+      "expected_arrival_seconds": 1380,
       "stop_code": "22371"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Železnik R",
       "longitude": 20.361323,
       "latitude": 44.742796,
+      "expected_arrival_seconds": 1560,
       "stop_code": "21980"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Čukarica",
       "longitude": 20.415076,
       "latitude": 44.786426,
+      "expected_arrival_seconds": 1800,
       "stop_code": "21653"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Ada Ciganlija",
       "longitude": 20.4200184945,
       "latitude": 44.7884938958,
+      "expected_arrival_seconds": 1920,
       "stop_code": "20503"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Ruska",
       "longitude": 20.43821,
       "latitude": 44.795291,
+      "expected_arrival_seconds": 2100,
       "stop_code": "20498"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Sajam",
       "longitude": 20.4421144469,
       "latitude": 44.7963526039,
+      "expected_arrival_seconds": 2340,
       "stop_code": "20496"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Kula Beograd",
       "longitude": 20.448056,
       "latitude": 44.80299,
+      "expected_arrival_seconds": 2520,
       "stop_code": "23106"
     },
     {
@@ -252,6 +287,7 @@
       "label": "TC Galerija",
       "longitude": 20.445412,
       "latitude": 44.801245,
+      "expected_arrival_seconds": 2700,
       "stop_code": "23108"
     }
   ]

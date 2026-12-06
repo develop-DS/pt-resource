@@ -5,6 +5,7 @@
       "label": "Industrijska zona Barič",
       "longitude": 20.2486636356,
       "latitude": 44.655344276,
+      "expected_arrival_seconds": 0,
       "stop_code": "28763"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Mislođinski kanal",
       "longitude": 20.2436492331,
       "latitude": 44.6522068162,
+      "expected_arrival_seconds": 120,
       "stop_code": "28729"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Barič - Izlaz",
       "longitude": 20.2348513411,
       "latitude": 44.6499098632,
+      "expected_arrival_seconds": 180,
       "stop_code": "28761"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Mislođin r",
       "longitude": 20.2242826675,
       "latitude": 44.651623127,
+      "expected_arrival_seconds": 300,
       "stop_code": "29064"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Vašarište",
       "longitude": 20.20746,
       "latitude": 44.65311,
+      "expected_arrival_seconds": 360,
       "stop_code": "28766"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Stara banja",
       "longitude": 20.2024516,
       "latitude": 44.6513596,
+      "expected_arrival_seconds": 480,
       "stop_code": "28770"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Crkva",
       "longitude": 20.19749,
       "latitude": 44.64886,
+      "expected_arrival_seconds": 540,
       "stop_code": "28772"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Cara Lazara",
       "longitude": 20.1890833,
       "latitude": 44.6481917,
+      "expected_arrival_seconds": 660,
       "stop_code": "29081"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Filipovića kraj",
       "longitude": 20.184765,
       "latitude": 44.644315,
+      "expected_arrival_seconds": 780,
       "stop_code": "29246"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Cveja puškara",
       "longitude": 20.1823533,
       "latitude": 44.6361667,
+      "expected_arrival_seconds": 840,
       "stop_code": "29250"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Zvečka - Čivija",
       "longitude": 20.1785383,
       "latitude": 44.6280066,
+      "expected_arrival_seconds": 960,
       "stop_code": "29255"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Zvečka - rampa",
       "longitude": 20.1732286534,
       "latitude": 44.6223490272,
+      "expected_arrival_seconds": 1020,
       "stop_code": "28935"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Stubline - Magacin",
       "longitude": 20.1625483,
       "latitude": 44.614285,
+      "expected_arrival_seconds": 1140,
       "stop_code": "29199"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Stubline - Janoševa kafana",
       "longitude": 20.1530175601,
       "latitude": 44.6072271861,
+      "expected_arrival_seconds": 1260,
       "stop_code": "28951"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Grabovac - Voćnjak",
       "longitude": 20.1467676822,
       "latitude": 44.6070333505,
+      "expected_arrival_seconds": 1320,
       "stop_code": "28828"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Grabovac - spomenik",
       "longitude": 20.1300309822,
       "latitude": 44.6037257129,
+      "expected_arrival_seconds": 1440,
       "stop_code": "28937"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Grabovac - Mićurina kuća",
       "longitude": 20.1168517,
       "latitude": 44.601055,
+      "expected_arrival_seconds": 1500,
       "stop_code": "29067"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Grabovac - Ekonomija",
       "longitude": 20.1099229098,
       "latitude": 44.5989003819,
+      "expected_arrival_seconds": 1620,
       "stop_code": "28918"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Grabovac - Dom Zdravlja",
       "longitude": 20.1044765945,
       "latitude": 44.6013002414,
+      "expected_arrival_seconds": 1680,
       "stop_code": "28869"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Grabovac (brdo)",
       "longitude": 20.1062216736,
       "latitude": 44.6082065428,
+      "expected_arrival_seconds": 1800,
       "stop_code": "28885"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Grabovac - Čolić",
       "longitude": 20.1043344024,
       "latitude": 44.6121025718,
+      "expected_arrival_seconds": 1920,
       "stop_code": "29257"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Grabovac - Prodavnica",
       "longitude": 20.1020067,
       "latitude": 44.6177033,
+      "expected_arrival_seconds": 1980,
       "stop_code": "29259"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Grabovac (Donji kraj)",
       "longitude": 20.098875,
       "latitude": 44.6244267,
+      "expected_arrival_seconds": 2100,
       "stop_code": "28860"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Grabovac - Prodavnica",
       "longitude": 20.1019506325,
       "latitude": 44.6172707454,
+      "expected_arrival_seconds": 2160,
       "stop_code": "29260"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Grabovac - Čolić",
       "longitude": 20.1042633,
       "latitude": 44.61202,
+      "expected_arrival_seconds": 2280,
       "stop_code": "29258"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Grabovac (brdo)",
       "longitude": 20.1061244877,
       "latitude": 44.6076344191,
+      "expected_arrival_seconds": 2340,
       "stop_code": "28888"
     },
     {
@@ -187,6 +213,7 @@
       "label": "Grabovac - Dom zdravlja",
       "longitude": 20.103907,
       "latitude": 44.601422,
+      "expected_arrival_seconds": 2460,
       "stop_code": "29309"
     },
     {
@@ -194,6 +221,7 @@
       "label": "Grabovac - Lazića prodavnica",
       "longitude": 20.0936359767,
       "latitude": 44.6007765113,
+      "expected_arrival_seconds": 2580,
       "stop_code": "29020"
     },
     {
@@ -201,6 +229,7 @@
       "label": "Grabovac - Brankovići",
       "longitude": 20.0884760024,
       "latitude": 44.5991325861,
+      "expected_arrival_seconds": 2640,
       "stop_code": "28859"
     },
     {
@@ -208,6 +237,7 @@
       "label": "Grabovac - Ševar",
       "longitude": 20.0807725803,
       "latitude": 44.597003402,
+      "expected_arrival_seconds": 2760,
       "stop_code": "29263"
     },
     {
@@ -215,6 +245,7 @@
       "label": "Grabovac - Filimonovića put",
       "longitude": 20.0726822067,
       "latitude": 44.5908071202,
+      "expected_arrival_seconds": 2820,
       "stop_code": "29245"
     },
     {
@@ -222,6 +253,7 @@
       "label": "Drenski put (raskrsnica)",
       "longitude": 20.0626866,
       "latitude": 44.5823433,
+      "expected_arrival_seconds": 2940,
       "stop_code": "28920"
     },
     {
@@ -229,6 +261,7 @@
       "label": "Dren - Prodavnica",
       "longitude": 20.0528633,
       "latitude": 44.5912083,
+      "expected_arrival_seconds": 3060,
       "stop_code": "28893"
     },
     {
@@ -236,6 +269,7 @@
       "label": "Dren (reka)",
       "longitude": 20.046835,
       "latitude": 44.59764,
+      "expected_arrival_seconds": 3120,
       "stop_code": "28905"
     },
     {
@@ -243,6 +277,7 @@
       "label": "Dren (groblje)",
       "longitude": 20.0422784577,
       "latitude": 44.5975956776,
+      "expected_arrival_seconds": 3240,
       "stop_code": "28895"
     },
     {
@@ -250,6 +285,7 @@
       "label": "Dren - Škola",
       "longitude": 20.0308269282,
       "latitude": 44.5952339082,
+      "expected_arrival_seconds": 3300,
       "stop_code": "28899"
     },
     {
@@ -257,6 +293,7 @@
       "label": "Dren - Stara okretnica",
       "longitude": 20.01796,
       "latitude": 44.5923267,
+      "expected_arrival_seconds": 3420,
       "stop_code": "28896"
     },
     {
@@ -264,6 +301,7 @@
       "label": "Dren - Nova okretnica",
       "longitude": 20.010885,
       "latitude": 44.5897333,
+      "expected_arrival_seconds": 3480,
       "stop_code": "28891"
     },
     {
@@ -271,6 +309,7 @@
       "label": "Dren - Iverić - Okretnica",
       "longitude": 19.9947776,
       "latitude": 44.5785184,
+      "expected_arrival_seconds": 3600,
       "stop_code": "28889"
     }
   ],
@@ -280,6 +319,7 @@
       "label": "Dren - Iverić - Okretnica",
       "longitude": 19.9947776,
       "latitude": 44.5785184,
+      "expected_arrival_seconds": 0,
       "stop_code": "28889"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Dren - Nova okretnica",
       "longitude": 20.0108433,
       "latitude": 44.5896067,
+      "expected_arrival_seconds": 120,
       "stop_code": "28892"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Dren - Stara okretnica",
       "longitude": 20.018093,
       "latitude": 44.5923267,
+      "expected_arrival_seconds": 180,
       "stop_code": "28897"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Dren - Škola",
       "longitude": 20.030765,
       "latitude": 44.59522,
+      "expected_arrival_seconds": 300,
       "stop_code": "28900"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Dren (groblje)",
       "longitude": 20.0421870067,
       "latitude": 44.5975186372,
+      "expected_arrival_seconds": 420,
       "stop_code": "28904"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Dren (reka)",
       "longitude": 20.0467693932,
       "latitude": 44.5976334326,
+      "expected_arrival_seconds": 480,
       "stop_code": "28906"
     },
     {
@@ -322,6 +367,7 @@
       "label": "Dren - Prodavnica",
       "longitude": 20.053045,
       "latitude": 44.5909616,
+      "expected_arrival_seconds": 600,
       "stop_code": "28894"
     },
     {
@@ -329,6 +375,7 @@
       "label": "Drenski put (raskrsnica)",
       "longitude": 20.0626289,
       "latitude": 44.582278,
+      "expected_arrival_seconds": 720,
       "stop_code": "28923"
     },
     {
@@ -336,6 +383,7 @@
       "label": "Grabovac - Filimonovića put",
       "longitude": 20.0723705589,
       "latitude": 44.5904646631,
+      "expected_arrival_seconds": 780,
       "stop_code": "29244"
     },
     {
@@ -343,6 +391,7 @@
       "label": "Grabovac - Ševar",
       "longitude": 20.0810371663,
       "latitude": 44.5969727416,
+      "expected_arrival_seconds": 900,
       "stop_code": "29264"
     },
     {
@@ -350,6 +399,7 @@
       "label": "Grabovac - Brankovići",
       "longitude": 20.0885196466,
       "latitude": 44.5990582623,
+      "expected_arrival_seconds": 1020,
       "stop_code": "29395"
     },
     {
@@ -357,6 +407,7 @@
       "label": "Grabovac - Lazića prodavnica",
       "longitude": 20.09364,
       "latitude": 44.600725,
+      "expected_arrival_seconds": 1080,
       "stop_code": "29021"
     },
     {
@@ -364,6 +415,7 @@
       "label": "Grabovac - Dom zdravlja",
       "longitude": 20.104926,
       "latitude": 44.601777,
+      "expected_arrival_seconds": 1200,
       "stop_code": "29301"
     },
     {
@@ -371,6 +423,7 @@
       "label": "Grabovac (brdo)",
       "longitude": 20.1062216736,
       "latitude": 44.6082065428,
+      "expected_arrival_seconds": 1320,
       "stop_code": "28885"
     },
     {
@@ -378,6 +431,7 @@
       "label": "Grabovac - Čolić",
       "longitude": 20.1043344024,
       "latitude": 44.6121025718,
+      "expected_arrival_seconds": 1380,
       "stop_code": "29257"
     },
     {
@@ -385,6 +439,7 @@
       "label": "Grabovac - Prodavnica",
       "longitude": 20.1020067,
       "latitude": 44.6177033,
+      "expected_arrival_seconds": 1500,
       "stop_code": "29259"
     },
     {
@@ -392,6 +447,7 @@
       "label": "Grabovac (Donji kraj)",
       "longitude": 20.098875,
       "latitude": 44.6244267,
+      "expected_arrival_seconds": 1620,
       "stop_code": "28860"
     },
     {
@@ -399,6 +455,7 @@
       "label": "Grabovac - Prodavnica",
       "longitude": 20.1019506325,
       "latitude": 44.6172707454,
+      "expected_arrival_seconds": 1680,
       "stop_code": "29260"
     },
     {
@@ -406,6 +463,7 @@
       "label": "Grabovac - Čolić",
       "longitude": 20.1042633,
       "latitude": 44.61202,
+      "expected_arrival_seconds": 1800,
       "stop_code": "29258"
     },
     {
@@ -413,6 +471,7 @@
       "label": "Grabovac (brdo)",
       "longitude": 20.1061244877,
       "latitude": 44.6076344191,
+      "expected_arrival_seconds": 1920,
       "stop_code": "28888"
     },
     {
@@ -420,6 +479,7 @@
       "label": "Grabovac - Dom Zdravlja",
       "longitude": 20.1047035368,
       "latitude": 44.6011249108,
+      "expected_arrival_seconds": 1980,
       "stop_code": "28870"
     },
     {
@@ -427,6 +487,7 @@
       "label": "Grabovac - Ekonomija",
       "longitude": 20.1098687607,
       "latitude": 44.5987653321,
+      "expected_arrival_seconds": 2100,
       "stop_code": "28919"
     },
     {
@@ -434,6 +495,7 @@
       "label": "Grabovac - Mićurina kuća",
       "longitude": 20.1172029006,
       "latitude": 44.6010544437,
+      "expected_arrival_seconds": 2220,
       "stop_code": "29068"
     },
     {
@@ -441,6 +503,7 @@
       "label": "Grabovac - Spomenik",
       "longitude": 20.1300913411,
       "latitude": 44.6036115288,
+      "expected_arrival_seconds": 2280,
       "stop_code": "29179"
     },
     {
@@ -448,6 +511,7 @@
       "label": "Grabovac - Voćnjak",
       "longitude": 20.1470408105,
       "latitude": 44.6070188357,
+      "expected_arrival_seconds": 2400,
       "stop_code": "28829"
     },
     {
@@ -455,6 +519,7 @@
       "label": "Stubline - Janoševa kafana",
       "longitude": 20.1531781779,
       "latitude": 44.6073557287,
+      "expected_arrival_seconds": 2520,
       "stop_code": "28952"
     },
     {
@@ -462,6 +527,7 @@
       "label": "Stubline - Magacin",
       "longitude": 20.1616329245,
       "latitude": 44.6136075237,
+      "expected_arrival_seconds": 2580,
       "stop_code": "29201"
     },
     {
@@ -469,6 +535,7 @@
       "label": "Zvečka - rampa",
       "longitude": 20.1743476822,
       "latitude": 44.6232008912,
+      "expected_arrival_seconds": 2700,
       "stop_code": "28936"
     },
     {
@@ -476,6 +543,7 @@
       "label": "Zvečka - Čivija",
       "longitude": 20.1791574288,
       "latitude": 44.6286744823,
+      "expected_arrival_seconds": 2820,
       "stop_code": "29256"
     },
     {
@@ -483,6 +551,7 @@
       "label": "Cveja puškara",
       "longitude": 20.182227587,
       "latitude": 44.635314001,
+      "expected_arrival_seconds": 2880,
       "stop_code": "29251"
     },
     {
@@ -490,6 +559,7 @@
       "label": "Filipovića kraj",
       "longitude": 20.1860181632,
       "latitude": 44.6451497335,
+      "expected_arrival_seconds": 3000,
       "stop_code": "29247"
     },
     {
@@ -497,6 +567,7 @@
       "label": "Cara Lazara",
       "longitude": 20.1891742509,
       "latitude": 44.6480795527,
+      "expected_arrival_seconds": 3120,
       "stop_code": "29082"
     },
     {
@@ -504,6 +575,7 @@
       "label": "Stočna pijaca",
       "longitude": 20.1913741875,
       "latitude": 44.649685718,
+      "expected_arrival_seconds": 3180,
       "stop_code": "29193"
     },
     {
@@ -511,6 +583,7 @@
       "label": "Crkva",
       "longitude": 20.19802,
       "latitude": 44.64899,
+      "expected_arrival_seconds": 3300,
       "stop_code": "28775"
     },
     {
@@ -518,6 +591,7 @@
       "label": "Stara banja",
       "longitude": 20.2034626822,
       "latitude": 44.652179046,
+      "expected_arrival_seconds": 3420,
       "stop_code": "28771"
     },
     {
@@ -525,6 +599,7 @@
       "label": "Vašarište",
       "longitude": 20.20846,
       "latitude": 44.65271,
+      "expected_arrival_seconds": 3480,
       "stop_code": "28767"
     },
     {
@@ -532,6 +607,7 @@
       "label": "Mislođin - r",
       "longitude": 20.2250640625,
       "latitude": 44.6513275923,
+      "expected_arrival_seconds": 3600,
       "stop_code": "29062"
     },
     {
@@ -539,6 +615,7 @@
       "label": "Barič - Izlaz",
       "longitude": 20.2355276822,
       "latitude": 44.6499143112,
+      "expected_arrival_seconds": 3720,
       "stop_code": "28760"
     },
     {
@@ -546,6 +623,7 @@
       "label": "Mislođinski kanal",
       "longitude": 20.24398,
       "latitude": 44.651441,
+      "expected_arrival_seconds": 3780,
       "stop_code": "28758"
     },
     {
@@ -553,6 +631,7 @@
       "label": "Industrijska zona Barič",
       "longitude": 20.2493736135,
       "latitude": 44.6552768837,
+      "expected_arrival_seconds": 3900,
       "stop_code": "28762"
     }
   ]

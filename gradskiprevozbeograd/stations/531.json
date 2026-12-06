@@ -5,6 +5,7 @@
       "label": "Banovo brdo",
       "longitude": 20.413788,
       "latitude": 44.768196,
+      "expected_arrival_seconds": 0,
       "stop_code": "21027"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Julino brdo",
       "longitude": 20.414078,
       "latitude": 44.762429,
+      "expected_arrival_seconds": 180,
       "stop_code": "20722"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Žarkovo",
       "longitude": 20.415127,
       "latitude": 44.7585,
+      "expected_arrival_seconds": 300,
       "stop_code": "20914"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Braće Vučković",
       "longitude": 20.413568,
       "latitude": 44.753444,
+      "expected_arrival_seconds": 480,
       "stop_code": "20915"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Jablanička",
       "longitude": 20.411803,
       "latitude": 44.747984,
+      "expected_arrival_seconds": 600,
       "stop_code": "21009"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Kneževac",
       "longitude": 20.419523,
       "latitude": 44.733576,
+      "expected_arrival_seconds": 780,
       "stop_code": "21011"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Naselje Petlovo brdo",
       "longitude": 20.417518,
       "latitude": 44.723522,
+      "expected_arrival_seconds": 900,
       "stop_code": "21692"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Novo naselje (Rušanj)",
       "longitude": 20.4286021,
       "latitude": 44.68221,
+      "expected_arrival_seconds": 1080,
       "stop_code": "21697"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Ilije Milićevića",
       "longitude": 20.431735,
       "latitude": 44.679455,
+      "expected_arrival_seconds": 1200,
       "stop_code": "21699"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Oslobođenja",
       "longitude": 20.436296,
       "latitude": 44.682785,
+      "expected_arrival_seconds": 1380,
       "stop_code": "21701"
     },
     {
@@ -75,6 +85,7 @@
       "label": "MZ Rušanj",
       "longitude": 20.439381,
       "latitude": 44.68228,
+      "expected_arrival_seconds": 1500,
       "stop_code": "21703"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Like Ružića",
       "longitude": 20.4458203166,
       "latitude": 44.6812342753,
+      "expected_arrival_seconds": 1680,
       "stop_code": "21705"
     },
     {
@@ -89,6 +101,7 @@
       "label": "13. Septembar",
       "longitude": 20.451508,
       "latitude": 44.682815,
+      "expected_arrival_seconds": 1800,
       "stop_code": "21707"
     }
   ],
@@ -98,6 +111,7 @@
       "label": "13. Septembar",
       "longitude": 20.451508,
       "latitude": 44.682815,
+      "expected_arrival_seconds": 0,
       "stop_code": "21707"
     },
     {
@@ -105,6 +119,7 @@
       "label": "Like Ružića",
       "longitude": 20.4453684387,
       "latitude": 44.6812001289,
+      "expected_arrival_seconds": 180,
       "stop_code": "21706"
     },
     {
@@ -112,6 +127,7 @@
       "label": "MZ Rušanj",
       "longitude": 20.439333,
       "latitude": 44.682381,
+      "expected_arrival_seconds": 300,
       "stop_code": "21704"
     },
     {
@@ -119,6 +135,7 @@
       "label": "Oslobođenja",
       "longitude": 20.4356318399,
       "latitude": 44.6826792419,
+      "expected_arrival_seconds": 480,
       "stop_code": "21702"
     },
     {
@@ -126,6 +143,7 @@
       "label": "Ilije Milićevića",
       "longitude": 20.43167,
       "latitude": 44.67954,
+      "expected_arrival_seconds": 600,
       "stop_code": "21700"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Novo naselje (Rušanj)",
       "longitude": 20.4287448098,
       "latitude": 44.6821746657,
+      "expected_arrival_seconds": 780,
       "stop_code": "21698"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Naselje Petlovo brdo",
       "longitude": 20.41827,
       "latitude": 44.724228,
+      "expected_arrival_seconds": 960,
       "stop_code": "21693"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Kneževac",
       "longitude": 20.419357,
       "latitude": 44.735228,
+      "expected_arrival_seconds": 1080,
       "stop_code": "21012"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Jablanička",
       "longitude": 20.412295,
       "latitude": 44.749764,
+      "expected_arrival_seconds": 1200,
       "stop_code": "21010"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Braće Vučković",
       "longitude": 20.414722511,
       "latitude": 44.7546649267,
+      "expected_arrival_seconds": 1380,
       "stop_code": "20916"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Žarkovo",
       "longitude": 20.415476,
       "latitude": 44.759554,
+      "expected_arrival_seconds": 1500,
       "stop_code": "20725"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Julino brdo",
       "longitude": 20.413928,
       "latitude": 44.763709,
+      "expected_arrival_seconds": 1680,
       "stop_code": "20723"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Banovo brdo",
       "longitude": 20.413788,
       "latitude": 44.768196,
+      "expected_arrival_seconds": 1800,
       "stop_code": "21027"
     }
   ]

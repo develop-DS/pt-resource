@@ -5,6 +5,7 @@
       "label": "Bela reka",
       "longitude": 20.4746006454,
       "latitude": 44.6574714584,
+      "expected_arrival_seconds": 0,
       "stop_code": "21912"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Hajdučki Potok",
       "longitude": 20.48102,
       "latitude": 44.66102,
+      "expected_arrival_seconds": 120,
       "stop_code": "22590"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Naselje Česma",
       "longitude": 20.485645,
       "latitude": 44.664135,
+      "expected_arrival_seconds": 240,
       "stop_code": "21911"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Minel 2",
       "longitude": 20.4888159331,
       "latitude": 44.6673185317,
+      "expected_arrival_seconds": 300,
       "stop_code": "21651"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Minel 3",
       "longitude": 20.492195,
       "latitude": 44.668498,
+      "expected_arrival_seconds": 420,
       "stop_code": "21637"
     },
     {
@@ -40,6 +45,7 @@
       "label": "OŠ Vojvoda Putnik",
       "longitude": 20.498912,
       "latitude": 44.667184,
+      "expected_arrival_seconds": 540,
       "stop_code": "21635"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Kolonija",
       "longitude": 20.504386,
       "latitude": 44.666202,
+      "expected_arrival_seconds": 660,
       "stop_code": "22001"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Železnička stanica Ripanj",
       "longitude": 20.508194,
       "latitude": 44.661774,
+      "expected_arrival_seconds": 720,
       "stop_code": "22003"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Put za Milovanoviće",
       "longitude": 20.511509,
       "latitude": 44.657785,
+      "expected_arrival_seconds": 840,
       "stop_code": "22005"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Timočki put (ulaz)",
       "longitude": 20.510703,
       "latitude": 44.652459,
+      "expected_arrival_seconds": 960,
       "stop_code": "22933"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Rašin majdan",
       "longitude": 20.510309,
       "latitude": 44.649435,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22007"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Ripanj (brdo)",
       "longitude": 20.5144331531,
       "latitude": 44.6429653379,
+      "expected_arrival_seconds": 1140,
       "stop_code": "22009"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Ripanj (centar)",
       "longitude": 20.520183,
       "latitude": 44.638879,
+      "expected_arrival_seconds": 1260,
       "stop_code": "22011"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Put za Aluge",
       "longitude": 20.52677,
       "latitude": 44.63573,
+      "expected_arrival_seconds": 1380,
       "stop_code": "22795"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Pavićevac 1",
       "longitude": 20.535726,
       "latitude": 44.636002,
+      "expected_arrival_seconds": 1500,
       "stop_code": "22797"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Pavićevac 2",
       "longitude": 20.540679,
       "latitude": 44.634162,
+      "expected_arrival_seconds": 1560,
       "stop_code": "22820"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Pavićevac 3",
       "longitude": 20.54724,
       "latitude": 44.63319,
+      "expected_arrival_seconds": 1680,
       "stop_code": "22799"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Prnjavor (škola)",
       "longitude": 20.554246,
       "latitude": 44.632246,
+      "expected_arrival_seconds": 1800,
       "stop_code": "22403"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Trešnja",
       "longitude": 20.5552430684,
       "latitude": 44.6206157187,
+      "expected_arrival_seconds": 1920,
       "stop_code": "22405"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Avalski cvet",
       "longitude": 20.556402,
       "latitude": 44.614859,
+      "expected_arrival_seconds": 1980,
       "stop_code": "22407"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Trešnja (okretnica)",
       "longitude": 20.555783,
       "latitude": 44.608556,
+      "expected_arrival_seconds": 2100,
       "stop_code": "22794"
     }
   ],
@@ -154,6 +175,7 @@
       "label": "Trešnja (okretnica)",
       "longitude": 20.555783,
       "latitude": 44.608556,
+      "expected_arrival_seconds": 0,
       "stop_code": "22794"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Avalski cvet",
       "longitude": 20.55658,
       "latitude": 44.614921,
+      "expected_arrival_seconds": 120,
       "stop_code": "22408"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Trešnja",
       "longitude": 20.555533,
       "latitude": 44.620864,
+      "expected_arrival_seconds": 240,
       "stop_code": "22406"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Prnjavor (škola)",
       "longitude": 20.55352,
       "latitude": 44.63292,
+      "expected_arrival_seconds": 300,
       "stop_code": "22801"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Pavićevac 3",
       "longitude": 20.54633,
       "latitude": 44.63347,
+      "expected_arrival_seconds": 420,
       "stop_code": "22800"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Pavićevac 2",
       "longitude": 20.540631,
       "latitude": 44.634248,
+      "expected_arrival_seconds": 540,
       "stop_code": "22821"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Pavićevac 1",
       "longitude": 20.536,
       "latitude": 44.63616,
+      "expected_arrival_seconds": 660,
       "stop_code": "22798"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Put za Aluge",
       "longitude": 20.52579,
       "latitude": 44.63621,
+      "expected_arrival_seconds": 720,
       "stop_code": "22796"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Ripanj (centar)",
       "longitude": 20.520137,
       "latitude": 44.639023,
+      "expected_arrival_seconds": 840,
       "stop_code": "22012"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Ripanj (brdo)",
       "longitude": 20.51432,
       "latitude": 44.643062,
+      "expected_arrival_seconds": 960,
       "stop_code": "22010"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Rašin majdan",
       "longitude": 20.510346,
       "latitude": 44.649192,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22008"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Timočki put (ulaz)",
       "longitude": 20.511181,
       "latitude": 44.652948,
+      "expected_arrival_seconds": 1140,
       "stop_code": "22934"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Put za Milovanoviće",
       "longitude": 20.511728,
       "latitude": 44.657566,
+      "expected_arrival_seconds": 1260,
       "stop_code": "22006"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Železnička stanica Ripanj",
       "longitude": 20.507869,
       "latitude": 44.662194,
+      "expected_arrival_seconds": 1380,
       "stop_code": "22004"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Kolonija",
       "longitude": 20.5042883638,
       "latitude": 44.666280857,
+      "expected_arrival_seconds": 1500,
       "stop_code": "22002"
     },
     {
@@ -259,6 +295,7 @@
       "label": "OŠ Vojvoda Putnik",
       "longitude": 20.498434,
       "latitude": 44.667591,
+      "expected_arrival_seconds": 1560,
       "stop_code": "22589"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Minel 3",
       "longitude": 20.4917982643,
       "latitude": 44.6686430124,
+      "expected_arrival_seconds": 1680,
       "stop_code": "21636"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Minel 2",
       "longitude": 20.488338,
       "latitude": 44.667031,
+      "expected_arrival_seconds": 1800,
       "stop_code": "21638"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Naselje Česma",
       "longitude": 20.4851865411,
       "latitude": 44.6640793307,
+      "expected_arrival_seconds": 1920,
       "stop_code": "21779"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Hajdučki Potok",
       "longitude": 20.480428,
       "latitude": 44.660713,
+      "expected_arrival_seconds": 1980,
       "stop_code": "22591"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Bela reka",
       "longitude": 20.4746006454,
       "latitude": 44.6574714584,
+      "expected_arrival_seconds": 2100,
       "stop_code": "21912"
     }
   ]

@@ -5,6 +5,7 @@
       "label": "Obrenovac AS",
       "longitude": 20.1980820281,
       "latitude": 44.656226339,
+      "expected_arrival_seconds": 0,
       "stop_code": "29086"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Cara Lazara",
       "longitude": 20.1890833,
       "latitude": 44.6481917,
+      "expected_arrival_seconds": 60,
       "stop_code": "29081"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Filipovića kraj",
       "longitude": 20.184765,
       "latitude": 44.644315,
+      "expected_arrival_seconds": 180,
       "stop_code": "29246"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Cveja puškara",
       "longitude": 20.1823533,
       "latitude": 44.6361667,
+      "expected_arrival_seconds": 240,
       "stop_code": "29250"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Zvečka - Čivija",
       "longitude": 20.1785383,
       "latitude": 44.6280066,
+      "expected_arrival_seconds": 360,
       "stop_code": "29255"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Zvečka - rampa",
       "longitude": 20.1732286534,
       "latitude": 44.6223490272,
+      "expected_arrival_seconds": 420,
       "stop_code": "28935"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Veliko polje - R (Gornji kraj)",
       "longitude": 20.170595,
       "latitude": 44.6193483,
+      "expected_arrival_seconds": 540,
       "stop_code": "28805"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Veliko polje - Prodavnica",
       "longitude": 20.1759882778,
       "latitude": 44.6132336822,
+      "expected_arrival_seconds": 600,
       "stop_code": "28858"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Veliko polje (Okretnica - Gornji kraj)",
       "longitude": 20.1840469,
       "latitude": 44.6100144,
+      "expected_arrival_seconds": 720,
       "stop_code": "28857"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Veliko polje (Trafo-Novi put)",
       "longitude": 20.1784267,
       "latitude": 44.6116267,
+      "expected_arrival_seconds": 780,
       "stop_code": "28821"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Veliko polje (Stepići - Novi put)",
       "longitude": 20.1743283,
       "latitude": 44.6069917,
+      "expected_arrival_seconds": 900,
       "stop_code": "29187"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Veliko polje (Izlaz na srednji kraj-Novi put)",
       "longitude": 20.1716950228,
       "latitude": 44.6044942872,
+      "expected_arrival_seconds": 960,
       "stop_code": "28820"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Veliko polje - Stepići srednji kraj",
       "longitude": 20.1737433,
       "latitude": 44.602035,
+      "expected_arrival_seconds": 1080,
       "stop_code": "28816"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Veliko polje - Igralište",
       "longitude": 20.1757367,
       "latitude": 44.5951683,
+      "expected_arrival_seconds": 1140,
       "stop_code": "28808"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Veliko polje - Stanobara",
       "longitude": 20.178995,
       "latitude": 44.5893117,
+      "expected_arrival_seconds": 1260,
       "stop_code": "28812"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Veliko polje - Živinarska farma",
       "longitude": 20.1728433,
       "latitude": 44.5833567,
+      "expected_arrival_seconds": 1320,
       "stop_code": "28818"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Veliko polje - Dalekovod",
       "longitude": 20.1745260344,
       "latitude": 44.5753191606,
+      "expected_arrival_seconds": 1440,
       "stop_code": "28806"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Veliko polje - Stamenića kraj - Okretnica",
       "longitude": 20.1778445982,
       "latitude": 44.5720889866,
+      "expected_arrival_seconds": 1500,
       "stop_code": "28810"
     }
   ],

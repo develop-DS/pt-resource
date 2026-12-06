@@ -5,6 +5,7 @@
       "label": "Šumice",
       "longitude": 20.5005673411,
       "latitude": 44.783790704,
+      "expected_arrival_seconds": 0,
       "stop_code": "29734"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Tranšped",
       "longitude": 20.576232,
       "latitude": 44.703874,
+      "expected_arrival_seconds": 600,
       "stop_code": "22914"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Vrčin (Ivo Lola Ribar)",
       "longitude": 20.599173,
       "latitude": 44.67324,
+      "expected_arrival_seconds": 780,
       "stop_code": "22817"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Vrčin (pijaca)",
       "longitude": 20.5959564577,
       "latitude": 44.671649533,
+      "expected_arrival_seconds": 900,
       "stop_code": "29388"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Save Kovačevića",
       "longitude": 20.5942722012,
       "latitude": 44.6675674227,
+      "expected_arrival_seconds": 1080,
       "stop_code": "29380"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Vrčin - Centar",
       "longitude": 20.5917596,
       "latitude": 44.6634691,
+      "expected_arrival_seconds": 1320,
       "stop_code": "29378"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Grablje",
       "longitude": 20.59218,
       "latitude": 44.6582017,
+      "expected_arrival_seconds": 1620,
       "stop_code": "29399"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Brdo - Stara okretnica",
       "longitude": 20.5958183,
       "latitude": 44.6549229079,
+      "expected_arrival_seconds": 1860,
       "stop_code": "28208"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Ravnice (škola)",
       "longitude": 20.5964883,
       "latitude": 44.65049,
+      "expected_arrival_seconds": 2160,
       "stop_code": "29623"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Vrčin - Ravnice (okretnica)",
       "longitude": 20.5966122398,
       "latitude": 44.6472361567,
+      "expected_arrival_seconds": 2400,
       "stop_code": "29390"
     }
   ],
@@ -77,6 +87,7 @@
       "label": "Vrčin - Ravnice (okretnica)",
       "longitude": 20.596755,
       "latitude": 44.6472167,
+      "expected_arrival_seconds": 0,
       "stop_code": "29389"
     },
     {
@@ -84,6 +95,7 @@
       "label": "Ravnice (škola)",
       "longitude": 20.5964153736,
       "latitude": 44.6507512236,
+      "expected_arrival_seconds": 240,
       "stop_code": "29624"
     },
     {
@@ -91,6 +103,7 @@
       "label": "Brdo - Stara okretnica",
       "longitude": 20.59592,
       "latitude": 44.6547816,
+      "expected_arrival_seconds": 540,
       "stop_code": "28209"
     },
     {
@@ -98,6 +111,7 @@
       "label": "Grablje",
       "longitude": 20.5922583,
       "latitude": 44.6579967,
+      "expected_arrival_seconds": 780,
       "stop_code": "29398"
     },
     {
@@ -105,6 +119,7 @@
       "label": "Vrčin - Centar",
       "longitude": 20.5918118019,
       "latitude": 44.6632859132,
+      "expected_arrival_seconds": 1080,
       "stop_code": "29379"
     },
     {
@@ -112,6 +127,7 @@
       "label": "Save Kovačevića",
       "longitude": 20.5944544988,
       "latitude": 44.6678604386,
+      "expected_arrival_seconds": 1320,
       "stop_code": "29381"
     },
     {
@@ -119,6 +135,7 @@
       "label": "Vrčin",
       "longitude": 20.596047,
       "latitude": 44.671607,
+      "expected_arrival_seconds": 1620,
       "stop_code": "22818"
     },
     {
@@ -126,6 +143,7 @@
       "label": "Vrčin - Nadvožnjak",
       "longitude": 20.6021233,
       "latitude": 44.6742333,
+      "expected_arrival_seconds": 1740,
       "stop_code": "29377"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Tranšped",
       "longitude": 20.576232,
       "latitude": 44.703874,
+      "expected_arrival_seconds": 1980,
       "stop_code": "22914"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Šumice",
       "longitude": 20.5005673411,
       "latitude": 44.783790704,
+      "expected_arrival_seconds": 2580,
       "stop_code": "29734"
     }
   ]

@@ -5,6 +5,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.6928965449,
       "latitude": 44.4393496306,
+      "expected_arrival_seconds": 0,
       "stop_code": "29208"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Crkvenac",
       "longitude": 20.6982253994,
       "latitude": 44.4324773423,
+      "expected_arrival_seconds": 60,
       "stop_code": "28502"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Bataševo",
       "longitude": 20.7019463558,
       "latitude": 44.4243032024,
+      "expected_arrival_seconds": 120,
       "stop_code": "27479"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Jankovići put",
       "longitude": 20.7194145859,
       "latitude": 44.4105790265,
+      "expected_arrival_seconds": 240,
       "stop_code": "28428"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Trafo",
       "longitude": 20.73026,
       "latitude": 44.41641,
+      "expected_arrival_seconds": 360,
       "stop_code": "28482"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Jovanovići",
       "longitude": 20.736178892,
       "latitude": 44.4261992492,
+      "expected_arrival_seconds": 420,
       "stop_code": "28231"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Paunovići",
       "longitude": 20.737827,
       "latitude": 44.429994,
+      "expected_arrival_seconds": 480,
       "stop_code": "28339"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Stevanovići",
       "longitude": 20.7387752301,
       "latitude": 44.4273202113,
+      "expected_arrival_seconds": 600,
       "stop_code": "28457"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Nova škola - Okretnica",
       "longitude": 20.7401059988,
       "latitude": 44.421612,
+      "expected_arrival_seconds": 660,
       "stop_code": "28432"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Nenadovići",
       "longitude": 20.7418403583,
       "latitude": 44.418930663,
+      "expected_arrival_seconds": 780,
       "stop_code": "28385"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Ristići",
       "longitude": 20.7432965043,
       "latitude": 44.4130223783,
+      "expected_arrival_seconds": 840,
       "stop_code": "28434"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Klisurska",
       "longitude": 20.744779962,
       "latitude": 44.4089445036,
+      "expected_arrival_seconds": 960,
       "stop_code": "28448"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Garaža",
       "longitude": 20.7380035331,
       "latitude": 44.4039361607,
+      "expected_arrival_seconds": 1020,
       "stop_code": "28121"
     },
     {
@@ -96,6 +109,7 @@
       "label": "202",
       "longitude": 20.7272880466,
       "latitude": 44.4057825515,
+      "expected_arrival_seconds": 1080,
       "stop_code": "28030"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Jankovići put",
       "longitude": 20.7188777988,
       "latitude": 44.4105609641,
+      "expected_arrival_seconds": 1200,
       "stop_code": "28216"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Bataševo",
       "longitude": 20.7020541601,
       "latitude": 44.4243011258,
+      "expected_arrival_seconds": 1320,
       "stop_code": "27480"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Crkvenac",
       "longitude": 20.6982267528,
       "latitude": 44.4329448644,
+      "expected_arrival_seconds": 1380,
       "stop_code": "28512"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.6927721715,
       "latitude": 44.4389660336,
+      "expected_arrival_seconds": 1440,
       "stop_code": "29209"
     }
   ],
@@ -133,6 +151,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.6928965449,
       "latitude": 44.4393496306,
+      "expected_arrival_seconds": 0,
       "stop_code": "29208"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Crkvenac",
       "longitude": 20.6982253994,
       "latitude": 44.4324773423,
+      "expected_arrival_seconds": 60,
       "stop_code": "28502"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Bataševo",
       "longitude": 20.7019463558,
       "latitude": 44.4243032024,
+      "expected_arrival_seconds": 120,
       "stop_code": "27479"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Jankovići put",
       "longitude": 20.718988557,
       "latitude": 44.4103792519,
+      "expected_arrival_seconds": 240,
       "stop_code": "28215"
     },
     {
@@ -161,6 +183,7 @@
       "label": "202",
       "longitude": 20.7281648234,
       "latitude": 44.405455261,
+      "expected_arrival_seconds": 300,
       "stop_code": "28029"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Garaža",
       "longitude": 20.738184519,
       "latitude": 44.4038012632,
+      "expected_arrival_seconds": 360,
       "stop_code": "28120"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Klisurska",
       "longitude": 20.7450176,
       "latitude": 44.4094571,
+      "expected_arrival_seconds": 420,
       "stop_code": "28449"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Ristići",
       "longitude": 20.7435266,
       "latitude": 44.4130921,
+      "expected_arrival_seconds": 480,
       "stop_code": "28435"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Nenadovići",
       "longitude": 20.74209,
       "latitude": 44.418784,
+      "expected_arrival_seconds": 540,
       "stop_code": "28386"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Nova škola - Okretnica",
       "longitude": 20.7400917,
       "latitude": 44.4218917,
+      "expected_arrival_seconds": 660,
       "stop_code": "28433"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Stevanovići",
       "longitude": 20.7387717884,
       "latitude": 44.4273681494,
+      "expected_arrival_seconds": 720,
       "stop_code": "28458"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Paunovići",
       "longitude": 20.7370283,
       "latitude": 44.4301683,
+      "expected_arrival_seconds": 780,
       "stop_code": "28389"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Jovanovići",
       "longitude": 20.736025,
       "latitude": 44.4260567,
+      "expected_arrival_seconds": 840,
       "stop_code": "28232"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Trafo",
       "longitude": 20.7302639476,
       "latitude": 44.4164590979,
+      "expected_arrival_seconds": 900,
       "stop_code": "28484"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Jankovići put",
       "longitude": 20.7188777988,
       "latitude": 44.4105609641,
+      "expected_arrival_seconds": 960,
       "stop_code": "28216"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Bataševo",
       "longitude": 20.7020541601,
       "latitude": 44.4243011258,
+      "expected_arrival_seconds": 1080,
       "stop_code": "27480"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Crkvenac",
       "longitude": 20.6982267528,
       "latitude": 44.4329448644,
+      "expected_arrival_seconds": 1140,
       "stop_code": "28512"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.6927721715,
       "latitude": 44.4389660336,
+      "expected_arrival_seconds": 1200,
       "stop_code": "29209"
     }
   ]

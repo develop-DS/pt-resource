@@ -5,6 +5,7 @@
       "label": "Beograd (Jug)",
       "longitude": 20.47201,
       "latitude": 44.787885,
+      "expected_arrival_seconds": 0,
       "stop_code": "23261"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Dom zdravlja Voždovac",
       "longitude": 20.473824,
       "latitude": 44.787647,
+      "expected_arrival_seconds": 300,
       "stop_code": "20388"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Franše DEperea",
       "longitude": 20.4667019669,
       "latitude": 44.7928012933,
+      "expected_arrival_seconds": 540,
       "stop_code": "20639"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Karađorđev park",
       "longitude": 20.465748,
       "latitude": 44.798342,
+      "expected_arrival_seconds": 840,
       "stop_code": "20149"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Trg Slavija (Bulevar oslobođenja)",
       "longitude": 20.466265,
       "latitude": 44.801366,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20147"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Trg Slavija (Nemanjina)",
       "longitude": 20.464396,
       "latitude": 44.803415,
+      "expected_arrival_seconds": 1380,
       "stop_code": "20925"
     },
     {
@@ -47,6 +53,7 @@
       "label": "KC Srbije",
       "longitude": 20.46039,
       "latitude": 44.8008,
+      "expected_arrival_seconds": 1620,
       "stop_code": "23050"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Pasterova",
       "longitude": 20.4627,
       "latitude": 44.79913,
+      "expected_arrival_seconds": 1920,
       "stop_code": "23051"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Karađorđev park",
       "longitude": 20.465223,
       "latitude": 44.79692,
+      "expected_arrival_seconds": 2160,
       "stop_code": "20148"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Franše DEperea",
       "longitude": 20.466452,
       "latitude": 44.792593,
+      "expected_arrival_seconds": 2460,
       "stop_code": "20746"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Beograd (Jug)",
       "longitude": 20.47201,
       "latitude": 44.787885,
+      "expected_arrival_seconds": 2700,
       "stop_code": "23261"
     }
   ],

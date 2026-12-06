@@ -5,6 +5,7 @@
       "label": "M.Z. VML",
       "longitude": 20.525411,
       "latitude": 44.760442,
+      "expected_arrival_seconds": 0,
       "stop_code": "23056"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Vizantijska ulica",
       "longitude": 20.52545,
       "latitude": 44.757857,
+      "expected_arrival_seconds": 60,
       "stop_code": "21574"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Lepenskog vira",
       "longitude": 20.529228,
       "latitude": 44.755957,
+      "expected_arrival_seconds": 180,
       "stop_code": "23057"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Vladimira Ćorovića (ulaz)",
       "longitude": 20.530347,
       "latitude": 44.75485,
+      "expected_arrival_seconds": 240,
       "stop_code": "23058"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Novo naselje",
       "longitude": 20.52833,
       "latitude": 44.75325,
+      "expected_arrival_seconds": 300,
       "stop_code": "23059"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Jovijanova",
       "longitude": 20.526696,
       "latitude": 44.751953,
+      "expected_arrival_seconds": 360,
       "stop_code": "23060"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Gaj",
       "longitude": 20.526534,
       "latitude": 44.750372,
+      "expected_arrival_seconds": 480,
       "stop_code": "23061"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Stražarska kosa",
       "longitude": 20.525326,
       "latitude": 44.748061,
+      "expected_arrival_seconds": 540,
       "stop_code": "23062"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Narednika Dragutina Radakovića",
       "longitude": 20.521139,
       "latitude": 44.746446,
+      "expected_arrival_seconds": 600,
       "stop_code": "23098"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Kumodraž",
       "longitude": 20.518252,
       "latitude": 44.744893,
+      "expected_arrival_seconds": 720,
       "stop_code": "22200"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Narednika Dragutina Radakovića",
       "longitude": 20.520817,
       "latitude": 44.746048,
+      "expected_arrival_seconds": 780,
       "stop_code": "23099"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Mitkov kladenac (izlaz)",
       "longitude": 20.52268,
       "latitude": 44.748061,
+      "expected_arrival_seconds": 840,
       "stop_code": "23063"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Mitkov kladenac",
       "longitude": 20.522727,
       "latitude": 44.753215,
+      "expected_arrival_seconds": 900,
       "stop_code": "23064"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Bilce",
       "longitude": 20.520811,
       "latitude": 44.755717,
+      "expected_arrival_seconds": 1020,
       "stop_code": "23065"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Veliki mokri lug",
       "longitude": 20.519246,
       "latitude": 44.7572577,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22082"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Buljubašine vode",
       "longitude": 20.51856,
       "latitude": 44.759798,
+      "expected_arrival_seconds": 1140,
       "stop_code": "22080"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Stari vinogradi",
       "longitude": 20.516245,
       "latitude": 44.764059,
+      "expected_arrival_seconds": 1260,
       "stop_code": "22078"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Veliki mokri lug (Izlaz)",
       "longitude": 20.513372,
       "latitude": 44.768349,
+      "expected_arrival_seconds": 1320,
       "stop_code": "22247"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Braće Srnić",
       "longitude": 20.512072,
       "latitude": 44.771641,
+      "expected_arrival_seconds": 1380,
       "stop_code": "22152"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Medaković 3",
       "longitude": 20.507802,
       "latitude": 44.772199,
+      "expected_arrival_seconds": 1500,
       "stop_code": "20265"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Medaković 3",
       "longitude": 20.508289,
       "latitude": 44.772233,
+      "expected_arrival_seconds": 1560,
       "stop_code": "22083"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Braće Srnić",
       "longitude": 20.5117548,
       "latitude": 44.7716544,
+      "expected_arrival_seconds": 1620,
       "stop_code": "22151"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Veliki mokri lug (ulaz)",
       "longitude": 20.513691,
       "latitude": 44.767438,
+      "expected_arrival_seconds": 1680,
       "stop_code": "22255"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Stari vinogradi",
       "longitude": 20.516671,
       "latitude": 44.764059,
+      "expected_arrival_seconds": 1800,
       "stop_code": "22687"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Ristin potok",
       "longitude": 20.520751,
       "latitude": 44.765642,
+      "expected_arrival_seconds": 1860,
       "stop_code": "22834"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Vinjage",
       "longitude": 20.525873,
       "latitude": 44.762239,
+      "expected_arrival_seconds": 1920,
       "stop_code": "22836"
     },
     {
@@ -187,6 +213,7 @@
       "label": "Lipovačka",
       "longitude": 20.5306963521,
       "latitude": 44.7613064997,
+      "expected_arrival_seconds": 2040,
       "stop_code": "21571"
     },
     {
@@ -194,6 +221,7 @@
       "label": "Barutana",
       "longitude": 20.533619,
       "latitude": 44.759252,
+      "expected_arrival_seconds": 2100,
       "stop_code": "23066"
     },
     {
@@ -201,6 +229,7 @@
       "label": "Milana Grigorijevića",
       "longitude": 20.532837,
       "latitude": 44.756275,
+      "expected_arrival_seconds": 2160,
       "stop_code": "23067"
     },
     {
@@ -208,6 +237,7 @@
       "label": "Vladimira Dvornikovića",
       "longitude": 20.530654,
       "latitude": 44.756455,
+      "expected_arrival_seconds": 2220,
       "stop_code": "23068"
     },
     {
@@ -215,6 +245,7 @@
       "label": "OŠ Vladislav Petković",
       "longitude": 20.52818,
       "latitude": 44.759021,
+      "expected_arrival_seconds": 2340,
       "stop_code": "23069"
     },
     {
@@ -222,6 +253,7 @@
       "label": "M.Z. VML",
       "longitude": 20.525411,
       "latitude": 44.760442,
+      "expected_arrival_seconds": 2400,
       "stop_code": "23056"
     }
   ],

@@ -5,6 +5,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.6928965449,
       "latitude": 44.4393496306,
+      "expected_arrival_seconds": 0,
       "stop_code": "29208"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Crkvenac",
       "longitude": 20.6982253994,
       "latitude": 44.4324773423,
+      "expected_arrival_seconds": 120,
       "stop_code": "28502"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Bataševo",
       "longitude": 20.7079437552,
       "latitude": 44.4268053337,
+      "expected_arrival_seconds": 300,
       "stop_code": "28052"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Debeljak",
       "longitude": 20.7260934454,
       "latitude": 44.4307112863,
+      "expected_arrival_seconds": 420,
       "stop_code": "28059"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Novići",
       "longitude": 20.7321517988,
       "latitude": 44.4334700432,
+      "expected_arrival_seconds": 480,
       "stop_code": "28359"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Kovačevac - Dom",
       "longitude": 20.7402009392,
       "latitude": 44.4368273026,
+      "expected_arrival_seconds": 600,
       "stop_code": "28251"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Macina - Kafana",
       "longitude": 20.7410458399,
       "latitude": 44.442605851,
+      "expected_arrival_seconds": 660,
       "stop_code": "28315"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Đermine",
       "longitude": 20.7461204663,
       "latitude": 44.4474862779,
+      "expected_arrival_seconds": 720,
       "stop_code": "28162"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Baraka",
       "longitude": 20.7629570552,
       "latitude": 44.4663130861,
+      "expected_arrival_seconds": 1020,
       "stop_code": "28049"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Valjak",
       "longitude": 20.771679,
       "latitude": 44.486118,
+      "expected_arrival_seconds": 1140,
       "stop_code": "28081"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Katići - Mladenovac",
       "longitude": 20.7702536589,
       "latitude": 44.5002261361,
+      "expected_arrival_seconds": 1380,
       "stop_code": "27095"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Beluće - Okretnica",
       "longitude": 20.7797062153,
       "latitude": 44.5051224388,
+      "expected_arrival_seconds": 1500,
       "stop_code": "28062"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Katići - Mladenovac",
       "longitude": 20.7702952276,
       "latitude": 44.500180865,
+      "expected_arrival_seconds": 1620,
       "stop_code": "27096"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Valjak",
       "longitude": 20.7724428074,
       "latitude": 44.4859867349,
+      "expected_arrival_seconds": 1860,
       "stop_code": "28086"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Ovča",
       "longitude": 20.783781711,
       "latitude": 44.4833157682,
+      "expected_arrival_seconds": 1980,
       "stop_code": "28363"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Arilje",
       "longitude": 20.792398,
       "latitude": 44.481984,
+      "expected_arrival_seconds": 2100,
       "stop_code": "28102"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Put Ćosića",
       "longitude": 20.78752,
       "latitude": 44.47795,
+      "expected_arrival_seconds": 2160,
       "stop_code": "28103"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Majora Tepića",
       "longitude": 20.7945,
       "latitude": 44.47238,
+      "expected_arrival_seconds": 2340,
       "stop_code": "28107"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Jovana Dučića",
       "longitude": 20.7968,
       "latitude": 44.46984,
+      "expected_arrival_seconds": 2400,
       "stop_code": "28108"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Granice",
       "longitude": 20.8025660933,
       "latitude": 44.4634593429,
+      "expected_arrival_seconds": 2520,
       "stop_code": "28110"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Dolina šešira",
       "longitude": 20.80817,
       "latitude": 44.46819,
+      "expected_arrival_seconds": 2580,
       "stop_code": "28112"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Put Davidovića",
       "longitude": 20.80576,
       "latitude": 44.47286,
+      "expected_arrival_seconds": 2640,
       "stop_code": "28113"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Ambulanta",
       "longitude": 20.8021751313,
       "latitude": 44.4768261723,
+      "expected_arrival_seconds": 2700,
       "stop_code": "28023"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Velika krsna - Most",
       "longitude": 20.8085771865,
       "latitude": 44.4789220347,
+      "expected_arrival_seconds": 2820,
       "stop_code": "28100"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Velika krsna - Dud",
       "longitude": 20.8125887245,
       "latitude": 44.4782274036,
+      "expected_arrival_seconds": 2880,
       "stop_code": "28098"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Okretnica",
       "longitude": 20.8161014424,
       "latitude": 44.4717702758,
+      "expected_arrival_seconds": 2940,
       "stop_code": "27864"
     }
   ],

@@ -5,6 +5,7 @@
       "label": "Lazarevac AS",
       "longitude": 20.2644309822,
       "latitude": 44.3791319545,
+      "expected_arrival_seconds": 0,
       "stop_code": "27467"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Lazarevac - Rampa",
       "longitude": 20.254381565,
       "latitude": 44.386220208,
+      "expected_arrival_seconds": 120,
       "stop_code": "27465"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Šopić - Krivaja",
       "longitude": 20.2580818507,
       "latitude": 44.4031772219,
+      "expected_arrival_seconds": 240,
       "stop_code": "27624"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Vreoci - Zavod",
       "longitude": 20.2792848541,
       "latitude": 44.4287325129,
+      "expected_arrival_seconds": 360,
       "stop_code": "27422"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Vreoci - Dom",
       "longitude": 20.2825566949,
       "latitude": 44.4428187551,
+      "expected_arrival_seconds": 420,
       "stop_code": "27373"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Veliki crljeni - Dom",
       "longitude": 20.2841670497,
       "latitude": 44.4673020134,
+      "expected_arrival_seconds": 540,
       "stop_code": "27353"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Termoelektrana",
       "longitude": 20.2902723844,
       "latitude": 44.4802310058,
+      "expected_arrival_seconds": 600,
       "stop_code": "27349"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Brgule - Kolubara",
       "longitude": 20.20899,
       "latitude": 44.51749,
+      "expected_arrival_seconds": 960,
       "stop_code": "28784"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Poljane (Brđanski put)",
       "longitude": 20.2211056,
       "latitude": 44.5221867,
+      "expected_arrival_seconds": 1020,
       "stop_code": "28792"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Poljane (Škola)",
       "longitude": 20.2229688865,
       "latitude": 44.5246082281,
+      "expected_arrival_seconds": 1080,
       "stop_code": "28790"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Acina kuća",
       "longitude": 20.2338183,
       "latitude": 44.5254133,
+      "expected_arrival_seconds": 1140,
       "stop_code": "28742"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Poljane - Okretnica",
       "longitude": 20.2366467,
       "latitude": 44.5225267,
+      "expected_arrival_seconds": 1200,
       "stop_code": "29124"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Acina kuća",
       "longitude": 20.2338133,
       "latitude": 44.5255117,
+      "expected_arrival_seconds": 1260,
       "stop_code": "28743"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Poljane (Škola)",
       "longitude": 20.2228167,
       "latitude": 44.52464,
+      "expected_arrival_seconds": 1320,
       "stop_code": "28791"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Poljane (Brđanski put)",
       "longitude": 20.2206817,
       "latitude": 44.522,
+      "expected_arrival_seconds": 1440,
       "stop_code": "28793"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Brgule - Kolubara",
       "longitude": 20.2092283,
       "latitude": 44.5175517,
+      "expected_arrival_seconds": 1560,
       "stop_code": "28785"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Brgule",
       "longitude": 20.205155,
       "latitude": 44.5179233,
+      "expected_arrival_seconds": 1620,
       "stop_code": "28787"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Brgulice",
       "longitude": 20.20141,
       "latitude": 44.529405,
+      "expected_arrival_seconds": 1740,
       "stop_code": "28789"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Liso polje",
       "longitude": 20.1957983,
       "latitude": 44.5369467,
+      "expected_arrival_seconds": 1860,
       "stop_code": "29027"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Tamnavski most",
       "longitude": 20.1900733,
       "latitude": 44.5431467,
+      "expected_arrival_seconds": 1980,
       "stop_code": "29211"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Veprovica",
       "longitude": 20.1771067,
       "latitude": 44.5549883,
+      "expected_arrival_seconds": 2040,
       "stop_code": "28825"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Stubline - Centar",
       "longitude": 20.1509902,
       "latitude": 44.57186,
+      "expected_arrival_seconds": 2160,
       "stop_code": "29204"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Stubline - Đođino brdo",
       "longitude": 20.1387683,
       "latitude": 44.57323,
+      "expected_arrival_seconds": 2280,
       "stop_code": "28915"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Stubline - Simeunovići",
       "longitude": 20.1320683,
       "latitude": 44.5737417,
+      "expected_arrival_seconds": 2340,
       "stop_code": "29165"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Stubline - Grčići",
       "longitude": 20.1321533,
       "latitude": 44.5812117,
+      "expected_arrival_seconds": 2460,
       "stop_code": "28864"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Stubline - Lazarevići",
       "longitude": 20.137925,
       "latitude": 44.5901483,
+      "expected_arrival_seconds": 2580,
       "stop_code": "29018"
     },
     {
@@ -187,6 +213,7 @@
       "label": "Jadrani",
       "longitude": 20.1446893,
       "latitude": 44.5931466,
+      "expected_arrival_seconds": 2700,
       "stop_code": "28486"
     },
     {
@@ -194,6 +221,7 @@
       "label": "Stubline - Sremčevići",
       "longitude": 20.1487433,
       "latitude": 44.60189,
+      "expected_arrival_seconds": 2760,
       "stop_code": "29181"
     },
     {
@@ -201,6 +229,7 @@
       "label": "Stubline - Magacin",
       "longitude": 20.1616329245,
       "latitude": 44.6136075237,
+      "expected_arrival_seconds": 2880,
       "stop_code": "29201"
     },
     {
@@ -208,6 +237,7 @@
       "label": "Zvečka - rampa",
       "longitude": 20.1743476822,
       "latitude": 44.6232008912,
+      "expected_arrival_seconds": 3000,
       "stop_code": "28936"
     },
     {
@@ -215,6 +245,7 @@
       "label": "Zvečka - Čivija",
       "longitude": 20.1791574288,
       "latitude": 44.6286744823,
+      "expected_arrival_seconds": 3060,
       "stop_code": "29256"
     },
     {
@@ -222,6 +253,7 @@
       "label": "Cveja puškara",
       "longitude": 20.182227587,
       "latitude": 44.635314001,
+      "expected_arrival_seconds": 3180,
       "stop_code": "29251"
     },
     {
@@ -229,6 +261,7 @@
       "label": "Filipovića kraj",
       "longitude": 20.1860181632,
       "latitude": 44.6451497335,
+      "expected_arrival_seconds": 3300,
       "stop_code": "29247"
     },
     {
@@ -236,6 +269,7 @@
       "label": "Cara Lazara",
       "longitude": 20.1891742509,
       "latitude": 44.6480795527,
+      "expected_arrival_seconds": 3420,
       "stop_code": "29082"
     },
     {
@@ -243,6 +277,7 @@
       "label": "Stočna pijaca",
       "longitude": 20.1913741875,
       "latitude": 44.649685718,
+      "expected_arrival_seconds": 3480,
       "stop_code": "29193"
     },
     {
@@ -250,6 +285,7 @@
       "label": "Obrenovac AS",
       "longitude": 20.1957961137,
       "latitude": 44.6552555931,
+      "expected_arrival_seconds": 3600,
       "stop_code": "29087"
     }
   ],
@@ -259,6 +295,7 @@
       "label": "Obrenovac AS",
       "longitude": 20.1980820281,
       "latitude": 44.656226339,
+      "expected_arrival_seconds": 0,
       "stop_code": "29086"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Cara Lazara",
       "longitude": 20.1890833,
       "latitude": 44.6481917,
+      "expected_arrival_seconds": 120,
       "stop_code": "29081"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Filipovića kraj",
       "longitude": 20.184765,
       "latitude": 44.644315,
+      "expected_arrival_seconds": 240,
       "stop_code": "29246"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Cveja puškara",
       "longitude": 20.1823533,
       "latitude": 44.6361667,
+      "expected_arrival_seconds": 300,
       "stop_code": "29250"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Zvečka - Čivija",
       "longitude": 20.1785383,
       "latitude": 44.6280066,
+      "expected_arrival_seconds": 420,
       "stop_code": "29255"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Zvečka - rampa",
       "longitude": 20.1732286534,
       "latitude": 44.6223490272,
+      "expected_arrival_seconds": 540,
       "stop_code": "28935"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Stubline - Magacin",
       "longitude": 20.1625483,
       "latitude": 44.614285,
+      "expected_arrival_seconds": 660,
       "stop_code": "29199"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Stubline - Sremčevići",
       "longitude": 20.148225,
       "latitude": 44.6010833,
+      "expected_arrival_seconds": 720,
       "stop_code": "29180"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Stubline - Jadrani",
       "longitude": 20.1447183,
       "latitude": 44.5932566,
+      "expected_arrival_seconds": 840,
       "stop_code": "28409"
     },
     {
@@ -322,6 +367,7 @@
       "label": "Stubline - Lazarevići",
       "longitude": 20.1376929245,
       "latitude": 44.5901467563,
+      "expected_arrival_seconds": 960,
       "stop_code": "29017"
     },
     {
@@ -329,6 +375,7 @@
       "label": "Stubline - Grčići",
       "longitude": 20.1320613613,
       "latitude": 44.5811383,
+      "expected_arrival_seconds": 1080,
       "stop_code": "28863"
     },
     {
@@ -336,6 +383,7 @@
       "label": "Stubline - Simeunovići",
       "longitude": 20.1312578135,
       "latitude": 44.5783025816,
+      "expected_arrival_seconds": 1140,
       "stop_code": "29164"
     },
     {
@@ -343,6 +391,7 @@
       "label": "Stubline - Đođino brdo",
       "longitude": 20.1389314521,
       "latitude": 44.573171997,
+      "expected_arrival_seconds": 1260,
       "stop_code": "28914"
     },
     {
@@ -350,6 +399,7 @@
       "label": "Stubline - Centar",
       "longitude": 20.1510661098,
       "latitude": 44.5717263678,
+      "expected_arrival_seconds": 1380,
       "stop_code": "29205"
     },
     {
@@ -357,6 +407,7 @@
       "label": "Veprovica",
       "longitude": 20.1771933,
       "latitude": 44.554815,
+      "expected_arrival_seconds": 1500,
       "stop_code": "28824"
     },
     {
@@ -364,6 +415,7 @@
       "label": "Tamnavski most",
       "longitude": 20.189995,
       "latitude": 44.5431683,
+      "expected_arrival_seconds": 1560,
       "stop_code": "29210"
     },
     {
@@ -371,6 +423,7 @@
       "label": "Liso polje",
       "longitude": 20.1958533,
       "latitude": 44.5368067,
+      "expected_arrival_seconds": 1680,
       "stop_code": "29026"
     },
     {
@@ -378,6 +431,7 @@
       "label": "Brgulice",
       "longitude": 20.2013775656,
       "latitude": 44.5292072817,
+      "expected_arrival_seconds": 1800,
       "stop_code": "28788"
     },
     {
@@ -385,6 +439,7 @@
       "label": "Brgule",
       "longitude": 20.2051473147,
       "latitude": 44.5176070499,
+      "expected_arrival_seconds": 1920,
       "stop_code": "28786"
     },
     {
@@ -392,6 +447,7 @@
       "label": "Brgule - Kolubara",
       "longitude": 20.20899,
       "latitude": 44.51749,
+      "expected_arrival_seconds": 2040,
       "stop_code": "28784"
     },
     {
@@ -399,6 +455,7 @@
       "label": "Poljane (Brđanski put)",
       "longitude": 20.2211056,
       "latitude": 44.5221867,
+      "expected_arrival_seconds": 2100,
       "stop_code": "28792"
     },
     {
@@ -406,6 +463,7 @@
       "label": "Poljane (Škola)",
       "longitude": 20.2229688865,
       "latitude": 44.5246082281,
+      "expected_arrival_seconds": 2220,
       "stop_code": "28790"
     },
     {
@@ -413,6 +471,7 @@
       "label": "Acina kuća",
       "longitude": 20.2338183,
       "latitude": 44.5254133,
+      "expected_arrival_seconds": 2340,
       "stop_code": "28742"
     },
     {
@@ -420,6 +479,7 @@
       "label": "Poljane - Okretnica",
       "longitude": 20.2366467,
       "latitude": 44.5225267,
+      "expected_arrival_seconds": 2460,
       "stop_code": "29124"
     },
     {
@@ -427,6 +487,7 @@
       "label": "Acina kuća",
       "longitude": 20.2338133,
       "latitude": 44.5255117,
+      "expected_arrival_seconds": 2520,
       "stop_code": "28743"
     },
     {
@@ -434,6 +495,7 @@
       "label": "Poljane (Škola)",
       "longitude": 20.2228167,
       "latitude": 44.52464,
+      "expected_arrival_seconds": 2640,
       "stop_code": "28791"
     },
     {
@@ -441,6 +503,7 @@
       "label": "Poljane (Brđanski put)",
       "longitude": 20.2206817,
       "latitude": 44.522,
+      "expected_arrival_seconds": 2760,
       "stop_code": "28793"
     },
     {
@@ -448,6 +511,7 @@
       "label": "Brgule - Kolubara",
       "longitude": 20.2092283,
       "latitude": 44.5175517,
+      "expected_arrival_seconds": 2880,
       "stop_code": "28785"
     },
     {
@@ -455,6 +519,7 @@
       "label": "Termoelektrana",
       "longitude": 20.2899180796,
       "latitude": 44.4805064454,
+      "expected_arrival_seconds": 3240,
       "stop_code": "27350"
     },
     {
@@ -462,6 +527,7 @@
       "label": "Veliki crljeni - Dom",
       "longitude": 20.2840488104,
       "latitude": 44.4673963694,
+      "expected_arrival_seconds": 3300,
       "stop_code": "27354"
     },
     {
@@ -469,6 +535,7 @@
       "label": "Vreoci - Vaga",
       "longitude": 20.2824132276,
       "latitude": 44.4528881768,
+      "expected_arrival_seconds": 3360,
       "stop_code": "29755"
     },
     {
@@ -476,6 +543,7 @@
       "label": "Vreoci - Zavod",
       "longitude": 20.2790811748,
       "latitude": 44.4286475662,
+      "expected_arrival_seconds": 3480,
       "stop_code": "27423"
     },
     {
@@ -483,6 +551,7 @@
       "label": "Šopić - Krivaja",
       "longitude": 20.2565871435,
       "latitude": 44.4020199963,
+      "expected_arrival_seconds": 3600,
       "stop_code": "27625"
     },
     {
@@ -490,6 +559,7 @@
       "label": "Lazarevac - Rampa",
       "longitude": 20.253844408,
       "latitude": 44.3866537072,
+      "expected_arrival_seconds": 3720,
       "stop_code": "27466"
     },
     {
@@ -497,6 +567,7 @@
       "label": "Lazarevac AS",
       "longitude": 20.2645948393,
       "latitude": 44.3790981385,
+      "expected_arrival_seconds": 3840,
       "stop_code": "27468"
     }
   ]

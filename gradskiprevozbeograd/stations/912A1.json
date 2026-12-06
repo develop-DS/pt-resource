@@ -5,6 +5,7 @@
       "label": "OŠ - J.J. Zmaj",
       "longitude": 20.1936383,
       "latitude": 44.6516883,
+      "expected_arrival_seconds": 0,
       "stop_code": "28939"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Gimnazija",
       "longitude": 20.1995929154,
       "latitude": 44.6525556895,
+      "expected_arrival_seconds": 60,
       "stop_code": "28854"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Biblioteka",
       "longitude": 20.2036192472,
       "latitude": 44.6543306434,
+      "expected_arrival_seconds": 120,
       "stop_code": "28972"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Nemanjina",
       "longitude": 20.2031947816,
       "latitude": 44.6610951592,
+      "expected_arrival_seconds": 240,
       "stop_code": "28871"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Groblje",
       "longitude": 20.198072819,
       "latitude": 44.6649242844,
+      "expected_arrival_seconds": 300,
       "stop_code": "28986"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Rojkovac",
       "longitude": 20.19742,
       "latitude": 44.667488,
+      "expected_arrival_seconds": 360,
       "stop_code": "29147"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Naselje Sava",
       "longitude": 20.1945143878,
       "latitude": 44.671089603,
+      "expected_arrival_seconds": 420,
       "stop_code": "29156"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Gaj",
       "longitude": 20.1929509969,
       "latitude": 44.6671736436,
+      "expected_arrival_seconds": 480,
       "stop_code": "28846"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Kasarna",
       "longitude": 20.1844895484,
       "latitude": 44.6682556405,
+      "expected_arrival_seconds": 540,
       "stop_code": "28851"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Uljarice",
       "longitude": 20.1771592858,
       "latitude": 44.6672366828,
+      "expected_arrival_seconds": 660,
       "stop_code": "29233"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Barake",
       "longitude": 20.1726392939,
       "latitude": 44.6668203504,
+      "expected_arrival_seconds": 720,
       "stop_code": "28756"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Tent A (Izlaz za mladost)",
       "longitude": 20.1608709822,
       "latitude": 44.6662524296,
+      "expected_arrival_seconds": 780,
       "stop_code": "29212"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Tent a (plato okretnica)",
       "longitude": 20.16145,
       "latitude": 44.6707,
+      "expected_arrival_seconds": 840,
       "stop_code": "28921"
     }
   ],

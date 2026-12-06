@@ -5,6 +5,7 @@
       "label": "Sopot AS",
       "longitude": 20.5771405162,
       "latitude": 44.5224768498,
+      "expected_arrival_seconds": 0,
       "stop_code": "27093"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Pijaca",
       "longitude": 20.5839646356,
       "latitude": 44.5262315288,
+      "expected_arrival_seconds": 120,
       "stop_code": "27178"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Vojska",
       "longitude": 20.5928786736,
       "latitude": 44.5270394609,
+      "expected_arrival_seconds": 240,
       "stop_code": "28550"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Đurinci - Železnička stanica",
       "longitude": 20.6104538718,
       "latitude": 44.523551509,
+      "expected_arrival_seconds": 360,
       "stop_code": "28578"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Đurinci - Izlaz",
       "longitude": 20.6236698926,
       "latitude": 44.5159177382,
+      "expected_arrival_seconds": 480,
       "stop_code": "28577"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Trnava",
       "longitude": 20.6455496411,
       "latitude": 44.4995411747,
+      "expected_arrival_seconds": 720,
       "stop_code": "28722"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Mali Požarevac - Naplatna rampa",
       "longitude": 20.6692140663,
       "latitude": 44.5614155446,
+      "expected_arrival_seconds": 1200,
       "stop_code": "29533"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Franše DEperea",
       "longitude": 20.468152,
       "latitude": 44.79093,
+      "expected_arrival_seconds": 3240,
       "stop_code": "20391"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Mostar",
       "longitude": 20.450609,
       "latitude": 44.797846,
+      "expected_arrival_seconds": 3720,
       "stop_code": "20395"
     },
     {
@@ -68,6 +77,7 @@
       "label": "BAS",
       "longitude": 20.413308,
       "latitude": 44.805762,
+      "expected_arrival_seconds": 4200,
       "stop_code": "29559"
     }
   ],
@@ -77,6 +87,7 @@
       "label": "BAS",
       "longitude": 20.413308,
       "latitude": 44.805762,
+      "expected_arrival_seconds": 0,
       "stop_code": "29559"
     },
     {
@@ -84,6 +95,7 @@
       "label": "Sava centar",
       "longitude": 20.43115,
       "latitude": 44.807129,
+      "expected_arrival_seconds": 300,
       "stop_code": "20398"
     },
     {
@@ -91,6 +103,7 @@
       "label": "Mostar",
       "longitude": 20.450664,
       "latitude": 44.797491,
+      "expected_arrival_seconds": 600,
       "stop_code": "20396"
     },
     {
@@ -98,6 +111,7 @@
       "label": "Beograd (Jug)",
       "longitude": 20.4716079,
       "latitude": 44.7880833,
+      "expected_arrival_seconds": 720,
       "stop_code": "27052"
     },
     {
@@ -105,6 +119,7 @@
       "label": "Mali Požarevac - Naplatna rampa",
       "longitude": 20.6688884264,
       "latitude": 44.5612917364,
+      "expected_arrival_seconds": 2400,
       "stop_code": "28618"
     },
     {
@@ -112,6 +127,7 @@
       "label": "Trnava",
       "longitude": 20.6455885467,
       "latitude": 44.4996220327,
+      "expected_arrival_seconds": 3000,
       "stop_code": "28721"
     },
     {
@@ -119,6 +135,7 @@
       "label": "Đurinci - Izlaz",
       "longitude": 20.62346987,
       "latitude": 44.5162115079,
+      "expected_arrival_seconds": 3120,
       "stop_code": "29771"
     },
     {
@@ -126,6 +143,7 @@
       "label": "Đurinci - Železnička stanica",
       "longitude": 20.6116969228,
       "latitude": 44.5232677513,
+      "expected_arrival_seconds": 3240,
       "stop_code": "28579"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Vojska",
       "longitude": 20.5938385331,
       "latitude": 44.5272311756,
+      "expected_arrival_seconds": 3360,
       "stop_code": "28551"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Pijaca",
       "longitude": 20.5826934497,
       "latitude": 44.5261950712,
+      "expected_arrival_seconds": 3780,
       "stop_code": "27179"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Sopot AS",
       "longitude": 20.5768761982,
       "latitude": 44.5223363651,
+      "expected_arrival_seconds": 4200,
       "stop_code": "27094"
     }
   ]

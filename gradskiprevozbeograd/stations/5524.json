@@ -5,6 +5,7 @@
       "label": "Barajevo AS",
       "longitude": 20.4132448879,
       "latitude": 44.5798895322,
+      "expected_arrival_seconds": 0,
       "stop_code": "27655"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Barajevo (Prokića kraj)",
       "longitude": 20.4055914029,
       "latitude": 44.5822966772,
+      "expected_arrival_seconds": 120,
       "stop_code": "27043"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Put za Srednju školu",
       "longitude": 20.40749,
       "latitude": 44.58688,
+      "expected_arrival_seconds": 240,
       "stop_code": "27044"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Generala Ljubiše Veličkovića",
       "longitude": 20.40987,
       "latitude": 44.59028,
+      "expected_arrival_seconds": 360,
       "stop_code": "27165"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Prokića kraj (R)",
       "longitude": 20.413111429,
       "latitude": 44.5940821089,
+      "expected_arrival_seconds": 480,
       "stop_code": "27166"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Svetosavska (Beli Labud)",
       "longitude": 20.4137175283,
       "latitude": 44.6007073395,
+      "expected_arrival_seconds": 600,
       "stop_code": "27810"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Vrelinska",
       "longitude": 20.4131889012,
       "latitude": 44.6074826056,
+      "expected_arrival_seconds": 720,
       "stop_code": "27647"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Preduzeće Kolektor Etra",
       "longitude": 20.4114080932,
       "latitude": 44.6138513542,
+      "expected_arrival_seconds": 780,
       "stop_code": "27766"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Guncati (R)",
       "longitude": 20.409674,
       "latitude": 44.61783,
+      "expected_arrival_seconds": 900,
       "stop_code": "27190"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Guncati - Ulaz",
       "longitude": 20.4043827767,
       "latitude": 44.6124518967,
+      "expected_arrival_seconds": 1020,
       "stop_code": "27762"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Guncati - Lecina bara",
       "longitude": 20.4019930284,
       "latitude": 44.607573571,
+      "expected_arrival_seconds": 1140,
       "stop_code": "27812"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Guncati dom",
       "longitude": 20.4000875518,
       "latitude": 44.6000325091,
+      "expected_arrival_seconds": 1260,
       "stop_code": "27764"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Guncati - Okretnica",
       "longitude": 20.4021292914,
       "latitude": 44.5963613359,
+      "expected_arrival_seconds": 1380,
       "stop_code": "27758"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Guncati - Reka",
       "longitude": 20.3967279301,
       "latitude": 44.5926140074,
+      "expected_arrival_seconds": 1500,
       "stop_code": "27760"
     }
   ],
@@ -105,6 +119,7 @@
       "label": "Guncati - Reka",
       "longitude": 20.3967829245,
       "latitude": 44.592744886,
+      "expected_arrival_seconds": 0,
       "stop_code": "27761"
     },
     {
@@ -112,6 +127,7 @@
       "label": "Guncati - Okretnica",
       "longitude": 20.4021969681,
       "latitude": 44.5965559293,
+      "expected_arrival_seconds": 120,
       "stop_code": "27759"
     },
     {
@@ -119,6 +135,7 @@
       "label": "Guncati dom",
       "longitude": 20.4001990233,
       "latitude": 44.6000608863,
+      "expected_arrival_seconds": 240,
       "stop_code": "27765"
     },
     {
@@ -126,6 +143,7 @@
       "label": "Guncati - Lecina bara",
       "longitude": 20.4020577988,
       "latitude": 44.6077852764,
+      "expected_arrival_seconds": 360,
       "stop_code": "27813"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Guncati - Ulaz",
       "longitude": 20.4045132945,
       "latitude": 44.6123842237,
+      "expected_arrival_seconds": 480,
       "stop_code": "27763"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Guncati R",
       "longitude": 20.4099975606,
       "latitude": 44.6180525409,
+      "expected_arrival_seconds": 600,
       "stop_code": "27768"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Preduzeće Kolektor Etra",
       "longitude": 20.4110874724,
       "latitude": 44.6145078187,
+      "expected_arrival_seconds": 720,
       "stop_code": "27748"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Vrelinska",
       "longitude": 20.4130924491,
       "latitude": 44.6073759044,
+      "expected_arrival_seconds": 780,
       "stop_code": "27648"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Svetosavska (Beli Labud)",
       "longitude": 20.4137346503,
       "latitude": 44.601475939,
+      "expected_arrival_seconds": 900,
       "stop_code": "27811"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Prokića kraj (R)",
       "longitude": 20.41291,
       "latitude": 44.59394,
+      "expected_arrival_seconds": 1020,
       "stop_code": "27199"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Generala Ljubiše Veličkovića",
       "longitude": 20.40955,
       "latitude": 44.5901,
+      "expected_arrival_seconds": 1140,
       "stop_code": "27233"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Put za Srednju školu",
       "longitude": 20.40735,
       "latitude": 44.58678,
+      "expected_arrival_seconds": 1260,
       "stop_code": "27234"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Barajevo (Prokića kraj)",
       "longitude": 20.4059761724,
       "latitude": 44.5819574871,
+      "expected_arrival_seconds": 1380,
       "stop_code": "27650"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Barajevo AS",
       "longitude": 20.4133623218,
       "latitude": 44.5799487351,
+      "expected_arrival_seconds": 1500,
       "stop_code": "27656"
     }
   ]

@@ -5,6 +5,7 @@
       "label": "Mirijevo 4",
       "longitude": 20.545629,
       "latitude": 44.786278,
+      "expected_arrival_seconds": 0,
       "stop_code": "20637"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Pirandelova",
       "longitude": 20.53924,
       "latitude": 44.776841,
+      "expected_arrival_seconds": 120,
       "stop_code": "21580"
     },
     {
@@ -19,6 +21,7 @@
       "label": "20. Oktobra",
       "longitude": 20.535903,
       "latitude": 44.773955,
+      "expected_arrival_seconds": 240,
       "stop_code": "23170"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Braće Milić",
       "longitude": 20.53654,
       "latitude": 44.77018,
+      "expected_arrival_seconds": 300,
       "stop_code": "23172"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Beogradska",
       "longitude": 20.539646,
       "latitude": 44.763547,
+      "expected_arrival_seconds": 420,
       "stop_code": "23174"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Živka Davidovića",
       "longitude": 20.542907,
       "latitude": 44.761262,
+      "expected_arrival_seconds": 540,
       "stop_code": "23176"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Groblje Kaluđerica",
       "longitude": 20.546665,
       "latitude": 44.760138,
+      "expected_arrival_seconds": 660,
       "stop_code": "23178"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Željka Milivojevića",
       "longitude": 20.551163,
       "latitude": 44.759116,
+      "expected_arrival_seconds": 720,
       "stop_code": "21587"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Radisava Ignjatovića",
       "longitude": 20.552033,
       "latitude": 44.756847,
+      "expected_arrival_seconds": 840,
       "stop_code": "21589"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Kaluđerica (centar)",
       "longitude": 20.553885,
       "latitude": 44.753191,
+      "expected_arrival_seconds": 960,
       "stop_code": "21591"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Svetislava Ristića",
       "longitude": 20.5592,
       "latitude": 44.748811,
+      "expected_arrival_seconds": 1080,
       "stop_code": "23180"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Živorada Jakovljevića",
       "longitude": 20.5615765,
       "latitude": 44.74667455,
+      "expected_arrival_seconds": 1140,
       "stop_code": "23195"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Trafo stanica",
       "longitude": 20.56435,
       "latitude": 44.74456,
+      "expected_arrival_seconds": 1260,
       "stop_code": "23182"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Novo groblje - Kaluđerica",
       "longitude": 20.5704,
       "latitude": 44.7394,
+      "expected_arrival_seconds": 1380,
       "stop_code": "23184"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Bore Stankovića",
       "longitude": 20.57308,
       "latitude": 44.73681,
+      "expected_arrival_seconds": 1500,
       "stop_code": "23186"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Oplenačka",
       "longitude": 20.573906,
       "latitude": 44.734189,
+      "expected_arrival_seconds": 1560,
       "stop_code": "23188"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Leštane",
       "longitude": 20.5754569519,
       "latitude": 44.730416028,
+      "expected_arrival_seconds": 1680,
       "stop_code": "21544"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Leštane (izlaz)",
       "longitude": 20.575828,
       "latitude": 44.728046,
+      "expected_arrival_seconds": 1800,
       "stop_code": "21543"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Ravan (ulaz)",
       "longitude": 20.576833,
       "latitude": 44.72526,
+      "expected_arrival_seconds": 1920,
       "stop_code": "22778"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Kremenje",
       "longitude": 20.578677,
       "latitude": 44.722025,
+      "expected_arrival_seconds": 1980,
       "stop_code": "22780"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Leštane (Ravan)",
       "longitude": 20.58308,
       "latitude": 44.71954,
+      "expected_arrival_seconds": 2100,
       "stop_code": "22782"
     }
   ],
@@ -154,6 +175,7 @@
       "label": "Leštane (Ravan)",
       "longitude": 20.58308,
       "latitude": 44.71954,
+      "expected_arrival_seconds": 0,
       "stop_code": "22782"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Kremenje",
       "longitude": 20.5788108457,
       "latitude": 44.7221103361,
+      "expected_arrival_seconds": 120,
       "stop_code": "22781"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Ravan (ulaz)",
       "longitude": 20.576637,
       "latitude": 44.725955,
+      "expected_arrival_seconds": 240,
       "stop_code": "22779"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Leštane (ulaz)",
       "longitude": 20.575839,
       "latitude": 44.728346,
+      "expected_arrival_seconds": 300,
       "stop_code": "21542"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Leštane centar",
       "longitude": 20.575326,
       "latitude": 44.730911,
+      "expected_arrival_seconds": 420,
       "stop_code": "23190"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Oplenačka",
       "longitude": 20.57419,
       "latitude": 44.73364,
+      "expected_arrival_seconds": 540,
       "stop_code": "23189"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Bore Stankovića",
       "longitude": 20.5729,
       "latitude": 44.73708,
+      "expected_arrival_seconds": 660,
       "stop_code": "23187"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Novo groblje - Kaluđerica",
       "longitude": 20.570552,
       "latitude": 44.739336,
+      "expected_arrival_seconds": 720,
       "stop_code": "23185"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Trafo stanica",
       "longitude": 20.56423,
       "latitude": 44.74478,
+      "expected_arrival_seconds": 840,
       "stop_code": "23183"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Živorada Jakovljevića",
       "longitude": 20.56204,
       "latitude": 44.74642,
+      "expected_arrival_seconds": 960,
       "stop_code": "23196"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Svetislava Ristića",
       "longitude": 20.55901,
       "latitude": 44.74898,
+      "expected_arrival_seconds": 1080,
       "stop_code": "23181"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Kaluđerica (centar)",
       "longitude": 20.5540316823,
       "latitude": 44.7532306456,
+      "expected_arrival_seconds": 1140,
       "stop_code": "21592"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Radisava Ignjatovića",
       "longitude": 20.552268311,
       "latitude": 44.7567161359,
+      "expected_arrival_seconds": 1260,
       "stop_code": "21590"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Željka Milivojevića",
       "longitude": 20.5511941282,
       "latitude": 44.7593123423,
+      "expected_arrival_seconds": 1380,
       "stop_code": "21588"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Groblje Kaluđerica",
       "longitude": 20.546296,
       "latitude": 44.760343,
+      "expected_arrival_seconds": 1500,
       "stop_code": "23179"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Živka Davidovića",
       "longitude": 20.542276,
       "latitude": 44.761815,
+      "expected_arrival_seconds": 1560,
       "stop_code": "23177"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Beogradska",
       "longitude": 20.539866,
       "latitude": 44.76345,
+      "expected_arrival_seconds": 1680,
       "stop_code": "23175"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Braće Milić",
       "longitude": 20.53667,
       "latitude": 44.770124,
+      "expected_arrival_seconds": 1800,
       "stop_code": "23173"
     },
     {
@@ -280,6 +319,7 @@
       "label": "20. Oktobra",
       "longitude": 20.536052,
       "latitude": 44.774044,
+      "expected_arrival_seconds": 1920,
       "stop_code": "23171"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Pirandelova",
       "longitude": 20.540571,
       "latitude": 44.777176,
+      "expected_arrival_seconds": 1980,
       "stop_code": "21579"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Mirijevo 4",
       "longitude": 20.5459931894,
       "latitude": 44.7859569832,
+      "expected_arrival_seconds": 2100,
       "stop_code": "20636"
     }
   ]

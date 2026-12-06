@@ -5,6 +5,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.692476,
       "latitude": 44.439839,
+      "expected_arrival_seconds": 0,
       "stop_code": "28343"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Petar Drapšin",
       "longitude": 20.686711443,
       "latitude": 44.448419155,
+      "expected_arrival_seconds": 180,
       "stop_code": "28390"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Rajkovačka tabla",
       "longitude": 20.680255,
       "latitude": 44.4531917,
+      "expected_arrival_seconds": 300,
       "stop_code": "28424"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Stanoja Bugarskog",
       "longitude": 20.6702999663,
       "latitude": 44.4613755435,
+      "expected_arrival_seconds": 480,
       "stop_code": "28469"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Ciglana",
       "longitude": 20.6675167,
       "latitude": 44.46623,
+      "expected_arrival_seconds": 600,
       "stop_code": "28498"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Vlaško polje (centar)",
       "longitude": 20.6655411,
       "latitude": 44.47441,
+      "expected_arrival_seconds": 780,
       "stop_code": "28345"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Radojkovići",
       "longitude": 20.6737033,
       "latitude": 44.4827967,
+      "expected_arrival_seconds": 900,
       "stop_code": "28418"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Ekonomija - Vlaška",
       "longitude": 20.6785967,
       "latitude": 44.4914,
+      "expected_arrival_seconds": 1080,
       "stop_code": "28205"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Selo Vlaška - Centar",
       "longitude": 20.679445,
       "latitude": 44.4978817,
+      "expected_arrival_seconds": 1200,
       "stop_code": "28442"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Ivkovići",
       "longitude": 20.67695,
       "latitude": 44.5026867,
+      "expected_arrival_seconds": 1380,
       "stop_code": "28194"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Trafo",
       "longitude": 20.672864,
       "latitude": 44.506018,
+      "expected_arrival_seconds": 1500,
       "stop_code": "28481"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Lazići",
       "longitude": 20.6692367,
       "latitude": 44.49999,
+      "expected_arrival_seconds": 1680,
       "stop_code": "28287"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Ilići - Vlaška",
       "longitude": 20.66997,
       "latitude": 44.493275,
+      "expected_arrival_seconds": 1800,
       "stop_code": "28210"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Milenkovići",
       "longitude": 20.662831,
       "latitude": 44.4929917,
+      "expected_arrival_seconds": 1980,
       "stop_code": "28328"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Stanojevac",
       "longitude": 20.6573532804,
       "latitude": 44.4899505466,
+      "expected_arrival_seconds": 2100,
       "stop_code": "29662"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Vlaško polje - Železnička stanica",
       "longitude": 20.6606504865,
       "latitude": 44.4810441808,
+      "expected_arrival_seconds": 2280,
       "stop_code": "29361"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Vlaško polje (centar)",
       "longitude": 20.6654447669,
       "latitude": 44.4742509275,
+      "expected_arrival_seconds": 2400,
       "stop_code": "28346"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Ciglana",
       "longitude": 20.6676583,
       "latitude": 44.465865,
+      "expected_arrival_seconds": 2580,
       "stop_code": "28499"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Stanoja Bugarskog",
       "longitude": 20.6711322243,
       "latitude": 44.4606444515,
+      "expected_arrival_seconds": 2700,
       "stop_code": "28468"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Rajkovačka tabla",
       "longitude": 20.6804867,
       "latitude": 44.4529533,
+      "expected_arrival_seconds": 2880,
       "stop_code": "28425"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Petar Drapšin",
       "longitude": 20.6866908896,
       "latitude": 44.4481184029,
+      "expected_arrival_seconds": 3000,
       "stop_code": "29591"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.6920445245,
       "latitude": 44.4398051069,
+      "expected_arrival_seconds": 3180,
       "stop_code": "28344"
     }
   ],

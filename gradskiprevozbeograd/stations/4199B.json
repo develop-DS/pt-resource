@@ -5,6 +5,7 @@
       "label": "Granice (vinogradi)",
       "longitude": 20.729849,
       "latitude": 44.463559,
+      "expected_arrival_seconds": 0,
       "stop_code": "27988"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Zapis stari hrast",
       "longitude": 20.72601,
       "latitude": 44.45843,
+      "expected_arrival_seconds": 60,
       "stop_code": "28479"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Granice - Okretnica",
       "longitude": 20.7195933,
       "latitude": 44.4544133,
+      "expected_arrival_seconds": 120,
       "stop_code": "28134"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Mlekara",
       "longitude": 20.71813,
       "latitude": 44.45109,
+      "expected_arrival_seconds": 180,
       "stop_code": "28154"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Granice - Škola",
       "longitude": 20.7161237286,
       "latitude": 44.4474850014,
+      "expected_arrival_seconds": 240,
       "stop_code": "28136"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Jaruga",
       "longitude": 20.7117358888,
       "latitude": 44.4442937175,
+      "expected_arrival_seconds": 300,
       "stop_code": "28226"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Ornice",
       "longitude": 20.7097777139,
       "latitude": 44.4404404262,
+      "expected_arrival_seconds": 360,
       "stop_code": "28370"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Dedinje-Pumpa",
       "longitude": 20.7001767,
       "latitude": 44.437605,
+      "expected_arrival_seconds": 420,
       "stop_code": "28146"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Obdanište",
       "longitude": 20.7000042,
       "latitude": 44.4393619,
+      "expected_arrival_seconds": 480,
       "stop_code": "28362"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Pijaca",
       "longitude": 20.6946569,
       "latitude": 44.4403761,
+      "expected_arrival_seconds": 540,
       "stop_code": "28264"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Ulica Nikole Pašića",
       "longitude": 20.6935183,
       "latitude": 44.4378817,
+      "expected_arrival_seconds": 600,
       "stop_code": "28357"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Minel",
       "longitude": 20.6918665104,
       "latitude": 44.4339584102,
+      "expected_arrival_seconds": 720,
       "stop_code": "28336"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Selters",
       "longitude": 20.6877811172,
       "latitude": 44.4298843578,
+      "expected_arrival_seconds": 780,
       "stop_code": "28446"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Selters 2",
       "longitude": 20.6838836644,
       "latitude": 44.4306696843,
+      "expected_arrival_seconds": 840,
       "stop_code": "28444"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Vojska - Selters",
       "longitude": 20.68222,
       "latitude": 44.432605,
+      "expected_arrival_seconds": 900,
       "stop_code": "28535"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Auto otpad",
       "longitude": 20.67955,
       "latitude": 44.4347117,
+      "expected_arrival_seconds": 960,
       "stop_code": "28041"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Kovač - Selters",
       "longitude": 20.6746767,
       "latitude": 44.4360483,
+      "expected_arrival_seconds": 1020,
       "stop_code": "28534"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Rotor",
       "longitude": 20.6716583,
       "latitude": 44.4366833,
+      "expected_arrival_seconds": 1080,
       "stop_code": "28440"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Trstena",
       "longitude": 20.6687469,
       "latitude": 44.4389943,
+      "expected_arrival_seconds": 1140,
       "stop_code": "28491"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Male livade",
       "longitude": 20.660913,
       "latitude": 44.443364,
+      "expected_arrival_seconds": 1200,
       "stop_code": "28391"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Trstenska",
       "longitude": 20.657609,
       "latitude": 44.445303,
+      "expected_arrival_seconds": 1260,
       "stop_code": "28285"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Trstena (Livadarska)",
       "longitude": 20.64725,
       "latitude": 44.44368,
+      "expected_arrival_seconds": 1320,
       "stop_code": "28082"
     }
   ],
@@ -161,6 +183,7 @@
       "label": "Trstena (Livadarska)",
       "longitude": 20.64725,
       "latitude": 44.44368,
+      "expected_arrival_seconds": 0,
       "stop_code": "28082"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Trstenska",
       "longitude": 20.658092,
       "latitude": 44.445057,
+      "expected_arrival_seconds": 60,
       "stop_code": "28265"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Male livade",
       "longitude": 20.661212,
       "latitude": 44.443069,
+      "expected_arrival_seconds": 120,
       "stop_code": "28366"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Trstena",
       "longitude": 20.6688217,
       "latitude": 44.438965,
+      "expected_arrival_seconds": 180,
       "stop_code": "28492"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Rotor",
       "longitude": 20.6717933,
       "latitude": 44.4365717,
+      "expected_arrival_seconds": 240,
       "stop_code": "28441"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Kovač - Selters",
       "longitude": 20.6748083,
       "latitude": 44.4359817,
+      "expected_arrival_seconds": 300,
       "stop_code": "28536"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Auto otpad",
       "longitude": 20.6792383,
       "latitude": 44.4348667,
+      "expected_arrival_seconds": 360,
       "stop_code": "28042"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Vojska - Selters",
       "longitude": 20.6821446445,
       "latitude": 44.4326227354,
+      "expected_arrival_seconds": 420,
       "stop_code": "28537"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Selters 2",
       "longitude": 20.6839458896,
       "latitude": 44.4305829695,
+      "expected_arrival_seconds": 480,
       "stop_code": "28445"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Selters",
       "longitude": 20.688242808,
       "latitude": 44.4299531846,
+      "expected_arrival_seconds": 540,
       "stop_code": "28447"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Minel",
       "longitude": 20.6920717,
       "latitude": 44.433945,
+      "expected_arrival_seconds": 600,
       "stop_code": "28338"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Opština",
       "longitude": 20.6941052534,
       "latitude": 44.4398030969,
+      "expected_arrival_seconds": 720,
       "stop_code": "28368"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Mladenovac (centar)",
       "longitude": 20.695695,
       "latitude": 44.4402983,
+      "expected_arrival_seconds": 780,
       "stop_code": "28284"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Obdanište",
       "longitude": 20.6998229,
       "latitude": 44.4391927,
+      "expected_arrival_seconds": 840,
       "stop_code": "28361"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Dedinje-Pumpa",
       "longitude": 20.6999883,
       "latitude": 44.43766,
+      "expected_arrival_seconds": 900,
       "stop_code": "28145"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Ornice",
       "longitude": 20.709765,
       "latitude": 44.4404567,
+      "expected_arrival_seconds": 960,
       "stop_code": "28369"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Jaruga",
       "longitude": 20.7117833,
       "latitude": 44.444255,
+      "expected_arrival_seconds": 1020,
       "stop_code": "28225"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Granice - Škola",
       "longitude": 20.7161873399,
       "latitude": 44.4475017416,
+      "expected_arrival_seconds": 1080,
       "stop_code": "28135"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Mlekara",
       "longitude": 20.71827,
       "latitude": 44.45134,
+      "expected_arrival_seconds": 1140,
       "stop_code": "28153"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Granice - Okretnica",
       "longitude": 20.719588,
       "latitude": 44.4546083,
+      "expected_arrival_seconds": 1200,
       "stop_code": "28133"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Zapis stari hrast",
       "longitude": 20.726063,
       "latitude": 44.45849,
+      "expected_arrival_seconds": 1260,
       "stop_code": "28480"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Granice (vinogradi)",
       "longitude": 20.729849,
       "latitude": 44.463559,
+      "expected_arrival_seconds": 1320,
       "stop_code": "27988"
     }
   ]

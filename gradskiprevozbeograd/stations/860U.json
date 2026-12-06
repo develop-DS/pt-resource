@@ -5,6 +5,7 @@
       "label": "Industrijska zona Barič",
       "longitude": 20.2486636356,
       "latitude": 44.655344276,
+      "expected_arrival_seconds": 0,
       "stop_code": "28763"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Mislođinski kanal",
       "longitude": 20.2436492331,
       "latitude": 44.6522068162,
+      "expected_arrival_seconds": 120,
       "stop_code": "28729"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Barič - Izlaz",
       "longitude": 20.2348513411,
       "latitude": 44.6499098632,
+      "expected_arrival_seconds": 180,
       "stop_code": "28761"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Mislođin r",
       "longitude": 20.2242826675,
       "latitude": 44.651623127,
+      "expected_arrival_seconds": 300,
       "stop_code": "29064"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Bazeni",
       "longitude": 20.216426589,
       "latitude": 44.6551809201,
+      "expected_arrival_seconds": 360,
       "stop_code": "28848"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Naselje Dudovi",
       "longitude": 20.2087930638,
       "latitude": 44.6586813358,
+      "expected_arrival_seconds": 480,
       "stop_code": "28876"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Obrenovac AS",
       "longitude": 20.1957961137,
       "latitude": 44.6552555931,
+      "expected_arrival_seconds": 600,
       "stop_code": "29087"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Crna tačka",
       "longitude": 20.1873041689,
       "latitude": 44.6533361266,
+      "expected_arrival_seconds": 660,
       "stop_code": "29253"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Obrenovac - 14.oktobar",
       "longitude": 20.1824801221,
       "latitude": 44.6536840366,
+      "expected_arrival_seconds": 780,
       "stop_code": "27023"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Zvečka - Piroćanci",
       "longitude": 20.17324,
       "latitude": 44.6545867,
+      "expected_arrival_seconds": 900,
       "stop_code": "29119"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Zvečka - nadvožnjak",
       "longitude": 20.1619617,
       "latitude": 44.653785,
+      "expected_arrival_seconds": 960,
       "stop_code": "29077"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Zvečka - Isailovići",
       "longitude": 20.1516633,
       "latitude": 44.6506283,
+      "expected_arrival_seconds": 1080,
       "stop_code": "28944"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Zvečka - Petronijevići",
       "longitude": 20.1439070994,
       "latitude": 44.6481781912,
+      "expected_arrival_seconds": 1140,
       "stop_code": "29112"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Zvečka - Radio stanica",
       "longitude": 20.13613,
       "latitude": 44.6463102662,
+      "expected_arrival_seconds": 1260,
       "stop_code": "29129"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Ratari - Nurča",
       "longitude": 20.124375,
       "latitude": 44.6480817,
+      "expected_arrival_seconds": 1380,
       "stop_code": "29084"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Ratari - Miškovići",
       "longitude": 20.1153929627,
       "latitude": 44.6511447665,
+      "expected_arrival_seconds": 1440,
       "stop_code": "29071"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Ratari - Dom",
       "longitude": 20.1091071652,
       "latitude": 44.6549418147,
+      "expected_arrival_seconds": 1560,
       "stop_code": "29138"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Ratari - Čivija",
       "longitude": 20.1001817,
       "latitude": 44.6579633,
+      "expected_arrival_seconds": 1620,
       "stop_code": "29396"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Skela - Spomenik",
       "longitude": 20.0858741932,
       "latitude": 44.6604921383,
+      "expected_arrival_seconds": 1740,
       "stop_code": "29175"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Skela - Vrovi",
       "longitude": 20.07602,
       "latitude": 44.663625,
+      "expected_arrival_seconds": 1860,
       "stop_code": "28832"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Skela - Markulići",
       "longitude": 20.0649127024,
       "latitude": 44.6722859258,
+      "expected_arrival_seconds": 1920,
       "stop_code": "29045"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Skela - Dom",
       "longitude": 20.0547383,
       "latitude": 44.6806283,
+      "expected_arrival_seconds": 2040,
       "stop_code": "29166"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Skela - Paležpromet",
       "longitude": 20.04564,
       "latitude": 44.6778883,
+      "expected_arrival_seconds": 2100,
       "stop_code": "29171"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Skela - Savski cvet",
       "longitude": 20.0365719534,
       "latitude": 44.6736889672,
+      "expected_arrival_seconds": 2220,
       "stop_code": "29158"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Skela - Kanal",
       "longitude": 20.025874889,
       "latitude": 44.669340612,
+      "expected_arrival_seconds": 2340,
       "stop_code": "29168"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Ušće - Vorbis",
       "longitude": 20.0103802423,
       "latitude": 44.6634064463,
+      "expected_arrival_seconds": 2400,
       "stop_code": "29237"
     },
     {
@@ -187,6 +213,7 @@
       "label": "Ušće - Tent I",
       "longitude": 20.0030909168,
       "latitude": 44.6572546849,
+      "expected_arrival_seconds": 2520,
       "stop_code": "29239"
     },
     {
@@ -194,6 +221,7 @@
       "label": "Ušće - Tent II",
       "longitude": 19.9988483908,
       "latitude": 44.6527840113,
+      "expected_arrival_seconds": 2640,
       "stop_code": "29241"
     },
     {
@@ -201,6 +229,7 @@
       "label": "Ušće - Kafana",
       "longitude": 19.9888833,
       "latitude": 44.6413967,
+      "expected_arrival_seconds": 2700,
       "stop_code": "29238"
     },
     {
@@ -208,6 +237,7 @@
       "label": "Ušće - Voćnjak",
       "longitude": 19.9891521208,
       "latitude": 44.6345697916,
+      "expected_arrival_seconds": 2820,
       "stop_code": "28830"
     },
     {
@@ -215,6 +245,7 @@
       "label": "Ušće - Jakšići",
       "longitude": 19.9999317,
       "latitude": 44.6327633,
+      "expected_arrival_seconds": 2880,
       "stop_code": "28950"
     },
     {
@@ -222,6 +253,7 @@
       "label": "Ušće - okretnica",
       "longitude": 20.003345,
       "latitude": 44.628085,
+      "expected_arrival_seconds": 3000,
       "stop_code": "29089"
     }
   ],
@@ -231,6 +263,7 @@
       "label": "Ušće - okretnica",
       "longitude": 20.003345,
       "latitude": 44.628085,
+      "expected_arrival_seconds": 0,
       "stop_code": "29089"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Ušće - Jakšići",
       "longitude": 19.9995214888,
       "latitude": 44.6331864814,
+      "expected_arrival_seconds": 120,
       "stop_code": "24096"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Ušće - Voćnjak",
       "longitude": 19.9891575234,
       "latitude": 44.6346173519,
+      "expected_arrival_seconds": 180,
       "stop_code": "24097"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Ušće - kafana",
       "longitude": 19.988079,
       "latitude": 44.640111,
+      "expected_arrival_seconds": 300,
       "stop_code": "24098"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Ušće - Tent II",
       "longitude": 19.9994733,
       "latitude": 44.653655,
+      "expected_arrival_seconds": 360,
       "stop_code": "29261"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Ušće - Tent I",
       "longitude": 20.0056817,
       "latitude": 44.6595133,
+      "expected_arrival_seconds": 480,
       "stop_code": "29240"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Ušće - Vorbis",
       "longitude": 20.0116422976,
       "latitude": 44.6638600765,
+      "expected_arrival_seconds": 600,
       "stop_code": "29200"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Skela - Kanal",
       "longitude": 20.0256608509,
       "latitude": 44.6691673645,
+      "expected_arrival_seconds": 660,
       "stop_code": "29169"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Skela - Savski cvet",
       "longitude": 20.0368053644,
       "latitude": 44.6736832451,
+      "expected_arrival_seconds": 780,
       "stop_code": "29159"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Skela - Paležpromet",
       "longitude": 20.0457757288,
       "latitude": 44.6778897928,
+      "expected_arrival_seconds": 900,
       "stop_code": "29172"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Skela - Dom",
       "longitude": 20.0540964698,
       "latitude": 44.6810144842,
+      "expected_arrival_seconds": 960,
       "stop_code": "29167"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Skela - Markulići",
       "longitude": 20.0648783,
       "latitude": 44.67221,
+      "expected_arrival_seconds": 1080,
       "stop_code": "29047"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Skela - Vrovi",
       "longitude": 20.0762417,
       "latitude": 44.6633817,
+      "expected_arrival_seconds": 1140,
       "stop_code": "28833"
     },
     {
@@ -322,6 +367,7 @@
       "label": "Skela - Spomenik",
       "longitude": 20.0871326114,
       "latitude": 44.6602646149,
+      "expected_arrival_seconds": 1260,
       "stop_code": "29176"
     },
     {
@@ -329,6 +375,7 @@
       "label": "Ratari - Čivija",
       "longitude": 20.1002767,
       "latitude": 44.657885,
+      "expected_arrival_seconds": 1380,
       "stop_code": "29397"
     },
     {
@@ -336,6 +383,7 @@
       "label": "Ratari - Dom",
       "longitude": 20.1092477933,
       "latitude": 44.65477422,
+      "expected_arrival_seconds": 1440,
       "stop_code": "29139"
     },
     {
@@ -343,6 +391,7 @@
       "label": "Ratari - Miškovići",
       "longitude": 20.1149234202,
       "latitude": 44.6513321162,
+      "expected_arrival_seconds": 1560,
       "stop_code": "29072"
     },
     {
@@ -350,6 +399,7 @@
       "label": "Ratari - Nurča",
       "longitude": 20.12531,
       "latitude": 44.6478783,
+      "expected_arrival_seconds": 1620,
       "stop_code": "29085"
     },
     {
@@ -357,6 +407,7 @@
       "label": "Zvečka - Radio stanica",
       "longitude": 20.137315,
       "latitude": 44.64616,
+      "expected_arrival_seconds": 1740,
       "stop_code": "29130"
     },
     {
@@ -364,6 +415,7 @@
       "label": "Zvečka - Petronijevići",
       "longitude": 20.1442170607,
       "latitude": 44.648218587,
+      "expected_arrival_seconds": 1860,
       "stop_code": "29113"
     },
     {
@@ -371,6 +423,7 @@
       "label": "Zvečka - Isailovići",
       "longitude": 20.15174,
       "latitude": 44.650575,
+      "expected_arrival_seconds": 1920,
       "stop_code": "28945"
     },
     {
@@ -378,6 +431,7 @@
       "label": "Zvečka - nadvožnjak",
       "longitude": 20.1610927933,
       "latitude": 44.6533999437,
+      "expected_arrival_seconds": 2040,
       "stop_code": "29079"
     },
     {
@@ -385,6 +439,7 @@
       "label": "Zvečka - Piroćanci",
       "longitude": 20.1732273039,
       "latitude": 44.6545113268,
+      "expected_arrival_seconds": 2100,
       "stop_code": "29122"
     },
     {
@@ -392,6 +447,7 @@
       "label": "Obrenovac - 14.oktobar",
       "longitude": 20.182899519,
       "latitude": 44.653568253,
+      "expected_arrival_seconds": 2220,
       "stop_code": "27024"
     },
     {
@@ -399,6 +455,7 @@
       "label": "Crna tačka",
       "longitude": 20.1906199549,
       "latitude": 44.6530773855,
+      "expected_arrival_seconds": 2340,
       "stop_code": "29254"
     },
     {
@@ -406,6 +463,7 @@
       "label": "Obrenovac AS",
       "longitude": 20.1980820281,
       "latitude": 44.656226339,
+      "expected_arrival_seconds": 2400,
       "stop_code": "29086"
     },
     {
@@ -413,6 +471,7 @@
       "label": "Naselje Dudovi",
       "longitude": 20.2077243325,
       "latitude": 44.6587786123,
+      "expected_arrival_seconds": 2520,
       "stop_code": "28873"
     },
     {
@@ -420,6 +479,7 @@
       "label": "Bazeni",
       "longitude": 20.2166914577,
       "latitude": 44.6553947362,
+      "expected_arrival_seconds": 2640,
       "stop_code": "28847"
     },
     {
@@ -427,6 +487,7 @@
       "label": "Mislođin - r",
       "longitude": 20.2250640625,
       "latitude": 44.6513275923,
+      "expected_arrival_seconds": 2700,
       "stop_code": "29062"
     },
     {
@@ -434,6 +495,7 @@
       "label": "Barič - Izlaz",
       "longitude": 20.2355276822,
       "latitude": 44.6499143112,
+      "expected_arrival_seconds": 2820,
       "stop_code": "28760"
     },
     {
@@ -441,6 +503,7 @@
       "label": "Mislođinski kanal",
       "longitude": 20.24398,
       "latitude": 44.651441,
+      "expected_arrival_seconds": 2880,
       "stop_code": "28758"
     },
     {
@@ -448,6 +511,7 @@
       "label": "Industrijska zona Barič",
       "longitude": 20.2493736135,
       "latitude": 44.6552768837,
+      "expected_arrival_seconds": 3000,
       "stop_code": "28762"
     }
   ]

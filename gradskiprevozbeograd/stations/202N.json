@@ -5,6 +5,7 @@
       "label": "Trg Republike",
       "longitude": 20.4620694,
       "latitude": 44.8166485,
+      "expected_arrival_seconds": 0,
       "stop_code": "20603"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Pionirski park",
       "longitude": 20.465131,
       "latitude": 44.810936,
+      "expected_arrival_seconds": 60,
       "stop_code": "20703"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Resavska",
       "longitude": 20.468167,
       "latitude": 44.809038,
+      "expected_arrival_seconds": 180,
       "stop_code": "20534"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Pravni fakultet",
       "longitude": 20.472104,
       "latitude": 44.806724,
+      "expected_arrival_seconds": 240,
       "stop_code": "20582"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Tehnički fakulteti",
       "longitude": 20.475601,
       "latitude": 44.805251,
+      "expected_arrival_seconds": 300,
       "stop_code": "20584"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Vukov spomenik",
       "longitude": 20.478398,
       "latitude": 44.805572,
+      "expected_arrival_seconds": 360,
       "stop_code": "20064"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Dalmatinska",
       "longitude": 20.480231,
       "latitude": 44.806754,
+      "expected_arrival_seconds": 480,
       "stop_code": "20553"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Novo groblje",
       "longitude": 20.486763,
       "latitude": 44.810889,
+      "expected_arrival_seconds": 540,
       "stop_code": "20080"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Vatrogasna komanda",
       "longitude": 20.489438,
       "latitude": 44.813133,
+      "expected_arrival_seconds": 600,
       "stop_code": "20078"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Omladinski stadion",
       "longitude": 20.490999,
       "latitude": 44.814525,
+      "expected_arrival_seconds": 660,
       "stop_code": "20076"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Vuka Vrčevića",
       "longitude": 20.49554,
       "latitude": 44.817657,
+      "expected_arrival_seconds": 780,
       "stop_code": "20347"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Vojvode Micka Krstića",
       "longitude": 20.503026,
       "latitude": 44.817569,
+      "expected_arrival_seconds": 840,
       "stop_code": "20655"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Diljska",
       "longitude": 20.51104,
       "latitude": 44.817363,
+      "expected_arrival_seconds": 900,
       "stop_code": "20657"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Put za Adu Huju",
       "longitude": 20.514346,
       "latitude": 44.817446,
+      "expected_arrival_seconds": 960,
       "stop_code": "20659"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Mirijevski bulevar",
       "longitude": 20.519712,
       "latitude": 44.817426,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20661"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Rospi ćuprija",
       "longitude": 20.523106,
       "latitude": 44.817594,
+      "expected_arrival_seconds": 1140,
       "stop_code": "21399"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Trudbenička",
       "longitude": 20.528479,
       "latitude": 44.815691,
+      "expected_arrival_seconds": 1200,
       "stop_code": "21401"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Višnjička banja",
       "longitude": 20.532674859,
       "latitude": 44.8156144356,
+      "expected_arrival_seconds": 1260,
       "stop_code": "21403"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Toplana",
       "longitude": 20.537339,
       "latitude": 44.814501,
+      "expected_arrival_seconds": 1380,
       "stop_code": "21405"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Novo naselje",
       "longitude": 20.5416174883,
       "latitude": 44.8135715817,
+      "expected_arrival_seconds": 1440,
       "stop_code": "21046"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Lešće",
       "longitude": 20.5438037172,
       "latitude": 44.8116281899,
+      "expected_arrival_seconds": 1500,
       "stop_code": "21407"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Lešće (ulaz)",
       "longitude": 20.547869,
       "latitude": 44.810015,
+      "expected_arrival_seconds": 1560,
       "stop_code": "21409"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Srpska kruna",
       "longitude": 20.552722,
       "latitude": 44.807674,
+      "expected_arrival_seconds": 1680,
       "stop_code": "22162"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Slanci (ulaz)",
       "longitude": 20.556932,
       "latitude": 44.806471,
+      "expected_arrival_seconds": 1740,
       "stop_code": "21412"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Pekara",
       "longitude": 20.562081,
       "latitude": 44.807086,
+      "expected_arrival_seconds": 1800,
       "stop_code": "22189"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Izvorska",
       "longitude": 20.566132,
       "latitude": 44.807557,
+      "expected_arrival_seconds": 1860,
       "stop_code": "21414"
     },
     {
@@ -187,6 +213,7 @@
       "label": "Slanci (škola)",
       "longitude": 20.570742,
       "latitude": 44.808138,
+      "expected_arrival_seconds": 1980,
       "stop_code": "21416"
     },
     {
@@ -194,6 +221,7 @@
       "label": "Veterinarska stanica",
       "longitude": 20.577086,
       "latitude": 44.809116,
+      "expected_arrival_seconds": 2040,
       "stop_code": "21418"
     },
     {
@@ -201,6 +229,7 @@
       "label": "Veliko selo (ulaz)",
       "longitude": 20.585821,
       "latitude": 44.806629,
+      "expected_arrival_seconds": 2100,
       "stop_code": "22852"
     },
     {
@@ -208,6 +237,7 @@
       "label": "Teslina",
       "longitude": 20.589074,
       "latitude": 44.806391,
+      "expected_arrival_seconds": 2160,
       "stop_code": "21420"
     },
     {
@@ -215,6 +245,7 @@
       "label": "Omladinska",
       "longitude": 20.5917546865,
       "latitude": 44.807967938,
+      "expected_arrival_seconds": 2280,
       "stop_code": "21422"
     },
     {
@@ -222,6 +253,7 @@
       "label": "MZ Veliko Selo",
       "longitude": 20.597842,
       "latitude": 44.810709,
+      "expected_arrival_seconds": 2340,
       "stop_code": "21424"
     },
     {
@@ -229,6 +261,7 @@
       "label": "Veliko selo",
       "longitude": 20.601504,
       "latitude": 44.81219,
+      "expected_arrival_seconds": 2400,
       "stop_code": "21426"
     }
   ],
@@ -238,6 +271,7 @@
       "label": "Veliko selo",
       "longitude": 20.601504,
       "latitude": 44.81219,
+      "expected_arrival_seconds": 0,
       "stop_code": "21426"
     },
     {
@@ -245,6 +279,7 @@
       "label": "MZ Veliko Selo",
       "longitude": 20.597633,
       "latitude": 44.810714,
+      "expected_arrival_seconds": 60,
       "stop_code": "21425"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Omladinska",
       "longitude": 20.591626,
       "latitude": 44.808005,
+      "expected_arrival_seconds": 180,
       "stop_code": "21423"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Teslina",
       "longitude": 20.5888418168,
       "latitude": 44.8063685075,
+      "expected_arrival_seconds": 240,
       "stop_code": "21421"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Veliko selo (ulaz)",
       "longitude": 20.58542,
       "latitude": 44.8069,
+      "expected_arrival_seconds": 300,
       "stop_code": "22853"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Veterinarska stanica",
       "longitude": 20.576723,
       "latitude": 44.80913,
+      "expected_arrival_seconds": 360,
       "stop_code": "21419"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Slanci (škola)",
       "longitude": 20.570217,
       "latitude": 44.808059,
+      "expected_arrival_seconds": 480,
       "stop_code": "21417"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Izvorska",
       "longitude": 20.566554,
       "latitude": 44.80774,
+      "expected_arrival_seconds": 540,
       "stop_code": "21415"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Pekara",
       "longitude": 20.561838,
       "latitude": 44.807238,
+      "expected_arrival_seconds": 600,
       "stop_code": "22190"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Slanci (ulaz)",
       "longitude": 20.556524,
       "latitude": 44.806715,
+      "expected_arrival_seconds": 660,
       "stop_code": "21413"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Srpska kruna",
       "longitude": 20.5522498883,
       "latitude": 44.8077935337,
+      "expected_arrival_seconds": 780,
       "stop_code": "22163"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Lešće (ulaz)",
       "longitude": 20.547215,
       "latitude": 44.810517,
+      "expected_arrival_seconds": 840,
       "stop_code": "21410"
     },
     {
@@ -322,6 +367,7 @@
       "label": "Lešće",
       "longitude": 20.542761,
       "latitude": 44.812372,
+      "expected_arrival_seconds": 900,
       "stop_code": "21408"
     },
     {
@@ -329,6 +375,7 @@
       "label": "Novo naselje",
       "longitude": 20.541103,
       "latitude": 44.813914,
+      "expected_arrival_seconds": 960,
       "stop_code": "22501"
     },
     {
@@ -336,6 +383,7 @@
       "label": "Toplana",
       "longitude": 20.536502816,
       "latitude": 44.8148906828,
+      "expected_arrival_seconds": 1080,
       "stop_code": "21406"
     },
     {
@@ -343,6 +391,7 @@
       "label": "Višnjička banja",
       "longitude": 20.53191,
       "latitude": 44.815784,
+      "expected_arrival_seconds": 1140,
       "stop_code": "21404"
     },
     {
@@ -350,6 +399,7 @@
       "label": "Trudbenička",
       "longitude": 20.526885,
       "latitude": 44.81625,
+      "expected_arrival_seconds": 1200,
       "stop_code": "21402"
     },
     {
@@ -357,6 +407,7 @@
       "label": "Rospi ćuprija",
       "longitude": 20.52179,
       "latitude": 44.817967,
+      "expected_arrival_seconds": 1260,
       "stop_code": "20664"
     },
     {
@@ -364,6 +415,7 @@
       "label": "Mirijevski bulevar",
       "longitude": 20.519358,
       "latitude": 44.817708,
+      "expected_arrival_seconds": 1380,
       "stop_code": "20662"
     },
     {
@@ -371,6 +423,7 @@
       "label": "Put za Adu Huju",
       "longitude": 20.51402,
       "latitude": 44.817637,
+      "expected_arrival_seconds": 1440,
       "stop_code": "20660"
     },
     {
@@ -378,6 +431,7 @@
       "label": "Diljska",
       "longitude": 20.509609,
       "latitude": 44.817667,
+      "expected_arrival_seconds": 1500,
       "stop_code": "20658"
     },
     {
@@ -385,6 +439,7 @@
       "label": "Vojvode Micka Krstića",
       "longitude": 20.502874,
       "latitude": 44.817852,
+      "expected_arrival_seconds": 1560,
       "stop_code": "20656"
     },
     {
@@ -392,6 +447,7 @@
       "label": "Vuka Vrčevića",
       "longitude": 20.496692,
       "latitude": 44.817918,
+      "expected_arrival_seconds": 1680,
       "stop_code": "20346"
     },
     {
@@ -399,6 +455,7 @@
       "label": "SUP Palilula",
       "longitude": 20.493796,
       "latitude": 44.81716,
+      "expected_arrival_seconds": 1740,
       "stop_code": "20549"
     },
     {
@@ -406,6 +463,7 @@
       "label": "Omladinski stadion",
       "longitude": 20.490265,
       "latitude": 44.814082,
+      "expected_arrival_seconds": 1800,
       "stop_code": "20550"
     },
     {
@@ -413,6 +471,7 @@
       "label": "Vatrogasna komanda",
       "longitude": 20.487876,
       "latitude": 44.811979,
+      "expected_arrival_seconds": 1860,
       "stop_code": "20077"
     },
     {
@@ -420,6 +479,7 @@
       "label": "Novo groblje",
       "longitude": 20.484683,
       "latitude": 44.809761,
+      "expected_arrival_seconds": 1980,
       "stop_code": "20079"
     },
     {
@@ -427,6 +487,7 @@
       "label": "Dalmatinska",
       "longitude": 20.480414,
       "latitude": 44.807063,
+      "expected_arrival_seconds": 2040,
       "stop_code": "20551"
     },
     {
@@ -434,6 +495,7 @@
       "label": "Tehnički fakulteti",
       "longitude": 20.476285,
       "latitude": 44.805207,
+      "expected_arrival_seconds": 2100,
       "stop_code": "20585"
     },
     {
@@ -441,6 +503,7 @@
       "label": "Pravni fakultet",
       "longitude": 20.472248,
       "latitude": 44.806965,
+      "expected_arrival_seconds": 2160,
       "stop_code": "20583"
     },
     {
@@ -448,6 +511,7 @@
       "label": "Glavna pošta",
       "longitude": 20.467128,
       "latitude": 44.809988,
+      "expected_arrival_seconds": 2280,
       "stop_code": "20535"
     },
     {
@@ -455,6 +519,7 @@
       "label": "Terazije",
       "longitude": 20.4610353,
       "latitude": 44.8133684,
+      "expected_arrival_seconds": 2340,
       "stop_code": "20196"
     },
     {
@@ -462,6 +527,7 @@
       "label": "Trg Republike",
       "longitude": 20.460703,
       "latitude": 44.815517,
+      "expected_arrival_seconds": 2400,
       "stop_code": "20533"
     }
   ]

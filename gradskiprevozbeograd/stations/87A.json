@@ -5,6 +5,7 @@
       "label": "Čukarička padina",
       "longitude": 20.404723,
       "latitude": 44.77801,
+      "expected_arrival_seconds": 0,
       "stop_code": "21005"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Stevana Đurđevića",
       "longitude": 20.40535,
       "latitude": 44.776321,
+      "expected_arrival_seconds": 180,
       "stop_code": "21006"
     },
     {
@@ -19,6 +21,7 @@
       "label": "MZ Čukarička padina",
       "longitude": 20.40829,
       "latitude": 44.77736,
+      "expected_arrival_seconds": 300,
       "stop_code": "20971"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Obalskih radnika",
       "longitude": 20.40982,
       "latitude": 44.781268,
+      "expected_arrival_seconds": 480,
       "stop_code": "20969"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Svetolika Lazarevića Laze",
       "longitude": 20.41263,
       "latitude": 44.784335,
+      "expected_arrival_seconds": 600,
       "stop_code": "20967"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Čukarica",
       "longitude": 20.415076,
       "latitude": 44.786426,
+      "expected_arrival_seconds": 780,
       "stop_code": "21653"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Ada Ciganlija",
       "longitude": 20.4200184945,
       "latitude": 44.7884938958,
+      "expected_arrival_seconds": 900,
       "stop_code": "20503"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Ada Ciganlija",
       "longitude": 20.41933,
       "latitude": 44.788631,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20502"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Kirovljeva",
       "longitude": 20.417836,
       "latitude": 44.783577,
+      "expected_arrival_seconds": 1200,
       "stop_code": "20504"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Škola Josif Pančić",
       "longitude": 20.417185,
       "latitude": 44.780991,
+      "expected_arrival_seconds": 1380,
       "stop_code": "20181"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Dom zdravlja",
       "longitude": 20.4145009809,
       "latitude": 44.7777267163,
+      "expected_arrival_seconds": 1500,
       "stop_code": "20183"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Kijevska",
       "longitude": 20.413588,
       "latitude": 44.775349,
+      "expected_arrival_seconds": 1680,
       "stop_code": "20185"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Trebevićka",
       "longitude": 20.414137,
       "latitude": 44.771236,
+      "expected_arrival_seconds": 1800,
       "stop_code": "20187"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Vodovodska",
       "longitude": 20.412998,
       "latitude": 44.765594,
+      "expected_arrival_seconds": 1980,
       "stop_code": "21000"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Valjevska",
       "longitude": 20.410137,
       "latitude": 44.771215,
+      "expected_arrival_seconds": 2100,
       "stop_code": "21002"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Strugarska",
       "longitude": 20.407221,
       "latitude": 44.777149,
+      "expected_arrival_seconds": 2280,
       "stop_code": "21125"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Čukarička padina",
       "longitude": 20.404723,
       "latitude": 44.77801,
+      "expected_arrival_seconds": 2400,
       "stop_code": "21005"
     }
   ],

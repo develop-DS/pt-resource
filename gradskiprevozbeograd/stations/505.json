@@ -5,6 +5,7 @@
       "label": "Miljakovac 1",
       "longitude": 20.450137,
       "latitude": 44.748131,
+      "expected_arrival_seconds": 0,
       "stop_code": "20874"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Stanka Paunovića",
       "longitude": 20.453565,
       "latitude": 44.748428,
+      "expected_arrival_seconds": 120,
       "stop_code": "20872"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Vareška",
       "longitude": 20.455751,
       "latitude": 44.748941,
+      "expected_arrival_seconds": 180,
       "stop_code": "20870"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Slavoljuba Vuksanovića",
       "longitude": 20.456830443,
       "latitude": 44.7480087653,
+      "expected_arrival_seconds": 300,
       "stop_code": "20899"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Narod. heroja Velizara Stankovića",
       "longitude": 20.458282,
       "latitude": 44.745766,
+      "expected_arrival_seconds": 360,
       "stop_code": "20901"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Miljakovac 2",
       "longitude": 20.460934,
       "latitude": 44.747712,
+      "expected_arrival_seconds": 480,
       "stop_code": "20903"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Nikole Marakovića",
       "longitude": 20.461949,
       "latitude": 44.745749,
+      "expected_arrival_seconds": 540,
       "stop_code": "22086"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Miljakovačka šuma",
       "longitude": 20.463113,
       "latitude": 44.740519,
+      "expected_arrival_seconds": 660,
       "stop_code": "22368"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Miljakovac 3",
       "longitude": 20.463375,
       "latitude": 44.738129,
+      "expected_arrival_seconds": 720,
       "stop_code": "23019"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Miljakovački izvori",
       "longitude": 20.4642511668,
       "latitude": 44.7360270616,
+      "expected_arrival_seconds": 840,
       "stop_code": "22743"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Miljakovačke staze 1",
       "longitude": 20.46703,
       "latitude": 44.73376,
+      "expected_arrival_seconds": 900,
       "stop_code": "22745"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Miljakovačke staze 2",
       "longitude": 20.46985,
       "latitude": 44.731955,
+      "expected_arrival_seconds": 1020,
       "stop_code": "22747"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Miljakovačke staze",
       "longitude": 20.4713776,
       "latitude": 44.7298184,
+      "expected_arrival_seconds": 1080,
       "stop_code": "23217"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Miljakovačke livade",
       "longitude": 20.469156,
       "latitude": 44.728301,
+      "expected_arrival_seconds": 1200,
       "stop_code": "22791"
     }
   ],
@@ -105,6 +119,7 @@
       "label": "Miljakovačke livade",
       "longitude": 20.469494,
       "latitude": 44.728239,
+      "expected_arrival_seconds": 0,
       "stop_code": "22962"
     },
     {
@@ -112,6 +127,7 @@
       "label": "Miljakovačke staze",
       "longitude": 20.4715,
       "latitude": 44.7298,
+      "expected_arrival_seconds": 120,
       "stop_code": "22749"
     },
     {
@@ -119,6 +135,7 @@
       "label": "Miljakovačke staze 2",
       "longitude": 20.469849,
       "latitude": 44.732039,
+      "expected_arrival_seconds": 240,
       "stop_code": "22748"
     },
     {
@@ -126,6 +143,7 @@
       "label": "Miljakovačke staze 1",
       "longitude": 20.466883,
       "latitude": 44.7340684,
+      "expected_arrival_seconds": 300,
       "stop_code": "22746"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Miljakovac 3",
       "longitude": 20.463393,
       "latitude": 44.738149,
+      "expected_arrival_seconds": 420,
       "stop_code": "22744"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Miljakovačka šuma",
       "longitude": 20.463153,
       "latitude": 44.741111,
+      "expected_arrival_seconds": 540,
       "stop_code": "22369"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Nikole Marakovića",
       "longitude": 20.461869,
       "latitude": 44.746156,
+      "expected_arrival_seconds": 660,
       "stop_code": "22087"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Miljakovac 2",
       "longitude": 20.459919,
       "latitude": 44.747726,
+      "expected_arrival_seconds": 780,
       "stop_code": "20904"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Narod. heroja Velizara Stankovića",
       "longitude": 20.458149,
       "latitude": 44.74587,
+      "expected_arrival_seconds": 900,
       "stop_code": "20902"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Slavoljuba Vuksanovića",
       "longitude": 20.4569526037,
       "latitude": 44.7483615714,
+      "expected_arrival_seconds": 960,
       "stop_code": "20900"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Stanka Paunovića",
       "longitude": 20.452168,
       "latitude": 44.748439,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20871"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Miljakovac 1",
       "longitude": 20.449724,
       "latitude": 44.748247,
+      "expected_arrival_seconds": 1200,
       "stop_code": "20873"
     }
   ]

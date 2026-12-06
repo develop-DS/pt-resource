@@ -5,6 +5,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.6928965449,
       "latitude": 44.4393496306,
+      "expected_arrival_seconds": 0,
       "stop_code": "29208"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Crkvenac",
       "longitude": 20.6982253994,
       "latitude": 44.4324773423,
+      "expected_arrival_seconds": 180,
       "stop_code": "28502"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Bataševo",
       "longitude": 20.7019463558,
       "latitude": 44.4243032024,
+      "expected_arrival_seconds": 420,
       "stop_code": "27479"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Put za klisuru",
       "longitude": 20.7502927,
       "latitude": 44.4001152,
+      "expected_arrival_seconds": 600,
       "stop_code": "29536"
     }
   ],
@@ -35,6 +39,7 @@
       "label": "Put za klisuru",
       "longitude": 20.7506311,
       "latitude": 44.4002419,
+      "expected_arrival_seconds": 0,
       "stop_code": "29537"
     },
     {
@@ -42,6 +47,7 @@
       "label": "Bataševo",
       "longitude": 20.7020541601,
       "latitude": 44.4243011258,
+      "expected_arrival_seconds": 180,
       "stop_code": "27480"
     },
     {
@@ -49,6 +55,7 @@
       "label": "Crkvenac",
       "longitude": 20.6982267528,
       "latitude": 44.4329448644,
+      "expected_arrival_seconds": 420,
       "stop_code": "28512"
     },
     {
@@ -56,6 +63,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.6927721715,
       "latitude": 44.4389660336,
+      "expected_arrival_seconds": 600,
       "stop_code": "29209"
     }
   ]

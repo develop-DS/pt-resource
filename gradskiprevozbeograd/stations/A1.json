@@ -5,6 +5,7 @@
       "label": "Trg Slavija",
       "longitude": 20.4656235,
       "latitude": 44.8034854,
+      "expected_arrival_seconds": 0,
       "stop_code": "23147"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Savski trg",
       "longitude": 20.457282,
       "latitude": 44.807624,
+      "expected_arrival_seconds": 360,
       "stop_code": "20069"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Durmitorska",
       "longitude": 20.451025,
       "latitude": 44.8021285,
+      "expected_arrival_seconds": 780,
       "stop_code": "21219"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Sajam",
       "longitude": 20.44137,
       "latitude": 44.796413,
+      "expected_arrival_seconds": 1140,
       "stop_code": "20495"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Beogradska autobuska stanica (ulaz)",
       "longitude": 20.413291,
       "latitude": 44.8049,
+      "expected_arrival_seconds": 1560,
       "stop_code": "22671"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Fontana",
       "longitude": 20.40755,
       "latitude": 44.826703,
+      "expected_arrival_seconds": 1920,
       "stop_code": "20455"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Aerodrom Nikola Tesla (polasci)",
       "longitude": 20.2910514405,
       "latitude": 44.8199455015,
+      "expected_arrival_seconds": 2400,
       "stop_code": "21045"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Aerodrom Nikola Tesla (dolasci)",
       "longitude": 20.2903080225,
       "latitude": 44.8203982299,
+      "expected_arrival_seconds": 2700,
       "stop_code": "22303"
     }
   ],
@@ -63,6 +71,7 @@
       "label": "Aerodrom Nikola Tesla (dolasci)",
       "longitude": 20.2903080225,
       "latitude": 44.8203982299,
+      "expected_arrival_seconds": 0,
       "stop_code": "22303"
     },
     {
@@ -70,6 +79,7 @@
       "label": "Fontana",
       "longitude": 20.409577,
       "latitude": 44.825637,
+      "expected_arrival_seconds": 480,
       "stop_code": "20456"
     },
     {
@@ -77,6 +87,7 @@
       "label": "Železnička stanica Novi Beograd",
       "longitude": 20.418487,
       "latitude": 44.807179,
+      "expected_arrival_seconds": 900,
       "stop_code": "22280"
     },
     {
@@ -84,6 +95,7 @@
       "label": "Sajam",
       "longitude": 20.4421144469,
       "latitude": 44.7963526039,
+      "expected_arrival_seconds": 1380,
       "stop_code": "20496"
     },
     {
@@ -91,6 +103,7 @@
       "label": "Palata pravde",
       "longitude": 20.453866,
       "latitude": 44.804998,
+      "expected_arrival_seconds": 1800,
       "stop_code": "22496"
     },
     {
@@ -98,6 +111,7 @@
       "label": "Savski trg",
       "longitude": 20.457736,
       "latitude": 44.807112,
+      "expected_arrival_seconds": 2280,
       "stop_code": "21218"
     },
     {
@@ -105,6 +119,7 @@
       "label": "Trg Slavija",
       "longitude": 20.4656235,
       "latitude": 44.8034854,
+      "expected_arrival_seconds": 2700,
       "stop_code": "23147"
     }
   ]

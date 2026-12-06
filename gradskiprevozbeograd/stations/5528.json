@@ -5,6 +5,7 @@
       "label": "Barajevo AS",
       "longitude": 20.4132448879,
       "latitude": 44.5798895322,
+      "expected_arrival_seconds": 0,
       "stop_code": "27655"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Boždarevac - Voće",
       "longitude": 20.40188,
       "latitude": 44.5704583,
+      "expected_arrival_seconds": 120,
       "stop_code": "27692"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Boždarevac - Trafo",
       "longitude": 20.3996863212,
       "latitude": 44.5640135981,
+      "expected_arrival_seconds": 240,
       "stop_code": "27702"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Boždarevac - Dom",
       "longitude": 20.3958617,
       "latitude": 44.55583,
+      "expected_arrival_seconds": 420,
       "stop_code": "27694"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Boždarevac - Izlaz",
       "longitude": 20.3858946702,
       "latitude": 44.5526770971,
+      "expected_arrival_seconds": 540,
       "stop_code": "27696"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Veliki Borak - Železnička stanica",
       "longitude": 20.3780367038,
       "latitude": 44.539861994,
+      "expected_arrival_seconds": 660,
       "stop_code": "27717"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Izvor šenj",
       "longitude": 20.365135312,
       "latitude": 44.5338498827,
+      "expected_arrival_seconds": 780,
       "stop_code": "27795"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Igralište",
       "longitude": 20.352883,
       "latitude": 44.536303,
+      "expected_arrival_seconds": 960,
       "stop_code": "27793"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Veliki Borak - Dom",
       "longitude": 20.3501967,
       "latitude": 44.5391017,
+      "expected_arrival_seconds": 1080,
       "stop_code": "27715"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Šiljakovac R",
       "longitude": 20.347872,
       "latitude": 44.547204,
+      "expected_arrival_seconds": 1200,
       "stop_code": "27987"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Čedomira Nikolića - Gajina",
       "longitude": 20.343606,
       "latitude": 44.549042,
+      "expected_arrival_seconds": 1320,
       "stop_code": "27997"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Čedomira Jakovljevića",
       "longitude": 20.340516,
       "latitude": 44.552144,
+      "expected_arrival_seconds": 1440,
       "stop_code": "28005"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Ribnjak",
       "longitude": 20.339489,
       "latitude": 44.555709,
+      "expected_arrival_seconds": 1620,
       "stop_code": "28022"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Trstenička",
       "longitude": 20.336514,
       "latitude": 44.559612,
+      "expected_arrival_seconds": 1740,
       "stop_code": "28025"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Bogoljuba Jovanovića",
       "longitude": 20.335772,
       "latitude": 44.562396,
+      "expected_arrival_seconds": 1860,
       "stop_code": "28021"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Šiljakovac-Centar",
       "longitude": 20.3330401,
       "latitude": 44.56548,
+      "expected_arrival_seconds": 1980,
       "stop_code": "28017"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Žuberak",
       "longitude": 20.3294339369,
       "latitude": 44.5693012314,
+      "expected_arrival_seconds": 2160,
       "stop_code": "28015"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Šiljakovac - Selo",
       "longitude": 20.327668736,
       "latitude": 44.5740220248,
+      "expected_arrival_seconds": 2280,
       "stop_code": "28007"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Šiljakovac (trafo)",
       "longitude": 20.328536,
       "latitude": 44.579703,
+      "expected_arrival_seconds": 2400,
       "stop_code": "28000"
     }
   ],
@@ -140,6 +159,7 @@
       "label": "Šiljakovac (trafo)",
       "longitude": 20.328536,
       "latitude": 44.579703,
+      "expected_arrival_seconds": 0,
       "stop_code": "28000"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Šiljakovac - Selo",
       "longitude": 20.3275331313,
       "latitude": 44.574047568,
+      "expected_arrival_seconds": 120,
       "stop_code": "28006"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Žuberak",
       "longitude": 20.329513,
       "latitude": 44.569157,
+      "expected_arrival_seconds": 240,
       "stop_code": "28014"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Šiljakovac-Centar",
       "longitude": 20.3329462971,
       "latitude": 44.5654049304,
+      "expected_arrival_seconds": 360,
       "stop_code": "28016"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Bogoljuba Jovanovića",
       "longitude": 20.335527,
       "latitude": 44.562469,
+      "expected_arrival_seconds": 480,
       "stop_code": "28020"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Trstenička",
       "longitude": 20.336522,
       "latitude": 44.559452,
+      "expected_arrival_seconds": 600,
       "stop_code": "28026"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Ribnjak",
       "longitude": 20.339017,
       "latitude": 44.555855,
+      "expected_arrival_seconds": 660,
       "stop_code": "28028"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Čedomira Jakovljevića",
       "longitude": 20.340306,
       "latitude": 44.552397,
+      "expected_arrival_seconds": 780,
       "stop_code": "28004"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Čedomira Nikolića - Gajina",
       "longitude": 20.343777,
       "latitude": 44.548848,
+      "expected_arrival_seconds": 900,
       "stop_code": "27996"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Šiljakovac - R",
       "longitude": 20.3481843033,
       "latitude": 44.5470867244,
+      "expected_arrival_seconds": 1020,
       "stop_code": "28010"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Veliki Borak - Okretnica",
       "longitude": 20.3521534379,
       "latitude": 44.5536409388,
+      "expected_arrival_seconds": 1140,
       "stop_code": "27719"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Veliki Borak 1",
       "longitude": 20.3574573856,
       "latitude": 44.5584516605,
+      "expected_arrival_seconds": 1260,
       "stop_code": "27721"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Veliki Borak - Vis",
       "longitude": 20.3634064,
       "latitude": 44.563544,
+      "expected_arrival_seconds": 1380,
       "stop_code": "27713"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Bučije",
       "longitude": 20.3663387971,
       "latitude": 44.56732069,
+      "expected_arrival_seconds": 1500,
       "stop_code": "27708"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Boždarevac - Ulaz",
       "longitude": 20.3720450385,
       "latitude": 44.5621521532,
+      "expected_arrival_seconds": 1620,
       "stop_code": "27704"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Staro selo",
       "longitude": 20.3763111857,
       "latitude": 44.5600107126,
+      "expected_arrival_seconds": 1740,
       "stop_code": "27737"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Boždarevac - Prodavnica",
       "longitude": 20.3820517,
       "latitude": 44.5596683,
+      "expected_arrival_seconds": 1800,
       "stop_code": "27700"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Boždarevac - Mlin",
       "longitude": 20.3869,
       "latitude": 44.55637,
+      "expected_arrival_seconds": 1920,
       "stop_code": "27698"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Boždarevac - Dom",
       "longitude": 20.3959477063,
       "latitude": 44.5557398751,
+      "expected_arrival_seconds": 2040,
       "stop_code": "27695"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Boždarevac - Trafo",
       "longitude": 20.3997271174,
       "latitude": 44.5640562304,
+      "expected_arrival_seconds": 2160,
       "stop_code": "27703"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Boždarevac - Voće",
       "longitude": 20.4020271777,
       "latitude": 44.5705976222,
+      "expected_arrival_seconds": 2280,
       "stop_code": "27693"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Barajevo AS",
       "longitude": 20.4133623218,
       "latitude": 44.5799487351,
+      "expected_arrival_seconds": 2400,
       "stop_code": "27656"
     }
   ]

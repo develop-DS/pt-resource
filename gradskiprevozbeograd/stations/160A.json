@@ -5,6 +5,7 @@
       "label": "Lazarevac AS",
       "longitude": 20.2644309822,
       "latitude": 44.3791319545,
+      "expected_arrival_seconds": 0,
       "stop_code": "27467"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Lazarevac (centar)",
       "longitude": 20.2594119184,
       "latitude": 44.380584447,
+      "expected_arrival_seconds": 120,
       "stop_code": "27451"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Lazarevac - Rampa",
       "longitude": 20.254381565,
       "latitude": 44.386220208,
+      "expected_arrival_seconds": 240,
       "stop_code": "27465"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Šopić - Dom",
       "longitude": 20.2523124196,
       "latitude": 44.391760709,
+      "expected_arrival_seconds": 420,
       "stop_code": "27622"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Šopić - Krivaja",
       "longitude": 20.2580818507,
       "latitude": 44.4031772219,
+      "expected_arrival_seconds": 540,
       "stop_code": "27624"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Šopić (Milana Topalovića)",
       "longitude": 20.264606,
       "latitude": 44.407214,
+      "expected_arrival_seconds": 660,
       "stop_code": "27569"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Staklenik",
       "longitude": 20.2718580521,
       "latitude": 44.4134959338,
+      "expected_arrival_seconds": 780,
       "stop_code": "27578"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Peštan",
       "longitude": 20.2772172843,
       "latitude": 44.4202790936,
+      "expected_arrival_seconds": 900,
       "stop_code": "27544"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Vreoci - Zavod",
       "longitude": 20.279908,
       "latitude": 44.429262,
+      "expected_arrival_seconds": 1080,
       "stop_code": "27485"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Vreoci - Branina prodavnica",
       "longitude": 20.2853286938,
       "latitude": 44.4290850836,
+      "expected_arrival_seconds": 1200,
       "stop_code": "27370"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Medoševac - Groblje",
       "longitude": 20.2980398981,
       "latitude": 44.4209032631,
+      "expected_arrival_seconds": 1320,
       "stop_code": "27518"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Medoševac - Vodovod",
       "longitude": 20.3103617,
       "latitude": 44.4159383,
+      "expected_arrival_seconds": 1440,
       "stop_code": "27516"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Zeoke",
       "longitude": 20.329992,
       "latitude": 44.404393,
+      "expected_arrival_seconds": 1560,
       "stop_code": "27440"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Put za Bistricu",
       "longitude": 20.3535375437,
       "latitude": 44.3976670219,
+      "expected_arrival_seconds": 1740,
       "stop_code": "28001"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Baroševac",
       "longitude": 20.3690543822,
       "latitude": 44.3992403378,
+      "expected_arrival_seconds": 1860,
       "stop_code": "27295"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Ceroviti potok",
       "longitude": 20.3844091748,
       "latitude": 44.3940122866,
+      "expected_arrival_seconds": 1980,
       "stop_code": "27618"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Mali Crljeni",
       "longitude": 20.3938260288,
       "latitude": 44.3889698495,
+      "expected_arrival_seconds": 2100,
       "stop_code": "27511"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Mali Crljeni - Kupatilo",
       "longitude": 20.3973877123,
       "latitude": 44.3864554328,
+      "expected_arrival_seconds": 2220,
       "stop_code": "27508"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Rudovci - Dikovan",
       "longitude": 20.4025052276,
       "latitude": 44.3820386116,
+      "expected_arrival_seconds": 2400,
       "stop_code": "27391"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Prkosava - Kop",
       "longitude": 20.4191617,
       "latitude": 44.3919467,
+      "expected_arrival_seconds": 2520,
       "stop_code": "27554"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Prkosava - Dom",
       "longitude": 20.424010445,
       "latitude": 44.3957552175,
+      "expected_arrival_seconds": 2640,
       "stop_code": "27546"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Prkosava - N. kuće",
       "longitude": 20.4300225564,
       "latitude": 44.395244081,
+      "expected_arrival_seconds": 2760,
       "stop_code": "27550"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Prkosava - Okretnica",
       "longitude": 20.4363862301,
       "latitude": 44.3926485926,
+      "expected_arrival_seconds": 2880,
       "stop_code": "27552"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Prkosava - N. kuće",
       "longitude": 20.4300617,
       "latitude": 44.3952933,
+      "expected_arrival_seconds": 3060,
       "stop_code": "27551"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Strmovo - Okretnica",
       "longitude": 20.412115,
       "latitude": 44.40509,
+      "expected_arrival_seconds": 3180,
       "stop_code": "27592"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Strmovo - Spomenik",
       "longitude": 20.4067933,
       "latitude": 44.4106583,
+      "expected_arrival_seconds": 3300,
       "stop_code": "27596"
     }
   ],
@@ -189,6 +215,7 @@
       "label": "Strmovo - Spomenik",
       "longitude": 20.4068927,
       "latitude": 44.4107521,
+      "expected_arrival_seconds": 0,
       "stop_code": "27595"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Strmovo - Okretnica",
       "longitude": 20.4123498595,
       "latitude": 44.405120419,
+      "expected_arrival_seconds": 120,
       "stop_code": "27591"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Prkosava - N. kuće",
       "longitude": 20.4300225564,
       "latitude": 44.395244081,
+      "expected_arrival_seconds": 240,
       "stop_code": "27550"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Prkosava - Okretnica",
       "longitude": 20.4363862301,
       "latitude": 44.3926485926,
+      "expected_arrival_seconds": 420,
       "stop_code": "27552"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Prkosava - N. kuće",
       "longitude": 20.4300617,
       "latitude": 44.3952933,
+      "expected_arrival_seconds": 540,
       "stop_code": "27551"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Prkosava - Dom",
       "longitude": 20.4240041491,
       "latitude": 44.3958040495,
+      "expected_arrival_seconds": 660,
       "stop_code": "27547"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Prkosava - Kop",
       "longitude": 20.41909,
       "latitude": 44.3918417,
+      "expected_arrival_seconds": 780,
       "stop_code": "27555"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Rudovci - Dikovan",
       "longitude": 20.4027983,
       "latitude": 44.3817733,
+      "expected_arrival_seconds": 900,
       "stop_code": "27392"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Mali Crljeni - Kupatilo",
       "longitude": 20.3975888411,
       "latitude": 44.3864009584,
+      "expected_arrival_seconds": 1080,
       "stop_code": "27509"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Mali Crljeni",
       "longitude": 20.3939208399,
       "latitude": 44.3890198434,
+      "expected_arrival_seconds": 1200,
       "stop_code": "27510"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Ceroviti potok",
       "longitude": 20.3843683,
       "latitude": 44.3941483,
+      "expected_arrival_seconds": 1320,
       "stop_code": "27619"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Baroševac",
       "longitude": 20.36912567,
       "latitude": 44.3993564983,
+      "expected_arrival_seconds": 1440,
       "stop_code": "27296"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Put za Bistricu",
       "longitude": 20.3535584211,
       "latitude": 44.3977795402,
+      "expected_arrival_seconds": 1560,
       "stop_code": "28024"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Zeoke",
       "longitude": 20.330482,
       "latitude": 44.40446,
+      "expected_arrival_seconds": 1740,
       "stop_code": "27441"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Medoševac - Vodovod",
       "longitude": 20.3100620994,
       "latitude": 44.4160053045,
+      "expected_arrival_seconds": 1860,
       "stop_code": "27517"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Medoševac - Groblje",
       "longitude": 20.297995,
       "latitude": 44.4209867,
+      "expected_arrival_seconds": 1980,
       "stop_code": "27519"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Vreoci - Branina prodavnica",
       "longitude": 20.2852107288,
       "latitude": 44.4292756465,
+      "expected_arrival_seconds": 2100,
       "stop_code": "27371"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Vreoci - Zavod",
       "longitude": 20.2790811748,
       "latitude": 44.4286475662,
+      "expected_arrival_seconds": 2220,
       "stop_code": "27423"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Peštan",
       "longitude": 20.2771203938,
       "latitude": 44.4204614892,
+      "expected_arrival_seconds": 2400,
       "stop_code": "27545"
     },
     {
@@ -322,6 +367,7 @@
       "label": "Staklenik",
       "longitude": 20.2715513503,
       "latitude": 44.4133868287,
+      "expected_arrival_seconds": 2520,
       "stop_code": "27579"
     },
     {
@@ -329,6 +375,7 @@
       "label": "Šopić (Milana Topalovića)",
       "longitude": 20.264438,
       "latitude": 44.40709,
+      "expected_arrival_seconds": 2640,
       "stop_code": "27580"
     },
     {
@@ -336,6 +383,7 @@
       "label": "Šopić - Krivaja",
       "longitude": 20.2565871435,
       "latitude": 44.4020199963,
+      "expected_arrival_seconds": 2760,
       "stop_code": "27625"
     },
     {
@@ -343,6 +391,7 @@
       "label": "Šopić - Dom",
       "longitude": 20.252092538,
       "latitude": 44.3923601276,
+      "expected_arrival_seconds": 2880,
       "stop_code": "27623"
     },
     {
@@ -350,6 +399,7 @@
       "label": "Lazarevac - Rampa",
       "longitude": 20.253844408,
       "latitude": 44.3866537072,
+      "expected_arrival_seconds": 3060,
       "stop_code": "27466"
     },
     {
@@ -357,6 +407,7 @@
       "label": "Lazarevac (centar)",
       "longitude": 20.2594535951,
       "latitude": 44.3803917215,
+      "expected_arrival_seconds": 3180,
       "stop_code": "27452"
     },
     {
@@ -364,6 +415,7 @@
       "label": "Lazarevac AS",
       "longitude": 20.2645948393,
       "latitude": 44.3790981385,
+      "expected_arrival_seconds": 3300,
       "stop_code": "27468"
     }
   ]

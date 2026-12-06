@@ -5,6 +5,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.692476,
       "latitude": 44.439839,
+      "expected_arrival_seconds": 0,
       "stop_code": "28343"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Petar Drapšin",
       "longitude": 20.686711443,
       "latitude": 44.448419155,
+      "expected_arrival_seconds": 120,
       "stop_code": "28390"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Rajkovačka tabla",
       "longitude": 20.680255,
       "latitude": 44.4531917,
+      "expected_arrival_seconds": 300,
       "stop_code": "28424"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Stanoja Bugarskog",
       "longitude": 20.6702999663,
       "latitude": 44.4613755435,
+      "expected_arrival_seconds": 420,
       "stop_code": "28469"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Ciglana",
       "longitude": 20.6675167,
       "latitude": 44.46623,
+      "expected_arrival_seconds": 540,
       "stop_code": "28498"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Vlaško polje (centar)",
       "longitude": 20.6655411,
       "latitude": 44.47441,
+      "expected_arrival_seconds": 720,
       "stop_code": "28345"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Vrbica",
       "longitude": 20.6543983,
       "latitude": 44.4690367,
+      "expected_arrival_seconds": 840,
       "stop_code": "28118"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Grobić",
       "longitude": 20.6440033,
       "latitude": 44.4708633,
+      "expected_arrival_seconds": 960,
       "stop_code": "28137"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Amerić - Škola",
       "longitude": 20.638502,
       "latitude": 44.470437,
+      "expected_arrival_seconds": 1080,
       "stop_code": "28031"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Amerić 1",
       "longitude": 20.6330714,
       "latitude": 44.4688975,
+      "expected_arrival_seconds": 1260,
       "stop_code": "28033"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Crkva",
       "longitude": 20.62489,
       "latitude": 44.4742917,
+      "expected_arrival_seconds": 1380,
       "stop_code": "28500"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Žojina kapija",
       "longitude": 20.63279,
       "latitude": 44.480376,
+      "expected_arrival_seconds": 1500,
       "stop_code": "28175"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Amerić Gaj",
       "longitude": 20.62846,
       "latitude": 44.4824,
+      "expected_arrival_seconds": 1680,
       "stop_code": "29759"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Amerić - Trafo stanica",
       "longitude": 20.6260654616,
       "latitude": 44.4830710959,
+      "expected_arrival_seconds": 1800,
       "stop_code": "29784"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Amerić 2 - Okretnica",
       "longitude": 20.6204233,
       "latitude": 44.4808283,
+      "expected_arrival_seconds": 1920,
       "stop_code": "28035"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Amerić - Trafo stanica",
       "longitude": 20.6260640899,
       "latitude": 44.4830232999,
+      "expected_arrival_seconds": 2100,
       "stop_code": "29785"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Amerić Gaj",
       "longitude": 20.62879,
       "latitude": 44.48229,
+      "expected_arrival_seconds": 2220,
       "stop_code": "29776"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Žojina kapija",
       "longitude": 20.633323,
       "latitude": 44.48,
+      "expected_arrival_seconds": 2340,
       "stop_code": "28176"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Bakčine",
       "longitude": 20.642645,
       "latitude": 44.4816083,
+      "expected_arrival_seconds": 2520,
       "stop_code": "28046"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Limar",
       "longitude": 20.6429167,
       "latitude": 44.48162,
+      "expected_arrival_seconds": 2640,
       "stop_code": "28294"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Vlaško polje - Železnička stanica",
       "longitude": 20.6606504865,
       "latitude": 44.4810441808,
+      "expected_arrival_seconds": 2760,
       "stop_code": "29361"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Vlaško polje (centar)",
       "longitude": 20.6654447669,
       "latitude": 44.4742509275,
+      "expected_arrival_seconds": 2880,
       "stop_code": "28346"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Ciglana",
       "longitude": 20.6676583,
       "latitude": 44.465865,
+      "expected_arrival_seconds": 3060,
       "stop_code": "28499"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Stanoja Bugarskog",
       "longitude": 20.6711322243,
       "latitude": 44.4606444515,
+      "expected_arrival_seconds": 3180,
       "stop_code": "28468"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Rajkovačka tabla",
       "longitude": 20.6804867,
       "latitude": 44.4529533,
+      "expected_arrival_seconds": 3300,
       "stop_code": "28425"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Petar Drapšin",
       "longitude": 20.6866908896,
       "latitude": 44.4481184029,
+      "expected_arrival_seconds": 3480,
       "stop_code": "29591"
     },
     {
@@ -187,6 +213,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.6920445245,
       "latitude": 44.4398051069,
+      "expected_arrival_seconds": 3600,
       "stop_code": "28344"
     }
   ],

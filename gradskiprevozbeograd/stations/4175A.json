@@ -5,6 +5,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.692476,
       "latitude": 44.439839,
+      "expected_arrival_seconds": 0,
       "stop_code": "28343"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Petar Drapšin",
       "longitude": 20.686711443,
       "latitude": 44.448419155,
+      "expected_arrival_seconds": 120,
       "stop_code": "28390"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Rajkovačka tabla",
       "longitude": 20.680255,
       "latitude": 44.4531917,
+      "expected_arrival_seconds": 180,
       "stop_code": "28424"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Stanoja Bugarskog",
       "longitude": 20.6702999663,
       "latitude": 44.4613755435,
+      "expected_arrival_seconds": 300,
       "stop_code": "28469"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Lug",
       "longitude": 20.65539,
       "latitude": 44.460189,
+      "expected_arrival_seconds": 360,
       "stop_code": "28223"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Janoševića put",
       "longitude": 20.6535217,
       "latitude": 44.4585983,
+      "expected_arrival_seconds": 480,
       "stop_code": "28221"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Vrbica (vojska)",
       "longitude": 20.6511733,
       "latitude": 44.456845,
+      "expected_arrival_seconds": 540,
       "stop_code": "28116"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Janoševića put",
       "longitude": 20.6534413761,
       "latitude": 44.4586704066,
+      "expected_arrival_seconds": 660,
       "stop_code": "28222"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Lug",
       "longitude": 20.655432,
       "latitude": 44.46015,
+      "expected_arrival_seconds": 780,
       "stop_code": "28224"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Lipa",
       "longitude": 20.6774732679,
       "latitude": 44.4623317394,
+      "expected_arrival_seconds": 840,
       "stop_code": "29024"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Rajkovac",
       "longitude": 20.683742,
       "latitude": 44.464458,
+      "expected_arrival_seconds": 960,
       "stop_code": "28422"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Žujovići - Okretnica",
       "longitude": 20.6899831,
       "latitude": 44.4698187,
+      "expected_arrival_seconds": 1020,
       "stop_code": "28180"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Rajkovac - Milenkovići",
       "longitude": 20.6823867,
       "latitude": 44.460755,
+      "expected_arrival_seconds": 1140,
       "stop_code": "28420"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Đeram",
       "longitude": 20.6812933,
       "latitude": 44.456955,
+      "expected_arrival_seconds": 1200,
       "stop_code": "28160"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Rajkovački put",
       "longitude": 20.68104,
       "latitude": 44.4524556,
+      "expected_arrival_seconds": 1320,
       "stop_code": "28429"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Petar Drapšin",
       "longitude": 20.6866908896,
       "latitude": 44.4481184029,
+      "expected_arrival_seconds": 1380,
       "stop_code": "29591"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.6920445245,
       "latitude": 44.4398051069,
+      "expected_arrival_seconds": 1500,
       "stop_code": "28344"
     }
   ],
@@ -126,6 +143,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.692476,
       "latitude": 44.439839,
+      "expected_arrival_seconds": 0,
       "stop_code": "28343"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Petar Drapšin",
       "longitude": 20.686711443,
       "latitude": 44.448419155,
+      "expected_arrival_seconds": 120,
       "stop_code": "28390"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Rajkovački put",
       "longitude": 20.6810015,
       "latitude": 44.4530322,
+      "expected_arrival_seconds": 180,
       "stop_code": "28426"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Đeram",
       "longitude": 20.6813717,
       "latitude": 44.45708,
+      "expected_arrival_seconds": 300,
       "stop_code": "28157"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Rajkovac - Milenkovići",
       "longitude": 20.6824718,
       "latitude": 44.4607464,
+      "expected_arrival_seconds": 420,
       "stop_code": "28421"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Rajkovac",
       "longitude": 20.683742,
       "latitude": 44.464458,
+      "expected_arrival_seconds": 480,
       "stop_code": "28422"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Žujovići - Okretnica",
       "longitude": 20.6899831,
       "latitude": 44.4698187,
+      "expected_arrival_seconds": 600,
       "stop_code": "28180"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Rajkovac",
       "longitude": 20.6835596822,
       "latitude": 44.4644423442,
+      "expected_arrival_seconds": 720,
       "stop_code": "28423"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Lipa",
       "longitude": 20.6773957,
       "latitude": 44.4623141,
+      "expected_arrival_seconds": 780,
       "stop_code": "29425"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Lug",
       "longitude": 20.65539,
       "latitude": 44.460189,
+      "expected_arrival_seconds": 900,
       "stop_code": "28223"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Janoševića put",
       "longitude": 20.6535217,
       "latitude": 44.4585983,
+      "expected_arrival_seconds": 960,
       "stop_code": "28221"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Vrbica (vojska)",
       "longitude": 20.6511733,
       "latitude": 44.456845,
+      "expected_arrival_seconds": 1080,
       "stop_code": "28116"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Janoševića put",
       "longitude": 20.6534413761,
       "latitude": 44.4586704066,
+      "expected_arrival_seconds": 1200,
       "stop_code": "28222"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Lug",
       "longitude": 20.655432,
       "latitude": 44.46015,
+      "expected_arrival_seconds": 1260,
       "stop_code": "28224"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Stanoja Bugarskog",
       "longitude": 20.6711322243,
       "latitude": 44.4606444515,
+      "expected_arrival_seconds": 1380,
       "stop_code": "28468"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Rajkovački put",
       "longitude": 20.68104,
       "latitude": 44.4524556,
+      "expected_arrival_seconds": 1500,
       "stop_code": "28429"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Petar Drapšin",
       "longitude": 20.6866908896,
       "latitude": 44.4481184029,
+      "expected_arrival_seconds": 1560,
       "stop_code": "29591"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.6920445245,
       "latitude": 44.4398051069,
+      "expected_arrival_seconds": 1680,
       "stop_code": "28344"
     }
   ]

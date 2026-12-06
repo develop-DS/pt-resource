@@ -5,6 +5,7 @@
       "label": "Barajevo AS",
       "longitude": 20.4132448879,
       "latitude": 44.5798895322,
+      "expected_arrival_seconds": 0,
       "stop_code": "27655"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Barajevo - Centar",
       "longitude": 20.4156100056,
       "latitude": 44.5780039369,
+      "expected_arrival_seconds": 60,
       "stop_code": "27651"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Barajevo (Miodraga Vukovića)",
       "longitude": 20.4224083,
       "latitude": 44.5823067,
+      "expected_arrival_seconds": 180,
       "stop_code": "27653"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Karaula R",
       "longitude": 20.429049,
       "latitude": 44.588533,
+      "expected_arrival_seconds": 240,
       "stop_code": "27805"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Put za jezero",
       "longitude": 20.4356,
       "latitude": 44.58777,
+      "expected_arrival_seconds": 300,
       "stop_code": "27854"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Karaula - Ulaz",
       "longitude": 20.443445,
       "latitude": 44.587818,
+      "expected_arrival_seconds": 360,
       "stop_code": "27802"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Karaula - Ivkovića kraj",
       "longitude": 20.4481317,
       "latitude": 44.58895,
+      "expected_arrival_seconds": 480,
       "stop_code": "27800"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Stražarija",
       "longitude": 20.4524698312,
       "latitude": 44.5902647584,
+      "expected_arrival_seconds": 540,
       "stop_code": "27980"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Stražarija - Mlekara",
       "longitude": 20.4620436,
       "latitude": 44.5940456,
+      "expected_arrival_seconds": 600,
       "stop_code": "27976"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Stražarija brdo",
       "longitude": 20.464091846,
       "latitude": 44.5967212496,
+      "expected_arrival_seconds": 660,
       "stop_code": "27979"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Auto servis Neša",
       "longitude": 20.4679467,
       "latitude": 44.6002667,
+      "expected_arrival_seconds": 780,
       "stop_code": "27645"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Srednji kraj - Okretnica",
       "longitude": 20.454449086,
       "latitude": 44.6009483551,
+      "expected_arrival_seconds": 840,
       "stop_code": "27962"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Srednji kraj - Škola",
       "longitude": 20.449585,
       "latitude": 44.6003917,
+      "expected_arrival_seconds": 900,
       "stop_code": "27959"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Crkva Sv.Nikole",
       "longitude": 20.4465753,
       "latitude": 44.5991582,
+      "expected_arrival_seconds": 960,
       "stop_code": "27967"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Srednji kraj - Šuma",
       "longitude": 20.4407733,
       "latitude": 44.5983017,
+      "expected_arrival_seconds": 1080,
       "stop_code": "27961"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Srednji kraj - Ulaz",
       "longitude": 20.4340583,
       "latitude": 44.5942167,
+      "expected_arrival_seconds": 1140,
       "stop_code": "27957"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Srednji kraj",
       "longitude": 20.428701,
       "latitude": 44.591139,
+      "expected_arrival_seconds": 1200,
       "stop_code": "22697"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Karaula",
       "longitude": 20.428713,
       "latitude": 44.588896,
+      "expected_arrival_seconds": 1260,
       "stop_code": "22699"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Barajevo (Miodraga Vukovića)",
       "longitude": 20.4226217,
       "latitude": 44.5825067,
+      "expected_arrival_seconds": 1380,
       "stop_code": "27654"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Barajevo - Centar",
       "longitude": 20.4151861282,
       "latitude": 44.5780030448,
+      "expected_arrival_seconds": 1440,
       "stop_code": "27652"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Barajevo AS",
       "longitude": 20.4133623218,
       "latitude": 44.5799487351,
+      "expected_arrival_seconds": 1500,
       "stop_code": "27656"
     }
   ],

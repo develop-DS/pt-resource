@@ -5,6 +5,7 @@
       "label": "Sopot AS",
       "longitude": 20.5771405162,
       "latitude": 44.5224768498,
+      "expected_arrival_seconds": 0,
       "stop_code": "27093"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Pijaca",
       "longitude": 20.5839646356,
       "latitude": 44.5262315288,
+      "expected_arrival_seconds": 60,
       "stop_code": "27178"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Vojska",
       "longitude": 20.5928786736,
       "latitude": 44.5270394609,
+      "expected_arrival_seconds": 180,
       "stop_code": "28550"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Đurinci - Železnička stanica",
       "longitude": 20.6104538718,
       "latitude": 44.523551509,
+      "expected_arrival_seconds": 300,
       "stop_code": "28578"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Đurinci - Izlaz",
       "longitude": 20.6236698926,
       "latitude": 44.5159177382,
+      "expected_arrival_seconds": 420,
       "stop_code": "28577"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Trnava",
       "longitude": 20.6455496411,
       "latitude": 44.4995411747,
+      "expected_arrival_seconds": 600,
       "stop_code": "28722"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Mali Požarevac - Raskrsnica",
       "longitude": 20.66827,
       "latitude": 44.5594633,
+      "expected_arrival_seconds": 1080,
       "stop_code": "28620"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Senaja ulaz",
       "longitude": 20.672215,
       "latitude": 44.5550033,
+      "expected_arrival_seconds": 1200,
       "stop_code": "28691"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Senaja",
       "longitude": 20.667405,
       "latitude": 44.545921,
+      "expected_arrival_seconds": 1320,
       "stop_code": "29647"
     }
   ],

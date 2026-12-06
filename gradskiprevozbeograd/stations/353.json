@@ -5,6 +5,7 @@
       "label": "Dražanj - Okretnica",
       "longitude": 20.6721191,
       "latitude": 44.5846449,
+      "expected_arrival_seconds": 0,
       "stop_code": "29408"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Dražanj - Škola",
       "longitude": 20.6820831834,
       "latitude": 44.5848279013,
+      "expected_arrival_seconds": 120,
       "stop_code": "29415"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Dražanj - Centar",
       "longitude": 20.689005,
       "latitude": 44.5848417,
+      "expected_arrival_seconds": 180,
       "stop_code": "29767"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Dražanj - Ulaz",
       "longitude": 20.69466,
       "latitude": 44.5816,
+      "expected_arrival_seconds": 240,
       "stop_code": "29413"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Umčari izlaz",
       "longitude": 20.7229183,
       "latitude": 44.5790867,
+      "expected_arrival_seconds": 480,
       "stop_code": "29722"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Umčari - Crkva",
       "longitude": 20.7289683,
       "latitude": 44.5835683,
+      "expected_arrival_seconds": 720,
       "stop_code": "29716"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Umčari centar odlazna",
       "longitude": 20.7360830652,
       "latitude": 44.5830609857,
+      "expected_arrival_seconds": 780,
       "stop_code": "29725"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Miloša Obrenovića",
       "longitude": 20.746382,
       "latitude": 44.582377,
+      "expected_arrival_seconds": 840,
       "stop_code": "29441"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Prodavnica - Donji kraj",
       "longitude": 20.7543292,
       "latitude": 44.5837918313,
+      "expected_arrival_seconds": 900,
       "stop_code": "29603"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Umčari - Donji kraj - Škola",
       "longitude": 20.7644573,
       "latitude": 44.5846546,
+      "expected_arrival_seconds": 960,
       "stop_code": "29713"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Živkovac - Ulaz",
       "longitude": 20.7712683,
       "latitude": 44.5859733,
+      "expected_arrival_seconds": 1020,
       "stop_code": "29450"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Živkovac (Mač. brest)",
       "longitude": 20.7932424399,
       "latitude": 44.5881829045,
+      "expected_arrival_seconds": 1140,
       "stop_code": "29453"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Živkovac - Prodavnica",
       "longitude": 20.8020667,
       "latitude": 44.5888933,
+      "expected_arrival_seconds": 1200,
       "stop_code": "29447"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Živkovac - Stara O",
       "longitude": 20.8082865,
       "latitude": 44.5901873,
+      "expected_arrival_seconds": 1260,
       "stop_code": "29448"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Živkovac okretnica",
       "longitude": 20.815985,
       "latitude": 44.5930083,
+      "expected_arrival_seconds": 1320,
       "stop_code": "29443"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Živkovac - Stara O",
       "longitude": 20.8084372,
       "latitude": 44.590327,
+      "expected_arrival_seconds": 1380,
       "stop_code": "29449"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Živkovac - Prodavnica",
       "longitude": 20.8023767,
       "latitude": 44.5888217,
+      "expected_arrival_seconds": 1440,
       "stop_code": "29446"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Živkovac (Mač. brest)",
       "longitude": 20.7931423,
       "latitude": 44.58817,
+      "expected_arrival_seconds": 1500,
       "stop_code": "29452"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Živkovac - Ulaz",
       "longitude": 20.7716483,
       "latitude": 44.586055,
+      "expected_arrival_seconds": 1620,
       "stop_code": "29451"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Umčari - Donji kraj - Škola",
       "longitude": 20.7645074,
       "latitude": 44.5847109,
+      "expected_arrival_seconds": 1680,
       "stop_code": "29714"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Prodavnica - Donji kraj",
       "longitude": 20.7545317,
       "latitude": 44.5838367,
+      "expected_arrival_seconds": 1740,
       "stop_code": "29604"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Miloša Obrenovića",
       "longitude": 20.7469053178,
       "latitude": 44.5825113161,
+      "expected_arrival_seconds": 1800,
       "stop_code": "29442"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Umčari centar odlazna",
       "longitude": 20.736558,
       "latitude": 44.582951,
+      "expected_arrival_seconds": 1860,
       "stop_code": "29765"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Umčari - Ambulanta",
       "longitude": 20.7389533,
       "latitude": 44.5794217,
+      "expected_arrival_seconds": 2220,
       "stop_code": "29712"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Umčari R AP",
       "longitude": 20.7446841197,
       "latitude": 44.5755696448,
+      "expected_arrival_seconds": 2280,
       "stop_code": "29723"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Šumice",
       "longitude": 20.5004567,
       "latitude": 44.7837483,
+      "expected_arrival_seconds": 4080,
       "stop_code": "29735"
     }
   ],

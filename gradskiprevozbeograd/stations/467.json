@@ -5,6 +5,7 @@
       "label": "Vrčin (Avalski put)",
       "longitude": 20.5438779381,
       "latitude": 44.6627258712,
+      "expected_arrival_seconds": 0,
       "stop_code": "29495"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Solinska bara",
       "longitude": 20.5514211552,
       "latitude": 44.6616052402,
+      "expected_arrival_seconds": 120,
       "stop_code": "29564"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Jaričište (Stepe Stepanovića)",
       "longitude": 20.5579899761,
       "latitude": 44.6608824553,
+      "expected_arrival_seconds": 180,
       "stop_code": "29548"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Feroplast",
       "longitude": 20.5651093822,
       "latitude": 44.6623980295,
+      "expected_arrival_seconds": 300,
       "stop_code": "29727"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Jaričište (Petra Kočića)",
       "longitude": 20.5701994466,
       "latitude": 44.6623842055,
+      "expected_arrival_seconds": 420,
       "stop_code": "29770"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Jaričište (pruga)",
       "longitude": 20.5772217,
       "latitude": 44.6629133,
+      "expected_arrival_seconds": 480,
       "stop_code": "29372"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Stadion",
       "longitude": 20.5851174601,
       "latitude": 44.6650236471,
+      "expected_arrival_seconds": 600,
       "stop_code": "29382"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Vrčin - Centar",
       "longitude": 20.5918118019,
       "latitude": 44.6632859132,
+      "expected_arrival_seconds": 660,
       "stop_code": "29379"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Save Kovačevića",
       "longitude": 20.5944544988,
       "latitude": 44.6678604386,
+      "expected_arrival_seconds": 780,
       "stop_code": "29381"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Vrčin",
       "longitude": 20.596047,
       "latitude": 44.671607,
+      "expected_arrival_seconds": 900,
       "stop_code": "22818"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Vrčin - Nadvožnjak",
       "longitude": 20.602332,
       "latitude": 44.674808,
+      "expected_arrival_seconds": 960,
       "stop_code": "22816"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Vrčin gornji kraj",
       "longitude": 20.615485,
       "latitude": 44.675727,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22814"
     },
     {
@@ -89,6 +101,7 @@
       "label": "17. januara",
       "longitude": 20.622437,
       "latitude": 44.678671,
+      "expected_arrival_seconds": 1200,
       "stop_code": "22812"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Janković kraj",
       "longitude": 20.6280769737,
       "latitude": 44.6790487021,
+      "expected_arrival_seconds": 1260,
       "stop_code": "22810"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Zaklopača (Ćelije)",
       "longitude": 20.648793411,
       "latitude": 44.6783429795,
+      "expected_arrival_seconds": 1380,
       "stop_code": "22808"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Zaklopača",
       "longitude": 20.652799,
       "latitude": 44.675405,
+      "expected_arrival_seconds": 1500,
       "stop_code": "21512"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Crkva Sv. Trojice",
       "longitude": 20.6564876466,
       "latitude": 44.6754088609,
+      "expected_arrival_seconds": 1560,
       "stop_code": "21510"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Dom kulture",
       "longitude": 20.660927319,
       "latitude": 44.6764412256,
+      "expected_arrival_seconds": 1680,
       "stop_code": "21508"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Trafostanica",
       "longitude": 20.6626014742,
       "latitude": 44.6801864963,
+      "expected_arrival_seconds": 1740,
       "stop_code": "21506"
     },
     {
@@ -138,6 +157,7 @@
       "label": "4. jula",
       "longitude": 20.6620459802,
       "latitude": 44.6851046599,
+      "expected_arrival_seconds": 1860,
       "stop_code": "21504"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Put za Zaklopaču",
       "longitude": 20.6691591412,
       "latitude": 44.6974350664,
+      "expected_arrival_seconds": 1980,
       "stop_code": "21466"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Šumadijska",
       "longitude": 20.7162556411,
       "latitude": 44.6736039315,
+      "expected_arrival_seconds": 2220,
       "stop_code": "21478"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Alaska koliba",
       "longitude": 20.7350708,
       "latitude": 44.6622188,
+      "expected_arrival_seconds": 2340,
       "stop_code": "29304"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Brestovik - Vikend naselje",
       "longitude": 20.7457883,
       "latitude": 44.6559417,
+      "expected_arrival_seconds": 2400,
       "stop_code": "29326"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Brestovik R",
       "longitude": 20.7579679,
       "latitude": 44.64764,
+      "expected_arrival_seconds": 2460,
       "stop_code": "29332"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Institut",
       "longitude": 20.7512583,
       "latitude": 44.64224,
+      "expected_arrival_seconds": 2520,
       "stop_code": "29489"
     },
     {
@@ -187,6 +213,7 @@
       "label": "Bukovača 2",
       "longitude": 20.7422617,
       "latitude": 44.6215783,
+      "expected_arrival_seconds": 2640,
       "stop_code": "29340"
     },
     {
@@ -194,6 +221,7 @@
       "label": "Trajna jaruga - Okretnica",
       "longitude": 20.7653259189,
       "latitude": 44.6224104972,
+      "expected_arrival_seconds": 2760,
       "stop_code": "29694"
     },
     {
@@ -201,6 +229,7 @@
       "label": "Kamendol - Centar",
       "longitude": 20.7554017,
       "latitude": 44.6139833,
+      "expected_arrival_seconds": 2820,
       "stop_code": "29502"
     },
     {
@@ -208,6 +237,7 @@
       "label": "Kamendol - Izlaz - Pesak",
       "longitude": 20.7456597669,
       "latitude": 44.6108069417,
+      "expected_arrival_seconds": 2880,
       "stop_code": "29500"
     },
     {
@@ -215,6 +245,7 @@
       "label": "Kamendol R",
       "longitude": 20.7279615993,
       "latitude": 44.6149538012,
+      "expected_arrival_seconds": 2940,
       "stop_code": "29505"
     },
     {
@@ -222,6 +253,7 @@
       "label": "Pudarci - Trafo",
       "longitude": 20.7240033,
       "latitude": 44.61313,
+      "expected_arrival_seconds": 3060,
       "stop_code": "29608"
     },
     {
@@ -229,6 +261,7 @@
       "label": "Ilinski kraj - Ulaz",
       "longitude": 20.71928,
       "latitude": 44.6100321,
+      "expected_arrival_seconds": 3120,
       "stop_code": "29488"
     },
     {
@@ -236,6 +269,7 @@
       "label": "Ilinski kraj - Okretnica",
       "longitude": 20.7128617,
       "latitude": 44.5970083,
+      "expected_arrival_seconds": 3240,
       "stop_code": "29483"
     }
   ],
@@ -245,6 +279,7 @@
       "label": "Ilinski kraj - Okretnica",
       "longitude": 20.7128617,
       "latitude": 44.5970083,
+      "expected_arrival_seconds": 0,
       "stop_code": "29483"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Ilinski kraj - Ulaz",
       "longitude": 20.719175,
       "latitude": 44.6100633,
+      "expected_arrival_seconds": 120,
       "stop_code": "29487"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Pudarci - Trafo",
       "longitude": 20.7241467,
       "latitude": 44.6134667,
+      "expected_arrival_seconds": 180,
       "stop_code": "29607"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Kamendol R",
       "longitude": 20.728255,
       "latitude": 44.61492,
+      "expected_arrival_seconds": 300,
       "stop_code": "29503"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Kamendol ulaz - Pesak",
       "longitude": 20.74548,
       "latitude": 44.6107383,
+      "expected_arrival_seconds": 360,
       "stop_code": "29506"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Kamendol - Centar",
       "longitude": 20.75553,
       "latitude": 44.6139683,
+      "expected_arrival_seconds": 480,
       "stop_code": "29501"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Trajna jaruga - Okretnica",
       "longitude": 20.7651333,
       "latitude": 44.6223683,
+      "expected_arrival_seconds": 540,
       "stop_code": "29695"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Bukovača",
       "longitude": 20.7421333,
       "latitude": 44.62187,
+      "expected_arrival_seconds": 660,
       "stop_code": "29337"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Institut",
       "longitude": 20.751345,
       "latitude": 44.64232,
+      "expected_arrival_seconds": 780,
       "stop_code": "29491"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Brestovik R",
       "longitude": 20.7579115687,
       "latitude": 44.6475399117,
+      "expected_arrival_seconds": 840,
       "stop_code": "29333"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Brestovik - Vikend naselje",
       "longitude": 20.7456067,
       "latitude": 44.6562467,
+      "expected_arrival_seconds": 900,
       "stop_code": "29327"
     },
     {
@@ -322,6 +367,7 @@
       "label": "Alaska koliba",
       "longitude": 20.7349417,
       "latitude": 44.6623383,
+      "expected_arrival_seconds": 1020,
       "stop_code": "29305"
     },
     {
@@ -329,6 +375,7 @@
       "label": "Šumadijska",
       "longitude": 20.715613,
       "latitude": 44.674206,
+      "expected_arrival_seconds": 1140,
       "stop_code": "21479"
     },
     {
@@ -336,6 +383,7 @@
       "label": "Put za Zaklopaču",
       "longitude": 20.6683072166,
       "latitude": 44.6974998961,
+      "expected_arrival_seconds": 1320,
       "stop_code": "21497"
     },
     {
@@ -343,6 +391,7 @@
       "label": "4. jula",
       "longitude": 20.6619906798,
       "latitude": 44.68518036,
+      "expected_arrival_seconds": 1380,
       "stop_code": "21503"
     },
     {
@@ -350,6 +399,7 @@
       "label": "Trafostanica",
       "longitude": 20.662611,
       "latitude": 44.680305,
+      "expected_arrival_seconds": 1440,
       "stop_code": "21505"
     },
     {
@@ -357,6 +407,7 @@
       "label": "Dom kulture",
       "longitude": 20.659766,
       "latitude": 44.676137,
+      "expected_arrival_seconds": 1500,
       "stop_code": "21507"
     },
     {
@@ -364,6 +415,7 @@
       "label": "Crkva Sv. Trojice",
       "longitude": 20.656458,
       "latitude": 44.675488,
+      "expected_arrival_seconds": 1560,
       "stop_code": "21509"
     },
     {
@@ -371,6 +423,7 @@
       "label": "Zaklopača",
       "longitude": 20.6518453074,
       "latitude": 44.6756077879,
+      "expected_arrival_seconds": 1620,
       "stop_code": "21511"
     },
     {
@@ -378,6 +431,7 @@
       "label": "Zaklopača (Ćelije)",
       "longitude": 20.6484096442,
       "latitude": 44.679406485,
+      "expected_arrival_seconds": 1740,
       "stop_code": "22807"
     },
     {
@@ -385,6 +439,7 @@
       "label": "Janković kraj",
       "longitude": 20.628128,
       "latitude": 44.679115,
+      "expected_arrival_seconds": 1800,
       "stop_code": "22809"
     },
     {
@@ -392,6 +447,7 @@
       "label": "17. januara",
       "longitude": 20.6218959767,
       "latitude": 44.6786162114,
+      "expected_arrival_seconds": 1920,
       "stop_code": "22811"
     },
     {
@@ -399,6 +455,7 @@
       "label": "Vrčin gornji kraj",
       "longitude": 20.615541,
       "latitude": 44.675694,
+      "expected_arrival_seconds": 1980,
       "stop_code": "22813"
     },
     {
@@ -406,6 +463,7 @@
       "label": "Vrčin - Nadvožnjak",
       "longitude": 20.602117,
       "latitude": 44.674802,
+      "expected_arrival_seconds": 2100,
       "stop_code": "22815"
     },
     {
@@ -413,6 +471,7 @@
       "label": "Vrčin (Ivo Lola Ribar)",
       "longitude": 20.599173,
       "latitude": 44.67324,
+      "expected_arrival_seconds": 2160,
       "stop_code": "22817"
     },
     {
@@ -420,6 +479,7 @@
       "label": "Vrčin (pijaca)",
       "longitude": 20.5959564577,
       "latitude": 44.671649533,
+      "expected_arrival_seconds": 2280,
       "stop_code": "29388"
     },
     {
@@ -427,6 +487,7 @@
       "label": "Save Kovačevića",
       "longitude": 20.5942722012,
       "latitude": 44.6675674227,
+      "expected_arrival_seconds": 2340,
       "stop_code": "29380"
     },
     {
@@ -434,6 +495,7 @@
       "label": "Vrčin - Centar",
       "longitude": 20.5917596,
       "latitude": 44.6634691,
+      "expected_arrival_seconds": 2460,
       "stop_code": "29378"
     },
     {
@@ -441,6 +503,7 @@
       "label": "Stadion",
       "longitude": 20.58555,
       "latitude": 44.664995,
+      "expected_arrival_seconds": 2520,
       "stop_code": "29661"
     },
     {
@@ -448,6 +511,7 @@
       "label": "Jaričište (pruga)",
       "longitude": 20.5774357491,
       "latitude": 44.6630351684,
+      "expected_arrival_seconds": 2640,
       "stop_code": "29371"
     },
     {
@@ -455,6 +519,7 @@
       "label": "Jaričište (Petra Kočića)",
       "longitude": 20.5701817993,
       "latitude": 44.6624435535,
+      "expected_arrival_seconds": 2700,
       "stop_code": "29602"
     },
     {
@@ -462,6 +527,7 @@
       "label": "Feroplast",
       "longitude": 20.5651215798,
       "latitude": 44.6624789919,
+      "expected_arrival_seconds": 2820,
       "stop_code": "29726"
     },
     {
@@ -469,6 +535,7 @@
       "label": "Jaričište (Stepe Stepanovića)",
       "longitude": 20.5576549944,
       "latitude": 44.6608994844,
+      "expected_arrival_seconds": 2880,
       "stop_code": "29549"
     },
     {
@@ -476,6 +543,7 @@
       "label": "Solinska bara",
       "longitude": 20.5509854717,
       "latitude": 44.6617356373,
+      "expected_arrival_seconds": 3000,
       "stop_code": "29563"
     },
     {
@@ -483,6 +551,7 @@
       "label": "Vrčin (Avalski put)",
       "longitude": 20.5434163503,
       "latitude": 44.6629483,
+      "expected_arrival_seconds": 3060,
       "stop_code": "29496"
     }
   ]

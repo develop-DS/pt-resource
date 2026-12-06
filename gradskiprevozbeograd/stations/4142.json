@@ -5,6 +5,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.6928965449,
       "latitude": 44.4393496306,
+      "expected_arrival_seconds": 0,
       "stop_code": "29208"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Veterinarska",
       "longitude": 20.6825876969,
       "latitude": 44.4243871425,
+      "expected_arrival_seconds": 180,
       "stop_code": "28104"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Karaula",
       "longitude": 20.6794071957,
       "latitude": 44.4159395624,
+      "expected_arrival_seconds": 420,
       "stop_code": "28655"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Ravni gaj",
       "longitude": 20.6715914577,
       "latitude": 44.4196919546,
+      "expected_arrival_seconds": 600,
       "stop_code": "28414"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Zabran",
       "longitude": 20.6517309767,
       "latitude": 44.4208000912,
+      "expected_arrival_seconds": 780,
       "stop_code": "28181"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Jablanica",
       "longitude": 20.6418979153,
       "latitude": 44.421120674,
+      "expected_arrival_seconds": 1020,
       "stop_code": "28202"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Pružatovac",
       "longitude": 20.6281783,
       "latitude": 44.4155333,
+      "expected_arrival_seconds": 1200,
       "stop_code": "28405"
     }
   ],

@@ -5,6 +5,7 @@
       "label": "BAS",
       "longitude": 20.413308,
       "latitude": 44.805762,
+      "expected_arrival_seconds": 0,
       "stop_code": "29559"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Sava centar",
       "longitude": 20.43115,
       "latitude": 44.807129,
+      "expected_arrival_seconds": 180,
       "stop_code": "20398"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Mostar",
       "longitude": 20.450664,
       "latitude": 44.797491,
+      "expected_arrival_seconds": 360,
       "stop_code": "20396"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Beograd (Jug)",
       "longitude": 20.4716079,
       "latitude": 44.7880833,
+      "expected_arrival_seconds": 540,
       "stop_code": "27052"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Pogon Kosmaj",
       "longitude": 20.517979,
       "latitude": 44.771656,
+      "expected_arrival_seconds": 780,
       "stop_code": "20745"
     },
     {
@@ -40,6 +45,7 @@
       "label": "SP Lasta",
       "longitude": 20.51843,
       "latitude": 44.771841,
+      "expected_arrival_seconds": 960,
       "stop_code": "20696"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Beli potok (Kumbara)",
       "longitude": 20.506097,
       "latitude": 44.710782,
+      "expected_arrival_seconds": 1320,
       "stop_code": "21617"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Avala",
       "longitude": 20.501839,
       "latitude": 44.696209,
+      "expected_arrival_seconds": 1440,
       "stop_code": "21621"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Šumareva kuća",
       "longitude": 20.518097,
       "latitude": 44.680339,
+      "expected_arrival_seconds": 1500,
       "stop_code": "22033"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Put za Zuce",
       "longitude": 20.5330076,
       "latitude": 44.6805435,
+      "expected_arrival_seconds": 1680,
       "stop_code": "22391"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Đurđevdan",
       "longitude": 20.539656,
       "latitude": 44.674179,
+      "expected_arrival_seconds": 1920,
       "stop_code": "22734"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Kapija Šumadije",
       "longitude": 20.541875,
       "latitude": 44.670089,
+      "expected_arrival_seconds": 2100,
       "stop_code": "22393"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Vrčin (Avalski put)",
       "longitude": 20.5438779381,
       "latitude": 44.6627258712,
+      "expected_arrival_seconds": 2280,
       "stop_code": "29495"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Solinska bara",
       "longitude": 20.5514211552,
       "latitude": 44.6616052402,
+      "expected_arrival_seconds": 2460,
       "stop_code": "29564"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Jaričište (Stepe Stepanovića)",
       "longitude": 20.5579899761,
       "latitude": 44.6608824553,
+      "expected_arrival_seconds": 2640,
       "stop_code": "29548"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Feroplast",
       "longitude": 20.5651093822,
       "latitude": 44.6623980295,
+      "expected_arrival_seconds": 2820,
       "stop_code": "29727"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Jaričište (Petra Kočića)",
       "longitude": 20.5701994466,
       "latitude": 44.6623842055,
+      "expected_arrival_seconds": 3060,
       "stop_code": "29770"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Jaričište (pruga)",
       "longitude": 20.5772217,
       "latitude": 44.6629133,
+      "expected_arrival_seconds": 3240,
       "stop_code": "29372"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Stadion",
       "longitude": 20.5851174601,
       "latitude": 44.6650236471,
+      "expected_arrival_seconds": 3420,
       "stop_code": "29382"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Vrčin - Centar",
       "longitude": 20.5918118019,
       "latitude": 44.6632859132,
+      "expected_arrival_seconds": 3600,
       "stop_code": "29379"
     }
   ],

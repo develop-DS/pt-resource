@@ -5,6 +5,7 @@
       "label": "Batajnica (železnička stanica)",
       "longitude": 20.270942,
       "latitude": 44.899933,
+      "expected_arrival_seconds": 0,
       "stop_code": "22285"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Batajnica (železnička rampa)",
       "longitude": 20.270427,
       "latitude": 44.902413,
+      "expected_arrival_seconds": 60,
       "stop_code": "21180"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Batajnica (centar)",
       "longitude": 20.274423,
       "latitude": 44.906413,
+      "expected_arrival_seconds": 180,
       "stop_code": "21961"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Kralja Stefana Tomaša",
       "longitude": 20.26773,
       "latitude": 44.90596,
+      "expected_arrival_seconds": 240,
       "stop_code": "22641"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Šangajska",
       "longitude": 20.259219,
       "latitude": 44.901036,
+      "expected_arrival_seconds": 360,
       "stop_code": "21876"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Stevana Simića",
       "longitude": 20.249719,
       "latitude": 44.897624,
+      "expected_arrival_seconds": 420,
       "stop_code": "21950"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Dr Đorđa Šulce",
       "longitude": 20.242448,
       "latitude": 44.895138,
+      "expected_arrival_seconds": 540,
       "stop_code": "22467"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Busije (ulaz)",
       "longitude": 20.2324709,
       "latitude": 44.8927629,
+      "expected_arrival_seconds": 600,
       "stop_code": "22345"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Prote Jeftimija Ivanovića",
       "longitude": 20.2304034945,
       "latitude": 44.896014633,
+      "expected_arrival_seconds": 720,
       "stop_code": "22346"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Savke Subotić",
       "longitude": 20.230165,
       "latitude": 44.898621,
+      "expected_arrival_seconds": 780,
       "stop_code": "22348"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Stanka Koraća",
       "longitude": 20.235032,
       "latitude": 44.900313,
+      "expected_arrival_seconds": 900,
       "stop_code": "22491"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Trandafila Duke",
       "longitude": 20.233958,
       "latitude": 44.902286,
+      "expected_arrival_seconds": 960,
       "stop_code": "22492"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Stanka Opačića Ćanice",
       "longitude": 20.230985,
       "latitude": 44.901276,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22349"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Nikole Begovića",
       "longitude": 20.225718,
       "latitude": 44.899467,
+      "expected_arrival_seconds": 1140,
       "stop_code": "22350"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Busije (crkva)",
       "longitude": 20.221626,
       "latitude": 44.89804,
+      "expected_arrival_seconds": 1260,
       "stop_code": "22351"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Dr Živka Bertića",
       "longitude": 20.219996,
       "latitude": 44.899625,
+      "expected_arrival_seconds": 1320,
       "stop_code": "22352"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Simeona Zlokovića",
       "longitude": 20.21736,
       "latitude": 44.90242,
+      "expected_arrival_seconds": 1440,
       "stop_code": "23201"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Busije (terminus)",
       "longitude": 20.21389,
       "latitude": 44.90123,
+      "expected_arrival_seconds": 1500,
       "stop_code": "23202"
     }
   ],
@@ -133,6 +151,7 @@
       "label": "Busije (terminus)",
       "longitude": 20.21389,
       "latitude": 44.90123,
+      "expected_arrival_seconds": 0,
       "stop_code": "23202"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Bude Budisavljevića",
       "longitude": 20.21645,
       "latitude": 44.89874,
+      "expected_arrival_seconds": 120,
       "stop_code": "23203"
     },
     {
@@ -147,6 +167,7 @@
       "label": "dr Živka Bertića",
       "longitude": 20.220226,
       "latitude": 44.900006,
+      "expected_arrival_seconds": 240,
       "stop_code": "23204"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Sekule Vitkovića",
       "longitude": 20.223305,
       "latitude": 44.901111,
+      "expected_arrival_seconds": 300,
       "stop_code": "22493"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Dr Laze Kostića",
       "longitude": 20.227412,
       "latitude": 44.900406,
+      "expected_arrival_seconds": 420,
       "stop_code": "22494"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Stefana Kneževića",
       "longitude": 20.228637,
       "latitude": 44.898584,
+      "expected_arrival_seconds": 540,
       "stop_code": "22495"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Prote Jeftimija Ivanovića",
       "longitude": 20.230752,
       "latitude": 44.895263,
+      "expected_arrival_seconds": 660,
       "stop_code": "22347"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Busije",
       "longitude": 20.233703,
       "latitude": 44.892017,
+      "expected_arrival_seconds": 780,
       "stop_code": "21870"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Dr Đorđa Šulce",
       "longitude": 20.243958,
       "latitude": 44.895533,
+      "expected_arrival_seconds": 840,
       "stop_code": "22468"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Stevana Simića",
       "longitude": 20.250382,
       "latitude": 44.897726,
+      "expected_arrival_seconds": 960,
       "stop_code": "21951"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Šangajska",
       "longitude": 20.260439,
       "latitude": 44.90131,
+      "expected_arrival_seconds": 1080,
       "stop_code": "21877"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Kralja Stefana Tomaša",
       "longitude": 20.26883,
       "latitude": 44.90666,
+      "expected_arrival_seconds": 1200,
       "stop_code": "22643"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Batajnica (centar)",
       "longitude": 20.274271,
       "latitude": 44.905701,
+      "expected_arrival_seconds": 1260,
       "stop_code": "21177"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Batajnica (železnička rampa)",
       "longitude": 20.269699,
       "latitude": 44.901901,
+      "expected_arrival_seconds": 1380,
       "stop_code": "21179"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Batajnica (železnička stanica)",
       "longitude": 20.270942,
       "latitude": 44.899933,
+      "expected_arrival_seconds": 1500,
       "stop_code": "22285"
     }
   ]

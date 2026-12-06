@@ -5,6 +5,7 @@
       "label": "Pogon Kosmaj",
       "longitude": 20.517254,
       "latitude": 44.772261,
+      "expected_arrival_seconds": 0,
       "stop_code": "22838"
     },
     {
@@ -12,6 +13,7 @@
       "label": "SP Lasta",
       "longitude": 20.51843,
       "latitude": 44.771841,
+      "expected_arrival_seconds": 120,
       "stop_code": "20696"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Vladimira Tomanovića",
       "longitude": 20.50207,
       "latitude": 44.781869,
+      "expected_arrival_seconds": 300,
       "stop_code": "20259"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Šumice",
       "longitude": 20.49984,
       "latitude": 44.783669,
+      "expected_arrival_seconds": 420,
       "stop_code": "20380"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Hotel Srbija",
       "longitude": 20.493723,
       "latitude": 44.784151,
+      "expected_arrival_seconds": 540,
       "stop_code": "20381"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Grčića Milenka",
       "longitude": 20.486416,
       "latitude": 44.784387,
+      "expected_arrival_seconds": 720,
       "stop_code": "20383"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Dušanovac (pošta)",
       "longitude": 20.481276,
       "latitude": 44.784783,
+      "expected_arrival_seconds": 840,
       "stop_code": "20385"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Dom zdravlja Voždovac",
       "longitude": 20.473824,
       "latitude": 44.787647,
+      "expected_arrival_seconds": 960,
       "stop_code": "20388"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Franše DEperea",
       "longitude": 20.468152,
       "latitude": 44.79093,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20391"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Deligradska",
       "longitude": 20.457467,
       "latitude": 44.795798,
+      "expected_arrival_seconds": 1260,
       "stop_code": "20393"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Mostar",
       "longitude": 20.449177,
       "latitude": 44.798788,
+      "expected_arrival_seconds": 1380,
       "stop_code": "20493"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Ortopedski zavod",
       "longitude": 20.449598,
       "latitude": 44.79322,
+      "expected_arrival_seconds": 1500,
       "stop_code": "22849"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Železnička stanica BGD centar",
       "longitude": 20.453811,
       "latitude": 44.792705,
+      "expected_arrival_seconds": 1680,
       "stop_code": "21041"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Gučevska",
       "longitude": 20.457979,
       "latitude": 44.792508,
+      "expected_arrival_seconds": 1800,
       "stop_code": "22314"
     }
   ],
@@ -105,6 +119,7 @@
       "label": "Gučevska",
       "longitude": 20.457577,
       "latitude": 44.792488,
+      "expected_arrival_seconds": 0,
       "stop_code": "22904"
     },
     {
@@ -112,6 +127,7 @@
       "label": "Železnička stanica Beograd centar",
       "longitude": 20.454287,
       "latitude": 44.792745,
+      "expected_arrival_seconds": 240,
       "stop_code": "22903"
     },
     {
@@ -119,6 +135,7 @@
       "label": "Ortopedski zavod",
       "longitude": 20.448795,
       "latitude": 44.795163,
+      "expected_arrival_seconds": 540,
       "stop_code": "20274"
     },
     {
@@ -126,6 +143,7 @@
       "label": "Mostar",
       "longitude": 20.4489129159,
       "latitude": 44.7981847359,
+      "expected_arrival_seconds": 780,
       "stop_code": "20494"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Deligradska",
       "longitude": 20.4574181472,
       "latitude": 44.7953206717,
+      "expected_arrival_seconds": 1020,
       "stop_code": "20394"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Franše DEperea",
       "longitude": 20.4673424,
       "latitude": 44.7908625,
+      "expected_arrival_seconds": 1260,
       "stop_code": "20392"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Toplice Milana",
       "longitude": 20.498293,
       "latitude": 44.780741,
+      "expected_arrival_seconds": 1560,
       "stop_code": "22906"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Pogon Kosmaj",
       "longitude": 20.517254,
       "latitude": 44.772261,
+      "expected_arrival_seconds": 1800,
       "stop_code": "22838"
     }
   ]

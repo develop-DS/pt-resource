@@ -5,6 +5,7 @@
       "label": "Veliki crljeni - Vaga",
       "longitude": 20.2905770902,
       "latitude": 44.4776719853,
+      "expected_arrival_seconds": 0,
       "stop_code": "27351"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Veliki Crljeni - Mar. kuća",
       "longitude": 20.3030710577,
       "latitude": 44.4758318673,
+      "expected_arrival_seconds": 180,
       "stop_code": "27512"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Sokolovački put",
       "longitude": 20.3099738982,
       "latitude": 44.4724417,
+      "expected_arrival_seconds": 300,
       "stop_code": "27570"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Sokolovo - Jag. kuća",
       "longitude": 20.3311017,
       "latitude": 44.484845,
+      "expected_arrival_seconds": 480,
       "stop_code": "27572"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Sokolovo",
       "longitude": 20.3369954663,
       "latitude": 44.4859333,
+      "expected_arrival_seconds": 600,
       "stop_code": "27574"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Arnajevo - N. kuća",
       "longitude": 20.3452906178,
       "latitude": 44.4914763322,
+      "expected_arrival_seconds": 780,
       "stop_code": "27281"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Arnajevo - okretnica",
       "longitude": 20.3494231577,
       "latitude": 44.4926980303,
+      "expected_arrival_seconds": 900,
       "stop_code": "27283"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Arnajevo - Mlekara",
       "longitude": 20.3576818073,
       "latitude": 44.4935349069,
+      "expected_arrival_seconds": 1080,
       "stop_code": "29756"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Arnajevo - Škola",
       "longitude": 20.3702662043,
       "latitude": 44.4895706119,
+      "expected_arrival_seconds": 1200,
       "stop_code": "27641"
     }
   ],
@@ -70,6 +79,7 @@
       "label": "Arnajevo - Škola",
       "longitude": 20.3699780705,
       "latitude": 44.4895188583,
+      "expected_arrival_seconds": 0,
       "stop_code": "27640"
     },
     {
@@ -77,6 +87,7 @@
       "label": "Arnajevo - Mlekara",
       "longitude": 20.357552662,
       "latitude": 44.4936214832,
+      "expected_arrival_seconds": 60,
       "stop_code": "27626"
     },
     {
@@ -84,6 +95,7 @@
       "label": "Arnajevo - okretnica",
       "longitude": 20.3491745187,
       "latitude": 44.4926846876,
+      "expected_arrival_seconds": 180,
       "stop_code": "27284"
     },
     {
@@ -91,6 +103,7 @@
       "label": "Arnajevo - N. kuća",
       "longitude": 20.3450713503,
       "latitude": 44.4915255267,
+      "expected_arrival_seconds": 240,
       "stop_code": "27282"
     },
     {
@@ -98,6 +111,7 @@
       "label": "Sokolovo",
       "longitude": 20.3368687902,
       "latitude": 44.4859631813,
+      "expected_arrival_seconds": 360,
       "stop_code": "27575"
     },
     {
@@ -105,6 +119,7 @@
       "label": "Sokolovo - Jag. kuća",
       "longitude": 20.3313795245,
       "latitude": 44.4849886173,
+      "expected_arrival_seconds": 420,
       "stop_code": "27573"
     },
     {
@@ -112,6 +127,7 @@
       "label": "Sokolovački put",
       "longitude": 20.3094815606,
       "latitude": 44.4727812599,
+      "expected_arrival_seconds": 540,
       "stop_code": "27571"
     },
     {
@@ -119,6 +135,7 @@
       "label": "Veliki Crljeni - Mar. kuća",
       "longitude": 20.302722819,
       "latitude": 44.47607,
+      "expected_arrival_seconds": 600,
       "stop_code": "27513"
     },
     {
@@ -126,6 +143,7 @@
       "label": "Veliki crljeni - Vaga",
       "longitude": 20.2904374491,
       "latitude": 44.4777276569,
+      "expected_arrival_seconds": 660,
       "stop_code": "27352"
     }
   ]

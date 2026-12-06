@@ -5,6 +5,7 @@
       "label": "Gaj",
       "longitude": 20.1938160933,
       "latitude": 44.6672651482,
+      "expected_arrival_seconds": 0,
       "stop_code": "28413"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Naselje Sava",
       "longitude": 20.1945143878,
       "latitude": 44.671089603,
+      "expected_arrival_seconds": 120,
       "stop_code": "29156"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Rojkovac",
       "longitude": 20.1987435479,
       "latitude": 44.6677852901,
+      "expected_arrival_seconds": 240,
       "stop_code": "29146"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Groblje",
       "longitude": 20.1985749945,
       "latitude": 44.6646485308,
+      "expected_arrival_seconds": 420,
       "stop_code": "28987"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Nemanjina",
       "longitude": 20.2031652773,
       "latitude": 44.6609749681,
+      "expected_arrival_seconds": 540,
       "stop_code": "28872"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Vuka Karadžića",
       "longitude": 20.2038939067,
       "latitude": 44.6573345856,
+      "expected_arrival_seconds": 660,
       "stop_code": "29248"
     },
     {
@@ -47,6 +53,7 @@
       "label": "GO Obrenovac",
       "longitude": 20.2002691546,
       "latitude": 44.654986426,
+      "expected_arrival_seconds": 780,
       "stop_code": "28867"
     },
     {
@@ -54,6 +61,7 @@
       "label": "OŠ - J.J. Zmaj",
       "longitude": 20.1936383,
       "latitude": 44.6516883,
+      "expected_arrival_seconds": 900,
       "stop_code": "28939"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Cara Lazara",
       "longitude": 20.1890833,
       "latitude": 44.6481917,
+      "expected_arrival_seconds": 1080,
       "stop_code": "29081"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Filipovića kraj",
       "longitude": 20.184765,
       "latitude": 44.644315,
+      "expected_arrival_seconds": 1200,
       "stop_code": "29246"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Cveja Puškara",
       "longitude": 20.1822250082,
       "latitude": 44.6365024884,
+      "expected_arrival_seconds": 1320,
       "stop_code": "29000"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Zvečka poljica",
       "longitude": 20.1730117,
       "latitude": 44.6390967,
+      "expected_arrival_seconds": 1440,
       "stop_code": "28938"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Zvečka - Lipa",
       "longitude": 20.1662832671,
       "latitude": 44.632046403,
+      "expected_arrival_seconds": 1560,
       "stop_code": "27021"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Stara okretnica",
       "longitude": 20.163085,
       "latitude": 44.6260133,
+      "expected_arrival_seconds": 1680,
       "stop_code": "29184"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Zvečka - nova okretnica",
       "longitude": 20.155731,
       "latitude": 44.624154,
+      "expected_arrival_seconds": 1860,
       "stop_code": "28831"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Groblje",
       "longitude": 20.1451391313,
       "latitude": 44.6234105452,
+      "expected_arrival_seconds": 1980,
       "stop_code": "28979"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Zvečka (Čede Todorovića)",
       "longitude": 20.138378,
       "latitude": 44.625818,
+      "expected_arrival_seconds": 2100,
       "stop_code": "28949"
     }
   ],
@@ -126,6 +143,7 @@
       "label": "Zvečka (Čede Todorovića)",
       "longitude": 20.138378,
       "latitude": 44.625818,
+      "expected_arrival_seconds": 0,
       "stop_code": "28949"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Groblje",
       "longitude": 20.14475,
       "latitude": 44.62345,
+      "expected_arrival_seconds": 120,
       "stop_code": "28983"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Zvečka - nova okretnica",
       "longitude": 20.1556516909,
       "latitude": 44.623997043,
+      "expected_arrival_seconds": 240,
       "stop_code": "28934"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Stara okretnica",
       "longitude": 20.1631270552,
       "latitude": 44.6259170926,
+      "expected_arrival_seconds": 420,
       "stop_code": "29185"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Zvečka - Lipa",
       "longitude": 20.1663640288,
       "latitude": 44.6320180913,
+      "expected_arrival_seconds": 540,
       "stop_code": "27022"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Zvečka - dom",
       "longitude": 20.165538892,
       "latitude": 44.6388893341,
+      "expected_arrival_seconds": 660,
       "stop_code": "28931"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Zvečka - Jasen",
       "longitude": 20.16134,
       "latitude": 44.6464783,
+      "expected_arrival_seconds": 780,
       "stop_code": "28975"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Zvečka - nadvožnjak",
       "longitude": 20.1610927933,
       "latitude": 44.6533999437,
+      "expected_arrival_seconds": 900,
       "stop_code": "29079"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Zvečka - Piroćanci",
       "longitude": 20.1732273039,
       "latitude": 44.6545113268,
+      "expected_arrival_seconds": 1080,
       "stop_code": "29122"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Obrenovac - 14.oktobar",
       "longitude": 20.182899519,
       "latitude": 44.653568253,
+      "expected_arrival_seconds": 1200,
       "stop_code": "27024"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Crna tačka",
       "longitude": 20.1906199549,
       "latitude": 44.6530773855,
+      "expected_arrival_seconds": 1320,
       "stop_code": "29254"
     },
     {
@@ -203,6 +231,7 @@
       "label": "OŠ - J.J. Zmaj",
       "longitude": 20.1936383,
       "latitude": 44.6516883,
+      "expected_arrival_seconds": 1440,
       "stop_code": "28939"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Gimnazija",
       "longitude": 20.1995929154,
       "latitude": 44.6525556895,
+      "expected_arrival_seconds": 1560,
       "stop_code": "28854"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Biblioteka",
       "longitude": 20.2036192472,
       "latitude": 44.6543306434,
+      "expected_arrival_seconds": 1680,
       "stop_code": "28972"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Nemanjina",
       "longitude": 20.2031947816,
       "latitude": 44.6610951592,
+      "expected_arrival_seconds": 1860,
       "stop_code": "28871"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Groblje",
       "longitude": 20.198072819,
       "latitude": 44.6649242844,
+      "expected_arrival_seconds": 1980,
       "stop_code": "28986"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Gaj",
       "longitude": 20.1938160933,
       "latitude": 44.6672651482,
+      "expected_arrival_seconds": 2100,
       "stop_code": "28413"
     }
   ]

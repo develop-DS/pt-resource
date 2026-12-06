@@ -5,6 +5,7 @@
       "label": "BAS",
       "longitude": 20.413308,
       "latitude": 44.805762,
+      "expected_arrival_seconds": 0,
       "stop_code": "29559"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Sava centar",
       "longitude": 20.43115,
       "latitude": 44.807129,
+      "expected_arrival_seconds": 300,
       "stop_code": "20398"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Mostar",
       "longitude": 20.450664,
       "latitude": 44.797491,
+      "expected_arrival_seconds": 600,
       "stop_code": "20396"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Beograd (Jug)",
       "longitude": 20.4716079,
       "latitude": 44.7880833,
+      "expected_arrival_seconds": 720,
       "stop_code": "27052"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Mali Požarevac - Naplatna rampa",
       "longitude": 20.6688884264,
       "latitude": 44.5612917364,
+      "expected_arrival_seconds": 2400,
       "stop_code": "28618"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Stanojevac",
       "longitude": 20.6573532804,
       "latitude": 44.4899505466,
+      "expected_arrival_seconds": 2700,
       "stop_code": "29662"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Vlaško polje - Železnička stanica",
       "longitude": 20.6606504865,
       "latitude": 44.4810441808,
+      "expected_arrival_seconds": 2820,
       "stop_code": "29361"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Vlaško polje (centar)",
       "longitude": 20.6654447669,
       "latitude": 44.4742509275,
+      "expected_arrival_seconds": 3000,
       "stop_code": "28346"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Stanoja Bugarskog",
       "longitude": 20.6711322243,
       "latitude": 44.4606444515,
+      "expected_arrival_seconds": 3240,
       "stop_code": "28468"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Petar Drapšin",
       "longitude": 20.6866908896,
       "latitude": 44.4481184029,
+      "expected_arrival_seconds": 3600,
       "stop_code": "29591"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.6920445245,
       "latitude": 44.4398051069,
+      "expected_arrival_seconds": 4020,
       "stop_code": "28344"
     }
   ],
@@ -84,6 +95,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.692476,
       "latitude": 44.439839,
+      "expected_arrival_seconds": 0,
       "stop_code": "28343"
     },
     {
@@ -91,6 +103,7 @@
       "label": "Petar Drapšin",
       "longitude": 20.686711443,
       "latitude": 44.448419155,
+      "expected_arrival_seconds": 300,
       "stop_code": "28390"
     },
     {
@@ -98,6 +111,7 @@
       "label": "Stanoja Bugarskog",
       "longitude": 20.6702999663,
       "latitude": 44.4613755435,
+      "expected_arrival_seconds": 600,
       "stop_code": "28469"
     },
     {
@@ -105,6 +119,7 @@
       "label": "Vlaško polje (centar)",
       "longitude": 20.6655411,
       "latitude": 44.47441,
+      "expected_arrival_seconds": 900,
       "stop_code": "28345"
     },
     {
@@ -112,6 +127,7 @@
       "label": "Vlaško polje - Železnička stanica",
       "longitude": 20.6607923123,
       "latitude": 44.4810284879,
+      "expected_arrival_seconds": 1200,
       "stop_code": "29360"
     },
     {
@@ -119,6 +135,7 @@
       "label": "Stanojevac",
       "longitude": 20.657453327,
       "latitude": 44.4909857739,
+      "expected_arrival_seconds": 1500,
       "stop_code": "29663"
     },
     {
@@ -126,6 +143,7 @@
       "label": "Mali Požarevac - Naplatna rampa",
       "longitude": 20.6692140663,
       "latitude": 44.5614155446,
+      "expected_arrival_seconds": 1800,
       "stop_code": "29533"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Franše DEperea",
       "longitude": 20.468152,
       "latitude": 44.79093,
+      "expected_arrival_seconds": 3480,
       "stop_code": "20391"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Mostar",
       "longitude": 20.450609,
       "latitude": 44.797846,
+      "expected_arrival_seconds": 3600,
       "stop_code": "20395"
     },
     {
@@ -147,6 +167,7 @@
       "label": "BAS",
       "longitude": 20.413308,
       "latitude": 44.805762,
+      "expected_arrival_seconds": 4020,
       "stop_code": "29559"
     }
   ]

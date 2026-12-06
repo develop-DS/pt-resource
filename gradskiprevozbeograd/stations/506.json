@@ -5,6 +5,7 @@
       "label": "Miljakovac 1",
       "longitude": 20.448287,
       "latitude": 44.748228,
+      "expected_arrival_seconds": 0,
       "stop_code": "22486"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Božidara Stojanovića",
       "longitude": 20.452744,
       "latitude": 44.750161,
+      "expected_arrival_seconds": 60,
       "stop_code": "20940"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Toplana",
       "longitude": 20.455095,
       "latitude": 44.749629,
+      "expected_arrival_seconds": 180,
       "stop_code": "22364"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Stanka Paunovića",
       "longitude": 20.452168,
       "latitude": 44.748439,
+      "expected_arrival_seconds": 240,
       "stop_code": "20871"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Miljakovac 1",
       "longitude": 20.449724,
       "latitude": 44.748247,
+      "expected_arrival_seconds": 360,
       "stop_code": "20873"
     },
     {
@@ -40,6 +45,7 @@
       "label": "GO Rakovica",
       "longitude": 20.446048,
       "latitude": 44.743645,
+      "expected_arrival_seconds": 420,
       "stop_code": "20875"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Miška Kranjca",
       "longitude": 20.442072,
       "latitude": 44.742984,
+      "expected_arrival_seconds": 480,
       "stop_code": "20738"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Ulica Oslobođenja",
       "longitude": 20.438887,
       "latitude": 44.737988,
+      "expected_arrival_seconds": 600,
       "stop_code": "20740"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Servis DMB",
       "longitude": 20.445009,
       "latitude": 44.735904,
+      "expected_arrival_seconds": 660,
       "stop_code": "20877"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Manastir Rakovica",
       "longitude": 20.44695,
       "latitude": 44.732218,
+      "expected_arrival_seconds": 780,
       "stop_code": "20879"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Josipa Telarevića (izlaz)",
       "longitude": 20.4474432,
       "latitude": 44.7280608,
+      "expected_arrival_seconds": 840,
       "stop_code": "20881"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Tunel Straževica",
       "longitude": 20.4499571497,
       "latitude": 44.7248555089,
+      "expected_arrival_seconds": 900,
       "stop_code": "20883"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Sunčani breg 2",
       "longitude": 20.454644,
       "latitude": 44.725695,
+      "expected_arrival_seconds": 1020,
       "stop_code": "22959"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Sunčani breg 1",
       "longitude": 20.457819,
       "latitude": 44.727871,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22960"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Mali zabran",
       "longitude": 20.462632,
       "latitude": 44.727731,
+      "expected_arrival_seconds": 1140,
       "stop_code": "22961"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Miljakovačke livade",
       "longitude": 20.469494,
       "latitude": 44.728239,
+      "expected_arrival_seconds": 1260,
       "stop_code": "22962"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Azil za pse",
       "longitude": 20.4714424,
       "latitude": 44.7217675,
+      "expected_arrival_seconds": 1320,
       "stop_code": "23206"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Rakovački potok",
       "longitude": 20.4693078112,
       "latitude": 44.7186728947,
+      "expected_arrival_seconds": 1440,
       "stop_code": "23208"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Resnik (ulaz)",
       "longitude": 20.464343,
       "latitude": 44.716108,
+      "expected_arrival_seconds": 1500,
       "stop_code": "20887"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Avalska",
       "longitude": 20.459469,
       "latitude": 44.7143,
+      "expected_arrival_seconds": 1560,
       "stop_code": "20889"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Edvarada Griga (ulaz)",
       "longitude": 20.459167,
       "latitude": 44.712971,
+      "expected_arrival_seconds": 1680,
       "stop_code": "22919"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Zdravstvena stanica Resnik",
       "longitude": 20.461899,
       "latitude": 44.711734,
+      "expected_arrival_seconds": 1740,
       "stop_code": "22921"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Resnik (Edvarda Griga)",
       "longitude": 20.464334,
       "latitude": 44.711448,
+      "expected_arrival_seconds": 1860,
       "stop_code": "22923"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Resnik (Edvarda Griga)",
       "longitude": 20.463832,
       "latitude": 44.711701,
+      "expected_arrival_seconds": 1920,
       "stop_code": "22572"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Zdravstvena stanica Resnik",
       "longitude": 20.461025,
       "latitude": 44.712133,
+      "expected_arrival_seconds": 1980,
       "stop_code": "22922"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Dr Aćima Medovića",
       "longitude": 20.459642,
       "latitude": 44.711531,
+      "expected_arrival_seconds": 2100,
       "stop_code": "23076"
     },
     {
@@ -187,6 +213,7 @@
       "label": "Pašinac",
       "longitude": 20.458332,
       "latitude": 44.710189,
+      "expected_arrival_seconds": 2160,
       "stop_code": "23078"
     },
     {
@@ -194,6 +221,7 @@
       "label": "8. septembra",
       "longitude": 20.455442,
       "latitude": 44.709132,
+      "expected_arrival_seconds": 2280,
       "stop_code": "23080"
     },
     {
@@ -201,6 +229,7 @@
       "label": "Brestovačka",
       "longitude": 20.453447,
       "latitude": 44.708169,
+      "expected_arrival_seconds": 2340,
       "stop_code": "23082"
     },
     {
@@ -208,6 +237,7 @@
       "label": "Aleksandra Vojinovića",
       "longitude": 20.451232,
       "latitude": 44.706848,
+      "expected_arrival_seconds": 2400,
       "stop_code": "20895"
     },
     {
@@ -215,6 +245,7 @@
       "label": "Železnička stanica Resnik",
       "longitude": 20.4493698,
       "latitude": 44.7044394,
+      "expected_arrival_seconds": 2520,
       "stop_code": "20897"
     },
     {
@@ -222,6 +253,7 @@
       "label": "Pružni prelaz",
       "longitude": 20.451599,
       "latitude": 44.701275,
+      "expected_arrival_seconds": 2580,
       "stop_code": "22980"
     },
     {
@@ -229,6 +261,7 @@
       "label": "Resnik (železnička pruga)",
       "longitude": 20.45247,
       "latitude": 44.70013,
+      "expected_arrival_seconds": 2640,
       "stop_code": "22982"
     },
     {
@@ -236,6 +269,7 @@
       "label": "Topčiderska reka - prilaz",
       "longitude": 20.454011,
       "latitude": 44.699502,
+      "expected_arrival_seconds": 2760,
       "stop_code": "23002"
     },
     {
@@ -243,6 +277,7 @@
       "label": "Delovi - prilaz",
       "longitude": 20.457695,
       "latitude": 44.69953,
+      "expected_arrival_seconds": 2820,
       "stop_code": "22984"
     },
     {
@@ -250,6 +285,7 @@
       "label": "Nova 3 - prilaz",
       "longitude": 20.459119,
       "latitude": 44.699099,
+      "expected_arrival_seconds": 2940,
       "stop_code": "22986"
     },
     {
@@ -257,6 +293,7 @@
       "label": "Resnik (Patin majdan)",
       "longitude": 20.46109,
       "latitude": 44.69693,
+      "expected_arrival_seconds": 3000,
       "stop_code": "22988"
     }
   ],
@@ -266,6 +303,7 @@
       "label": "Resnik (Patin majdan)",
       "longitude": 20.46109,
       "latitude": 44.69693,
+      "expected_arrival_seconds": 0,
       "stop_code": "22988"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Nova 3 - prilaz",
       "longitude": 20.45909,
       "latitude": 44.69927,
+      "expected_arrival_seconds": 60,
       "stop_code": "22987"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Delovi - prilaz",
       "longitude": 20.457331,
       "latitude": 44.699531,
+      "expected_arrival_seconds": 180,
       "stop_code": "22985"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Topčiderska reka - prilaz",
       "longitude": 20.454422,
       "latitude": 44.699496,
+      "expected_arrival_seconds": 240,
       "stop_code": "23003"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Resnik (železnička pruga)",
       "longitude": 20.452254,
       "latitude": 44.700399,
+      "expected_arrival_seconds": 300,
       "stop_code": "22983"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Pružni prelaz",
       "longitude": 20.451754,
       "latitude": 44.701154,
+      "expected_arrival_seconds": 420,
       "stop_code": "22981"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Železnička stanica Resnik",
       "longitude": 20.449672,
       "latitude": 44.704614,
+      "expected_arrival_seconds": 480,
       "stop_code": "20898"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Aleksandra Vojinovića",
       "longitude": 20.451127,
       "latitude": 44.706584,
+      "expected_arrival_seconds": 540,
       "stop_code": "20896"
     },
     {
@@ -322,6 +367,7 @@
       "label": "Brestovačka",
       "longitude": 20.452749,
       "latitude": 44.708559,
+      "expected_arrival_seconds": 660,
       "stop_code": "23083"
     },
     {
@@ -329,6 +375,7 @@
       "label": "8. septembra",
       "longitude": 20.455229,
       "latitude": 44.708873,
+      "expected_arrival_seconds": 720,
       "stop_code": "23081"
     },
     {
@@ -336,6 +383,7 @@
       "label": "Pašinac",
       "longitude": 20.45858,
       "latitude": 44.71029,
+      "expected_arrival_seconds": 840,
       "stop_code": "23079"
     },
     {
@@ -343,6 +391,7 @@
       "label": "Dr Aćima Medovića",
       "longitude": 20.459696,
       "latitude": 44.711574,
+      "expected_arrival_seconds": 900,
       "stop_code": "23077"
     },
     {
@@ -350,6 +399,7 @@
       "label": "Edvarada Griga (ulaz)",
       "longitude": 20.459167,
       "latitude": 44.712971,
+      "expected_arrival_seconds": 960,
       "stop_code": "22919"
     },
     {
@@ -357,6 +407,7 @@
       "label": "Zdravstvena stanica Resnik",
       "longitude": 20.461899,
       "latitude": 44.711734,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22921"
     },
     {
@@ -364,6 +415,7 @@
       "label": "Resnik (Edvarda Griga)",
       "longitude": 20.464334,
       "latitude": 44.711448,
+      "expected_arrival_seconds": 1140,
       "stop_code": "22923"
     },
     {
@@ -371,6 +423,7 @@
       "label": "Resnik (Edvarda Griga)",
       "longitude": 20.463832,
       "latitude": 44.711701,
+      "expected_arrival_seconds": 1200,
       "stop_code": "22572"
     },
     {
@@ -378,6 +431,7 @@
       "label": "Zdravstvena stanica Resnik",
       "longitude": 20.461025,
       "latitude": 44.712133,
+      "expected_arrival_seconds": 1320,
       "stop_code": "22922"
     },
     {
@@ -385,6 +439,7 @@
       "label": "Edvarada Griga (ulaz)",
       "longitude": 20.458829,
       "latitude": 44.713259,
+      "expected_arrival_seconds": 1380,
       "stop_code": "22920"
     },
     {
@@ -392,6 +447,7 @@
       "label": "Avalska",
       "longitude": 20.459618,
       "latitude": 44.71423,
+      "expected_arrival_seconds": 1440,
       "stop_code": "20890"
     },
     {
@@ -399,6 +455,7 @@
       "label": "Resnik (ulaz)",
       "longitude": 20.465411,
       "latitude": 44.716517,
+      "expected_arrival_seconds": 1560,
       "stop_code": "20888"
     },
     {
@@ -406,6 +463,7 @@
       "label": "Rakovački potok",
       "longitude": 20.47007,
       "latitude": 44.71987,
+      "expected_arrival_seconds": 1620,
       "stop_code": "23209"
     },
     {
@@ -413,6 +471,7 @@
       "label": "Azil za pse",
       "longitude": 20.47152,
       "latitude": 44.72185,
+      "expected_arrival_seconds": 1680,
       "stop_code": "23207"
     },
     {
@@ -420,6 +479,7 @@
       "label": "Miljakovačke livade",
       "longitude": 20.469156,
       "latitude": 44.728301,
+      "expected_arrival_seconds": 1800,
       "stop_code": "22791"
     },
     {
@@ -427,6 +487,7 @@
       "label": "Mali zabran",
       "longitude": 20.4616173047,
       "latitude": 44.7271331612,
+      "expected_arrival_seconds": 1860,
       "stop_code": "22627"
     },
     {
@@ -434,6 +495,7 @@
       "label": "Sunčani breg 1",
       "longitude": 20.457697,
       "latitude": 44.728072,
+      "expected_arrival_seconds": 1920,
       "stop_code": "22792"
     },
     {
@@ -441,6 +503,7 @@
       "label": "Sunčani breg 2",
       "longitude": 20.4544077539,
       "latitude": 44.7254579179,
+      "expected_arrival_seconds": 2040,
       "stop_code": "22793"
     },
     {
@@ -448,6 +511,7 @@
       "label": "Tunel Straževica",
       "longitude": 20.450715,
       "latitude": 44.724673,
+      "expected_arrival_seconds": 2100,
       "stop_code": "20884"
     },
     {
@@ -455,6 +519,7 @@
       "label": "Josipa Telarevića (izlaz)",
       "longitude": 20.448521,
       "latitude": 44.727032,
+      "expected_arrival_seconds": 2160,
       "stop_code": "20882"
     },
     {
@@ -462,6 +527,7 @@
       "label": "Manastir Rakovica",
       "longitude": 20.44739,
       "latitude": 44.731373,
+      "expected_arrival_seconds": 2280,
       "stop_code": "20880"
     },
     {
@@ -469,6 +535,7 @@
       "label": "Servis DMB",
       "longitude": 20.445026,
       "latitude": 44.736035,
+      "expected_arrival_seconds": 2340,
       "stop_code": "20878"
     },
     {
@@ -476,6 +543,7 @@
       "label": "Ulica Oslobođenja",
       "longitude": 20.438845,
       "latitude": 44.738151,
+      "expected_arrival_seconds": 2460,
       "stop_code": "20741"
     },
     {
@@ -483,6 +551,7 @@
       "label": "Miška Kranjca",
       "longitude": 20.4427984981,
       "latitude": 44.7428775901,
+      "expected_arrival_seconds": 2520,
       "stop_code": "20739"
     },
     {
@@ -490,6 +559,7 @@
       "label": "GO Rakovica",
       "longitude": 20.445207,
       "latitude": 44.743221,
+      "expected_arrival_seconds": 2580,
       "stop_code": "20876"
     },
     {
@@ -497,6 +567,7 @@
       "label": "Miljakovac 1",
       "longitude": 20.450137,
       "latitude": 44.748131,
+      "expected_arrival_seconds": 2700,
       "stop_code": "20874"
     },
     {
@@ -504,6 +575,7 @@
       "label": "Stanka Paunovića",
       "longitude": 20.453565,
       "latitude": 44.748428,
+      "expected_arrival_seconds": 2760,
       "stop_code": "20872"
     },
     {
@@ -511,6 +583,7 @@
       "label": "Vareška",
       "longitude": 20.455751,
       "latitude": 44.748941,
+      "expected_arrival_seconds": 2820,
       "stop_code": "20870"
     },
     {
@@ -518,6 +591,7 @@
       "label": "Toplana",
       "longitude": 20.454665,
       "latitude": 44.749852,
+      "expected_arrival_seconds": 2940,
       "stop_code": "22363"
     },
     {
@@ -525,6 +599,7 @@
       "label": "Miljakovac 1",
       "longitude": 20.448287,
       "latitude": 44.748228,
+      "expected_arrival_seconds": 3000,
       "stop_code": "22486"
     }
   ]

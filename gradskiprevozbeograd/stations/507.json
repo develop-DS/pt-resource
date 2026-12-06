@@ -5,6 +5,7 @@
       "label": "Kneževac",
       "longitude": 20.432359,
       "latitude": 44.73434,
+      "expected_arrival_seconds": 0,
       "stop_code": "22124"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Ulica Oslobođenja",
       "longitude": 20.438887,
       "latitude": 44.737988,
+      "expected_arrival_seconds": 60,
       "stop_code": "20740"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Servis DMB",
       "longitude": 20.445009,
       "latitude": 44.735904,
+      "expected_arrival_seconds": 180,
       "stop_code": "20877"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Manastir Rakovica",
       "longitude": 20.44695,
       "latitude": 44.732218,
+      "expected_arrival_seconds": 240,
       "stop_code": "20879"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Josipa Telarevića (izlaz)",
       "longitude": 20.4474432,
       "latitude": 44.7280608,
+      "expected_arrival_seconds": 360,
       "stop_code": "20881"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Ličkih brigada",
       "longitude": 20.44993624,
       "latitude": 44.72215472,
+      "expected_arrival_seconds": 420,
       "stop_code": "23010"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Rađevska",
       "longitude": 20.450909,
       "latitude": 44.720444,
+      "expected_arrival_seconds": 480,
       "stop_code": "23012"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Josipa Telarevića",
       "longitude": 20.451616,
       "latitude": 44.718647,
+      "expected_arrival_seconds": 600,
       "stop_code": "22144"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Braće Jeremića",
       "longitude": 20.451168,
       "latitude": 44.71676,
+      "expected_arrival_seconds": 660,
       "stop_code": "23014"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Vrtić",
       "longitude": 20.452313,
       "latitude": 44.714031,
+      "expected_arrival_seconds": 780,
       "stop_code": "23016"
     },
     {
@@ -75,6 +85,7 @@
       "label": "13. oktobra",
       "longitude": 20.45258928,
       "latitude": 44.71055511,
+      "expected_arrival_seconds": 840,
       "stop_code": "20893"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Aleksandra Vojinovića",
       "longitude": 20.451232,
       "latitude": 44.706848,
+      "expected_arrival_seconds": 900,
       "stop_code": "20895"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Železnička stanica Resnik",
       "longitude": 20.4493698,
       "latitude": 44.7044394,
+      "expected_arrival_seconds": 1020,
       "stop_code": "20897"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Pružni prelaz",
       "longitude": 20.451599,
       "latitude": 44.701275,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22980"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Resnički put",
       "longitude": 20.451499,
       "latitude": 44.698783,
+      "expected_arrival_seconds": 1200,
       "stop_code": "23046"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Orlovac",
       "longitude": 20.443898,
       "latitude": 44.691665,
+      "expected_arrival_seconds": 1260,
       "stop_code": "23048"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Oslobođenja 2",
       "longitude": 20.441401,
       "latitude": 44.690097,
+      "expected_arrival_seconds": 1320,
       "stop_code": "21713"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Oslobođenja 1",
       "longitude": 20.439329,
       "latitude": 44.689238,
+      "expected_arrival_seconds": 1440,
       "stop_code": "21711"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Drage Vukićević",
       "longitude": 20.438567,
       "latitude": 44.6864,
+      "expected_arrival_seconds": 1500,
       "stop_code": "21709"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Oslobođenja",
       "longitude": 20.4356318399,
       "latitude": 44.6826792419,
+      "expected_arrival_seconds": 1620,
       "stop_code": "21702"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Ilije Milićevića",
       "longitude": 20.43167,
       "latitude": 44.67954,
+      "expected_arrival_seconds": 1680,
       "stop_code": "21700"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Milorada Živkovića",
       "longitude": 20.434451,
       "latitude": 44.678458,
+      "expected_arrival_seconds": 1740,
       "stop_code": "23088"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Jove Mitrovića",
       "longitude": 20.43749,
       "latitude": 44.67813,
+      "expected_arrival_seconds": 1860,
       "stop_code": "23090"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Drobnjački kraj 2",
       "longitude": 20.43977,
       "latitude": 44.67705,
+      "expected_arrival_seconds": 1920,
       "stop_code": "23092"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Drobnjački kraj 1",
       "longitude": 20.443789,
       "latitude": 44.67601,
+      "expected_arrival_seconds": 2040,
       "stop_code": "23094"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Rušanj (Drobnjački kraj)",
       "longitude": 20.446411,
       "latitude": 44.675409,
+      "expected_arrival_seconds": 2100,
       "stop_code": "23096"
     }
   ],
@@ -189,6 +215,7 @@
       "label": "Rušanj (Drobnjački kraj)",
       "longitude": 20.446411,
       "latitude": 44.675409,
+      "expected_arrival_seconds": 0,
       "stop_code": "23096"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Drobnjački kraj 1",
       "longitude": 20.443399,
       "latitude": 44.676102,
+      "expected_arrival_seconds": 60,
       "stop_code": "23095"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Drobnjački kraj 2",
       "longitude": 20.440144,
       "latitude": 44.677019,
+      "expected_arrival_seconds": 180,
       "stop_code": "23093"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Jove Mitrovića",
       "longitude": 20.43799,
       "latitude": 44.67831,
+      "expected_arrival_seconds": 240,
       "stop_code": "23091"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Milorada Živkovića",
       "longitude": 20.434229,
       "latitude": 44.678653,
+      "expected_arrival_seconds": 300,
       "stop_code": "23089"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Ilije Milićevića",
       "longitude": 20.431735,
       "latitude": 44.679455,
+      "expected_arrival_seconds": 420,
       "stop_code": "21699"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Oslobođenja",
       "longitude": 20.436296,
       "latitude": 44.682785,
+      "expected_arrival_seconds": 480,
       "stop_code": "21701"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Drage Vukićević",
       "longitude": 20.4385217,
       "latitude": 44.6871363,
+      "expected_arrival_seconds": 540,
       "stop_code": "21708"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Oslobođenja 1",
       "longitude": 20.4391551,
       "latitude": 44.6891464,
+      "expected_arrival_seconds": 660,
       "stop_code": "21710"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Oslobođenja 2",
       "longitude": 20.4413842827,
       "latitude": 44.6900429603,
+      "expected_arrival_seconds": 720,
       "stop_code": "21712"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Orlovac",
       "longitude": 20.44386,
       "latitude": 44.69148,
+      "expected_arrival_seconds": 780,
       "stop_code": "23049"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Resnički put",
       "longitude": 20.45155,
       "latitude": 44.69859,
+      "expected_arrival_seconds": 900,
       "stop_code": "23047"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Pružni prelaz",
       "longitude": 20.451754,
       "latitude": 44.701154,
+      "expected_arrival_seconds": 960,
       "stop_code": "22981"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Železnička stanica Resnik",
       "longitude": 20.449672,
       "latitude": 44.704614,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20898"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Aleksandra Vojinovića",
       "longitude": 20.451127,
       "latitude": 44.706584,
+      "expected_arrival_seconds": 1140,
       "stop_code": "20896"
     },
     {
@@ -294,6 +335,7 @@
       "label": "13. oktobra",
       "longitude": 20.45295,
       "latitude": 44.710626,
+      "expected_arrival_seconds": 1200,
       "stop_code": "20894"
     },
     {
@@ -301,6 +343,7 @@
       "label": "MZ Resnik",
       "longitude": 20.453093,
       "latitude": 44.713436,
+      "expected_arrival_seconds": 1320,
       "stop_code": "22889"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Vrtić",
       "longitude": 20.451987,
       "latitude": 44.714536,
+      "expected_arrival_seconds": 1380,
       "stop_code": "23017"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Braće Jeremića",
       "longitude": 20.451374,
       "latitude": 44.716351,
+      "expected_arrival_seconds": 1440,
       "stop_code": "23015"
     },
     {
@@ -322,6 +367,7 @@
       "label": "Josipa Telarevića",
       "longitude": 20.45163,
       "latitude": 44.71919,
+      "expected_arrival_seconds": 1560,
       "stop_code": "21899"
     },
     {
@@ -329,6 +375,7 @@
       "label": "Rađevska",
       "longitude": 20.450873,
       "latitude": 44.720639,
+      "expected_arrival_seconds": 1620,
       "stop_code": "23013"
     },
     {
@@ -336,6 +383,7 @@
       "label": "Ličkih brigada",
       "longitude": 20.45003493,
       "latitude": 44.72198063,
+      "expected_arrival_seconds": 1680,
       "stop_code": "23011"
     },
     {
@@ -343,6 +391,7 @@
       "label": "Josipa Telarevića (izlaz)",
       "longitude": 20.448521,
       "latitude": 44.727032,
+      "expected_arrival_seconds": 1800,
       "stop_code": "20882"
     },
     {
@@ -350,6 +399,7 @@
       "label": "Manastir Rakovica",
       "longitude": 20.44739,
       "latitude": 44.731373,
+      "expected_arrival_seconds": 1860,
       "stop_code": "20880"
     },
     {
@@ -357,6 +407,7 @@
       "label": "Servis DMB",
       "longitude": 20.445026,
       "latitude": 44.736035,
+      "expected_arrival_seconds": 1920,
       "stop_code": "20878"
     },
     {
@@ -364,6 +415,7 @@
       "label": "Ulica Oslobođenja",
       "longitude": 20.438845,
       "latitude": 44.738151,
+      "expected_arrival_seconds": 2040,
       "stop_code": "20741"
     },
     {
@@ -371,6 +423,7 @@
       "label": "Kneževac",
       "longitude": 20.432359,
       "latitude": 44.73434,
+      "expected_arrival_seconds": 2100,
       "stop_code": "22124"
     }
   ]

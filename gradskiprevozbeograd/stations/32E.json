@@ -5,6 +5,7 @@
       "label": "Trg Republike",
       "longitude": 20.4618063,
       "latitude": 44.8166709,
+      "expected_arrival_seconds": 0,
       "stop_code": "20546"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Džordža Vašingtona",
       "longitude": 20.470027,
       "latitude": 44.816815,
+      "expected_arrival_seconds": 120,
       "stop_code": "20356"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Cvijićeva",
       "longitude": 20.47775,
       "latitude": 44.817132,
+      "expected_arrival_seconds": 240,
       "stop_code": "20354"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Centar za kulturu Vlada Divljan",
       "longitude": 20.4831829399,
       "latitude": 44.8174014569,
+      "expected_arrival_seconds": 360,
       "stop_code": "20351"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Pančevački most",
       "longitude": 20.488524,
       "latitude": 44.817869,
+      "expected_arrival_seconds": 480,
       "stop_code": "20349"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Vuka Vrčevića",
       "longitude": 20.49554,
       "latitude": 44.817657,
+      "expected_arrival_seconds": 600,
       "stop_code": "20347"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Vojvode Micka Krstića",
       "longitude": 20.503026,
       "latitude": 44.817569,
+      "expected_arrival_seconds": 720,
       "stop_code": "20655"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Diljska",
       "longitude": 20.51104,
       "latitude": 44.817363,
+      "expected_arrival_seconds": 840,
       "stop_code": "20657"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Put za Adu Huju",
       "longitude": 20.514346,
       "latitude": 44.817446,
+      "expected_arrival_seconds": 960,
       "stop_code": "20659"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Mirijevski bulevar",
       "longitude": 20.519712,
       "latitude": 44.817426,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20661"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Rospi ćuprija",
       "longitude": 20.523704,
       "latitude": 44.81809,
+      "expected_arrival_seconds": 1200,
       "stop_code": "20663"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Marina",
       "longitude": 20.526555,
       "latitude": 44.818765,
+      "expected_arrival_seconds": 1320,
       "stop_code": "20665"
     },
     {
@@ -89,6 +101,7 @@
       "label": "FK Banja",
       "longitude": 20.531497,
       "latitude": 44.819933,
+      "expected_arrival_seconds": 1440,
       "stop_code": "22473"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Višnjička banja",
       "longitude": 20.536769,
       "latitude": 44.821515,
+      "expected_arrival_seconds": 1560,
       "stop_code": "20667"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Despotovačka",
       "longitude": 20.541343,
       "latitude": 44.82464,
+      "expected_arrival_seconds": 1680,
       "stop_code": "20669"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Lovačka",
       "longitude": 20.54399,
       "latitude": 44.827213,
+      "expected_arrival_seconds": 1800,
       "stop_code": "20671"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Višnjica",
       "longitude": 20.548288,
       "latitude": 44.83086,
+      "expected_arrival_seconds": 1920,
       "stop_code": "20673"
     }
   ],
@@ -126,6 +143,7 @@
       "label": "Višnjica",
       "longitude": 20.547663,
       "latitude": 44.830536,
+      "expected_arrival_seconds": 0,
       "stop_code": "21962"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Lovačka",
       "longitude": 20.544177,
       "latitude": 44.827592,
+      "expected_arrival_seconds": 120,
       "stop_code": "20672"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Despotovačka",
       "longitude": 20.541141,
       "latitude": 44.824249,
+      "expected_arrival_seconds": 240,
       "stop_code": "20670"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Višnjička banja",
       "longitude": 20.537226,
       "latitude": 44.821857,
+      "expected_arrival_seconds": 360,
       "stop_code": "20668"
     },
     {
@@ -154,6 +175,7 @@
       "label": "FK Banja",
       "longitude": 20.530623,
       "latitude": 44.819789,
+      "expected_arrival_seconds": 480,
       "stop_code": "22474"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Marina",
       "longitude": 20.526775,
       "latitude": 44.818878,
+      "expected_arrival_seconds": 600,
       "stop_code": "20666"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Rospi ćuprija",
       "longitude": 20.52179,
       "latitude": 44.817967,
+      "expected_arrival_seconds": 720,
       "stop_code": "20664"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Mirijevski bulevar",
       "longitude": 20.519358,
       "latitude": 44.817708,
+      "expected_arrival_seconds": 840,
       "stop_code": "20662"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Put za Adu Huju",
       "longitude": 20.51402,
       "latitude": 44.817637,
+      "expected_arrival_seconds": 960,
       "stop_code": "20660"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Diljska",
       "longitude": 20.509609,
       "latitude": 44.817667,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20658"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Vojvode Micka Krstića",
       "longitude": 20.502874,
       "latitude": 44.817852,
+      "expected_arrival_seconds": 1200,
       "stop_code": "20656"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Vuka Vrčevića",
       "longitude": 20.496692,
       "latitude": 44.817918,
+      "expected_arrival_seconds": 1320,
       "stop_code": "20346"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Pančevački most",
       "longitude": 20.4879717325,
       "latitude": 44.818095383,
+      "expected_arrival_seconds": 1440,
       "stop_code": "20348"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Centar za kulturu Vlada Divljan",
       "longitude": 20.484466,
       "latitude": 44.817683,
+      "expected_arrival_seconds": 1560,
       "stop_code": "20350"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Jovana Avakumovića",
       "longitude": 20.479479,
       "latitude": 44.817352,
+      "expected_arrival_seconds": 1680,
       "stop_code": "20352"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Cvijićeva",
       "longitude": 20.475888,
       "latitude": 44.817189,
+      "expected_arrival_seconds": 1800,
       "stop_code": "20353"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Džordža Vašingtona",
       "longitude": 20.4698412816,
       "latitude": 44.8169444932,
+      "expected_arrival_seconds": 1920,
       "stop_code": "20355"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Trg Republike",
       "longitude": 20.4620694,
       "latitude": 44.8166485,
+      "expected_arrival_seconds": 2040,
       "stop_code": "20603"
     }
   ]

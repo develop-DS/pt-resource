@@ -5,6 +5,7 @@
       "label": "Sopot AS",
       "longitude": 20.5771405162,
       "latitude": 44.5224768498,
+      "expected_arrival_seconds": 0,
       "stop_code": "27093"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Sopot (spomenik)",
       "longitude": 20.574495,
       "latitude": 44.520173,
+      "expected_arrival_seconds": 60,
       "stop_code": "28540"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Sopot - Izlaz",
       "longitude": 20.5698183295,
       "latitude": 44.514789611,
+      "expected_arrival_seconds": 180,
       "stop_code": "27227"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Nemenikuće - Naselje",
       "longitude": 20.5680280263,
       "latitude": 44.5073342184,
+      "expected_arrival_seconds": 240,
       "stop_code": "27118"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Nemenikuće - Jekića kuće",
       "longitude": 20.5598370846,
       "latitude": 44.5020841245,
+      "expected_arrival_seconds": 300,
       "stop_code": "27085"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Nemenikuće - Škola",
       "longitude": 20.564145,
       "latitude": 44.4962633,
+      "expected_arrival_seconds": 360,
       "stop_code": "27120"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Nemenikuće - prodavnica",
       "longitude": 20.5639253645,
       "latitude": 44.4911920943,
+      "expected_arrival_seconds": 480,
       "stop_code": "27137"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Tresije - Raskrsnica",
       "longitude": 20.5602233,
       "latitude": 44.4847267,
+      "expected_arrival_seconds": 540,
       "stop_code": "27999"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Sarići",
       "longitude": 20.554381108,
       "latitude": 44.4780382762,
+      "expected_arrival_seconds": 600,
       "stop_code": "27210"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Jaranovići",
       "longitude": 20.5449383375,
       "latitude": 44.4763924683,
+      "expected_arrival_seconds": 720,
       "stop_code": "27209"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Mišići",
       "longitude": 20.5330593981,
       "latitude": 44.4718926215,
+      "expected_arrival_seconds": 780,
       "stop_code": "27106"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Rogača - Most",
       "longitude": 20.5277314767,
       "latitude": 44.4675906014,
+      "expected_arrival_seconds": 840,
       "stop_code": "27197"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Rogača - Okretnica",
       "longitude": 20.5204143356,
       "latitude": 44.4611936409,
+      "expected_arrival_seconds": 960,
       "stop_code": "27201"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Kandića kuće",
       "longitude": 20.5182085798,
       "latitude": 44.4554810039,
+      "expected_arrival_seconds": 1020,
       "stop_code": "27205"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Kandića ćuprija",
       "longitude": 20.5162015742,
       "latitude": 44.4485075596,
+      "expected_arrival_seconds": 1080,
       "stop_code": "27195"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Reonski put",
       "longitude": 20.5206008895,
       "latitude": 44.441759895,
+      "expected_arrival_seconds": 1140,
       "stop_code": "27193"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Jaranovića ćuprija",
       "longitude": 20.5189140822,
       "latitude": 44.4292098402,
+      "expected_arrival_seconds": 1260,
       "stop_code": "27083"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Rogača (Mala ćuprija)",
       "longitude": 20.517572316,
       "latitude": 44.4244513228,
+      "expected_arrival_seconds": 1320,
       "stop_code": "27203"
     }
   ],
@@ -133,6 +151,7 @@
       "label": "Rogača (Mala ćuprija)",
       "longitude": 20.5176283386,
       "latitude": 44.4244860398,
+      "expected_arrival_seconds": 0,
       "stop_code": "27204"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Jaranovića ćuprija",
       "longitude": 20.5191491399,
       "latitude": 44.4294565804,
+      "expected_arrival_seconds": 60,
       "stop_code": "27084"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Reonski put",
       "longitude": 20.5207817,
       "latitude": 44.4417183,
+      "expected_arrival_seconds": 180,
       "stop_code": "27194"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Kandića ćuprija",
       "longitude": 20.5162301546,
       "latitude": 44.4485783989,
+      "expected_arrival_seconds": 240,
       "stop_code": "27196"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Kandića kuće",
       "longitude": 20.5180942418,
       "latitude": 44.4553037104,
+      "expected_arrival_seconds": 360,
       "stop_code": "27206"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Rogača - Okretnica",
       "longitude": 20.5203685595,
       "latitude": 44.4612277995,
+      "expected_arrival_seconds": 420,
       "stop_code": "27202"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Rogača - Most",
       "longitude": 20.5278399865,
       "latitude": 44.4676128137,
+      "expected_arrival_seconds": 540,
       "stop_code": "27198"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Mišići",
       "longitude": 20.5336963466,
       "latitude": 44.472023732,
+      "expected_arrival_seconds": 600,
       "stop_code": "27107"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Jaranovići",
       "longitude": 20.5457424429,
       "latitude": 44.4765699756,
+      "expected_arrival_seconds": 720,
       "stop_code": "27212"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Sarići",
       "longitude": 20.5545542509,
       "latitude": 44.4779754293,
+      "expected_arrival_seconds": 780,
       "stop_code": "27211"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Tresije - Raskrsnica",
       "longitude": 20.5608041644,
       "latitude": 44.4849762271,
+      "expected_arrival_seconds": 900,
       "stop_code": "27257"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Nemenikuće - prodavnica",
       "longitude": 20.5637404957,
       "latitude": 44.4907417322,
+      "expected_arrival_seconds": 960,
       "stop_code": "27142"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Nemenikuće - Škola",
       "longitude": 20.5640667,
       "latitude": 44.49643,
+      "expected_arrival_seconds": 1080,
       "stop_code": "27121"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Nemenikuće - Jekića kuće",
       "longitude": 20.5599688307,
       "latitude": 44.5020723479,
+      "expected_arrival_seconds": 1140,
       "stop_code": "27086"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Nemenikuće - Naselje",
       "longitude": 20.5680447374,
       "latitude": 44.5072219559,
+      "expected_arrival_seconds": 1260,
       "stop_code": "27119"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Sopot - Izlaz",
       "longitude": 20.570059251,
       "latitude": 44.5147053605,
+      "expected_arrival_seconds": 1320,
       "stop_code": "27228"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Sopot (spomenik)",
       "longitude": 20.574714,
       "latitude": 44.519499,
+      "expected_arrival_seconds": 1440,
       "stop_code": "28541"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Sopot AS",
       "longitude": 20.5768761982,
       "latitude": 44.5223363651,
+      "expected_arrival_seconds": 1500,
       "stop_code": "27094"
     }
   ]

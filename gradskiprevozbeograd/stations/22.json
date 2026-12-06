@@ -5,6 +5,7 @@
       "label": "Trg Slavija",
       "longitude": 20.4658870915,
       "latitude": 44.8027340087,
+      "expected_arrival_seconds": 0,
       "stop_code": "23054"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Katanićeva",
       "longitude": 20.471799,
       "latitude": 44.799447,
+      "expected_arrival_seconds": 180,
       "stop_code": "20201"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Mačvanska",
       "longitude": 20.474088,
       "latitude": 44.797756,
+      "expected_arrival_seconds": 300,
       "stop_code": "20203"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Vojvode Dragomira",
       "longitude": 20.479111,
       "latitude": 44.797919,
+      "expected_arrival_seconds": 480,
       "stop_code": "20205"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Crveni krst",
       "longitude": 20.487506,
       "latitude": 44.797334,
+      "expected_arrival_seconds": 600,
       "stop_code": "20207"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Bregalnička",
       "longitude": 20.490776,
       "latitude": 44.795021,
+      "expected_arrival_seconds": 780,
       "stop_code": "20209"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Velimira Teodorovića",
       "longitude": 20.495126,
       "latitude": 44.793264,
+      "expected_arrival_seconds": 900,
       "stop_code": "20211"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Škola Vojislav Ilić",
       "longitude": 20.4968607086,
       "latitude": 44.7913483126,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20831"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Bačvanska",
       "longitude": 20.4943766528,
       "latitude": 44.7910103332,
+      "expected_arrival_seconds": 1200,
       "stop_code": "20229"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Grčića Milenka",
       "longitude": 20.490838,
       "latitude": 44.79147,
+      "expected_arrival_seconds": 1380,
       "stop_code": "20231"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Kruševačka",
       "longitude": 20.484853,
       "latitude": 44.790556,
+      "expected_arrival_seconds": 1500,
       "stop_code": "20233"
     }
   ],
@@ -84,6 +95,7 @@
       "label": "Kruševačka",
       "longitude": 20.485508,
       "latitude": 44.790794,
+      "expected_arrival_seconds": 0,
       "stop_code": "20234"
     },
     {
@@ -91,6 +103,7 @@
       "label": "Grčića Milenka",
       "longitude": 20.489302,
       "latitude": 44.791638,
+      "expected_arrival_seconds": 120,
       "stop_code": "20232"
     },
     {
@@ -98,6 +111,7 @@
       "label": "Bačvanska",
       "longitude": 20.4937880208,
       "latitude": 44.7908791254,
+      "expected_arrival_seconds": 240,
       "stop_code": "20230"
     },
     {
@@ -105,6 +119,7 @@
       "label": "Škola Vojislav Ilić",
       "longitude": 20.497395,
       "latitude": 44.791855,
+      "expected_arrival_seconds": 360,
       "stop_code": "20214"
     },
     {
@@ -112,6 +127,7 @@
       "label": "Velimira Teodorovića",
       "longitude": 20.494287,
       "latitude": 44.793755,
+      "expected_arrival_seconds": 480,
       "stop_code": "20212"
     },
     {
@@ -119,6 +135,7 @@
       "label": "Bregalnička",
       "longitude": 20.490668,
       "latitude": 44.795222,
+      "expected_arrival_seconds": 600,
       "stop_code": "20210"
     },
     {
@@ -126,6 +143,7 @@
       "label": "Crveni krst",
       "longitude": 20.485738,
       "latitude": 44.797938,
+      "expected_arrival_seconds": 720,
       "stop_code": "20208"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Vojvode Dragomira",
       "longitude": 20.480184,
       "latitude": 44.798036,
+      "expected_arrival_seconds": 840,
       "stop_code": "20206"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Novopazarska",
       "longitude": 20.474005,
       "latitude": 44.797988,
+      "expected_arrival_seconds": 960,
       "stop_code": "20202"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Katanićeva",
       "longitude": 20.471201,
       "latitude": 44.80008,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20204"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Trg Slavija",
       "longitude": 20.46670914,
       "latitude": 44.80285037,
+      "expected_arrival_seconds": 1200,
       "stop_code": "23053"
     }
   ]

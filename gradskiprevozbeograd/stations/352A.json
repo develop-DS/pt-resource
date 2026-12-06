@@ -5,6 +5,7 @@
       "label": "Šumice",
       "longitude": 20.5004567,
       "latitude": 44.7837483,
+      "expected_arrival_seconds": 0,
       "stop_code": "29735"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Vrčin (Ivo Lola Ribar)",
       "longitude": 20.599173,
       "latitude": 44.67324,
+      "expected_arrival_seconds": 1200,
       "stop_code": "22817"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Vrčin - Centar",
       "longitude": 20.5917596,
       "latitude": 44.6634691,
+      "expected_arrival_seconds": 1380,
       "stop_code": "29378"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Vrčin - Centar",
       "longitude": 20.5918118019,
       "latitude": 44.6632859132,
+      "expected_arrival_seconds": 1440,
       "stop_code": "29379"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Umčari R AP",
       "longitude": 20.7468991895,
       "latitude": 44.5740804959,
+      "expected_arrival_seconds": 2580,
       "stop_code": "27965"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Umčari - Ambulanta",
       "longitude": 20.738996562,
       "latitude": 44.5794700275,
+      "expected_arrival_seconds": 2700,
       "stop_code": "27966"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Umčari centar odlazna",
       "longitude": 20.7361644896,
       "latitude": 44.5830968378,
+      "expected_arrival_seconds": 2760,
       "stop_code": "29724"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Umčari - Crkva",
       "longitude": 20.7287409902,
       "latitude": 44.5835774034,
+      "expected_arrival_seconds": 2880,
       "stop_code": "29715"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Umčari izlaz",
       "longitude": 20.7228646558,
       "latitude": 44.5791325517,
+      "expected_arrival_seconds": 3000,
       "stop_code": "29721"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Dražanj - Izlaz",
       "longitude": 20.7010283,
       "latitude": 44.5789483,
+      "expected_arrival_seconds": 3120,
       "stop_code": "29407"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Dražanj - Ulaz",
       "longitude": 20.69474,
       "latitude": 44.58158,
+      "expected_arrival_seconds": 3180,
       "stop_code": "29412"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Dražanj - Centar",
       "longitude": 20.689065,
       "latitude": 44.5849483,
+      "expected_arrival_seconds": 3240,
       "stop_code": "29766"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Dražanj - Škola",
       "longitude": 20.6821033,
       "latitude": 44.5848833,
+      "expected_arrival_seconds": 3300,
       "stop_code": "29414"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Dražanj - Okretnica",
       "longitude": 20.6719492,
       "latitude": 44.5846174,
+      "expected_arrival_seconds": 3420,
       "stop_code": "29409"
     }
   ],
@@ -105,6 +119,7 @@
       "label": "Dražanj - Okretnica",
       "longitude": 20.6721191,
       "latitude": 44.5846449,
+      "expected_arrival_seconds": 0,
       "stop_code": "29408"
     },
     {
@@ -112,6 +127,7 @@
       "label": "Dražanj - Škola",
       "longitude": 20.6820831834,
       "latitude": 44.5848279013,
+      "expected_arrival_seconds": 300,
       "stop_code": "29415"
     },
     {
@@ -119,6 +135,7 @@
       "label": "Dražanj - Centar",
       "longitude": 20.689005,
       "latitude": 44.5848417,
+      "expected_arrival_seconds": 540,
       "stop_code": "29767"
     },
     {
@@ -126,6 +143,7 @@
       "label": "Dražanj - Ulaz",
       "longitude": 20.69466,
       "latitude": 44.5816,
+      "expected_arrival_seconds": 840,
       "stop_code": "29413"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Dražanj - Izlaz",
       "longitude": 20.7012833,
       "latitude": 44.5788833,
+      "expected_arrival_seconds": 1080,
       "stop_code": "29406"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Umčari izlaz",
       "longitude": 20.7229183,
       "latitude": 44.5790867,
+      "expected_arrival_seconds": 1380,
       "stop_code": "29722"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Umčari - Crkva",
       "longitude": 20.7289683,
       "latitude": 44.5835683,
+      "expected_arrival_seconds": 1620,
       "stop_code": "29716"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Umčari centar odlazna",
       "longitude": 20.7360830652,
       "latitude": 44.5830609857,
+      "expected_arrival_seconds": 1920,
       "stop_code": "29725"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Umčari - Ambulanta",
       "longitude": 20.7389533,
       "latitude": 44.5794217,
+      "expected_arrival_seconds": 2160,
       "stop_code": "29712"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Umčari R AP",
       "longitude": 20.7446841197,
       "latitude": 44.5755696448,
+      "expected_arrival_seconds": 2460,
       "stop_code": "29723"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Vrčin (Ivo Lola Ribar)",
       "longitude": 20.599173,
       "latitude": 44.67324,
+      "expected_arrival_seconds": 3300,
       "stop_code": "22817"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Vrčin - Centar",
       "longitude": 20.5917596,
       "latitude": 44.6634691,
+      "expected_arrival_seconds": 3360,
       "stop_code": "29378"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Vrčin - Centar",
       "longitude": 20.5918118019,
       "latitude": 44.6632859132,
+      "expected_arrival_seconds": 3420,
       "stop_code": "29379"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Šumice",
       "longitude": 20.5004567,
       "latitude": 44.7837483,
+      "expected_arrival_seconds": 4200,
       "stop_code": "29735"
     }
   ]

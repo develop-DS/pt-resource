@@ -5,6 +5,7 @@
       "label": "Zvezdara",
       "longitude": 20.50648,
       "latitude": 44.798149,
+      "expected_arrival_seconds": 0,
       "stop_code": "20257"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Miloša Jankovića",
       "longitude": 20.503775,
       "latitude": 44.799334,
+      "expected_arrival_seconds": 120,
       "stop_code": "20255"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Gradska bolnica",
       "longitude": 20.499341,
       "latitude": 44.800042,
+      "expected_arrival_seconds": 240,
       "stop_code": "20253"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Čegarska",
       "longitude": 20.495794,
       "latitude": 44.800788,
+      "expected_arrival_seconds": 360,
       "stop_code": "20251"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Živojina Žujovića",
       "longitude": 20.492755,
       "latitude": 44.801581,
+      "expected_arrival_seconds": 480,
       "stop_code": "20250"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Marka Oreškovića",
       "longitude": 20.486901,
       "latitude": 44.804132,
+      "expected_arrival_seconds": 600,
       "stop_code": "20248"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Podvožnjak",
       "longitude": 20.483852,
       "latitude": 44.806164,
+      "expected_arrival_seconds": 720,
       "stop_code": "20246"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Bistrička",
       "longitude": 20.480288,
       "latitude": 44.810322,
+      "expected_arrival_seconds": 840,
       "stop_code": "20905"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Palilulska pijaca",
       "longitude": 20.4747484624,
       "latitude": 44.8104408816,
+      "expected_arrival_seconds": 960,
       "stop_code": "20061"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Makedonska",
       "longitude": 20.4641640309,
       "latitude": 44.8151443467,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22570"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Zeleni venac",
       "longitude": 20.4569,
       "latitude": 44.814505,
+      "expected_arrival_seconds": 1200,
       "stop_code": "20359"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Brankov most",
       "longitude": 20.452052,
       "latitude": 44.815175,
+      "expected_arrival_seconds": 1320,
       "stop_code": "20361"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Šest kaplara",
       "longitude": 20.433457,
       "latitude": 44.815298,
+      "expected_arrival_seconds": 1440,
       "stop_code": "20362"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Palata Srbija",
       "longitude": 20.429616,
       "latitude": 44.81698,
+      "expected_arrival_seconds": 1560,
       "stop_code": "20364"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Španskih boraca",
       "longitude": 20.42338,
       "latitude": 44.819782,
+      "expected_arrival_seconds": 1680,
       "stop_code": "20366"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Blok 30",
       "longitude": 20.416509,
       "latitude": 44.822872,
+      "expected_arrival_seconds": 1800,
       "stop_code": "20368"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Ulaz u pariske komune",
       "longitude": 20.411909,
       "latitude": 44.8249,
+      "expected_arrival_seconds": 1920,
       "stop_code": "20454"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Fontana",
       "longitude": 20.40755,
       "latitude": 44.826703,
+      "expected_arrival_seconds": 2040,
       "stop_code": "20455"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Studentska",
       "longitude": 20.402384,
       "latitude": 44.826152,
+      "expected_arrival_seconds": 2160,
       "stop_code": "21116"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Studentski grad",
       "longitude": 20.395702,
       "latitude": 44.827019,
+      "expected_arrival_seconds": 2280,
       "stop_code": "21182"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Marije Bursać",
       "longitude": 20.388769,
       "latitude": 44.827676,
+      "expected_arrival_seconds": 2400,
       "stop_code": "21195"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Rasadnik",
       "longitude": 20.389378,
       "latitude": 44.830677,
+      "expected_arrival_seconds": 2520,
       "stop_code": "21776"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Dom penzionera",
       "longitude": 20.390538,
       "latitude": 44.833444,
+      "expected_arrival_seconds": 2640,
       "stop_code": "21199"
     },
     {
@@ -166,6 +189,7 @@
       "label": "KBC Bežanijska kosa",
       "longitude": 20.382773,
       "latitude": 44.829251,
+      "expected_arrival_seconds": 2760,
       "stop_code": "21197"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Bežanijska kosa",
       "longitude": 20.38013,
       "latitude": 44.829857,
+      "expected_arrival_seconds": 2880,
       "stop_code": "21198"
     }
   ],
@@ -182,6 +207,7 @@
       "label": "Bežanijska kosa",
       "longitude": 20.38013,
       "latitude": 44.829857,
+      "expected_arrival_seconds": 0,
       "stop_code": "21198"
     },
     {
@@ -189,6 +215,7 @@
       "label": "KBC Bežanijska kosa",
       "longitude": 20.3836127601,
       "latitude": 44.8289193234,
+      "expected_arrival_seconds": 120,
       "stop_code": "21133"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Marije Bursać",
       "longitude": 20.38924,
       "latitude": 44.827488,
+      "expected_arrival_seconds": 240,
       "stop_code": "21196"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Zelengorska",
       "longitude": 20.392416,
       "latitude": 44.827173,
+      "expected_arrival_seconds": 360,
       "stop_code": "23229"
     },
     {
@@ -210,6 +239,7 @@
       "label": "SC 11. april",
       "longitude": 20.395776,
       "latitude": 44.826874,
+      "expected_arrival_seconds": 480,
       "stop_code": "21184"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Studentski grad",
       "longitude": 20.399217,
       "latitude": 44.826233,
+      "expected_arrival_seconds": 600,
       "stop_code": "21119"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Studentska",
       "longitude": 20.403303,
       "latitude": 44.826958,
+      "expected_arrival_seconds": 780,
       "stop_code": "21117"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Fontana",
       "longitude": 20.409577,
       "latitude": 44.825637,
+      "expected_arrival_seconds": 900,
       "stop_code": "20456"
     },
     {
@@ -238,6 +271,7 @@
       "label": "GO Novi Beograd",
       "longitude": 20.414413,
       "latitude": 44.823534,
+      "expected_arrival_seconds": 1020,
       "stop_code": "20370"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Blok 30",
       "longitude": 20.418648,
       "latitude": 44.821644,
+      "expected_arrival_seconds": 1140,
       "stop_code": "20369"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Španskih boraca",
       "longitude": 20.423252,
       "latitude": 44.81956,
+      "expected_arrival_seconds": 1260,
       "stop_code": "20367"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Palata Srbija",
       "longitude": 20.428828,
       "latitude": 44.817054,
+      "expected_arrival_seconds": 1380,
       "stop_code": "20365"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Šest Kaplara",
       "longitude": 20.433344,
       "latitude": 44.815076,
+      "expected_arrival_seconds": 1500,
       "stop_code": "22114"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Brankov most",
       "longitude": 20.452724,
       "latitude": 44.815007,
+      "expected_arrival_seconds": 1620,
       "stop_code": "20298"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Zeleni venac",
       "longitude": 20.456928,
       "latitude": 44.814294,
+      "expected_arrival_seconds": 1740,
       "stop_code": "20360"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Makedonska",
       "longitude": 20.465329,
       "latitude": 44.815209,
+      "expected_arrival_seconds": 1860,
       "stop_code": "20238"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Palilulska pijaca",
       "longitude": 20.474561,
       "latitude": 44.810392,
+      "expected_arrival_seconds": 1980,
       "stop_code": "20743"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Zdravka Čelara",
       "longitude": 20.479529,
       "latitude": 44.81084,
+      "expected_arrival_seconds": 2100,
       "stop_code": "20243"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Podvožnjak",
       "longitude": 20.483518,
       "latitude": 44.80627,
+      "expected_arrival_seconds": 2280,
       "stop_code": "20245"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Marka Oreškovića",
       "longitude": 20.489071,
       "latitude": 44.802892,
+      "expected_arrival_seconds": 2400,
       "stop_code": "20247"
     },
     {
@@ -322,6 +367,7 @@
       "label": "Šabačka",
       "longitude": 20.493978,
       "latitude": 44.801043,
+      "expected_arrival_seconds": 2520,
       "stop_code": "20249"
     },
     {
@@ -329,6 +375,7 @@
       "label": "Gradska bolnica",
       "longitude": 20.500413,
       "latitude": 44.799651,
+      "expected_arrival_seconds": 2640,
       "stop_code": "20252"
     },
     {
@@ -336,6 +383,7 @@
       "label": "Miloša Jankovića",
       "longitude": 20.503327,
       "latitude": 44.799284,
+      "expected_arrival_seconds": 2760,
       "stop_code": "20254"
     },
     {
@@ -343,6 +391,7 @@
       "label": "Zvezdara",
       "longitude": 20.506045,
       "latitude": 44.798258,
+      "expected_arrival_seconds": 2880,
       "stop_code": "20256"
     }
   ]

@@ -5,6 +5,7 @@
       "label": "Barajevo AS",
       "longitude": 20.4132448879,
       "latitude": 44.5798895322,
+      "expected_arrival_seconds": 0,
       "stop_code": "27655"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Barajevo - Centar",
       "longitude": 20.4156100056,
       "latitude": 44.5780039369,
+      "expected_arrival_seconds": 60,
       "stop_code": "27651"
     },
     {
@@ -19,6 +21,7 @@
       "label": "JKP 10.oktobar",
       "longitude": 20.4222067,
       "latitude": 44.57527,
+      "expected_arrival_seconds": 180,
       "stop_code": "27858"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Naselje gaj - Ulaz",
       "longitude": 20.4285383,
       "latitude": 44.5743717,
+      "expected_arrival_seconds": 240,
       "stop_code": "27856"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Naselje gaj - Okretnica",
       "longitude": 20.4284367,
       "latitude": 44.5716804,
+      "expected_arrival_seconds": 300,
       "stop_code": "27853"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Naselje izlaz",
       "longitude": 20.4286283,
       "latitude": 44.5744633,
+      "expected_arrival_seconds": 420,
       "stop_code": "27862"
     },
     {
@@ -47,6 +53,7 @@
       "label": "JKP 10.oktobar",
       "longitude": 20.42202,
       "latitude": 44.57547,
+      "expected_arrival_seconds": 480,
       "stop_code": "27855"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Duje Damnjanovića",
       "longitude": 20.42766,
       "latitude": 44.57896,
+      "expected_arrival_seconds": 540,
       "stop_code": "27867"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Vikend naselje",
       "longitude": 20.430625,
       "latitude": 44.58038,
+      "expected_arrival_seconds": 660,
       "stop_code": "27034"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Ravni gaj - Ulaz",
       "longitude": 20.4353234,
       "latitude": 44.5789144,
+      "expected_arrival_seconds": 720,
       "stop_code": "27892"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Ravni gaj - Selo",
       "longitude": 20.4434803,
       "latitude": 44.5778855,
+      "expected_arrival_seconds": 780,
       "stop_code": "27889"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Ravni gaj - Škola",
       "longitude": 20.4528986,
       "latitude": 44.5779331,
+      "expected_arrival_seconds": 900,
       "stop_code": "27894"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Ravni gaj - Izlaz",
       "longitude": 20.46245,
       "latitude": 44.5778905,
+      "expected_arrival_seconds": 960,
       "stop_code": "27885"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Ravni gaj - Vitkovica",
       "longitude": 20.4704809,
       "latitude": 44.5813343,
+      "expected_arrival_seconds": 1020,
       "stop_code": "27883"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Ravni gaj R",
       "longitude": 20.4710233,
       "latitude": 44.5863233,
+      "expected_arrival_seconds": 1140,
       "stop_code": "27896"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Ravni gaj - Okretnica",
       "longitude": 20.4794932,
       "latitude": 44.5922098,
+      "expected_arrival_seconds": 1200,
       "stop_code": "27887"
     }
   ],
@@ -119,6 +135,7 @@
       "label": "Ravni gaj - Okretnica",
       "longitude": 20.4794932,
       "latitude": 44.5922098,
+      "expected_arrival_seconds": 0,
       "stop_code": "27887"
     },
     {
@@ -126,6 +143,7 @@
       "label": "Ravni gaj R",
       "longitude": 20.4711736,
       "latitude": 44.5865597,
+      "expected_arrival_seconds": 120,
       "stop_code": "27897"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Ravni gaj - Vitkovica",
       "longitude": 20.47028,
       "latitude": 44.58126,
+      "expected_arrival_seconds": 240,
       "stop_code": "27884"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Ravni gaj - Izlaz",
       "longitude": 20.4623383,
       "latitude": 44.5779683,
+      "expected_arrival_seconds": 300,
       "stop_code": "27886"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Ravni gaj - Škola",
       "longitude": 20.45256,
       "latitude": 44.57798,
+      "expected_arrival_seconds": 420,
       "stop_code": "27895"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Ravni gaj - Selo",
       "longitude": 20.4434183,
       "latitude": 44.5780333,
+      "expected_arrival_seconds": 540,
       "stop_code": "27890"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Ravni gaj - Ulaz",
       "longitude": 20.4353467,
       "latitude": 44.5790883,
+      "expected_arrival_seconds": 660,
       "stop_code": "27893"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Vikend naselje",
       "longitude": 20.4306428,
       "latitude": 44.5804685,
+      "expected_arrival_seconds": 780,
       "stop_code": "27035"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Duje Damnjanovića",
       "longitude": 20.42716,
       "latitude": 44.57874,
+      "expected_arrival_seconds": 900,
       "stop_code": "27872"
     },
     {
@@ -182,6 +207,7 @@
       "label": "JKP 10.oktobar",
       "longitude": 20.421466,
       "latitude": 44.575245,
+      "expected_arrival_seconds": 960,
       "stop_code": "27860"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Barajevo - Centar",
       "longitude": 20.4151861282,
       "latitude": 44.5780030448,
+      "expected_arrival_seconds": 1080,
       "stop_code": "27652"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Barajevo AS",
       "longitude": 20.4133623218,
       "latitude": 44.5799487351,
+      "expected_arrival_seconds": 1200,
       "stop_code": "27656"
     }
   ]

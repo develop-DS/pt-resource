@@ -5,6 +5,7 @@
       "label": "Lazarevac AS",
       "longitude": 20.2644309822,
       "latitude": 44.3791319545,
+      "expected_arrival_seconds": 0,
       "stop_code": "27467"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Lazarevac - Bolnica",
       "longitude": 20.2727409686,
       "latitude": 44.3817201281,
+      "expected_arrival_seconds": 180,
       "stop_code": "27453"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Lazarevac - L. put",
       "longitude": 20.280831215,
       "latitude": 44.3791221266,
+      "expected_arrival_seconds": 360,
       "stop_code": "27461"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Beko",
       "longitude": 20.2895918752,
       "latitude": 44.3761825937,
+      "expected_arrival_seconds": 540,
       "stop_code": "27297"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Dren potok",
       "longitude": 20.2967139178,
       "latitude": 44.3798454173,
+      "expected_arrival_seconds": 720,
       "stop_code": "27400"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Dren škola",
       "longitude": 20.3122033,
       "latitude": 44.380305,
+      "expected_arrival_seconds": 900,
       "stop_code": "27402"
     }
   ],

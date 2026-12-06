@@ -5,6 +5,7 @@
       "label": "Beograd na vodi",
       "longitude": 20.443949,
       "latitude": 44.801368,
+      "expected_arrival_seconds": 0,
       "stop_code": "23110"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Sajam",
       "longitude": 20.44137,
       "latitude": 44.796413,
+      "expected_arrival_seconds": 180,
       "stop_code": "20495"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Čukarica",
       "longitude": 20.414389,
       "latitude": 44.786331,
+      "expected_arrival_seconds": 300,
       "stop_code": "21652"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Železnik R",
       "longitude": 20.3588764227,
       "latitude": 44.7421904627,
+      "expected_arrival_seconds": 540,
       "stop_code": "20911"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Ostružnica 1",
       "longitude": 20.321022,
       "latitude": 44.733631,
+      "expected_arrival_seconds": 660,
       "stop_code": "20932"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Ostružnica 2",
       "longitude": 20.31451,
       "latitude": 44.723669,
+      "expected_arrival_seconds": 780,
       "stop_code": "20963"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Pećani",
       "longitude": 20.316842,
       "latitude": 44.696555,
+      "expected_arrival_seconds": 960,
       "stop_code": "20964"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Zelengora",
       "longitude": 20.31158,
       "latitude": 44.689559,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22361"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Umka - centar",
       "longitude": 20.303297,
       "latitude": 44.678461,
+      "expected_arrival_seconds": 1260,
       "stop_code": "22710"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Umka - Rasadnik",
       "longitude": 20.2972086,
       "latitude": 44.6706862,
+      "expected_arrival_seconds": 1380,
       "stop_code": "29708"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Duboko",
       "longitude": 20.288214,
       "latitude": 44.6635,
+      "expected_arrival_seconds": 1560,
       "stop_code": "29016"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Naselje Samar",
       "longitude": 20.2945687558,
       "latitude": 44.6527261919,
+      "expected_arrival_seconds": 1740,
       "stop_code": "27042"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Mala Moštanica - brdo",
       "longitude": 20.294458411,
       "latitude": 44.6481536863,
+      "expected_arrival_seconds": 1860,
       "stop_code": "29037"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Mala Moštanica - pošta",
       "longitude": 20.3031001313,
       "latitude": 44.6464901556,
+      "expected_arrival_seconds": 2040,
       "stop_code": "29041"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Mala Moštanica - okretnica",
       "longitude": 20.3085155049,
       "latitude": 44.6378114115,
+      "expected_arrival_seconds": 2220,
       "stop_code": "29039"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Igralište",
       "longitude": 20.3034480227,
       "latitude": 44.6362757861,
+      "expected_arrival_seconds": 2340,
       "stop_code": "28943"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Put uz brdo",
       "longitude": 20.2967317,
       "latitude": 44.6347683,
+      "expected_arrival_seconds": 2520,
       "stop_code": "29128"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Dragiše Stojadinovića",
       "longitude": 20.285762,
       "latitude": 44.633606,
+      "expected_arrival_seconds": 2640,
       "stop_code": "29011"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Karaula",
       "longitude": 20.2783324344,
       "latitude": 44.6337557869,
+      "expected_arrival_seconds": 2820,
       "stop_code": "28981"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Put za groblje",
       "longitude": 20.2709840233,
       "latitude": 44.6381550795,
+      "expected_arrival_seconds": 3000,
       "stop_code": "29126"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Trafo",
       "longitude": 20.2659867,
       "latitude": 44.642115,
+      "expected_arrival_seconds": 3120,
       "stop_code": "29221"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Vojska",
       "longitude": 20.2634631687,
       "latitude": 44.6471297706,
+      "expected_arrival_seconds": 3300,
       "stop_code": "28827"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Barič (rampa)",
       "longitude": 20.260879,
       "latitude": 44.651614,
+      "expected_arrival_seconds": 3420,
       "stop_code": "28804"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Industrijska zona Barič",
       "longitude": 20.2486636356,
       "latitude": 44.655344276,
+      "expected_arrival_seconds": 3600,
       "stop_code": "28763"
     }
   ],
@@ -175,6 +199,7 @@
       "label": "Industrijska zona Barič",
       "longitude": 20.2493736135,
       "latitude": 44.6552768837,
+      "expected_arrival_seconds": 0,
       "stop_code": "28762"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Barič - Rampa",
       "longitude": 20.2600094,
       "latitude": 44.6522668,
+      "expected_arrival_seconds": 180,
       "stop_code": "28768"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Vojska",
       "longitude": 20.2634996503,
       "latitude": 44.6467496603,
+      "expected_arrival_seconds": 300,
       "stop_code": "28826"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Trafo",
       "longitude": 20.2658351552,
       "latitude": 44.642115,
+      "expected_arrival_seconds": 480,
       "stop_code": "29220"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Put za groblje",
       "longitude": 20.2711364883,
       "latitude": 44.6379271896,
+      "expected_arrival_seconds": 600,
       "stop_code": "29125"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Karaula",
       "longitude": 20.279060111,
       "latitude": 44.6334867651,
+      "expected_arrival_seconds": 780,
       "stop_code": "28980"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Dragiše Stojadinovića",
       "longitude": 20.284451,
       "latitude": 44.633463,
+      "expected_arrival_seconds": 900,
       "stop_code": "29014"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Put uz brdo",
       "longitude": 20.2976748338,
       "latitude": 44.6348622836,
+      "expected_arrival_seconds": 1080,
       "stop_code": "29127"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Igralište",
       "longitude": 20.3036627061,
       "latitude": 44.63623629,
+      "expected_arrival_seconds": 1200,
       "stop_code": "28941"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Mala Moštanica - okretnica",
       "longitude": 20.3087767,
       "latitude": 44.637875,
+      "expected_arrival_seconds": 1380,
       "stop_code": "29038"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Mala Moštanica - pošta",
       "longitude": 20.3029874399,
       "latitude": 44.6467436819,
+      "expected_arrival_seconds": 1500,
       "stop_code": "29040"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Mala Moštanica - brdo",
       "longitude": 20.2944892564,
       "latitude": 44.6482367301,
+      "expected_arrival_seconds": 1680,
       "stop_code": "29036"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Naselje Samar",
       "longitude": 20.2946342712,
       "latitude": 44.6531867127,
+      "expected_arrival_seconds": 1800,
       "stop_code": "27041"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Duboko",
       "longitude": 20.2885023221,
       "latitude": 44.6636083152,
+      "expected_arrival_seconds": 1980,
       "stop_code": "29015"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Umka - Rasadnik",
       "longitude": 20.2973788166,
       "latitude": 44.6707119996,
+      "expected_arrival_seconds": 2100,
       "stop_code": "29709"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Umka-centar",
       "longitude": 20.3053639767,
       "latitude": 44.6811913,
+      "expected_arrival_seconds": 2280,
       "stop_code": "21960"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Zelengora",
       "longitude": 20.312035,
       "latitude": 44.689759,
+      "expected_arrival_seconds": 2400,
       "stop_code": "22367"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Pećani",
       "longitude": 20.317679,
       "latitude": 44.697749,
+      "expected_arrival_seconds": 2580,
       "stop_code": "21981"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Ostružnica 2",
       "longitude": 20.314713,
       "latitude": 44.722565,
+      "expected_arrival_seconds": 2700,
       "stop_code": "21982"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Ostružnica 1",
       "longitude": 20.32102,
       "latitude": 44.733404,
+      "expected_arrival_seconds": 2880,
       "stop_code": "21967"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Železnik R",
       "longitude": 20.361323,
       "latitude": 44.742796,
+      "expected_arrival_seconds": 3000,
       "stop_code": "21980"
     },
     {
@@ -322,6 +367,7 @@
       "label": "Čukarica",
       "longitude": 20.415076,
       "latitude": 44.786426,
+      "expected_arrival_seconds": 3240,
       "stop_code": "21653"
     },
     {
@@ -329,6 +375,7 @@
       "label": "Sajam",
       "longitude": 20.4421144469,
       "latitude": 44.7963526039,
+      "expected_arrival_seconds": 3360,
       "stop_code": "20496"
     },
     {
@@ -336,6 +383,7 @@
       "label": "Kula Beograd",
       "longitude": 20.448056,
       "latitude": 44.80299,
+      "expected_arrival_seconds": 3480,
       "stop_code": "23106"
     },
     {
@@ -343,6 +391,7 @@
       "label": "TC Galerija",
       "longitude": 20.445412,
       "latitude": 44.801245,
+      "expected_arrival_seconds": 3600,
       "stop_code": "23108"
     }
   ]

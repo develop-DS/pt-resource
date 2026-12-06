@@ -5,6 +5,7 @@
       "label": "Obrenovac AS",
       "longitude": 20.1980820281,
       "latitude": 44.656226339,
+      "expected_arrival_seconds": 0,
       "stop_code": "29086"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Cara Lazara",
       "longitude": 20.1890833,
       "latitude": 44.6481917,
+      "expected_arrival_seconds": 120,
       "stop_code": "29081"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Filipovića kraj",
       "longitude": 20.184765,
       "latitude": 44.644315,
+      "expected_arrival_seconds": 240,
       "stop_code": "29246"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Cveja puškara",
       "longitude": 20.1823533,
       "latitude": 44.6361667,
+      "expected_arrival_seconds": 300,
       "stop_code": "29250"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Zvečka - Čivija",
       "longitude": 20.1785383,
       "latitude": 44.6280066,
+      "expected_arrival_seconds": 420,
       "stop_code": "29255"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Zvečka - rampa",
       "longitude": 20.1732286534,
       "latitude": 44.6223490272,
+      "expected_arrival_seconds": 540,
       "stop_code": "28935"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Stubline - Magacin",
       "longitude": 20.1625483,
       "latitude": 44.614285,
+      "expected_arrival_seconds": 660,
       "stop_code": "29199"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Stubline - Janoševa kafana",
       "longitude": 20.1530175601,
       "latitude": 44.6072271861,
+      "expected_arrival_seconds": 720,
       "stop_code": "28951"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Grabovac - Voćnjak",
       "longitude": 20.1467676822,
       "latitude": 44.6070333505,
+      "expected_arrival_seconds": 840,
       "stop_code": "28828"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Grabovac - spomenik",
       "longitude": 20.1300309822,
       "latitude": 44.6037257129,
+      "expected_arrival_seconds": 960,
       "stop_code": "28937"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Grabovac - Mićurina kuća",
       "longitude": 20.1168517,
       "latitude": 44.601055,
+      "expected_arrival_seconds": 1080,
       "stop_code": "29067"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Grabovac - Ekonomija",
       "longitude": 20.1099229098,
       "latitude": 44.5989003819,
+      "expected_arrival_seconds": 1140,
       "stop_code": "28918"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Grabovac - Dom Zdravlja",
       "longitude": 20.1044765945,
       "latitude": 44.6013002414,
+      "expected_arrival_seconds": 1260,
       "stop_code": "28869"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Grabovac - Lazića prodavnica",
       "longitude": 20.0936359767,
       "latitude": 44.6007765113,
+      "expected_arrival_seconds": 1380,
       "stop_code": "29020"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Grabovac - Brankovići",
       "longitude": 20.0884760024,
       "latitude": 44.5991325861,
+      "expected_arrival_seconds": 1500,
       "stop_code": "28859"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Grabovac - Ševar",
       "longitude": 20.0807725803,
       "latitude": 44.597003402,
+      "expected_arrival_seconds": 1560,
       "stop_code": "29263"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Grabovac - Filimonovića put",
       "longitude": 20.0726822067,
       "latitude": 44.5908071202,
+      "expected_arrival_seconds": 1680,
       "stop_code": "29245"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Drenski put (raskrsnica)",
       "longitude": 20.0629227344,
       "latitude": 44.5823433,
+      "expected_arrival_seconds": 1800,
       "stop_code": "28907"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Vukina kuća",
       "longitude": 20.0538048779,
       "latitude": 44.574494515,
+      "expected_arrival_seconds": 1920,
       "stop_code": "28850"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Orašac - Vasići",
       "longitude": 20.0486427577,
       "latitude": 44.5789918839,
+      "expected_arrival_seconds": 2040,
       "stop_code": "29093"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Orašac (okretnica)",
       "longitude": 20.0412341601,
       "latitude": 44.5879211796,
+      "expected_arrival_seconds": 2100,
       "stop_code": "29097"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Orašac - Vasići",
       "longitude": 20.0485237,
       "latitude": 44.5789967,
+      "expected_arrival_seconds": 2220,
       "stop_code": "29094"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Vukina kuća",
       "longitude": 20.0537717,
       "latitude": 44.574401,
+      "expected_arrival_seconds": 2340,
       "stop_code": "28853"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Orašac farma - okretnica",
       "longitude": 20.0354233,
       "latitude": 44.5809738,
+      "expected_arrival_seconds": 2460,
       "stop_code": "29103"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Orašac - Mikići",
       "longitude": 20.047509889,
       "latitude": 44.5693540324,
+      "expected_arrival_seconds": 2520,
       "stop_code": "29052"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Orašac r - mlin",
       "longitude": 20.0396112448,
       "latitude": 44.5631064145,
+      "expected_arrival_seconds": 2640,
       "stop_code": "29100"
     },
     {
@@ -187,6 +213,7 @@
       "label": "Orašac - šuma",
       "longitude": 20.0342519442,
       "latitude": 44.5599314446,
+      "expected_arrival_seconds": 2760,
       "stop_code": "29091"
     },
     {
@@ -194,6 +221,7 @@
       "label": "Vukićevica - Rakičina kuća",
       "longitude": 20.025087673,
       "latitude": 44.5546702743,
+      "expected_arrival_seconds": 2880,
       "stop_code": "29134"
     },
     {
@@ -201,6 +229,7 @@
       "label": "Vukićevica - Arsenovića brdo",
       "longitude": 20.0132183,
       "latitude": 44.558355,
+      "expected_arrival_seconds": 2940,
       "stop_code": "28736"
     },
     {
@@ -208,6 +237,7 @@
       "label": "Vukićevica II",
       "longitude": 20.0092083,
       "latitude": 44.559455,
+      "expected_arrival_seconds": 3060,
       "stop_code": "28844"
     },
     {
@@ -215,6 +245,7 @@
       "label": "Vukićevica (Zorkina okretnica - Arsenovića kraj)",
       "longitude": 19.9986360303,
       "latitude": 44.5629914805,
+      "expected_arrival_seconds": 3180,
       "stop_code": "28840"
     },
     {
@@ -222,6 +253,7 @@
       "label": "Vukićevica II",
       "longitude": 20.0047665004,
       "latitude": 44.5608796232,
+      "expected_arrival_seconds": 3300,
       "stop_code": "28845"
     },
     {
@@ -229,6 +261,7 @@
       "label": "Vukićevica - Arsenovića brdo",
       "longitude": 20.0134213356,
       "latitude": 44.5582408883,
+      "expected_arrival_seconds": 3360,
       "stop_code": "28737"
     },
     {
@@ -236,6 +269,7 @@
       "label": "Vukićevica - Prodavnica",
       "longitude": 20.0185,
       "latitude": 44.5508916,
+      "expected_arrival_seconds": 3480,
       "stop_code": "28838"
     },
     {
@@ -243,6 +277,7 @@
       "label": "Vukićevica - Okretnica",
       "longitude": 20.0070383,
       "latitude": 44.5444325,
+      "expected_arrival_seconds": 3600,
       "stop_code": "28836"
     }
   ],

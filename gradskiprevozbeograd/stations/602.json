@@ -5,6 +5,7 @@
       "label": "Blok 44",
       "longitude": 20.383978,
       "latitude": 44.797093,
+      "expected_arrival_seconds": 0,
       "stop_code": "21144"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Dom zdravlja Blok 44",
       "longitude": 20.382649,
       "latitude": 44.799234,
+      "expected_arrival_seconds": 120,
       "stop_code": "21146"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Crkva Sv. Georgija",
       "longitude": 20.375444,
       "latitude": 44.807625,
+      "expected_arrival_seconds": 180,
       "stop_code": "21135"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Dušana Vukasovića",
       "longitude": 20.370524,
       "latitude": 44.805629,
+      "expected_arrival_seconds": 300,
       "stop_code": "21137"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Surčinska",
       "longitude": 20.366797,
       "latitude": 44.804081,
+      "expected_arrival_seconds": 360,
       "stop_code": "21139"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Vinogradska (ulaz)",
       "longitude": 20.361689,
       "latitude": 44.801351,
+      "expected_arrival_seconds": 480,
       "stop_code": "22649"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Vinogradska (Plandište)",
       "longitude": 20.356105,
       "latitude": 44.800009,
+      "expected_arrival_seconds": 600,
       "stop_code": "22767"
     },
     {
@@ -54,6 +61,7 @@
       "label": "MZ Ledine",
       "longitude": 20.349749,
       "latitude": 44.798034,
+      "expected_arrival_seconds": 660,
       "stop_code": "22651"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Novobeogradskih graditelja",
       "longitude": 20.344517,
       "latitude": 44.796926,
+      "expected_arrival_seconds": 780,
       "stop_code": "22998"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Vodeničarska",
       "longitude": 20.339914,
       "latitude": 44.796199,
+      "expected_arrival_seconds": 840,
       "stop_code": "22653"
     },
     {
@@ -75,6 +85,7 @@
       "label": "GO Surčin (ulaz)",
       "longitude": 20.33132,
       "latitude": 44.794942,
+      "expected_arrival_seconds": 960,
       "stop_code": "22655"
     },
     {
@@ -82,6 +93,7 @@
       "label": "MZ Novi Surčin",
       "longitude": 20.324002,
       "latitude": 44.794576,
+      "expected_arrival_seconds": 1020,
       "stop_code": "22657"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Kanal Galovica",
       "longitude": 20.315797,
       "latitude": 44.794617,
+      "expected_arrival_seconds": 1140,
       "stop_code": "22659"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Silosi",
       "longitude": 20.305656,
       "latitude": 44.793213,
+      "expected_arrival_seconds": 1260,
       "stop_code": "22661"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Vinogradska (Surčin naselje)",
       "longitude": 20.298958,
       "latitude": 44.792788,
+      "expected_arrival_seconds": 1320,
       "stop_code": "22700"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Surčin naselje (ulaz)",
       "longitude": 20.293729,
       "latitude": 44.79141,
+      "expected_arrival_seconds": 1440,
       "stop_code": "22663"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Ritska ulica",
       "longitude": 20.286423,
       "latitude": 44.789544,
+      "expected_arrival_seconds": 1500,
       "stop_code": "22665"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Dragomira Momčilovića",
       "longitude": 20.278204,
       "latitude": 44.789172,
+      "expected_arrival_seconds": 1620,
       "stop_code": "22667"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Surčin (centar)",
       "longitude": 20.269593,
       "latitude": 44.790944,
+      "expected_arrival_seconds": 1740,
       "stop_code": "21778"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Krušedolska",
       "longitude": 20.260934,
       "latitude": 44.789279,
+      "expected_arrival_seconds": 1800,
       "stop_code": "21780"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Surčin (mlin)",
       "longitude": 20.256089,
       "latitude": 44.787185,
+      "expected_arrival_seconds": 1920,
       "stop_code": "21948"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Braće Nikolić",
       "longitude": 20.253876,
       "latitude": 44.78332,
+      "expected_arrival_seconds": 1980,
       "stop_code": "21782"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Put za SRC",
       "longitude": 20.250327,
       "latitude": 44.78121,
+      "expected_arrival_seconds": 2100,
       "stop_code": "23039"
     },
     {
@@ -166,6 +189,7 @@
       "label": "SRC Surčin (ulaz)",
       "longitude": 20.2360638,
       "latitude": 44.7879712,
+      "expected_arrival_seconds": 2160,
       "stop_code": "21915"
     },
     {
@@ -173,6 +197,7 @@
       "label": "SRC Surčin",
       "longitude": 20.231744,
       "latitude": 44.787985,
+      "expected_arrival_seconds": 2280,
       "stop_code": "21777"
     }
   ],
@@ -182,6 +207,7 @@
       "label": "SRC Surčin",
       "longitude": 20.231744,
       "latitude": 44.787985,
+      "expected_arrival_seconds": 0,
       "stop_code": "21777"
     },
     {
@@ -189,6 +215,7 @@
       "label": "SRC Surčin (ulaz)",
       "longitude": 20.234211,
       "latitude": 44.788075,
+      "expected_arrival_seconds": 60,
       "stop_code": "21725"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Jakovička SRC",
       "longitude": 20.232418,
       "latitude": 44.786447,
+      "expected_arrival_seconds": 180,
       "stop_code": "23118"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Park Ključ",
       "longitude": 20.235464,
       "latitude": 44.781963,
+      "expected_arrival_seconds": 240,
       "stop_code": "23119"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Don Kihotova",
       "longitude": 20.240784,
       "latitude": 44.782708,
+      "expected_arrival_seconds": 360,
       "stop_code": "23120"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Žička",
       "longitude": 20.244595,
       "latitude": 44.783256,
+      "expected_arrival_seconds": 420,
       "stop_code": "23121"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Put za SRC",
       "longitude": 20.250273,
       "latitude": 44.781077,
+      "expected_arrival_seconds": 540,
       "stop_code": "21984"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Braće Nikolić",
       "longitude": 20.254355,
       "latitude": 44.783924,
+      "expected_arrival_seconds": 600,
       "stop_code": "21783"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Surčin (mlin)",
       "longitude": 20.256282,
       "latitude": 44.787274,
+      "expected_arrival_seconds": 660,
       "stop_code": "21949"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Krušedolska",
       "longitude": 20.262255,
       "latitude": 44.789445,
+      "expected_arrival_seconds": 780,
       "stop_code": "21781"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Surčin (centar)",
       "longitude": 20.270356,
       "latitude": 44.790449,
+      "expected_arrival_seconds": 840,
       "stop_code": "22669"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Dragomira Momčilovića",
       "longitude": 20.279784,
       "latitude": 44.789231,
+      "expected_arrival_seconds": 960,
       "stop_code": "22668"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Ritska ulica",
       "longitude": 20.287682,
       "latitude": 44.789646,
+      "expected_arrival_seconds": 1020,
       "stop_code": "22666"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Surčin naselje (ulaz)",
       "longitude": 20.294318,
       "latitude": 44.791447,
+      "expected_arrival_seconds": 1140,
       "stop_code": "22664"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Vinogradska (Surčin naselje)",
       "longitude": 20.299705,
       "latitude": 44.792803,
+      "expected_arrival_seconds": 1200,
       "stop_code": "22701"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Silosi",
       "longitude": 20.305988,
       "latitude": 44.793209,
+      "expected_arrival_seconds": 1260,
       "stop_code": "22662"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Kanal Galovica",
       "longitude": 20.3165624668,
       "latitude": 44.7946142281,
+      "expected_arrival_seconds": 1380,
       "stop_code": "22660"
     },
     {
@@ -301,6 +343,7 @@
       "label": "MZ Novi Surčin",
       "longitude": 20.324749,
       "latitude": 44.79449,
+      "expected_arrival_seconds": 1440,
       "stop_code": "22658"
     },
     {
@@ -308,6 +351,7 @@
       "label": "GO Surčin (ulaz)",
       "longitude": 20.330451,
       "latitude": 44.794778,
+      "expected_arrival_seconds": 1560,
       "stop_code": "22656"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Vodeničarska",
       "longitude": 20.338967,
       "latitude": 44.795956,
+      "expected_arrival_seconds": 1620,
       "stop_code": "22654"
     },
     {
@@ -322,6 +367,7 @@
       "label": "Novobeogradskih graditelja",
       "longitude": 20.345356,
       "latitude": 44.796975,
+      "expected_arrival_seconds": 1740,
       "stop_code": "22999"
     },
     {
@@ -329,6 +375,7 @@
       "label": "MZ Ledine",
       "longitude": 20.350853,
       "latitude": 44.798152,
+      "expected_arrival_seconds": 1800,
       "stop_code": "22652"
     },
     {
@@ -336,6 +383,7 @@
       "label": "Vinogradska (Plandište)",
       "longitude": 20.356874,
       "latitude": 44.800221,
+      "expected_arrival_seconds": 1860,
       "stop_code": "22768"
     },
     {
@@ -343,6 +391,7 @@
       "label": "Vinogradska (ulaz)",
       "longitude": 20.361957,
       "latitude": 44.801031,
+      "expected_arrival_seconds": 1980,
       "stop_code": "22650"
     },
     {
@@ -350,6 +399,7 @@
       "label": "Surčinska",
       "longitude": 20.36718,
       "latitude": 44.803952,
+      "expected_arrival_seconds": 2040,
       "stop_code": "21140"
     },
     {
@@ -357,6 +407,7 @@
       "label": "Dušana Vukasovića",
       "longitude": 20.372298,
       "latitude": 44.806049,
+      "expected_arrival_seconds": 2160,
       "stop_code": "21138"
     },
     {
@@ -364,6 +415,7 @@
       "label": "OŠ Jovan Sterija Popović",
       "longitude": 20.376797,
       "latitude": 44.807161,
+      "expected_arrival_seconds": 2220,
       "stop_code": "22673"
     },
     {
@@ -371,6 +423,7 @@
       "label": "Dom zdravlja Blok 44",
       "longitude": 20.382563,
       "latitude": 44.799005,
+      "expected_arrival_seconds": 2340,
       "stop_code": "21147"
     },
     {
@@ -378,6 +431,7 @@
       "label": "Blok 44",
       "longitude": 20.384171,
       "latitude": 44.796388,
+      "expected_arrival_seconds": 2400,
       "stop_code": "21145"
     }
   ]

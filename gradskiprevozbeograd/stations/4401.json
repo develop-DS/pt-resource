@@ -5,6 +5,7 @@
       "label": "Sopot AS",
       "longitude": 20.5771405162,
       "latitude": 44.5224768498,
+      "expected_arrival_seconds": 0,
       "stop_code": "27093"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Pijaca",
       "longitude": 20.5839646356,
       "latitude": 44.5262315288,
+      "expected_arrival_seconds": 120,
       "stop_code": "27178"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Vojska",
       "longitude": 20.5928786736,
       "latitude": 44.5270394609,
+      "expected_arrival_seconds": 240,
       "stop_code": "28550"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Đurinci - Železnička stanica",
       "longitude": 20.6104538718,
       "latitude": 44.523551509,
+      "expected_arrival_seconds": 300,
       "stop_code": "28578"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Đurinci",
       "longitude": 20.613973962,
       "latitude": 44.5235355365,
+      "expected_arrival_seconds": 420,
       "stop_code": "28580"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Karinac",
       "longitude": 20.5986675509,
       "latitude": 44.5367125684,
+      "expected_arrival_seconds": 540,
       "stop_code": "28603"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Dese Marković",
       "longitude": 20.5884184019,
       "latitude": 44.5442027997,
+      "expected_arrival_seconds": 660,
       "stop_code": "28559"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Ralja (Drumine)",
       "longitude": 20.579641,
       "latitude": 44.561854,
+      "expected_arrival_seconds": 780,
       "stop_code": "22568"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Ralja (trafo)",
       "longitude": 20.5701160932,
       "latitude": 44.5701542676,
+      "expected_arrival_seconds": 900,
       "stop_code": "22566"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Ralja (Robna kuća)",
       "longitude": 20.5615302712,
       "latitude": 44.5722328036,
+      "expected_arrival_seconds": 960,
       "stop_code": "27184"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Ralja - Centar",
       "longitude": 20.5580683,
       "latitude": 44.5737683,
+      "expected_arrival_seconds": 1080,
       "stop_code": "29621"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Parcani - Most",
       "longitude": 20.5413926528,
       "latitude": 44.5728344786,
+      "expected_arrival_seconds": 1200,
       "stop_code": "27163"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Parcani - Raskrsnica",
       "longitude": 20.5329070221,
       "latitude": 44.5693607324,
+      "expected_arrival_seconds": 1320,
       "stop_code": "27167"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Parcani - Dom",
       "longitude": 20.5258073036,
       "latitude": 44.5674038379,
+      "expected_arrival_seconds": 1440,
       "stop_code": "27159"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Parcani (Braće Jovanović)",
       "longitude": 20.5213,
       "latitude": 44.56553,
+      "expected_arrival_seconds": 1500,
       "stop_code": "27156"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Groblje (Parcani)",
       "longitude": 20.5183734203,
       "latitude": 44.5631406366,
+      "expected_arrival_seconds": 1620,
       "stop_code": "27039"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Parcani - Brđani - Okretnica",
       "longitude": 20.5132852,
       "latitude": 44.5651552,
+      "expected_arrival_seconds": 1740,
       "stop_code": "28074"
     }
   ],
@@ -126,6 +143,7 @@
       "label": "Parcani - Brđani - Okretnica",
       "longitude": 20.5132852,
       "latitude": 44.5651552,
+      "expected_arrival_seconds": 0,
       "stop_code": "28074"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Groblje (Parcani)",
       "longitude": 20.5184478688,
       "latitude": 44.56319263,
+      "expected_arrival_seconds": 120,
       "stop_code": "27040"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Parcani (Braće Jovanović)",
       "longitude": 20.5208123031,
       "latitude": 44.5650742022,
+      "expected_arrival_seconds": 180,
       "stop_code": "27155"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Parcani - Dom",
       "longitude": 20.5263161399,
       "latitude": 44.5676234076,
+      "expected_arrival_seconds": 300,
       "stop_code": "27160"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Parcani - Raskrsnica",
       "longitude": 20.5329276528,
       "latitude": 44.5692990892,
+      "expected_arrival_seconds": 360,
       "stop_code": "27168"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Parcani - Most",
       "longitude": 20.5418762767,
       "latitude": 44.572799515,
+      "expected_arrival_seconds": 480,
       "stop_code": "27164"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Ralja - Centar",
       "longitude": 20.557933289,
       "latitude": 44.5736998487,
+      "expected_arrival_seconds": 540,
       "stop_code": "29622"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Ralja (Robna kuća)",
       "longitude": 20.561641,
       "latitude": 44.572058,
+      "expected_arrival_seconds": 660,
       "stop_code": "27185"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Ralja (trafo)",
       "longitude": 20.5707090675,
       "latitude": 44.5699405727,
+      "expected_arrival_seconds": 780,
       "stop_code": "22518"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Drumine",
       "longitude": 20.5795744116,
       "latitude": 44.5617441655,
+      "expected_arrival_seconds": 840,
       "stop_code": "27068"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Dese Marković",
       "longitude": 20.588562673,
       "latitude": 44.5441353603,
+      "expected_arrival_seconds": 960,
       "stop_code": "28560"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Karinac",
       "longitude": 20.598534665,
       "latitude": 44.5367222151,
+      "expected_arrival_seconds": 1020,
       "stop_code": "28604"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Đurinci",
       "longitude": 20.614039111,
       "latitude": 44.5232454126,
+      "expected_arrival_seconds": 1140,
       "stop_code": "28581"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Đurinci - Železnička stanica",
       "longitude": 20.6116969228,
       "latitude": 44.5232677513,
+      "expected_arrival_seconds": 1200,
       "stop_code": "28579"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Vojska",
       "longitude": 20.5938385331,
       "latitude": 44.5272311756,
+      "expected_arrival_seconds": 1320,
       "stop_code": "28551"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Pijaca",
       "longitude": 20.5826934497,
       "latitude": 44.5261950712,
+      "expected_arrival_seconds": 1380,
       "stop_code": "27179"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Sopot AS",
       "longitude": 20.5768761982,
       "latitude": 44.5223363651,
+      "expected_arrival_seconds": 1500,
       "stop_code": "27094"
     }
   ]

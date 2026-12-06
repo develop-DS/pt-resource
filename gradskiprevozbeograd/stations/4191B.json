@@ -5,6 +5,7 @@
       "label": "Ulica Nikole Pašića",
       "longitude": 20.6935183,
       "latitude": 44.4378817,
+      "expected_arrival_seconds": 0,
       "stop_code": "28357"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Makovica",
       "longitude": 20.6933905924,
       "latitude": 44.4339767192,
+      "expected_arrival_seconds": 120,
       "stop_code": "28302"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Progres",
       "longitude": 20.69446,
       "latitude": 44.42997,
+      "expected_arrival_seconds": 240,
       "stop_code": "28401"
     }
   ],

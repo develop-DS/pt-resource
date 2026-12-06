@@ -5,6 +5,7 @@
       "label": "Zemun (Novi grad)",
       "longitude": 20.368729,
       "latitude": 44.841766,
+      "expected_arrival_seconds": 0,
       "stop_code": "20333"
     },
     {
@@ -12,6 +13,7 @@
       "label": "TC Zmaj",
       "longitude": 20.368437,
       "latitude": 44.836378,
+      "expected_arrival_seconds": 120,
       "stop_code": "22860"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Železnička stanica Zemun",
       "longitude": 20.370945,
       "latitude": 44.836046,
+      "expected_arrival_seconds": 180,
       "stop_code": "23143"
     },
     {
@@ -26,6 +29,7 @@
       "label": "TC Zmaj",
       "longitude": 20.368462,
       "latitude": 44.836615,
+      "expected_arrival_seconds": 300,
       "stop_code": "23145"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Novosadski put",
       "longitude": 20.363198,
       "latitude": 44.837123,
+      "expected_arrival_seconds": 420,
       "stop_code": "22427"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Kineski tržni centar",
       "longitude": 20.359633,
       "latitude": 44.83778,
+      "expected_arrival_seconds": 540,
       "stop_code": "22754"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Železnička tehnička stanica",
       "longitude": 20.35659,
       "latitude": 44.838681,
+      "expected_arrival_seconds": 600,
       "stop_code": "22429"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Železnička tehnička stanica 1",
       "longitude": 20.352978,
       "latitude": 44.840147,
+      "expected_arrival_seconds": 720,
       "stop_code": "22540"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Crkva Sv. Atanasija Velikog",
       "longitude": 20.348716,
       "latitude": 44.845144,
+      "expected_arrival_seconds": 840,
       "stop_code": "22675"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Milana Nedeljkovića",
       "longitude": 20.345078,
       "latitude": 44.845925,
+      "expected_arrival_seconds": 960,
       "stop_code": "22431"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Koste Cukića",
       "longitude": 20.342139,
       "latitude": 44.847927,
+      "expected_arrival_seconds": 1020,
       "stop_code": "22433"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Koste Alkovića",
       "longitude": 20.339181,
       "latitude": 44.849959,
+      "expected_arrival_seconds": 1140,
       "stop_code": "22435"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Koste Brankovića",
       "longitude": 20.33624761,
       "latitude": 44.85193559,
+      "expected_arrival_seconds": 1260,
       "stop_code": "22526"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Mihajla Bandura",
       "longitude": 20.33055,
       "latitude": 44.855841,
+      "expected_arrival_seconds": 1380,
       "stop_code": "22805"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Železnička stanica Zemun polje",
       "longitude": 20.33409,
       "latitude": 44.857434,
+      "expected_arrival_seconds": 1440,
       "stop_code": "22203"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Strahinje Petrović",
       "longitude": 20.3291805,
       "latitude": 44.8580995,
+      "expected_arrival_seconds": 1560,
       "stop_code": "22329"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Trafostanica",
       "longitude": 20.325218,
       "latitude": 44.860756,
+      "expected_arrival_seconds": 1680,
       "stop_code": "22328"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Školsko dobro",
       "longitude": 20.3202,
       "latitude": 44.865308,
+      "expected_arrival_seconds": 1740,
       "stop_code": "22311"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Školsko dobro",
       "longitude": 20.320521,
       "latitude": 44.864765,
+      "expected_arrival_seconds": 1860,
       "stop_code": "22194"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Nadvožnjak",
       "longitude": 20.3429216037,
       "latitude": 44.8675772613,
+      "expected_arrival_seconds": 1980,
       "stop_code": "23197"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Pupin telekom",
       "longitude": 20.339791,
       "latitude": 44.86962,
+      "expected_arrival_seconds": 2100,
       "stop_code": "22839"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Put za Novi Sad",
       "longitude": 20.33543,
       "latitude": 44.87264,
+      "expected_arrival_seconds": 2160,
       "stop_code": "22277"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Institut za kukuruz",
       "longitude": 20.32966,
       "latitude": 44.870298,
+      "expected_arrival_seconds": 2280,
       "stop_code": "21881"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Braće Krnješevac",
       "longitude": 20.324337,
       "latitude": 44.868126,
+      "expected_arrival_seconds": 2400,
       "stop_code": "21883"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Vrtić Bubamara",
       "longitude": 20.322433,
       "latitude": 44.870868,
+      "expected_arrival_seconds": 2520,
       "stop_code": "21885"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Franje Krča",
       "longitude": 20.32394,
       "latitude": 44.872511,
+      "expected_arrival_seconds": 2580,
       "stop_code": "21887"
     },
     {
@@ -187,6 +213,7 @@
       "label": "Zemun polje",
       "longitude": 20.318739,
       "latitude": 44.876274,
+      "expected_arrival_seconds": 2700,
       "stop_code": "21889"
     }
   ],
@@ -196,6 +223,7 @@
       "label": "Zemun polje",
       "longitude": 20.319193,
       "latitude": 44.875575,
+      "expected_arrival_seconds": 0,
       "stop_code": "22215"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Franje Krča",
       "longitude": 20.323778,
       "latitude": 44.87203,
+      "expected_arrival_seconds": 120,
       "stop_code": "21888"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Vrtić Bubamara",
       "longitude": 20.322476,
       "latitude": 44.870041,
+      "expected_arrival_seconds": 240,
       "stop_code": "21886"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Braće Krnješevac",
       "longitude": 20.3246526,
       "latitude": 44.8682101,
+      "expected_arrival_seconds": 300,
       "stop_code": "21884"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Institut za kukuruz",
       "longitude": 20.330914,
       "latitude": 44.870684,
+      "expected_arrival_seconds": 420,
       "stop_code": "21882"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Put za Novi sad",
       "longitude": 20.336457,
       "latitude": 44.872314,
+      "expected_arrival_seconds": 540,
       "stop_code": "22742"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Pupin telekom",
       "longitude": 20.340503,
       "latitude": 44.869006,
+      "expected_arrival_seconds": 660,
       "stop_code": "22840"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Nadvožnjak",
       "longitude": 20.342924861,
       "latitude": 44.8674902895,
+      "expected_arrival_seconds": 780,
       "stop_code": "23198"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Školsko dobro",
       "longitude": 20.3202,
       "latitude": 44.865308,
+      "expected_arrival_seconds": 840,
       "stop_code": "22311"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Školsko dobro",
       "longitude": 20.320521,
       "latitude": 44.864765,
+      "expected_arrival_seconds": 960,
       "stop_code": "22194"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Trafostanica",
       "longitude": 20.325692,
       "latitude": 44.86033,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22196"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Strahinje Petrovića",
       "longitude": 20.3296686,
       "latitude": 44.8576494,
+      "expected_arrival_seconds": 1200,
       "stop_code": "22201"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Železnička stanica Zemun polje",
       "longitude": 20.33409,
       "latitude": 44.857434,
+      "expected_arrival_seconds": 1320,
       "stop_code": "22203"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Mihajla Bandura",
       "longitude": 20.33101,
       "latitude": 44.855393,
+      "expected_arrival_seconds": 1380,
       "stop_code": "22806"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Koste Brankovića (Plavi horizonti)",
       "longitude": 20.3371324256,
       "latitude": 44.8512706156,
+      "expected_arrival_seconds": 1500,
       "stop_code": "22424"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Koste Alkovića",
       "longitude": 20.3400886,
       "latitude": 44.8492232,
+      "expected_arrival_seconds": 1620,
       "stop_code": "22436"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Koste Cukića",
       "longitude": 20.342911,
       "latitude": 44.847287,
+      "expected_arrival_seconds": 1740,
       "stop_code": "22434"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Milana Nedeljkovića",
       "longitude": 20.3443972,
       "latitude": 44.8462925,
+      "expected_arrival_seconds": 1860,
       "stop_code": "22432"
     },
     {
@@ -322,6 +367,7 @@
       "label": "Crkva Sv. Atanasija Velikog",
       "longitude": 20.348928,
       "latitude": 44.844539,
+      "expected_arrival_seconds": 1920,
       "stop_code": "22676"
     },
     {
@@ -329,6 +375,7 @@
       "label": "Železnička tehnička stanica 1",
       "longitude": 20.3527622,
       "latitude": 44.8401508,
+      "expected_arrival_seconds": 2040,
       "stop_code": "22541"
     },
     {
@@ -336,6 +383,7 @@
       "label": "Železnička tehnička stanica",
       "longitude": 20.35776,
       "latitude": 44.838187,
+      "expected_arrival_seconds": 2160,
       "stop_code": "22430"
     },
     {
@@ -343,6 +391,7 @@
       "label": "Novosadski put",
       "longitude": 20.363631,
       "latitude": 44.837013,
+      "expected_arrival_seconds": 2280,
       "stop_code": "22428"
     },
     {
@@ -350,6 +399,7 @@
       "label": "TC Zmaj",
       "longitude": 20.368437,
       "latitude": 44.836378,
+      "expected_arrival_seconds": 2400,
       "stop_code": "22860"
     },
     {
@@ -357,6 +407,7 @@
       "label": "Železnička stanica Zemun",
       "longitude": 20.370726,
       "latitude": 44.836196,
+      "expected_arrival_seconds": 2460,
       "stop_code": "23144"
     },
     {
@@ -364,6 +415,7 @@
       "label": "TC Zmaj",
       "longitude": 20.368462,
       "latitude": 44.836615,
+      "expected_arrival_seconds": 2580,
       "stop_code": "23145"
     },
     {
@@ -371,6 +423,7 @@
       "label": "Zemun (Novi grad)",
       "longitude": 20.368729,
       "latitude": 44.841766,
+      "expected_arrival_seconds": 2700,
       "stop_code": "20333"
     }
   ]

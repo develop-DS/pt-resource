@@ -5,6 +5,7 @@
       "label": "Trg Republike",
       "longitude": 20.4618063,
       "latitude": 44.8166709,
+      "expected_arrival_seconds": 0,
       "stop_code": "20546"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Pionirski park",
       "longitude": 20.465131,
       "latitude": 44.810936,
+      "expected_arrival_seconds": 60,
       "stop_code": "20703"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Admirala Geprata",
       "longitude": 20.461393,
       "latitude": 44.806769,
+      "expected_arrival_seconds": 180,
       "stop_code": "20268"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Miloša Pocerca",
       "longitude": 20.455919,
       "latitude": 44.802275,
+      "expected_arrival_seconds": 240,
       "stop_code": "20271"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Mostar",
       "longitude": 20.449177,
       "latitude": 44.798788,
+      "expected_arrival_seconds": 360,
       "stop_code": "20493"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Sajam",
       "longitude": 20.44137,
       "latitude": 44.796413,
+      "expected_arrival_seconds": 420,
       "stop_code": "20495"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Ruska",
       "longitude": 20.435928,
       "latitude": 44.795092,
+      "expected_arrival_seconds": 480,
       "stop_code": "20497"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Šumarski fakultet",
       "longitude": 20.421064,
       "latitude": 44.783044,
+      "expected_arrival_seconds": 600,
       "stop_code": "20179"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Škola Josif Pančić",
       "longitude": 20.417185,
       "latitude": 44.780991,
+      "expected_arrival_seconds": 660,
       "stop_code": "20181"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Dom zdravlja",
       "longitude": 20.4145009809,
       "latitude": 44.7777267163,
+      "expected_arrival_seconds": 780,
       "stop_code": "20183"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Kijevska",
       "longitude": 20.413588,
       "latitude": 44.775349,
+      "expected_arrival_seconds": 840,
       "stop_code": "20185"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Petra Lekovića",
       "longitude": 20.417000916,
       "latitude": 44.7712467426,
+      "expected_arrival_seconds": 900,
       "stop_code": "20506"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Žarkovačka",
       "longitude": 20.419805,
       "latitude": 44.768085,
+      "expected_arrival_seconds": 1020,
       "stop_code": "20508"
     },
     {
@@ -96,6 +109,7 @@
       "label": "SC Košutnjak",
       "longitude": 20.427986,
       "latitude": 44.764258,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20510"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Pionirski grad",
       "longitude": 20.43277,
       "latitude": 44.759467,
+      "expected_arrival_seconds": 1200,
       "stop_code": "20512"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Luke Vojvodića",
       "longitude": 20.434731,
       "latitude": 44.751736,
+      "expected_arrival_seconds": 1260,
       "stop_code": "20514"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Miloja Zakića",
       "longitude": 20.43317,
       "latitude": 44.750318,
+      "expected_arrival_seconds": 1320,
       "stop_code": "20516"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Ratka Mitrovića",
       "longitude": 20.430844,
       "latitude": 44.748294,
+      "expected_arrival_seconds": 1440,
       "stop_code": "20518"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Vojno medicinski centar",
       "longitude": 20.4283212097,
       "latitude": 44.746302721,
+      "expected_arrival_seconds": 1500,
       "stop_code": "21028"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Pilota Mihajla Petrovića",
       "longitude": 20.424446,
       "latitude": 44.742628,
+      "expected_arrival_seconds": 1620,
       "stop_code": "20520"
     },
     {
@@ -145,6 +165,7 @@
       "label": "MZ Vidikovac",
       "longitude": 20.422679,
       "latitude": 44.740241,
+      "expected_arrival_seconds": 1680,
       "stop_code": "20522"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Vidikovački venac",
       "longitude": 20.4200292552,
       "latitude": 44.7384944375,
+      "expected_arrival_seconds": 1740,
       "stop_code": "20524"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Toplana",
       "longitude": 20.420708,
       "latitude": 44.733641,
+      "expected_arrival_seconds": 1860,
       "stop_code": "20526"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Labudovo brdo",
       "longitude": 20.4222099238,
       "latitude": 44.7304703625,
+      "expected_arrival_seconds": 1920,
       "stop_code": "21013"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Serdar Janka Vukotića",
       "longitude": 20.426023,
       "latitude": 44.727183,
+      "expected_arrival_seconds": 1980,
       "stop_code": "21015"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Jedanaeste krajiške divizije",
       "longitude": 20.425899,
       "latitude": 44.7262,
+      "expected_arrival_seconds": 2100,
       "stop_code": "21017"
     },
     {
@@ -187,6 +213,7 @@
       "label": "Generala Zgonjanina",
       "longitude": 20.422341,
       "latitude": 44.724681,
+      "expected_arrival_seconds": 2160,
       "stop_code": "21019"
     },
     {
@@ -194,6 +221,7 @@
       "label": "Milorada Draškovića",
       "longitude": 20.421185,
       "latitude": 44.721519,
+      "expected_arrival_seconds": 2280,
       "stop_code": "21021"
     },
     {
@@ -201,6 +229,7 @@
       "label": "Rasinska",
       "longitude": 20.425476,
       "latitude": 44.720094,
+      "expected_arrival_seconds": 2340,
       "stop_code": "21023"
     },
     {
@@ -208,6 +237,7 @@
       "label": "Petlovo brdo",
       "longitude": 20.428787,
       "latitude": 44.718181,
+      "expected_arrival_seconds": 2400,
       "stop_code": "21025"
     },
     {
@@ -215,6 +245,7 @@
       "label": "Petlovo brdo",
       "longitude": 20.428609,
       "latitude": 44.718503,
+      "expected_arrival_seconds": 2520,
       "stop_code": "21026"
     },
     {
@@ -222,6 +253,7 @@
       "label": "Rasinska",
       "longitude": 20.42506,
       "latitude": 44.720306,
+      "expected_arrival_seconds": 2580,
       "stop_code": "21024"
     },
     {
@@ -229,6 +261,7 @@
       "label": "Milorada Draškovića",
       "longitude": 20.42127,
       "latitude": 44.722016,
+      "expected_arrival_seconds": 2700,
       "stop_code": "21022"
     },
     {
@@ -236,6 +269,7 @@
       "label": "Generala Zgonjanina",
       "longitude": 20.423298,
       "latitude": 44.725117,
+      "expected_arrival_seconds": 2760,
       "stop_code": "21020"
     },
     {
@@ -243,6 +277,7 @@
       "label": "Jedanaeste krajiške divizije",
       "longitude": 20.426352,
       "latitude": 44.726107,
+      "expected_arrival_seconds": 2820,
       "stop_code": "21018"
     },
     {
@@ -250,6 +285,7 @@
       "label": "Serdar Janka Vukotića",
       "longitude": 20.4258222202,
       "latitude": 44.7279616058,
+      "expected_arrival_seconds": 2940,
       "stop_code": "21016"
     },
     {
@@ -257,6 +293,7 @@
       "label": "Labudovo brdo",
       "longitude": 20.421619,
       "latitude": 44.730612,
+      "expected_arrival_seconds": 3000,
       "stop_code": "21014"
     },
     {
@@ -264,6 +301,7 @@
       "label": "Naselje Petlovo brdo",
       "longitude": 20.417518,
       "latitude": 44.723522,
+      "expected_arrival_seconds": 3120,
       "stop_code": "21692"
     },
     {
@@ -271,6 +309,7 @@
       "label": "Novo naselje (Rušanj)",
       "longitude": 20.4286021,
       "latitude": 44.68221,
+      "expected_arrival_seconds": 3300,
       "stop_code": "21697"
     },
     {
@@ -278,6 +317,7 @@
       "label": "Ilije Milićevića",
       "longitude": 20.431735,
       "latitude": 44.679455,
+      "expected_arrival_seconds": 3360,
       "stop_code": "21699"
     },
     {
@@ -285,6 +325,7 @@
       "label": "Oslobođenja",
       "longitude": 20.436296,
       "latitude": 44.682785,
+      "expected_arrival_seconds": 3420,
       "stop_code": "21701"
     },
     {
@@ -292,6 +333,7 @@
       "label": "MZ Rušanj",
       "longitude": 20.439381,
       "latitude": 44.68228,
+      "expected_arrival_seconds": 3480,
       "stop_code": "21703"
     },
     {
@@ -299,6 +341,7 @@
       "label": "Like Ružića",
       "longitude": 20.4458203166,
       "latitude": 44.6812342753,
+      "expected_arrival_seconds": 3540,
       "stop_code": "21705"
     },
     {
@@ -306,6 +349,7 @@
       "label": "13. Septembar",
       "longitude": 20.451508,
       "latitude": 44.682815,
+      "expected_arrival_seconds": 3600,
       "stop_code": "21707"
     }
   ],
@@ -315,6 +359,7 @@
       "label": "13. Septembar",
       "longitude": 20.451508,
       "latitude": 44.682815,
+      "expected_arrival_seconds": 0,
       "stop_code": "21707"
     },
     {
@@ -322,6 +367,7 @@
       "label": "Like Ružića",
       "longitude": 20.4453684387,
       "latitude": 44.6812001289,
+      "expected_arrival_seconds": 60,
       "stop_code": "21706"
     },
     {
@@ -329,6 +375,7 @@
       "label": "MZ Rušanj",
       "longitude": 20.439333,
       "latitude": 44.682381,
+      "expected_arrival_seconds": 180,
       "stop_code": "21704"
     },
     {
@@ -336,6 +383,7 @@
       "label": "Oslobođenja",
       "longitude": 20.4356318399,
       "latitude": 44.6826792419,
+      "expected_arrival_seconds": 240,
       "stop_code": "21702"
     },
     {
@@ -343,6 +391,7 @@
       "label": "Ilije Milićevića",
       "longitude": 20.43167,
       "latitude": 44.67954,
+      "expected_arrival_seconds": 300,
       "stop_code": "21700"
     },
     {
@@ -350,6 +399,7 @@
       "label": "Novo naselje (Rušanj)",
       "longitude": 20.4287448098,
       "latitude": 44.6821746657,
+      "expected_arrival_seconds": 420,
       "stop_code": "21698"
     },
     {
@@ -357,6 +407,7 @@
       "label": "Naselje Petlovo brdo",
       "longitude": 20.41827,
       "latitude": 44.724228,
+      "expected_arrival_seconds": 600,
       "stop_code": "21693"
     },
     {
@@ -364,6 +415,7 @@
       "label": "Labudovo brdo",
       "longitude": 20.4222099238,
       "latitude": 44.7304703625,
+      "expected_arrival_seconds": 660,
       "stop_code": "21013"
     },
     {
@@ -371,6 +423,7 @@
       "label": "Serdar Janka Vukotića",
       "longitude": 20.426023,
       "latitude": 44.727183,
+      "expected_arrival_seconds": 720,
       "stop_code": "21015"
     },
     {
@@ -378,6 +431,7 @@
       "label": "Jedanaeste krajiške divizije",
       "longitude": 20.425899,
       "latitude": 44.7262,
+      "expected_arrival_seconds": 780,
       "stop_code": "21017"
     },
     {
@@ -385,6 +439,7 @@
       "label": "Generala Zgonjanina",
       "longitude": 20.422341,
       "latitude": 44.724681,
+      "expected_arrival_seconds": 840,
       "stop_code": "21019"
     },
     {
@@ -392,6 +447,7 @@
       "label": "Milorada Draškovića",
       "longitude": 20.421185,
       "latitude": 44.721519,
+      "expected_arrival_seconds": 900,
       "stop_code": "21021"
     },
     {
@@ -399,6 +455,7 @@
       "label": "Rasinska",
       "longitude": 20.425476,
       "latitude": 44.720094,
+      "expected_arrival_seconds": 960,
       "stop_code": "21023"
     },
     {
@@ -406,6 +463,7 @@
       "label": "Petlovo brdo",
       "longitude": 20.428787,
       "latitude": 44.718181,
+      "expected_arrival_seconds": 1020,
       "stop_code": "21025"
     },
     {
@@ -413,6 +471,7 @@
       "label": "Petlovo brdo",
       "longitude": 20.428609,
       "latitude": 44.718503,
+      "expected_arrival_seconds": 1080,
       "stop_code": "21026"
     },
     {
@@ -420,6 +479,7 @@
       "label": "Rasinska",
       "longitude": 20.42506,
       "latitude": 44.720306,
+      "expected_arrival_seconds": 1200,
       "stop_code": "21024"
     },
     {
@@ -427,6 +487,7 @@
       "label": "Milorada Draškovića",
       "longitude": 20.42127,
       "latitude": 44.722016,
+      "expected_arrival_seconds": 1260,
       "stop_code": "21022"
     },
     {
@@ -434,6 +495,7 @@
       "label": "Generala Zgonjanina",
       "longitude": 20.423298,
       "latitude": 44.725117,
+      "expected_arrival_seconds": 1320,
       "stop_code": "21020"
     },
     {
@@ -441,6 +503,7 @@
       "label": "Jedanaeste krajiške divizije",
       "longitude": 20.426352,
       "latitude": 44.726107,
+      "expected_arrival_seconds": 1380,
       "stop_code": "21018"
     },
     {
@@ -448,6 +511,7 @@
       "label": "Serdar Janka Vukotića",
       "longitude": 20.4258222202,
       "latitude": 44.7279616058,
+      "expected_arrival_seconds": 1500,
       "stop_code": "21016"
     },
     {
@@ -455,6 +519,7 @@
       "label": "Labudovo brdo",
       "longitude": 20.421619,
       "latitude": 44.730612,
+      "expected_arrival_seconds": 1560,
       "stop_code": "21014"
     },
     {
@@ -462,6 +527,7 @@
       "label": "Toplana",
       "longitude": 20.420605,
       "latitude": 44.734549,
+      "expected_arrival_seconds": 1620,
       "stop_code": "20527"
     },
     {
@@ -469,6 +535,7 @@
       "label": "Vidikovački venac",
       "longitude": 20.420997,
       "latitude": 44.739057,
+      "expected_arrival_seconds": 1740,
       "stop_code": "20525"
     },
     {
@@ -476,6 +543,7 @@
       "label": "MZ Vidikovac",
       "longitude": 20.4231808061,
       "latitude": 44.7404688379,
+      "expected_arrival_seconds": 1800,
       "stop_code": "20523"
     },
     {
@@ -483,6 +551,7 @@
       "label": "Pilota Mihajla Petrovića",
       "longitude": 20.425845,
       "latitude": 44.744156,
+      "expected_arrival_seconds": 1860,
       "stop_code": "20521"
     },
     {
@@ -490,6 +559,7 @@
       "label": "Ratka Mitrovića",
       "longitude": 20.4307435344,
       "latitude": 44.7480153903,
+      "expected_arrival_seconds": 1980,
       "stop_code": "20519"
     },
     {
@@ -497,6 +567,7 @@
       "label": "Miloja Zakića",
       "longitude": 20.433163,
       "latitude": 44.750102,
+      "expected_arrival_seconds": 2040,
       "stop_code": "20517"
     },
     {
@@ -504,6 +575,7 @@
       "label": "Luke Vojvodića",
       "longitude": 20.43523,
       "latitude": 44.751967,
+      "expected_arrival_seconds": 2100,
       "stop_code": "20515"
     },
     {
@@ -511,6 +583,7 @@
       "label": "Pionirski grad",
       "longitude": 20.432763,
       "latitude": 44.759695,
+      "expected_arrival_seconds": 2220,
       "stop_code": "20513"
     },
     {
@@ -518,6 +591,7 @@
       "label": "SC Košutnjak",
       "longitude": 20.428737,
       "latitude": 44.764043,
+      "expected_arrival_seconds": 2280,
       "stop_code": "20511"
     },
     {
@@ -525,6 +599,7 @@
       "label": "Žarkovačka",
       "longitude": 20.420414,
       "latitude": 44.767951,
+      "expected_arrival_seconds": 2340,
       "stop_code": "20509"
     },
     {
@@ -532,6 +607,7 @@
       "label": "Petra Lekovića",
       "longitude": 20.417071,
       "latitude": 44.771472,
+      "expected_arrival_seconds": 2400,
       "stop_code": "20507"
     },
     {
@@ -539,6 +615,7 @@
       "label": "Kijevska",
       "longitude": 20.4138221332,
       "latitude": 44.775816381,
+      "expected_arrival_seconds": 2520,
       "stop_code": "20186"
     },
     {
@@ -546,6 +623,7 @@
       "label": "Dom zdravlja",
       "longitude": 20.415941,
       "latitude": 44.779039,
+      "expected_arrival_seconds": 2580,
       "stop_code": "20184"
     },
     {
@@ -553,6 +631,7 @@
       "label": "Škola Josif Pančić",
       "longitude": 20.417828,
       "latitude": 44.78154,
+      "expected_arrival_seconds": 2640,
       "stop_code": "20182"
     },
     {
@@ -560,6 +639,7 @@
       "label": "Kirovljeva",
       "longitude": 20.417992,
       "latitude": 44.784818,
+      "expected_arrival_seconds": 2760,
       "stop_code": "20505"
     },
     {
@@ -567,6 +647,7 @@
       "label": "Ada Ciganlija",
       "longitude": 20.4200184945,
       "latitude": 44.7884938958,
+      "expected_arrival_seconds": 2820,
       "stop_code": "20503"
     },
     {
@@ -574,6 +655,7 @@
       "label": "Petlja Radnička",
       "longitude": 20.4271121778,
       "latitude": 44.7923345276,
+      "expected_arrival_seconds": 2880,
       "stop_code": "20501"
     },
     {
@@ -581,6 +663,7 @@
       "label": "Gospodarska mehana",
       "longitude": 20.433663,
       "latitude": 44.794482,
+      "expected_arrival_seconds": 3000,
       "stop_code": "20499"
     },
     {
@@ -588,6 +671,7 @@
       "label": "Ruska",
       "longitude": 20.43821,
       "latitude": 44.795291,
+      "expected_arrival_seconds": 3060,
       "stop_code": "20498"
     },
     {
@@ -595,6 +679,7 @@
       "label": "Sajam",
       "longitude": 20.4421144469,
       "latitude": 44.7963526039,
+      "expected_arrival_seconds": 3120,
       "stop_code": "20496"
     },
     {
@@ -602,6 +687,7 @@
       "label": "Mostar",
       "longitude": 20.4489129159,
       "latitude": 44.7981847359,
+      "expected_arrival_seconds": 3180,
       "stop_code": "20494"
     },
     {
@@ -609,6 +695,7 @@
       "label": "Višegradska",
       "longitude": 20.455691,
       "latitude": 44.801737,
+      "expected_arrival_seconds": 3300,
       "stop_code": "20272"
     },
     {
@@ -616,6 +703,7 @@
       "label": "Birčaninova",
       "longitude": 20.459619,
       "latitude": 44.805064,
+      "expected_arrival_seconds": 3360,
       "stop_code": "20270"
     },
     {
@@ -623,6 +711,7 @@
       "label": "London",
       "longitude": 20.462987,
       "latitude": 44.807902,
+      "expected_arrival_seconds": 3420,
       "stop_code": "20269"
     },
     {
@@ -630,6 +719,7 @@
       "label": "Pionirski park",
       "longitude": 20.4640887736,
       "latitude": 44.8121130172,
+      "expected_arrival_seconds": 3540,
       "stop_code": "20704"
     },
     {
@@ -637,6 +727,7 @@
       "label": "Trg Republike",
       "longitude": 20.4618063,
       "latitude": 44.8166709,
+      "expected_arrival_seconds": 3600,
       "stop_code": "20546"
     }
   ]

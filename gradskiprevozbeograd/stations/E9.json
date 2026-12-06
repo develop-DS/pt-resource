@@ -5,6 +5,7 @@
       "label": "Kumodraž",
       "longitude": 20.518252,
       "latitude": 44.744893,
+      "expected_arrival_seconds": 0,
       "stop_code": "22200"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Kumodraž 1",
       "longitude": 20.5159667564,
       "latitude": 44.742568013,
+      "expected_arrival_seconds": 60,
       "stop_code": "20695"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Kovačka",
       "longitude": 20.512353,
       "latitude": 44.741151,
+      "expected_arrival_seconds": 180,
       "stop_code": "20693"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Zemljoradnička",
       "longitude": 20.510125,
       "latitude": 44.739719,
+      "expected_arrival_seconds": 240,
       "stop_code": "20691"
     },
     {
@@ -33,6 +37,7 @@
       "label": "MZ Kumodraž",
       "longitude": 20.506951,
       "latitude": 44.738958,
+      "expected_arrival_seconds": 300,
       "stop_code": "20689"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Oktobarska",
       "longitude": 20.501648,
       "latitude": 44.740498,
+      "expected_arrival_seconds": 360,
       "stop_code": "20685"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Kalemarska",
       "longitude": 20.500185,
       "latitude": 44.741874,
+      "expected_arrival_seconds": 480,
       "stop_code": "20680"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Institut Torlak",
       "longitude": 20.497381,
       "latitude": 44.746007,
+      "expected_arrival_seconds": 540,
       "stop_code": "20683"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Kumodraž 2",
       "longitude": 20.495362,
       "latitude": 44.74871,
+      "expected_arrival_seconds": 600,
       "stop_code": "20681"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Beranska",
       "longitude": 20.4917976546,
       "latitude": 44.7535574604,
+      "expected_arrival_seconds": 720,
       "stop_code": "20679"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Milića Marinovića",
       "longitude": 20.489132,
       "latitude": 44.756055,
+      "expected_arrival_seconds": 780,
       "stop_code": "20677"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Stepa Stepanović",
       "longitude": 20.486798,
       "latitude": 44.757725,
+      "expected_arrival_seconds": 840,
       "stop_code": "22450"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Voždovac",
       "longitude": 20.484898,
       "latitude": 44.760915,
+      "expected_arrival_seconds": 960,
       "stop_code": "20705"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Saobraćajni fakultet",
       "longitude": 20.48222,
       "latitude": 44.765954,
+      "expected_arrival_seconds": 1020,
       "stop_code": "20168"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Visoka škola elektrotehnike",
       "longitude": 20.479078,
       "latitude": 44.769181,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20166"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Nikšićka",
       "longitude": 20.477145,
       "latitude": 44.773039,
+      "expected_arrival_seconds": 1140,
       "stop_code": "20164"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Vitanovačka",
       "longitude": 20.47457,
       "latitude": 44.777336,
+      "expected_arrival_seconds": 1260,
       "stop_code": "20160"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Kralja Vladimira",
       "longitude": 20.471822,
       "latitude": 44.781682,
+      "expected_arrival_seconds": 1320,
       "stop_code": "20158"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Bože Jankovića",
       "longitude": 20.470349,
       "latitude": 44.783613,
+      "expected_arrival_seconds": 1380,
       "stop_code": "20156"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Trg oslobođenja",
       "longitude": 20.466317,
       "latitude": 44.787189,
+      "expected_arrival_seconds": 1500,
       "stop_code": "20153"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Franše DEperea",
       "longitude": 20.4667019669,
       "latitude": 44.7928012933,
+      "expected_arrival_seconds": 1560,
       "stop_code": "20639"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Karađorđev park",
       "longitude": 20.465748,
       "latitude": 44.798342,
+      "expected_arrival_seconds": 1620,
       "stop_code": "20149"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Trg Slavija (Bulevar oslobođenja)",
       "longitude": 20.466265,
       "latitude": 44.801366,
+      "expected_arrival_seconds": 1740,
       "stop_code": "20147"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Trg Slavija",
       "longitude": 20.466221,
       "latitude": 44.803593,
+      "expected_arrival_seconds": 1800,
       "stop_code": "20200"
     },
     {
@@ -173,6 +197,7 @@
       "label": "RK Beograđanka",
       "longitude": 20.463974,
       "latitude": 44.807689,
+      "expected_arrival_seconds": 1860,
       "stop_code": "20198"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Terazije",
       "longitude": 20.4610353,
       "latitude": 44.8133684,
+      "expected_arrival_seconds": 1920,
       "stop_code": "20196"
     },
     {
@@ -187,6 +213,7 @@
       "label": "Trg Republike",
       "longitude": 20.459935,
       "latitude": 44.817117,
+      "expected_arrival_seconds": 2040,
       "stop_code": "20194"
     },
     {
@@ -194,6 +221,7 @@
       "label": "Studentski trg",
       "longitude": 20.457747,
       "latitude": 44.819036,
+      "expected_arrival_seconds": 2100,
       "stop_code": "20650"
     }
   ],
@@ -203,6 +231,7 @@
       "label": "Studentski trg",
       "longitude": 20.458164,
       "latitude": 44.818341,
+      "expected_arrival_seconds": 0,
       "stop_code": "20082"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Trg Republike",
       "longitude": 20.45983,
       "latitude": 44.817026,
+      "expected_arrival_seconds": 60,
       "stop_code": "20193"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Terazije",
       "longitude": 20.461043,
       "latitude": 44.812661,
+      "expected_arrival_seconds": 180,
       "stop_code": "20195"
     },
     {
@@ -224,6 +255,7 @@
       "label": "RK Beograđanka",
       "longitude": 20.464024,
       "latitude": 44.80719,
+      "expected_arrival_seconds": 240,
       "stop_code": "20197"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Trg Slavija (Bulevar oslobođenja)",
       "longitude": 20.466037,
       "latitude": 44.801321,
+      "expected_arrival_seconds": 360,
       "stop_code": "20146"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Karađorđev park",
       "longitude": 20.465223,
       "latitude": 44.79692,
+      "expected_arrival_seconds": 420,
       "stop_code": "20148"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Franše DEperea",
       "longitude": 20.466452,
       "latitude": 44.792593,
+      "expected_arrival_seconds": 480,
       "stop_code": "20746"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Trg oslobođenja",
       "longitude": 20.467388,
       "latitude": 44.786173,
+      "expected_arrival_seconds": 600,
       "stop_code": "20154"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Kralja Vladimira",
       "longitude": 20.471433,
       "latitude": 44.782068,
+      "expected_arrival_seconds": 660,
       "stop_code": "20157"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Vitanovačka",
       "longitude": 20.47451,
       "latitude": 44.777108,
+      "expected_arrival_seconds": 720,
       "stop_code": "20159"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Petrovačka",
       "longitude": 20.475425,
       "latitude": 44.775205,
+      "expected_arrival_seconds": 840,
       "stop_code": "20161"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Nikšićka",
       "longitude": 20.477921,
       "latitude": 44.771479,
+      "expected_arrival_seconds": 900,
       "stop_code": "20163"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Visoka škola elektrotehnike",
       "longitude": 20.479561,
       "latitude": 44.768438,
+      "expected_arrival_seconds": 1020,
       "stop_code": "20165"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Saobraćajni fakultet",
       "longitude": 20.482518,
       "latitude": 44.765168,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20167"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Voždovac",
       "longitude": 20.4847029,
       "latitude": 44.7608213,
+      "expected_arrival_seconds": 1140,
       "stop_code": "20169"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Stepa Stepanović",
       "longitude": 20.486261,
       "latitude": 44.75814,
+      "expected_arrival_seconds": 1260,
       "stop_code": "22449"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Milića Marinovića",
       "longitude": 20.490075,
       "latitude": 44.755334,
+      "expected_arrival_seconds": 1320,
       "stop_code": "20676"
     },
     {
@@ -322,6 +367,7 @@
       "label": "Beranska",
       "longitude": 20.492349,
       "latitude": 44.752387,
+      "expected_arrival_seconds": 1440,
       "stop_code": "20678"
     },
     {
@@ -329,6 +375,7 @@
       "label": "Farmaceutski fakultet",
       "longitude": 20.496061,
       "latitude": 44.747441,
+      "expected_arrival_seconds": 1500,
       "stop_code": "22128"
     },
     {
@@ -336,6 +383,7 @@
       "label": "Institut Torlak",
       "longitude": 20.497531,
       "latitude": 44.74563,
+      "expected_arrival_seconds": 1560,
       "stop_code": "20682"
     },
     {
@@ -343,6 +391,7 @@
       "label": "Kalemarska",
       "longitude": 20.4997056926,
       "latitude": 44.7423730128,
+      "expected_arrival_seconds": 1680,
       "stop_code": "22249"
     },
     {
@@ -350,6 +399,7 @@
       "label": "Oktobarska",
       "longitude": 20.502777,
       "latitude": 44.739755,
+      "expected_arrival_seconds": 1740,
       "stop_code": "20684"
     },
     {
@@ -357,6 +407,7 @@
       "label": "MZ Kumodraž",
       "longitude": 20.507585,
       "latitude": 44.738986,
+      "expected_arrival_seconds": 1800,
       "stop_code": "20688"
     },
     {
@@ -364,6 +415,7 @@
       "label": "Zemljoradnička",
       "longitude": 20.510415,
       "latitude": 44.739808,
+      "expected_arrival_seconds": 1920,
       "stop_code": "20690"
     },
     {
@@ -371,6 +423,7 @@
       "label": "Kovačka",
       "longitude": 20.513553,
       "latitude": 44.74132,
+      "expected_arrival_seconds": 1980,
       "stop_code": "20692"
     },
     {
@@ -378,6 +431,7 @@
       "label": "Kumodraž 1",
       "longitude": 20.515795,
       "latitude": 44.742104,
+      "expected_arrival_seconds": 2100,
       "stop_code": "20694"
     },
     {
@@ -385,6 +439,7 @@
       "label": "Kumodraž",
       "longitude": 20.518157,
       "latitude": 44.744759,
+      "expected_arrival_seconds": 2160,
       "stop_code": "22199"
     }
   ]

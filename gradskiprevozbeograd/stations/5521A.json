@@ -5,6 +5,7 @@
       "label": "Barajevo AS",
       "longitude": 20.4132448879,
       "latitude": 44.5798895322,
+      "expected_arrival_seconds": 0,
       "stop_code": "27655"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Boždarevac - Voće",
       "longitude": 20.40188,
       "latitude": 44.5704583,
+      "expected_arrival_seconds": 120,
       "stop_code": "27692"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Boždarevac - Trafo",
       "longitude": 20.3996863212,
       "latitude": 44.5640135981,
+      "expected_arrival_seconds": 240,
       "stop_code": "27702"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Boždarevac - Dom",
       "longitude": 20.3958617,
       "latitude": 44.55583,
+      "expected_arrival_seconds": 360,
       "stop_code": "27694"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Boždarevac - Izlaz",
       "longitude": 20.3858946702,
       "latitude": 44.5526770971,
+      "expected_arrival_seconds": 480,
       "stop_code": "27696"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Veliki Borak - Železnička stanica",
       "longitude": 20.3780367038,
       "latitude": 44.539861994,
+      "expected_arrival_seconds": 600,
       "stop_code": "27717"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Izvor šenj",
       "longitude": 20.365135312,
       "latitude": 44.5338498827,
+      "expected_arrival_seconds": 720,
       "stop_code": "27795"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Igralište",
       "longitude": 20.352883,
       "latitude": 44.536303,
+      "expected_arrival_seconds": 840,
       "stop_code": "27793"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Veliki Borak - Dom",
       "longitude": 20.3501967,
       "latitude": 44.5391017,
+      "expected_arrival_seconds": 960,
       "stop_code": "27715"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Šiljakovac - R",
       "longitude": 20.3481843033,
       "latitude": 44.5470867244,
+      "expected_arrival_seconds": 1080,
       "stop_code": "28010"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Veliki Borak - Okretnica",
       "longitude": 20.3521534379,
       "latitude": 44.5536409388,
+      "expected_arrival_seconds": 1200,
       "stop_code": "27719"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Veliki Borak 1",
       "longitude": 20.3574573856,
       "latitude": 44.5584516605,
+      "expected_arrival_seconds": 1320,
       "stop_code": "27721"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Veliki Borak - Vis",
       "longitude": 20.3634064,
       "latitude": 44.563544,
+      "expected_arrival_seconds": 1440,
       "stop_code": "27713"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Boždarevac R",
       "longitude": 20.3663784386,
       "latitude": 44.5676008153,
+      "expected_arrival_seconds": 1560,
       "stop_code": "27706"
     }
   ],
@@ -105,6 +119,7 @@
       "label": "Boždarevac R",
       "longitude": 20.3663784386,
       "latitude": 44.5676008153,
+      "expected_arrival_seconds": 0,
       "stop_code": "27706"
     },
     {
@@ -112,6 +127,7 @@
       "label": "Veliki Borak - Vis",
       "longitude": 20.3633067,
       "latitude": 44.5633933,
+      "expected_arrival_seconds": 120,
       "stop_code": "27714"
     },
     {
@@ -119,6 +135,7 @@
       "label": "Veliki Borak 1",
       "longitude": 20.3574133,
       "latitude": 44.5584183,
+      "expected_arrival_seconds": 240,
       "stop_code": "27722"
     },
     {
@@ -126,6 +143,7 @@
       "label": "Veliki Borak - Okretnica",
       "longitude": 20.3519071125,
       "latitude": 44.55357809,
+      "expected_arrival_seconds": 360,
       "stop_code": "27720"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Šiljakovac - R",
       "longitude": 20.3479457205,
       "latitude": 44.5471115323,
+      "expected_arrival_seconds": 480,
       "stop_code": "28011"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Veliki Borak - Dom",
       "longitude": 20.3501783,
       "latitude": 44.53901,
+      "expected_arrival_seconds": 600,
       "stop_code": "27716"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Igralište",
       "longitude": 20.353125,
       "latitude": 44.536264,
+      "expected_arrival_seconds": 720,
       "stop_code": "27794"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Izvor šenj",
       "longitude": 20.3652362281,
       "latitude": 44.53375065,
+      "expected_arrival_seconds": 840,
       "stop_code": "27796"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Veliki Borak - Železnička stanica",
       "longitude": 20.3779653285,
       "latitude": 44.5397879432,
+      "expected_arrival_seconds": 960,
       "stop_code": "27718"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Boždarevac - Izlaz",
       "longitude": 20.3859578225,
       "latitude": 44.5527448141,
+      "expected_arrival_seconds": 1080,
       "stop_code": "27697"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Boždarevac - Dom",
       "longitude": 20.3959477063,
       "latitude": 44.5557398751,
+      "expected_arrival_seconds": 1200,
       "stop_code": "27695"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Boždarevac - Trafo",
       "longitude": 20.3997271174,
       "latitude": 44.5640562304,
+      "expected_arrival_seconds": 1320,
       "stop_code": "27703"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Boždarevac - Voće",
       "longitude": 20.4020271777,
       "latitude": 44.5705976222,
+      "expected_arrival_seconds": 1440,
       "stop_code": "27693"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Barajevo AS",
       "longitude": 20.4133623218,
       "latitude": 44.5799487351,
+      "expected_arrival_seconds": 1560,
       "stop_code": "27656"
     }
   ]

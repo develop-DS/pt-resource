@@ -5,6 +5,7 @@
       "label": "Sopot AS",
       "longitude": 20.5771405162,
       "latitude": 44.5224768498,
+      "expected_arrival_seconds": 0,
       "stop_code": "27093"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Sopot (spomenik)",
       "longitude": 20.574495,
       "latitude": 44.520173,
+      "expected_arrival_seconds": 60,
       "stop_code": "28540"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Sopot - Izlaz",
       "longitude": 20.5698183295,
       "latitude": 44.514789611,
+      "expected_arrival_seconds": 180,
       "stop_code": "27227"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Nemenikuće - Naselje",
       "longitude": 20.5680280263,
       "latitude": 44.5073342184,
+      "expected_arrival_seconds": 240,
       "stop_code": "27118"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Nemenikuće - Jekića kuće",
       "longitude": 20.5598370846,
       "latitude": 44.5020841245,
+      "expected_arrival_seconds": 300,
       "stop_code": "27085"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Nemenikuće - Škola",
       "longitude": 20.564145,
       "latitude": 44.4962633,
+      "expected_arrival_seconds": 360,
       "stop_code": "27120"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Nemenikuće - prodavnica",
       "longitude": 20.5639253645,
       "latitude": 44.4911920943,
+      "expected_arrival_seconds": 480,
       "stop_code": "27137"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Tresije - Raskrsnica",
       "longitude": 20.5598719178,
       "latitude": 44.4850296716,
+      "expected_arrival_seconds": 540,
       "stop_code": "27256"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Vikend naselje",
       "longitude": 20.529324889,
       "latitude": 44.4795340165,
+      "expected_arrival_seconds": 660,
       "stop_code": "27030"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Ostojići",
       "longitude": 20.5137306123,
       "latitude": 44.4779171812,
+      "expected_arrival_seconds": 720,
       "stop_code": "27147"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Drlupa raskrsnica",
       "longitude": 20.5057433429,
       "latitude": 44.4783771035,
+      "expected_arrival_seconds": 780,
       "stop_code": "27060"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Petlovac",
       "longitude": 20.5016901369,
       "latitude": 44.4827324993,
+      "expected_arrival_seconds": 840,
       "stop_code": "29617"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Dučina - Centar",
       "longitude": 20.4960081393,
       "latitude": 44.4848372838,
+      "expected_arrival_seconds": 900,
       "stop_code": "27071"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Dučina (prof. Milorada Milinkovića)",
       "longitude": 20.4875072712,
       "latitude": 44.4859326916,
+      "expected_arrival_seconds": 1020,
       "stop_code": "27054"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Dučina - Ulaz",
       "longitude": 20.4735775601,
       "latitude": 44.4863609541,
+      "expected_arrival_seconds": 1080,
       "stop_code": "27069"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Zoroljin (Raskrsnica Sibnice i Slatine)",
       "longitude": 20.4636356123,
       "latitude": 44.4861208328,
+      "expected_arrival_seconds": 1140,
       "stop_code": "27081"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Slatina - Škola",
       "longitude": 20.4519962516,
       "latitude": 44.4936707284,
+      "expected_arrival_seconds": 1200,
       "stop_code": "27225"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Slatina - Spomenik",
       "longitude": 20.4439296725,
       "latitude": 44.4904691196,
+      "expected_arrival_seconds": 1320,
       "stop_code": "27231"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Slatina - Trafo",
       "longitude": 20.4345259675,
       "latitude": 44.489749843,
+      "expected_arrival_seconds": 1380,
       "stop_code": "27252"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Slatina - Trafo",
       "longitude": 20.4346925253,
       "latitude": 44.4896596794,
+      "expected_arrival_seconds": 1440,
       "stop_code": "27251"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Slatina - Spomenik",
       "longitude": 20.4439062553,
       "latitude": 44.4903782191,
+      "expected_arrival_seconds": 1560,
       "stop_code": "27232"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Slatina - Škola",
       "longitude": 20.4512642914,
       "latitude": 44.4933615137,
+      "expected_arrival_seconds": 1620,
       "stop_code": "27226"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Zoroljin (Raskrsnica Sibnice i Slatine)",
       "longitude": 20.4629262552,
       "latitude": 44.4859622339,
+      "expected_arrival_seconds": 1680,
       "stop_code": "27082"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Sibnica - Ulaz",
       "longitude": 20.4558119974,
       "latitude": 44.4773619608,
+      "expected_arrival_seconds": 1740,
       "stop_code": "27223"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Sibnica - Spomenik",
       "longitude": 20.4495103589,
       "latitude": 44.4740814682,
+      "expected_arrival_seconds": 1860,
       "stop_code": "27221"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Sibnica - Okretnica",
       "longitude": 20.4556094104,
       "latitude": 44.4624832862,
+      "expected_arrival_seconds": 1980,
       "stop_code": "27215"
     }
   ],

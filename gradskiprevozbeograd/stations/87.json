@@ -5,6 +5,7 @@
       "label": "Čukarička padina",
       "longitude": 20.404723,
       "latitude": 44.77801,
+      "expected_arrival_seconds": 0,
       "stop_code": "21005"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Stevana Đurđevića",
       "longitude": 20.40535,
       "latitude": 44.776321,
+      "expected_arrival_seconds": 180,
       "stop_code": "21006"
     },
     {
@@ -19,6 +21,7 @@
       "label": "MZ Čukarička padina",
       "longitude": 20.407846,
       "latitude": 44.776593,
+      "expected_arrival_seconds": 300,
       "stop_code": "20970"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Valjevska",
       "longitude": 20.410717,
       "latitude": 44.770266,
+      "expected_arrival_seconds": 480,
       "stop_code": "21003"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Vodovodska",
       "longitude": 20.41279,
       "latitude": 44.765422,
+      "expected_arrival_seconds": 600,
       "stop_code": "21001"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Trebevićka",
       "longitude": 20.414326,
       "latitude": 44.771524,
+      "expected_arrival_seconds": 780,
       "stop_code": "20188"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Kijevska",
       "longitude": 20.4138221332,
       "latitude": 44.775816381,
+      "expected_arrival_seconds": 900,
       "stop_code": "20186"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Dom zdravlja",
       "longitude": 20.415941,
       "latitude": 44.779039,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20184"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Škola Josif Pančić",
       "longitude": 20.417828,
       "latitude": 44.78154,
+      "expected_arrival_seconds": 1200,
       "stop_code": "20182"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Kirovljeva",
       "longitude": 20.417992,
       "latitude": 44.784818,
+      "expected_arrival_seconds": 1380,
       "stop_code": "20505"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Čukarica",
       "longitude": 20.414389,
       "latitude": 44.786331,
+      "expected_arrival_seconds": 1500,
       "stop_code": "21652"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Svetolika Lazarevića Laze",
       "longitude": 20.412335,
       "latitude": 44.783715,
+      "expected_arrival_seconds": 1680,
       "stop_code": "20966"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Obalskih radnika",
       "longitude": 20.409308,
       "latitude": 44.780542,
+      "expected_arrival_seconds": 1800,
       "stop_code": "20968"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Strugarska",
       "longitude": 20.407221,
       "latitude": 44.777149,
+      "expected_arrival_seconds": 1980,
       "stop_code": "21125"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Čukarička padina",
       "longitude": 20.404723,
       "latitude": 44.77801,
+      "expected_arrival_seconds": 2100,
       "stop_code": "21005"
     }
   ],

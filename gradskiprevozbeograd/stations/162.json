@@ -5,6 +5,7 @@
       "label": "Lazarevac AS",
       "longitude": 20.2644309822,
       "latitude": 44.3791319545,
+      "expected_arrival_seconds": 0,
       "stop_code": "27467"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Lazarevac - Bolnica",
       "longitude": 20.2727409686,
       "latitude": 44.3817201281,
+      "expected_arrival_seconds": 120,
       "stop_code": "27453"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Lazarevac - L. put",
       "longitude": 20.280831215,
       "latitude": 44.3791221266,
+      "expected_arrival_seconds": 300,
       "stop_code": "27461"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Beko",
       "longitude": 20.2895918752,
       "latitude": 44.3761825937,
+      "expected_arrival_seconds": 420,
       "stop_code": "27297"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Lukavica - Vodovod",
       "longitude": 20.2941658152,
       "latitude": 44.3748265932,
+      "expected_arrival_seconds": 540,
       "stop_code": "27497"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Stolice",
       "longitude": 20.3022897466,
       "latitude": 44.3700329612,
+      "expected_arrival_seconds": 660,
       "stop_code": "27589"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Dren I",
       "longitude": 20.3055173123,
       "latitude": 44.3718300809,
+      "expected_arrival_seconds": 840,
       "stop_code": "27398"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Dren - Kafana",
       "longitude": 20.3112643822,
       "latitude": 44.3737157072,
+      "expected_arrival_seconds": 960,
       "stop_code": "27395"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Šarena kapija",
       "longitude": 20.3243858399,
       "latitude": 44.3693137024,
+      "expected_arrival_seconds": 1080,
       "stop_code": "27620"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Bistrica - Krivina",
       "longitude": 20.330828411,
       "latitude": 44.3681837758,
+      "expected_arrival_seconds": 1200,
       "stop_code": "27299"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Bistrica - Centar",
       "longitude": 20.3431130905,
       "latitude": 44.3671099781,
+      "expected_arrival_seconds": 1380,
       "stop_code": "27301"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Žuto brdo",
       "longitude": 20.3555402694,
       "latitude": 44.3531459199,
+      "expected_arrival_seconds": 1500,
       "stop_code": "27420"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Nekića kuće",
       "longitude": 20.3637596411,
       "latitude": 44.3552930939,
+      "expected_arrival_seconds": 1620,
       "stop_code": "27534"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Trbušnica - Dom",
       "longitude": 20.3729559572,
       "latitude": 44.3532771878,
+      "expected_arrival_seconds": 1740,
       "stop_code": "27612"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Lipar",
       "longitude": 20.3830332597,
       "latitude": 44.3500601979,
+      "expected_arrival_seconds": 1920,
       "stop_code": "27493"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Kruševica",
       "longitude": 20.3993499874,
       "latitude": 44.3488647707,
+      "expected_arrival_seconds": 2040,
       "stop_code": "27449"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Rudovci - Simića kuće",
       "longitude": 20.4045308804,
       "latitude": 44.3583498064,
+      "expected_arrival_seconds": 2160,
       "stop_code": "27558"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Rudovci II",
       "longitude": 20.4070363466,
       "latitude": 44.3630504121,
+      "expected_arrival_seconds": 2280,
       "stop_code": "27560"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Rudovci I",
       "longitude": 20.409275592,
       "latitude": 44.3693647934,
+      "expected_arrival_seconds": 2460,
       "stop_code": "27562"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Rudovci - Selo",
       "longitude": 20.4075445975,
       "latitude": 44.3738636164,
+      "expected_arrival_seconds": 2580,
       "stop_code": "27567"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Rudovci - Dikovan",
       "longitude": 20.4027983,
       "latitude": 44.3817733,
+      "expected_arrival_seconds": 2700,
       "stop_code": "27392"
     }
   ],
@@ -154,6 +175,7 @@
       "label": "Rudovci - Dikovan",
       "longitude": 20.4025052276,
       "latitude": 44.3820386116,
+      "expected_arrival_seconds": 0,
       "stop_code": "27391"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Rudovci - Selo",
       "longitude": 20.4075650761,
       "latitude": 44.3744374618,
+      "expected_arrival_seconds": 120,
       "stop_code": "27568"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Rudovci I",
       "longitude": 20.4089519736,
       "latitude": 44.369587733,
+      "expected_arrival_seconds": 300,
       "stop_code": "27563"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Rudovci II",
       "longitude": 20.4072749945,
       "latitude": 44.3632361764,
+      "expected_arrival_seconds": 420,
       "stop_code": "27561"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Rudovci - Simića kuće",
       "longitude": 20.4045879245,
       "latitude": 44.3584869177,
+      "expected_arrival_seconds": 540,
       "stop_code": "27559"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Kruševica",
       "longitude": 20.3991732221,
       "latitude": 44.3489754672,
+      "expected_arrival_seconds": 660,
       "stop_code": "27450"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Lipar",
       "longitude": 20.38287,
       "latitude": 44.3502317,
+      "expected_arrival_seconds": 840,
       "stop_code": "27494"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Trbušnica - Dom",
       "longitude": 20.372801711,
       "latitude": 44.3534132326,
+      "expected_arrival_seconds": 960,
       "stop_code": "27613"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Nekića kuće",
       "longitude": 20.3632846728,
       "latitude": 44.3554783735,
+      "expected_arrival_seconds": 1080,
       "stop_code": "27535"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Žuto brdo",
       "longitude": 20.354761363,
       "latitude": 44.3538538032,
+      "expected_arrival_seconds": 1200,
       "stop_code": "27421"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Bistrica - Centar",
       "longitude": 20.3434657047,
       "latitude": 44.367138096,
+      "expected_arrival_seconds": 1380,
       "stop_code": "27302"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Bistrica - Krivina",
       "longitude": 20.3312426281,
       "latitude": 44.3683970936,
+      "expected_arrival_seconds": 1500,
       "stop_code": "27300"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Šarena kapija",
       "longitude": 20.3239552503,
       "latitude": 44.3692503959,
+      "expected_arrival_seconds": 1620,
       "stop_code": "27621"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Dren - Kafana",
       "longitude": 20.3111843822,
       "latitude": 44.3737820378,
+      "expected_arrival_seconds": 1740,
       "stop_code": "27396"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Dren I",
       "longitude": 20.3062678079,
       "latitude": 44.3720533456,
+      "expected_arrival_seconds": 1920,
       "stop_code": "27399"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Stolice",
       "longitude": 20.3021581981,
       "latitude": 44.3700593801,
+      "expected_arrival_seconds": 2040,
       "stop_code": "27590"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Lukavica - Vodovod",
       "longitude": 20.2942365945,
       "latitude": 44.3749425485,
+      "expected_arrival_seconds": 2160,
       "stop_code": "27498"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Beko",
       "longitude": 20.2896357344,
       "latitude": 44.3762754143,
+      "expected_arrival_seconds": 2280,
       "stop_code": "27298"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Lazarevac - L. put",
       "longitude": 20.2806822976,
       "latitude": 44.3792849306,
+      "expected_arrival_seconds": 2460,
       "stop_code": "27462"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Lazarevac - Bolnica",
       "longitude": 20.2739217442,
       "latitude": 44.381719458,
+      "expected_arrival_seconds": 2580,
       "stop_code": "27454"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Lazarevac AS",
       "longitude": 20.2645948393,
       "latitude": 44.3790981385,
+      "expected_arrival_seconds": 2700,
       "stop_code": "27468"
     }
   ]

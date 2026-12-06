@@ -5,6 +5,7 @@
       "label": "Barajevo AS",
       "longitude": 20.4132448879,
       "latitude": 44.5798895322,
+      "expected_arrival_seconds": 0,
       "stop_code": "27655"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Barajevo (Prokića kraj)",
       "longitude": 20.4056809368,
       "latitude": 44.5820654527,
+      "expected_arrival_seconds": 120,
       "stop_code": "27649"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Baćevac R",
       "longitude": 20.3827662518,
       "latitude": 44.5849605026,
+      "expected_arrival_seconds": 300,
       "stop_code": "27673"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Baćevac - Dom",
       "longitude": 20.3756489978,
       "latitude": 44.5853880272,
+      "expected_arrival_seconds": 420,
       "stop_code": "27659"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Baćevac - Ekonomija",
       "longitude": 20.3752995947,
       "latitude": 44.5903345726,
+      "expected_arrival_seconds": 600,
       "stop_code": "27661"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Baćevac - Skojevska",
       "longitude": 20.3736644461,
       "latitude": 44.5941894238,
+      "expected_arrival_seconds": 720,
       "stop_code": "27665"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Baćevac - Igralište",
       "longitude": 20.3704523664,
       "latitude": 44.5979899853,
+      "expected_arrival_seconds": 900,
       "stop_code": "27663"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Baćevac - Izlaz",
       "longitude": 20.3677594356,
       "latitude": 44.6070075851,
+      "expected_arrival_seconds": 1020,
       "stop_code": "27669"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Baćevac R Ibarska",
       "longitude": 20.3604909533,
       "latitude": 44.6107110902,
+      "expected_arrival_seconds": 1200,
       "stop_code": "27671"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Baćevac - Izlaz",
       "longitude": 20.3676668994,
       "latitude": 44.6069226091,
+      "expected_arrival_seconds": 1320,
       "stop_code": "27670"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Baćevac - Igralište",
       "longitude": 20.3706148109,
       "latitude": 44.5978558414,
+      "expected_arrival_seconds": 1500,
       "stop_code": "27664"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Baćevac - Skojevska",
       "longitude": 20.3736049149,
       "latitude": 44.5941214499,
+      "expected_arrival_seconds": 1620,
       "stop_code": "27666"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Baćevac - Ekonomija",
       "longitude": 20.3750324435,
       "latitude": 44.5901488348,
+      "expected_arrival_seconds": 1740,
       "stop_code": "27662"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Baćevac dom",
       "longitude": 20.375012,
       "latitude": 44.58531,
+      "expected_arrival_seconds": 1920,
       "stop_code": "27689"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Janković kraj",
       "longitude": 20.3697672761,
       "latitude": 44.5755386402,
+      "expected_arrival_seconds": 2040,
       "stop_code": "27675"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Bučije",
       "longitude": 20.3663387971,
       "latitude": 44.56732069,
+      "expected_arrival_seconds": 2220,
       "stop_code": "27708"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Janković kraj",
       "longitude": 20.369865,
       "latitude": 44.5755517,
+      "expected_arrival_seconds": 2340,
       "stop_code": "27797"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Ljubivoja Mihailovića",
       "longitude": 20.3707414429,
       "latitude": 44.5783367438,
+      "expected_arrival_seconds": 2520,
       "stop_code": "27729"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Dragutina Jovanović - Karla",
       "longitude": 20.375214,
       "latitude": 44.581804,
+      "expected_arrival_seconds": 2640,
       "stop_code": "27730"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Radodvana Patelića Pure",
       "longitude": 20.378328,
       "latitude": 44.584295,
+      "expected_arrival_seconds": 2820,
       "stop_code": "27731"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Baćevac R",
       "longitude": 20.3827143838,
       "latitude": 44.5848765095,
+      "expected_arrival_seconds": 2940,
       "stop_code": "27674"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Barajevo (Prokića kraj)",
       "longitude": 20.4059761724,
       "latitude": 44.5819574871,
+      "expected_arrival_seconds": 3120,
       "stop_code": "27650"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Barajevo AS",
       "longitude": 20.4133623218,
       "latitude": 44.5799487351,
+      "expected_arrival_seconds": 3240,
       "stop_code": "27656"
     }
   ],

@@ -5,6 +5,7 @@
       "label": "Cerak Vinogradi",
       "longitude": 20.418728,
       "latitude": 44.74358,
+      "expected_arrival_seconds": 0,
       "stop_code": "22216"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Pilota Mihajla Petrovića",
       "longitude": 20.424446,
       "latitude": 44.742628,
+      "expected_arrival_seconds": 180,
       "stop_code": "20520"
     },
     {
@@ -19,6 +21,7 @@
       "label": "MZ Vidikovac",
       "longitude": 20.422679,
       "latitude": 44.740241,
+      "expected_arrival_seconds": 240,
       "stop_code": "20522"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Vidikovački venac",
       "longitude": 20.4200292552,
       "latitude": 44.7384944375,
+      "expected_arrival_seconds": 360,
       "stop_code": "20524"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Toplana",
       "longitude": 20.420708,
       "latitude": 44.733641,
+      "expected_arrival_seconds": 420,
       "stop_code": "20526"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Labudovo brdo",
       "longitude": 20.421129,
       "latitude": 44.730826,
+      "expected_arrival_seconds": 540,
       "stop_code": "22443"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Naselje Petlovo brdo",
       "longitude": 20.417518,
       "latitude": 44.723522,
+      "expected_arrival_seconds": 720,
       "stop_code": "21692"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Novo naselje (Rušanj)",
       "longitude": 20.4276828699,
       "latitude": 44.6828048408,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22757"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Trebež",
       "longitude": 20.430769,
       "latitude": 44.648824,
+      "expected_arrival_seconds": 1380,
       "stop_code": "22343"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Prvomajska",
       "longitude": 20.436726,
       "latitude": 44.646793,
+      "expected_arrival_seconds": 1440,
       "stop_code": "22342"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Stara Lipovica",
       "longitude": 20.445981,
       "latitude": 44.644412,
+      "expected_arrival_seconds": 1500,
       "stop_code": "22340"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Lipovački put 4 deo",
       "longitude": 20.453487,
       "latitude": 44.644035,
+      "expected_arrival_seconds": 1560,
       "stop_code": "22338"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Drenjak",
       "longitude": 20.45684,
       "latitude": 44.63854,
+      "expected_arrival_seconds": 1620,
       "stop_code": "22336"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Timočki put",
       "longitude": 20.462498,
       "latitude": 44.634264,
+      "expected_arrival_seconds": 1680,
       "stop_code": "22334"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Lipovački put",
       "longitude": 20.466461,
       "latitude": 44.630055,
+      "expected_arrival_seconds": 1740,
       "stop_code": "22332"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Put za Ćumurane",
       "longitude": 20.469711,
       "latitude": 44.626729,
+      "expected_arrival_seconds": 1800,
       "stop_code": "22755"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Draženovac",
       "longitude": 20.4697128,
       "latitude": 44.6227301,
+      "expected_arrival_seconds": 1860,
       "stop_code": "22029"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Draženovac 3",
       "longitude": 20.476048,
       "latitude": 44.621448,
+      "expected_arrival_seconds": 1920,
       "stop_code": "22027"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Draženovac 2",
       "longitude": 20.482367,
       "latitude": 44.616871,
+      "expected_arrival_seconds": 1980,
       "stop_code": "22025"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Draženovac 1",
       "longitude": 20.493774,
       "latitude": 44.61536,
+      "expected_arrival_seconds": 2040,
       "stop_code": "22023"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Ripanj (Brđani)",
       "longitude": 20.50175,
       "latitude": 44.616696,
+      "expected_arrival_seconds": 2100,
       "stop_code": "22019"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Put za Lukiće",
       "longitude": 20.50643,
       "latitude": 44.616929,
+      "expected_arrival_seconds": 2160,
       "stop_code": "22261"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Brđani (škola)",
       "longitude": 20.5121884,
       "latitude": 44.6197891,
+      "expected_arrival_seconds": 2220,
       "stop_code": "22018"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Put za Brest",
       "longitude": 20.519364,
       "latitude": 44.621447,
+      "expected_arrival_seconds": 2280,
       "stop_code": "22259"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Put za Žuti breg",
       "longitude": 20.521312,
       "latitude": 44.624328,
+      "expected_arrival_seconds": 2340,
       "stop_code": "22016"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Brđani (Simići)",
       "longitude": 20.521092,
       "latitude": 44.631328,
+      "expected_arrival_seconds": 2400,
       "stop_code": "22014"
     },
     {
@@ -187,6 +213,7 @@
       "label": "Ripanj (centar)",
       "longitude": 20.520593,
       "latitude": 44.637953,
+      "expected_arrival_seconds": 2520,
       "stop_code": "22412"
     },
     {
@@ -194,6 +221,7 @@
       "label": "MZ Ripanj",
       "longitude": 20.52075,
       "latitude": 44.63944,
+      "expected_arrival_seconds": 2580,
       "stop_code": "22760"
     },
     {
@@ -201,6 +229,7 @@
       "label": "Put za Kalajdžiće",
       "longitude": 20.522123,
       "latitude": 44.642725,
+      "expected_arrival_seconds": 2640,
       "stop_code": "22762"
     },
     {
@@ -208,6 +237,7 @@
       "label": "Put za Nestoroviće",
       "longitude": 20.522293,
       "latitude": 44.645627,
+      "expected_arrival_seconds": 2700,
       "stop_code": "22764"
     },
     {
@@ -215,6 +245,7 @@
       "label": "Ripanj (groblje)",
       "longitude": 20.52195,
       "latitude": 44.64789,
+      "expected_arrival_seconds": 2760,
       "stop_code": "22766"
     }
   ],
@@ -224,6 +255,7 @@
       "label": "Ripanj (groblje)",
       "longitude": 20.52195,
       "latitude": 44.64789,
+      "expected_arrival_seconds": 0,
       "stop_code": "22766"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Put za Nestoroviće",
       "longitude": 20.522239,
       "latitude": 44.645432,
+      "expected_arrival_seconds": 60,
       "stop_code": "22765"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Put za Kalajdžiće",
       "longitude": 20.52196,
       "latitude": 44.64225,
+      "expected_arrival_seconds": 180,
       "stop_code": "22763"
     },
     {
@@ -245,6 +279,7 @@
       "label": "MZ Ripanj",
       "longitude": 20.52083,
       "latitude": 44.63977,
+      "expected_arrival_seconds": 240,
       "stop_code": "22761"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Ripanj (centar)",
       "longitude": 20.520391,
       "latitude": 44.637996,
+      "expected_arrival_seconds": 300,
       "stop_code": "22413"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Brđani (Simići)",
       "longitude": 20.52093,
       "latitude": 44.631383,
+      "expected_arrival_seconds": 420,
       "stop_code": "22013"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Put za Žuti breg",
       "longitude": 20.521244,
       "latitude": 44.624519,
+      "expected_arrival_seconds": 480,
       "stop_code": "22015"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Put za Brest",
       "longitude": 20.518875,
       "latitude": 44.621259,
+      "expected_arrival_seconds": 540,
       "stop_code": "22258"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Brđani (škola)",
       "longitude": 20.511803,
       "latitude": 44.619817,
+      "expected_arrival_seconds": 660,
       "stop_code": "22017"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Put za Lukiće",
       "longitude": 20.507252,
       "latitude": 44.617609,
+      "expected_arrival_seconds": 720,
       "stop_code": "22260"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Ripanj (Brđani)",
       "longitude": 20.5011962858,
       "latitude": 44.6166194938,
+      "expected_arrival_seconds": 780,
       "stop_code": "22020"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Draženovac 1",
       "longitude": 20.494127,
       "latitude": 44.615386,
+      "expected_arrival_seconds": 900,
       "stop_code": "22022"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Draženovac 2",
       "longitude": 20.482086,
       "latitude": 44.616983,
+      "expected_arrival_seconds": 960,
       "stop_code": "22024"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Draženovac 3",
       "longitude": 20.4761729,
       "latitude": 44.6215416,
+      "expected_arrival_seconds": 1020,
       "stop_code": "22026"
     },
     {
@@ -322,6 +367,7 @@
       "label": "Draženovac",
       "longitude": 20.469254,
       "latitude": 44.622995,
+      "expected_arrival_seconds": 1140,
       "stop_code": "22028"
     },
     {
@@ -329,6 +375,7 @@
       "label": "Put za Ćumurane",
       "longitude": 20.4695671833,
       "latitude": 44.6270876422,
+      "expected_arrival_seconds": 1200,
       "stop_code": "22756"
     },
     {
@@ -336,6 +383,7 @@
       "label": "Lipovački put",
       "longitude": 20.4668648889,
       "latitude": 44.6298189724,
+      "expected_arrival_seconds": 1260,
       "stop_code": "22331"
     },
     {
@@ -343,6 +391,7 @@
       "label": "Timočki put",
       "longitude": 20.461941,
       "latitude": 44.634782,
+      "expected_arrival_seconds": 1380,
       "stop_code": "22333"
     },
     {
@@ -350,6 +399,7 @@
       "label": "Drenjak",
       "longitude": 20.4572698474,
       "latitude": 44.6382863484,
+      "expected_arrival_seconds": 1440,
       "stop_code": "22335"
     },
     {
@@ -357,6 +407,7 @@
       "label": "Lipovački put 4 deo",
       "longitude": 20.4534349999,
       "latitude": 44.6443456122,
+      "expected_arrival_seconds": 1500,
       "stop_code": "22337"
     },
     {
@@ -364,6 +415,7 @@
       "label": "Stara Lipovica",
       "longitude": 20.4458291733,
       "latitude": 44.6444662543,
+      "expected_arrival_seconds": 1620,
       "stop_code": "22339"
     },
     {
@@ -371,6 +423,7 @@
       "label": "Prvomajska",
       "longitude": 20.436433,
       "latitude": 44.646965,
+      "expected_arrival_seconds": 1680,
       "stop_code": "22341"
     },
     {
@@ -378,6 +431,7 @@
       "label": "Trebež",
       "longitude": 20.430568,
       "latitude": 44.648998,
+      "expected_arrival_seconds": 1740,
       "stop_code": "22411"
     },
     {
@@ -385,6 +439,7 @@
       "label": "Novo naselje (Rušanj)",
       "longitude": 20.4287448098,
       "latitude": 44.6821746657,
+      "expected_arrival_seconds": 1920,
       "stop_code": "21698"
     },
     {
@@ -392,6 +447,7 @@
       "label": "Naselje Petlovo brdo",
       "longitude": 20.41827,
       "latitude": 44.724228,
+      "expected_arrival_seconds": 2100,
       "stop_code": "21693"
     },
     {
@@ -399,6 +455,7 @@
       "label": "Labudovo brdo",
       "longitude": 20.421268,
       "latitude": 44.730925,
+      "expected_arrival_seconds": 2160,
       "stop_code": "22444"
     },
     {
@@ -406,6 +463,7 @@
       "label": "Toplana",
       "longitude": 20.420605,
       "latitude": 44.734549,
+      "expected_arrival_seconds": 2280,
       "stop_code": "20527"
     },
     {
@@ -413,6 +471,7 @@
       "label": "Vidikovački venac",
       "longitude": 20.420997,
       "latitude": 44.739057,
+      "expected_arrival_seconds": 2340,
       "stop_code": "20525"
     },
     {
@@ -420,6 +479,7 @@
       "label": "MZ Vidikovac",
       "longitude": 20.4231808061,
       "latitude": 44.7404688379,
+      "expected_arrival_seconds": 2400,
       "stop_code": "20523"
     },
     {
@@ -427,6 +487,7 @@
       "label": "Pilota Mihaila Petrovića",
       "longitude": 20.423983,
       "latitude": 44.743879,
+      "expected_arrival_seconds": 2460,
       "stop_code": "22442"
     },
     {
@@ -434,6 +495,7 @@
       "label": "Cerak Vinogradi",
       "longitude": 20.419247,
       "latitude": 44.743716,
+      "expected_arrival_seconds": 2520,
       "stop_code": "22123"
     }
   ]

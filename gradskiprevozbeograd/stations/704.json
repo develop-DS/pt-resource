@@ -5,6 +5,7 @@
       "label": "Zemun polje",
       "longitude": 20.319193,
       "latitude": 44.875575,
+      "expected_arrival_seconds": 0,
       "stop_code": "22215"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Franje Krča",
       "longitude": 20.323778,
       "latitude": 44.87203,
+      "expected_arrival_seconds": 180,
       "stop_code": "21888"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Vrtić Bubamara",
       "longitude": 20.322476,
       "latitude": 44.870041,
+      "expected_arrival_seconds": 300,
       "stop_code": "21886"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Braće Krnješevac",
       "longitude": 20.3246526,
       "latitude": 44.8682101,
+      "expected_arrival_seconds": 480,
       "stop_code": "21884"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Institut za kukuruz",
       "longitude": 20.330914,
       "latitude": 44.870684,
+      "expected_arrival_seconds": 600,
       "stop_code": "21882"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Put za Novi Sad",
       "longitude": 20.336655,
       "latitude": 44.873002,
+      "expected_arrival_seconds": 780,
       "stop_code": "22278"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Vrtić Oaza",
       "longitude": 20.3399320147,
       "latitude": 44.8743951717,
+      "expected_arrival_seconds": 960,
       "stop_code": "23191"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Elektronska industrija",
       "longitude": 20.344094,
       "latitude": 44.873711,
+      "expected_arrival_seconds": 1080,
       "stop_code": "21161"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Coca-Cola",
       "longitude": 20.35629,
       "latitude": 44.86843,
+      "expected_arrival_seconds": 1260,
       "stop_code": "21159"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Preduzeće Galenika Magmasil",
       "longitude": 20.360328,
       "latitude": 44.866651,
+      "expected_arrival_seconds": 1380,
       "stop_code": "21157"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Geomašina",
       "longitude": 20.3649936,
       "latitude": 44.864678315,
+      "expected_arrival_seconds": 1560,
       "stop_code": "21155"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Zemun (Gornji grad)",
       "longitude": 20.378385,
       "latitude": 44.858816,
+      "expected_arrival_seconds": 1740,
       "stop_code": "21153"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Ruska",
       "longitude": 20.3817923171,
       "latitude": 44.8573121663,
+      "expected_arrival_seconds": 1860,
       "stop_code": "20424"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Filipa Višnjića",
       "longitude": 20.38769,
       "latitude": 44.854677,
+      "expected_arrival_seconds": 2040,
       "stop_code": "20422"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Tršćanska",
       "longitude": 20.391847,
       "latitude": 44.853129,
+      "expected_arrival_seconds": 2160,
       "stop_code": "20420"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Nade Dimić",
       "longitude": 20.402446,
       "latitude": 44.849175,
+      "expected_arrival_seconds": 2340,
       "stop_code": "20416"
     },
     {
@@ -117,6 +133,7 @@
       "label": "RK Beograd",
       "longitude": 20.4122351664,
       "latitude": 44.8434431945,
+      "expected_arrival_seconds": 2520,
       "stop_code": "20412"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Karađorđev trg",
       "longitude": 20.417365,
       "latitude": 44.836945,
+      "expected_arrival_seconds": 2640,
       "stop_code": "20310"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Hotel Jugoslavija",
       "longitude": 20.419685,
       "latitude": 44.827091,
+      "expected_arrival_seconds": 2820,
       "stop_code": "20306"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Zeleni venac",
       "longitude": 20.4556078599,
       "latitude": 44.8140885584,
+      "expected_arrival_seconds": 2940,
       "stop_code": "20296"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Hotel Jugoslavija",
       "longitude": 20.419602,
       "latitude": 44.829227,
+      "expected_arrival_seconds": 3120,
       "stop_code": "20305"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Karađorđev trg",
       "longitude": 20.416806,
       "latitude": 44.838037,
+      "expected_arrival_seconds": 3300,
       "stop_code": "21227"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Zemun (pošta)",
       "longitude": 20.4133157419,
       "latitude": 44.8421231954,
+      "expected_arrival_seconds": 3420,
       "stop_code": "20410"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Nade Dimić",
       "longitude": 20.402854,
       "latitude": 44.849146,
+      "expected_arrival_seconds": 3600,
       "stop_code": "20415"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Tršćanska",
       "longitude": 20.39045,
       "latitude": 44.853823,
+      "expected_arrival_seconds": 3780,
       "stop_code": "20419"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Filipa Višnjića",
       "longitude": 20.386646,
       "latitude": 44.855274,
+      "expected_arrival_seconds": 3900,
       "stop_code": "20421"
     },
     {
@@ -187,6 +213,7 @@
       "label": "Ruska",
       "longitude": 20.380907338,
       "latitude": 44.857851984,
+      "expected_arrival_seconds": 4080,
       "stop_code": "20423"
     },
     {
@@ -194,6 +221,7 @@
       "label": "Zemun (Gornji grad)",
       "longitude": 20.378125,
       "latitude": 44.859101,
+      "expected_arrival_seconds": 4200,
       "stop_code": "21152"
     },
     {
@@ -201,6 +229,7 @@
       "label": "Geomašina",
       "longitude": 20.363932,
       "latitude": 44.865283,
+      "expected_arrival_seconds": 4380,
       "stop_code": "21154"
     },
     {
@@ -208,6 +237,7 @@
       "label": "Preduzeće Galenika Magmasil",
       "longitude": 20.358684,
       "latitude": 44.867531,
+      "expected_arrival_seconds": 4560,
       "stop_code": "21156"
     },
     {
@@ -215,6 +245,7 @@
       "label": "Coca-Cola",
       "longitude": 20.353751,
       "latitude": 44.869679,
+      "expected_arrival_seconds": 4680,
       "stop_code": "21158"
     },
     {
@@ -222,6 +253,7 @@
       "label": "Elektronska industrija",
       "longitude": 20.3437874534,
       "latitude": 44.8740062372,
+      "expected_arrival_seconds": 4860,
       "stop_code": "21160"
     },
     {
@@ -229,6 +261,7 @@
       "label": "Vrtić Oaza",
       "longitude": 20.3395253178,
       "latitude": 44.8742684389,
+      "expected_arrival_seconds": 4980,
       "stop_code": "23192"
     },
     {
@@ -236,6 +269,7 @@
       "label": "Put za Novi Sad",
       "longitude": 20.33543,
       "latitude": 44.87264,
+      "expected_arrival_seconds": 5160,
       "stop_code": "22277"
     },
     {
@@ -243,6 +277,7 @@
       "label": "Institut za kukuruz",
       "longitude": 20.32966,
       "latitude": 44.870298,
+      "expected_arrival_seconds": 5340,
       "stop_code": "21881"
     },
     {
@@ -250,6 +285,7 @@
       "label": "Braće Krnješevac",
       "longitude": 20.324337,
       "latitude": 44.868126,
+      "expected_arrival_seconds": 5460,
       "stop_code": "21883"
     },
     {
@@ -257,6 +293,7 @@
       "label": "Vrtić Bubamara",
       "longitude": 20.322433,
       "latitude": 44.870868,
+      "expected_arrival_seconds": 5640,
       "stop_code": "21885"
     },
     {
@@ -264,6 +301,7 @@
       "label": "Franje Krča",
       "longitude": 20.32394,
       "latitude": 44.872511,
+      "expected_arrival_seconds": 5760,
       "stop_code": "21887"
     },
     {
@@ -271,6 +309,7 @@
       "label": "Zemun polje",
       "longitude": 20.318739,
       "latitude": 44.876274,
+      "expected_arrival_seconds": 5940,
       "stop_code": "21889"
     }
   ],

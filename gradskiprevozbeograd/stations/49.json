@@ -5,6 +5,7 @@
       "label": "Banovo brdo",
       "longitude": 20.413888,
       "latitude": 44.76861,
+      "expected_arrival_seconds": 0,
       "stop_code": "22129"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Trebevićka",
       "longitude": 20.414326,
       "latitude": 44.771524,
+      "expected_arrival_seconds": 120,
       "stop_code": "20188"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Kijevska",
       "longitude": 20.4138221332,
       "latitude": 44.775816381,
+      "expected_arrival_seconds": 180,
       "stop_code": "20186"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Dom zdravlja",
       "longitude": 20.415941,
       "latitude": 44.779039,
+      "expected_arrival_seconds": 300,
       "stop_code": "20184"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Škola Josif Pančić",
       "longitude": 20.417828,
       "latitude": 44.78154,
+      "expected_arrival_seconds": 360,
       "stop_code": "20182"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Šumarski fakultet",
       "longitude": 20.4226938871,
       "latitude": 44.7834294073,
+      "expected_arrival_seconds": 480,
       "stop_code": "20180"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Topčiderski park",
       "longitude": 20.441443,
       "latitude": 44.781761,
+      "expected_arrival_seconds": 600,
       "stop_code": "22583"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Teodora Drajzera",
       "longitude": 20.4478389,
       "latitude": 44.7805659,
+      "expected_arrival_seconds": 660,
       "stop_code": "22415"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Teodora Drajzera 2",
       "longitude": 20.450616,
       "latitude": 44.7803336,
+      "expected_arrival_seconds": 780,
       "stop_code": "22440"
     },
     {
@@ -68,6 +77,7 @@
       "label": "IV beogradska gimnazija",
       "longitude": 20.4555063,
       "latitude": 44.7790635,
+      "expected_arrival_seconds": 840,
       "stop_code": "22438"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Bolnica Dragiša Mišović",
       "longitude": 20.458143,
       "latitude": 44.777537,
+      "expected_arrival_seconds": 960,
       "stop_code": "20279"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Paje Adamova",
       "longitude": 20.4626621687,
       "latitude": 44.7727202712,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20281"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Vojna akademija",
       "longitude": 20.466124,
       "latitude": 44.769358,
+      "expected_arrival_seconds": 1140,
       "stop_code": "20283"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Vojnomedicinska akademija",
       "longitude": 20.470142,
       "latitude": 44.765598,
+      "expected_arrival_seconds": 1260,
       "stop_code": "20285"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Plivalište Banjica",
       "longitude": 20.47246,
       "latitude": 44.763028,
+      "expected_arrival_seconds": 1320,
       "stop_code": "20287"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Paunova",
       "longitude": 20.476944,
       "latitude": 44.760877,
+      "expected_arrival_seconds": 1440,
       "stop_code": "20856"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Trošarina",
       "longitude": 20.483172,
       "latitude": 44.761298,
+      "expected_arrival_seconds": 1500,
       "stop_code": "20910"
     },
     {
@@ -124,6 +141,7 @@
       "label": "OŠ Danilo Kiš",
       "longitude": 20.488069,
       "latitude": 44.759898,
+      "expected_arrival_seconds": 1620,
       "stop_code": "22730"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Timočke divizije",
       "longitude": 20.491116,
       "latitude": 44.758858,
+      "expected_arrival_seconds": 1740,
       "stop_code": "22728"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Pukovnika Petra Mišića",
       "longitude": 20.493627,
       "latitude": 44.757045,
+      "expected_arrival_seconds": 1800,
       "stop_code": "22726"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Generala Vladimira Kondića",
       "longitude": 20.495837,
       "latitude": 44.755804,
+      "expected_arrival_seconds": 1920,
       "stop_code": "22724"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Generala Štefanika",
       "longitude": 20.496872,
       "latitude": 44.754964,
+      "expected_arrival_seconds": 1980,
       "stop_code": "22722"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Naselje Stepa Stepanović",
       "longitude": 20.496572,
       "latitude": 44.753588,
+      "expected_arrival_seconds": 2100,
       "stop_code": "22720"
     }
   ],
@@ -168,6 +191,7 @@
       "label": "Generala Štefanika",
       "longitude": 20.4968876675,
       "latitude": 44.7547058582,
+      "expected_arrival_seconds": 0,
       "stop_code": "22721"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Generala Vladimira Kondića",
       "longitude": 20.495252,
       "latitude": 44.756078,
+      "expected_arrival_seconds": 120,
       "stop_code": "22723"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Pukovnika Petra Mišića",
       "longitude": 20.493119,
       "latitude": 44.757654,
+      "expected_arrival_seconds": 180,
       "stop_code": "22725"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Timočke divizije",
       "longitude": 20.490993,
       "latitude": 44.759115,
+      "expected_arrival_seconds": 300,
       "stop_code": "22727"
     },
     {
@@ -196,6 +223,7 @@
       "label": "OŠ Danilo Kiš",
       "longitude": 20.487813,
       "latitude": 44.760081,
+      "expected_arrival_seconds": 420,
       "stop_code": "22729"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Trošarina",
       "longitude": 20.48332,
       "latitude": 44.761578,
+      "expected_arrival_seconds": 540,
       "stop_code": "20909"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Paunova",
       "longitude": 20.475101,
       "latitude": 44.761184,
+      "expected_arrival_seconds": 600,
       "stop_code": "20855"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Plivalište Banjica",
       "longitude": 20.471788,
       "latitude": 44.763997,
+      "expected_arrival_seconds": 720,
       "stop_code": "20288"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Vojnomedicinska akademija",
       "longitude": 20.469451,
       "latitude": 44.766599,
+      "expected_arrival_seconds": 840,
       "stop_code": "20286"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Vojna akademija",
       "longitude": 20.46567,
       "latitude": 44.769944,
+      "expected_arrival_seconds": 900,
       "stop_code": "20284"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Paje Adamova",
       "longitude": 20.461931,
       "latitude": 44.773786,
+      "expected_arrival_seconds": 1020,
       "stop_code": "20282"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Bolnica Dragiša Mišović",
       "longitude": 20.459308,
       "latitude": 44.776752,
+      "expected_arrival_seconds": 1140,
       "stop_code": "22670"
     },
     {
@@ -252,6 +287,7 @@
       "label": "IV beogradska gimnazija",
       "longitude": 20.4543047,
       "latitude": 44.7795964,
+      "expected_arrival_seconds": 1260,
       "stop_code": "22441"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Teodora Drajzera 2",
       "longitude": 20.4498696,
       "latitude": 44.7805066,
+      "expected_arrival_seconds": 1320,
       "stop_code": "22439"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Teodora Drajzera",
       "longitude": 20.4469366,
       "latitude": 44.7806973,
+      "expected_arrival_seconds": 1440,
       "stop_code": "22422"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Topčiderski park",
       "longitude": 20.440882,
       "latitude": 44.78225,
+      "expected_arrival_seconds": 1560,
       "stop_code": "22582"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Šumarski fakultet",
       "longitude": 20.421064,
       "latitude": 44.783044,
+      "expected_arrival_seconds": 1620,
       "stop_code": "20179"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Škola Josif Pančić",
       "longitude": 20.417185,
       "latitude": 44.780991,
+      "expected_arrival_seconds": 1740,
       "stop_code": "20181"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Dom zdravlja",
       "longitude": 20.4145009809,
       "latitude": 44.7777267163,
+      "expected_arrival_seconds": 1860,
       "stop_code": "20183"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Kijevska",
       "longitude": 20.413588,
       "latitude": 44.775349,
+      "expected_arrival_seconds": 1980,
       "stop_code": "20185"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Trebevićka",
       "longitude": 20.414137,
       "latitude": 44.771236,
+      "expected_arrival_seconds": 2040,
       "stop_code": "20187"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Banovo brdo",
       "longitude": 20.413888,
       "latitude": 44.76861,
+      "expected_arrival_seconds": 2160,
       "stop_code": "22129"
     }
   ]

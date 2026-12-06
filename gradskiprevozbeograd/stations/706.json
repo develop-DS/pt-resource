@@ -5,6 +5,7 @@
       "label": "Zeleni venac",
       "longitude": 20.4556078599,
       "latitude": 44.8140885584,
+      "expected_arrival_seconds": 0,
       "stop_code": "20296"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Džona Kenedija",
       "longitude": 20.418271,
       "latitude": 44.835356,
+      "expected_arrival_seconds": 120,
       "stop_code": "20307"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Zemun (pošta)",
       "longitude": 20.4133157419,
       "latitude": 44.8421231954,
+      "expected_arrival_seconds": 240,
       "stop_code": "20410"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Nade Dimić",
       "longitude": 20.402854,
       "latitude": 44.849146,
+      "expected_arrival_seconds": 420,
       "stop_code": "20415"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Filipa Višnjića",
       "longitude": 20.386646,
       "latitude": 44.855274,
+      "expected_arrival_seconds": 540,
       "stop_code": "20421"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Ruska",
       "longitude": 20.380907338,
       "latitude": 44.857851984,
+      "expected_arrival_seconds": 660,
       "stop_code": "20423"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Zemun (Gornji grad)",
       "longitude": 20.378125,
       "latitude": 44.859101,
+      "expected_arrival_seconds": 780,
       "stop_code": "21152"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Geomašina",
       "longitude": 20.363932,
       "latitude": 44.865283,
+      "expected_arrival_seconds": 900,
       "stop_code": "21154"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Preduzeće Galenika Magmasil",
       "longitude": 20.358684,
       "latitude": 44.867531,
+      "expected_arrival_seconds": 1020,
       "stop_code": "21156"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Coca-Cola",
       "longitude": 20.353751,
       "latitude": 44.869679,
+      "expected_arrival_seconds": 1200,
       "stop_code": "21158"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Elektronska industrija",
       "longitude": 20.3437874534,
       "latitude": 44.8740062372,
+      "expected_arrival_seconds": 1320,
       "stop_code": "21160"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Put za 13. maj",
       "longitude": 20.334,
       "latitude": 44.878283,
+      "expected_arrival_seconds": 1440,
       "stop_code": "21162"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Bolnica",
       "longitude": 20.329425,
       "latitude": 44.880196,
+      "expected_arrival_seconds": 1560,
       "stop_code": "23113"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Ciglana",
       "longitude": 20.316884,
       "latitude": 44.885704,
+      "expected_arrival_seconds": 1680,
       "stop_code": "21164"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Naselje ekonomija",
       "longitude": 20.308572,
       "latitude": 44.889477,
+      "expected_arrival_seconds": 1800,
       "stop_code": "21166"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Belarička",
       "longitude": 20.302008,
       "latitude": 44.892502,
+      "expected_arrival_seconds": 1920,
       "stop_code": "21168"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Batajnica (ulaz)",
       "longitude": 20.295365,
       "latitude": 44.895505,
+      "expected_arrival_seconds": 2100,
       "stop_code": "21170"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Maksima Brankovića",
       "longitude": 20.291676,
       "latitude": 44.89727,
+      "expected_arrival_seconds": 2220,
       "stop_code": "21171"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Braće Smiljanić",
       "longitude": 20.285637,
       "latitude": 44.9001,
+      "expected_arrival_seconds": 2340,
       "stop_code": "21173"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Majke Jugovića",
       "longitude": 20.280963,
       "latitude": 44.902652,
+      "expected_arrival_seconds": 2460,
       "stop_code": "21175"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Batajnica (centar)",
       "longitude": 20.274423,
       "latitude": 44.906413,
+      "expected_arrival_seconds": 2580,
       "stop_code": "21961"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Posavska",
       "longitude": 20.266283,
       "latitude": 44.911112,
+      "expected_arrival_seconds": 2700,
       "stop_code": "21724"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Drage Mihajlovića",
       "longitude": 20.264704,
       "latitude": 44.91245,
+      "expected_arrival_seconds": 2880,
       "stop_code": "21901"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Dalmatinskih brigada",
       "longitude": 20.267275,
       "latitude": 44.913661,
+      "expected_arrival_seconds": 3000,
       "stop_code": "21903"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Batajnica",
       "longitude": 20.271196,
       "latitude": 44.915417,
+      "expected_arrival_seconds": 3120,
       "stop_code": "22867"
     }
   ],
@@ -182,6 +207,7 @@
       "label": "Batajnica",
       "longitude": 20.270832,
       "latitude": 44.915551,
+      "expected_arrival_seconds": 0,
       "stop_code": "21905"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Dalmatinskih brigada",
       "longitude": 20.267697,
       "latitude": 44.913977,
+      "expected_arrival_seconds": 120,
       "stop_code": "21904"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Drage Mihajlovića",
       "longitude": 20.2647841387,
       "latitude": 44.9126124156,
+      "expected_arrival_seconds": 240,
       "stop_code": "21902"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Posavska",
       "longitude": 20.267257,
       "latitude": 44.910397,
+      "expected_arrival_seconds": 420,
       "stop_code": "21890"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Batajnica (centar)",
       "longitude": 20.275234,
       "latitude": 44.905756,
+      "expected_arrival_seconds": 540,
       "stop_code": "21178"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Majke Jugovića",
       "longitude": 20.282524,
       "latitude": 44.901539,
+      "expected_arrival_seconds": 660,
       "stop_code": "21176"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Braće Smiljanić",
       "longitude": 20.287108,
       "latitude": 44.899221,
+      "expected_arrival_seconds": 780,
       "stop_code": "21174"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Maksima Brankovića",
       "longitude": 20.289789,
       "latitude": 44.897982,
+      "expected_arrival_seconds": 900,
       "stop_code": "21172"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Batajnica (ulaz)",
       "longitude": 20.296477481,
       "latitude": 44.8948569009,
+      "expected_arrival_seconds": 1080,
       "stop_code": "21169"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Belarička",
       "longitude": 20.300899,
       "latitude": 44.892844,
+      "expected_arrival_seconds": 1200,
       "stop_code": "22630"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Naselje ekonomija",
       "longitude": 20.310106,
       "latitude": 44.888636,
+      "expected_arrival_seconds": 1320,
       "stop_code": "21167"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Ciglana",
       "longitude": 20.318251,
       "latitude": 44.884893,
+      "expected_arrival_seconds": 1440,
       "stop_code": "21165"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Bolnica",
       "longitude": 20.331915,
       "latitude": 44.878956,
+      "expected_arrival_seconds": 1620,
       "stop_code": "23114"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Put za 13. maj",
       "longitude": 20.334453,
       "latitude": 44.877884,
+      "expected_arrival_seconds": 1740,
       "stop_code": "21163"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Elektronska industrija",
       "longitude": 20.344094,
       "latitude": 44.873711,
+      "expected_arrival_seconds": 1860,
       "stop_code": "21161"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Coca-Cola",
       "longitude": 20.35629,
       "latitude": 44.86843,
+      "expected_arrival_seconds": 1980,
       "stop_code": "21159"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Preduzeće Galenika Magmasil",
       "longitude": 20.360328,
       "latitude": 44.866651,
+      "expected_arrival_seconds": 2100,
       "stop_code": "21157"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Geomašina",
       "longitude": 20.3649936,
       "latitude": 44.864678315,
+      "expected_arrival_seconds": 2280,
       "stop_code": "21155"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Zemun (Gornji grad)",
       "longitude": 20.378385,
       "latitude": 44.858816,
+      "expected_arrival_seconds": 2400,
       "stop_code": "21153"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Ruska",
       "longitude": 20.3817923171,
       "latitude": 44.8573121663,
+      "expected_arrival_seconds": 2520,
       "stop_code": "20424"
     },
     {
@@ -322,6 +367,7 @@
       "label": "Filipa Višnjića",
       "longitude": 20.38769,
       "latitude": 44.854677,
+      "expected_arrival_seconds": 2640,
       "stop_code": "20422"
     },
     {
@@ -329,6 +375,7 @@
       "label": "Nade Dimić",
       "longitude": 20.402446,
       "latitude": 44.849175,
+      "expected_arrival_seconds": 2760,
       "stop_code": "20416"
     },
     {
@@ -336,6 +383,7 @@
       "label": "RK Beograd",
       "longitude": 20.4122351664,
       "latitude": 44.8434431945,
+      "expected_arrival_seconds": 2940,
       "stop_code": "20412"
     },
     {
@@ -343,6 +391,7 @@
       "label": "Džona Kenedija",
       "longitude": 20.418415,
       "latitude": 44.833142,
+      "expected_arrival_seconds": 3060,
       "stop_code": "20308"
     },
     {
@@ -350,6 +399,7 @@
       "label": "Zeleni venac",
       "longitude": 20.456989,
       "latitude": 44.814007,
+      "expected_arrival_seconds": 3180,
       "stop_code": "21049"
     }
   ]

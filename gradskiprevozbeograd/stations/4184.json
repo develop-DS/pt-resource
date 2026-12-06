@@ -5,6 +5,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.6928965449,
       "latitude": 44.4393496306,
+      "expected_arrival_seconds": 0,
       "stop_code": "29208"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Šumadijska",
       "longitude": 20.6892833,
       "latitude": 44.4482033,
+      "expected_arrival_seconds": 120,
       "stop_code": "28056"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Strugara",
       "longitude": 20.6972683,
       "latitude": 44.453995,
+      "expected_arrival_seconds": 240,
       "stop_code": "28467"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Zvonara",
       "longitude": 20.700456,
       "latitude": 44.458308,
+      "expected_arrival_seconds": 360,
       "stop_code": "28187"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Radojevići",
       "longitude": 20.7036820938,
       "latitude": 44.4595977585,
+      "expected_arrival_seconds": 480,
       "stop_code": "28416"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Radojevići I",
       "longitude": 20.7055452012,
       "latitude": 44.4622184284,
+      "expected_arrival_seconds": 540,
       "stop_code": "28553"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Đeram",
       "longitude": 20.7165455104,
       "latitude": 44.4772833,
+      "expected_arrival_seconds": 660,
       "stop_code": "28260"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Tabla",
       "longitude": 20.7081662362,
       "latitude": 44.5030741312,
+      "expected_arrival_seconds": 780,
       "stop_code": "28476"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Varovnice",
       "longitude": 20.705405335,
       "latitude": 44.5162825892,
+      "expected_arrival_seconds": 900,
       "stop_code": "28089"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Šume",
       "longitude": 20.71198,
       "latitude": 44.531694,
+      "expected_arrival_seconds": 1020,
       "stop_code": "28524"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Kruška",
       "longitude": 20.714225,
       "latitude": 44.5344617,
+      "expected_arrival_seconds": 1140,
       "stop_code": "29782"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Šepšin - Zadruga",
       "longitude": 20.7064435276,
       "latitude": 44.5394150354,
+      "expected_arrival_seconds": 1260,
       "stop_code": "28510"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Šepšin - Česma - Okretnica",
       "longitude": 20.7019832914,
       "latitude": 44.5433956658,
+      "expected_arrival_seconds": 1380,
       "stop_code": "28513"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Šepšin - Zadruga",
       "longitude": 20.7063382147,
       "latitude": 44.5396194559,
+      "expected_arrival_seconds": 1440,
       "stop_code": "28511"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Kruška",
       "longitude": 20.7136948632,
       "latitude": 44.5345574968,
+      "expected_arrival_seconds": 1560,
       "stop_code": "29783"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Šume",
       "longitude": 20.712197,
       "latitude": 44.532155,
+      "expected_arrival_seconds": 1680,
       "stop_code": "28525"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Varovnice",
       "longitude": 20.7052901515,
       "latitude": 44.5161543103,
+      "expected_arrival_seconds": 1800,
       "stop_code": "28090"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Tabla",
       "longitude": 20.7085078767,
       "latitude": 44.5029259118,
+      "expected_arrival_seconds": 1920,
       "stop_code": "28470"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Brestovi",
       "longitude": 20.7262814258,
       "latitude": 44.5092559617,
+      "expected_arrival_seconds": 2040,
       "stop_code": "28079"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Glišići",
       "longitude": 20.7331414668,
       "latitude": 44.5128853616,
+      "expected_arrival_seconds": 2160,
       "stop_code": "28126"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Kovač",
       "longitude": 20.7413765374,
       "latitude": 44.51807205,
+      "expected_arrival_seconds": 2280,
       "stop_code": "29780"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Dubona - Dom",
       "longitude": 20.7415097865,
       "latitude": 44.5251571707,
+      "expected_arrival_seconds": 2400,
       "stop_code": "28155"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Dubona - Izlaz",
       "longitude": 20.7466628049,
       "latitude": 44.5320183685,
+      "expected_arrival_seconds": 2460,
       "stop_code": "28158"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Dubona - Dom",
       "longitude": 20.7417730258,
       "latitude": 44.5247094384,
+      "expected_arrival_seconds": 2580,
       "stop_code": "28156"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Kovač",
       "longitude": 20.741291,
       "latitude": 44.5180954,
+      "expected_arrival_seconds": 2700,
       "stop_code": "29781"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Glišići",
       "longitude": 20.7328900441,
       "latitude": 44.5128401481,
+      "expected_arrival_seconds": 2820,
       "stop_code": "28127"
     },
     {
@@ -187,6 +213,7 @@
       "label": "Brestovi",
       "longitude": 20.7262936442,
       "latitude": 44.5093604962,
+      "expected_arrival_seconds": 2940,
       "stop_code": "28080"
     },
     {
@@ -194,6 +221,7 @@
       "label": "Tabla",
       "longitude": 20.7080842073,
       "latitude": 44.5028081763,
+      "expected_arrival_seconds": 3060,
       "stop_code": "28471"
     },
     {
@@ -201,6 +229,7 @@
       "label": "Đeram",
       "longitude": 20.7166846411,
       "latitude": 44.4770217464,
+      "expected_arrival_seconds": 3180,
       "stop_code": "28261"
     },
     {
@@ -208,6 +237,7 @@
       "label": "Radojevići I",
       "longitude": 20.705399,
       "latitude": 44.462158,
+      "expected_arrival_seconds": 3300,
       "stop_code": "28552"
     },
     {
@@ -215,6 +245,7 @@
       "label": "Radojevići",
       "longitude": 20.7037675454,
       "latitude": 44.4597696501,
+      "expected_arrival_seconds": 3360,
       "stop_code": "28417"
     },
     {
@@ -222,6 +253,7 @@
       "label": "Zvonara",
       "longitude": 20.6998490933,
       "latitude": 44.4581600265,
+      "expected_arrival_seconds": 3480,
       "stop_code": "28189"
     },
     {
@@ -229,6 +261,7 @@
       "label": "Strugara",
       "longitude": 20.6972015073,
       "latitude": 44.4540998756,
+      "expected_arrival_seconds": 3600,
       "stop_code": "28466"
     },
     {
@@ -236,6 +269,7 @@
       "label": "Šumadijska",
       "longitude": 20.6892667,
       "latitude": 44.4481267,
+      "expected_arrival_seconds": 3720,
       "stop_code": "28057"
     },
     {
@@ -243,6 +277,7 @@
       "label": "Mladenovac AS",
       "longitude": 20.6927721715,
       "latitude": 44.4389660336,
+      "expected_arrival_seconds": 3840,
       "stop_code": "29209"
     }
   ],

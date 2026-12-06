@@ -5,6 +5,7 @@
       "label": "Barajevo AS",
       "longitude": 20.4132448879,
       "latitude": 44.5798895322,
+      "expected_arrival_seconds": 0,
       "stop_code": "27655"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Barajevo - Centar",
       "longitude": 20.4156100056,
       "latitude": 44.5780039369,
+      "expected_arrival_seconds": 60,
       "stop_code": "27651"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Guberevac R",
       "longitude": 20.4233175657,
       "latitude": 44.57052226,
+      "expected_arrival_seconds": 180,
       "stop_code": "27756"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Lisović - Trafo",
       "longitude": 20.4174289583,
       "latitude": 44.5647954984,
+      "expected_arrival_seconds": 240,
       "stop_code": "27828"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Turske njive",
       "longitude": 20.417942338,
       "latitude": 44.5591657224,
+      "expected_arrival_seconds": 360,
       "stop_code": "28002"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Lisović - Barake",
       "longitude": 20.4140869479,
       "latitude": 44.5538474132,
+      "expected_arrival_seconds": 420,
       "stop_code": "27817"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Lisović - Spomenik",
       "longitude": 20.4095167405,
       "latitude": 44.5477436018,
+      "expected_arrival_seconds": 540,
       "stop_code": "27826"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Arnajevo R",
       "longitude": 20.4037812337,
       "latitude": 44.533286024,
+      "expected_arrival_seconds": 600,
       "stop_code": "27644"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Mioljica",
       "longitude": 20.397616941,
       "latitude": 44.5246307756,
+      "expected_arrival_seconds": 720,
       "stop_code": "27848"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Beljina - Strugara",
       "longitude": 20.399257041,
       "latitude": 44.5165537023,
+      "expected_arrival_seconds": 780,
       "stop_code": "27685"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Beljina I",
       "longitude": 20.404968778,
       "latitude": 44.5124964015,
+      "expected_arrival_seconds": 900,
       "stop_code": "27690"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Rožanci R",
       "longitude": 20.4062252,
       "latitude": 44.5078074,
+      "expected_arrival_seconds": 960,
       "stop_code": "27847"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Manić - R",
       "longitude": 20.4113311172,
       "latitude": 44.5060521729,
+      "expected_arrival_seconds": 1080,
       "stop_code": "27845"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Manić - Izlaz",
       "longitude": 20.414703927,
       "latitude": 44.5021651308,
+      "expected_arrival_seconds": 1140,
       "stop_code": "27837"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Slatina (izlaz)",
       "longitude": 20.4243920994,
       "latitude": 44.4944685204,
+      "expected_arrival_seconds": 1260,
       "stop_code": "27250"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Slatina - Trafo",
       "longitude": 20.4346925253,
       "latitude": 44.4896596794,
+      "expected_arrival_seconds": 1320,
       "stop_code": "27251"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Slatina - Spomenik",
       "longitude": 20.4439062553,
       "latitude": 44.4903782191,
+      "expected_arrival_seconds": 1440,
       "stop_code": "27232"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Slatina - Škola",
       "longitude": 20.4512642914,
       "latitude": 44.4933615137,
+      "expected_arrival_seconds": 1500,
       "stop_code": "27226"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Zoroljin (Raskrsnica Sibnice i Slatine)",
       "longitude": 20.4629262552,
       "latitude": 44.4859622339,
+      "expected_arrival_seconds": 1620,
       "stop_code": "27082"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Sibnica - Ulaz",
       "longitude": 20.4558119974,
       "latitude": 44.4773619608,
+      "expected_arrival_seconds": 1680,
       "stop_code": "27223"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Sibnica - Spomenik",
       "longitude": 20.4495103589,
       "latitude": 44.4740814682,
+      "expected_arrival_seconds": 1800,
       "stop_code": "27221"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Sibnica - Okretnica",
       "longitude": 20.4554889375,
       "latitude": 44.4624961999,
+      "expected_arrival_seconds": 1860,
       "stop_code": "27216"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Sibnica - Spomenik",
       "longitude": 20.4494846153,
       "latitude": 44.4736110756,
+      "expected_arrival_seconds": 1980,
       "stop_code": "27222"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Sibnica - Ulaz",
       "longitude": 20.4561921663,
       "latitude": 44.4774516299,
+      "expected_arrival_seconds": 2040,
       "stop_code": "27224"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Zoroljin (Raskrsnica Sibnice i Slatine)",
       "longitude": 20.4636356123,
       "latitude": 44.4861208328,
+      "expected_arrival_seconds": 2160,
       "stop_code": "27081"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Dučina - Ulaz",
       "longitude": 20.4737207811,
       "latitude": 44.4862969162,
+      "expected_arrival_seconds": 2220,
       "stop_code": "27070"
     },
     {
@@ -187,6 +213,7 @@
       "label": "Dučina (prof. Milorada Milinkovića)",
       "longitude": 20.4889382417,
       "latitude": 44.485837389,
+      "expected_arrival_seconds": 2340,
       "stop_code": "27055"
     },
     {
@@ -194,6 +221,7 @@
       "label": "Dučina - Centar",
       "longitude": 20.4962630668,
       "latitude": 44.4846835209,
+      "expected_arrival_seconds": 2400,
       "stop_code": "27072"
     },
     {
@@ -201,6 +229,7 @@
       "label": "Petlovac",
       "longitude": 20.5013881926,
       "latitude": 44.4830663886,
+      "expected_arrival_seconds": 2520,
       "stop_code": "29618"
     },
     {
@@ -208,6 +237,7 @@
       "label": "Drlupa raskrsnica",
       "longitude": 20.5054317552,
       "latitude": 44.4784455932,
+      "expected_arrival_seconds": 2580,
       "stop_code": "27061"
     },
     {
@@ -215,6 +245,7 @@
       "label": "Ostojići",
       "longitude": 20.513771108,
       "latitude": 44.4778412929,
+      "expected_arrival_seconds": 2700,
       "stop_code": "27148"
     },
     {
@@ -222,6 +253,7 @@
       "label": "Vikend naselje",
       "longitude": 20.5295788681,
       "latitude": 44.479501144,
+      "expected_arrival_seconds": 2760,
       "stop_code": "27031"
     },
     {
@@ -229,6 +261,7 @@
       "label": "Tresije - Raskrsnica",
       "longitude": 20.5608041644,
       "latitude": 44.4849762271,
+      "expected_arrival_seconds": 2880,
       "stop_code": "27257"
     },
     {
@@ -236,6 +269,7 @@
       "label": "Nemenikuće - prodavnica",
       "longitude": 20.5637404957,
       "latitude": 44.4907417322,
+      "expected_arrival_seconds": 2940,
       "stop_code": "27142"
     },
     {
@@ -243,6 +277,7 @@
       "label": "Nemenikuće - Škola",
       "longitude": 20.5640667,
       "latitude": 44.49643,
+      "expected_arrival_seconds": 3060,
       "stop_code": "27121"
     },
     {
@@ -250,6 +285,7 @@
       "label": "Nemenikuće - Jekića kuće",
       "longitude": 20.5599688307,
       "latitude": 44.5020723479,
+      "expected_arrival_seconds": 3120,
       "stop_code": "27086"
     },
     {
@@ -257,6 +293,7 @@
       "label": "Nemenikuće - Naselje",
       "longitude": 20.5680447374,
       "latitude": 44.5072219559,
+      "expected_arrival_seconds": 3240,
       "stop_code": "27119"
     },
     {
@@ -264,6 +301,7 @@
       "label": "Sopot - Izlaz",
       "longitude": 20.570059251,
       "latitude": 44.5147053605,
+      "expected_arrival_seconds": 3300,
       "stop_code": "27228"
     },
     {
@@ -271,6 +309,7 @@
       "label": "Sopot (spomenik)",
       "longitude": 20.574714,
       "latitude": 44.519499,
+      "expected_arrival_seconds": 3420,
       "stop_code": "28541"
     },
     {
@@ -278,6 +317,7 @@
       "label": "Sopot AS",
       "longitude": 20.5768761982,
       "latitude": 44.5223363651,
+      "expected_arrival_seconds": 3480,
       "stop_code": "27094"
     }
   ],

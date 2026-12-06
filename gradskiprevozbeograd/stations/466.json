@@ -154,6 +154,7 @@
       "label": "Vrčin - Centar",
       "longitude": 20.5917596,
       "latitude": 44.6634691,
+      "expected_arrival_seconds": 0,
       "stop_code": "29378"
     },
     {
@@ -161,6 +162,7 @@
       "label": "Stadion",
       "longitude": 20.58555,
       "latitude": 44.664995,
+      "expected_arrival_seconds": 60,
       "stop_code": "29661"
     },
     {
@@ -168,6 +170,7 @@
       "label": "Jaričište (pruga)",
       "longitude": 20.5774357491,
       "latitude": 44.6630351684,
+      "expected_arrival_seconds": 180,
       "stop_code": "29371"
     },
     {
@@ -175,6 +178,7 @@
       "label": "Jaričište (Petra Kočića)",
       "longitude": 20.5701817993,
       "latitude": 44.6624435535,
+      "expected_arrival_seconds": 240,
       "stop_code": "29602"
     },
     {
@@ -182,6 +186,7 @@
       "label": "Feroplast",
       "longitude": 20.5651215798,
       "latitude": 44.6624789919,
+      "expected_arrival_seconds": 300,
       "stop_code": "29726"
     },
     {
@@ -189,6 +194,7 @@
       "label": "Jaričište (Stepe Stepanovića)",
       "longitude": 20.5576549944,
       "latitude": 44.6608994844,
+      "expected_arrival_seconds": 360,
       "stop_code": "29549"
     },
     {
@@ -196,6 +202,7 @@
       "label": "Solinska bara",
       "longitude": 20.5509854717,
       "latitude": 44.6617356373,
+      "expected_arrival_seconds": 480,
       "stop_code": "29563"
     },
     {
@@ -203,6 +210,7 @@
       "label": "Vrčin (Avalski put)",
       "longitude": 20.5434163503,
       "latitude": 44.6629483,
+      "expected_arrival_seconds": 540,
       "stop_code": "29496"
     },
     {
@@ -210,6 +218,7 @@
       "label": "Kapija Šumadije",
       "longitude": 20.5421027541,
       "latitude": 44.670496008,
+      "expected_arrival_seconds": 600,
       "stop_code": "22394"
     },
     {
@@ -217,6 +226,7 @@
       "label": "Đurđevdan",
       "longitude": 20.53903,
       "latitude": 44.67497,
+      "expected_arrival_seconds": 660,
       "stop_code": "22733"
     },
     {
@@ -224,6 +234,7 @@
       "label": "Put za Zuce",
       "longitude": 20.533029,
       "latitude": 44.680661,
+      "expected_arrival_seconds": 720,
       "stop_code": "22392"
     },
     {
@@ -231,6 +242,7 @@
       "label": "Šumareva kuća",
       "longitude": 20.518393,
       "latitude": 44.680433,
+      "expected_arrival_seconds": 840,
       "stop_code": "22034"
     },
     {
@@ -238,6 +250,7 @@
       "label": "Avala",
       "longitude": 20.502038,
       "latitude": 44.696667,
+      "expected_arrival_seconds": 960,
       "stop_code": "21622"
     },
     {
@@ -245,6 +258,7 @@
       "label": "Beli potok (Kumbara)",
       "longitude": 20.5062134,
       "latitude": 44.7108029,
+      "expected_arrival_seconds": 1020,
       "stop_code": "21618"
     },
     {
@@ -252,6 +266,7 @@
       "label": "Rakovica selo",
       "longitude": 20.497447,
       "latitude": 44.721967,
+      "expected_arrival_seconds": 1080,
       "stop_code": "21614"
     },
     {
@@ -259,6 +274,7 @@
       "label": "Rakovica selo (spomen česma)",
       "longitude": 20.4943901979,
       "latitude": 44.7264296865,
+      "expected_arrival_seconds": 1140,
       "stop_code": "21612"
     },
     {
@@ -266,6 +282,7 @@
       "label": "Spomen park Jajinci",
       "longitude": 20.484277,
       "latitude": 44.729571,
+      "expected_arrival_seconds": 1200,
       "stop_code": "21610"
     },
     {
@@ -273,6 +290,7 @@
       "label": "Jajinci (Dom zdravlja)",
       "longitude": 20.485251,
       "latitude": 44.741255,
+      "expected_arrival_seconds": 1260,
       "stop_code": "21606"
     },
     {
@@ -280,6 +298,7 @@
       "label": "Riste Stefanovića",
       "longitude": 20.480635,
       "latitude": 44.749943,
+      "expected_arrival_seconds": 1380,
       "stop_code": "21602"
     },
     {
@@ -287,6 +306,7 @@
       "label": "Baštovanska",
       "longitude": 20.477211,
       "latitude": 44.757101,
+      "expected_arrival_seconds": 1440,
       "stop_code": "20292"
     },
     {
@@ -294,6 +314,7 @@
       "label": "Trošarina",
       "longitude": 20.483172,
       "latitude": 44.761298,
+      "expected_arrival_seconds": 1500,
       "stop_code": "20910"
     }
   ]

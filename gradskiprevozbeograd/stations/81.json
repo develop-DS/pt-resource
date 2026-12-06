@@ -5,6 +5,7 @@
       "label": "Novi Beograd (Paviljoni)",
       "longitude": 20.404332,
       "latitude": 44.830035,
+      "expected_arrival_seconds": 0,
       "stop_code": "20378"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Džona Kenedija",
       "longitude": 20.409942,
       "latitude": 44.834283,
+      "expected_arrival_seconds": 120,
       "stop_code": "20405"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Prve pruge - Retenzija",
       "longitude": 20.410611,
       "latitude": 44.83686,
+      "expected_arrival_seconds": 180,
       "stop_code": "20407"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Aleksandra Dubčeka",
       "longitude": 20.4105862153,
       "latitude": 44.8392335577,
+      "expected_arrival_seconds": 300,
       "stop_code": "21741"
     },
     {
@@ -33,6 +37,7 @@
       "label": "KBC Zemun",
       "longitude": 20.406453,
       "latitude": 44.841191,
+      "expected_arrival_seconds": 360,
       "stop_code": "20313"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Novogradska",
       "longitude": 20.401863,
       "latitude": 44.845558,
+      "expected_arrival_seconds": 480,
       "stop_code": "22506"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Ugrinovačka",
       "longitude": 20.3993,
       "latitude": 44.84652,
+      "expected_arrival_seconds": 600,
       "stop_code": "20804"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Stadion Zemun",
       "longitude": 20.39594,
       "latitude": 44.847761,
+      "expected_arrival_seconds": 660,
       "stop_code": "20806"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Branka Pešića",
       "longitude": 20.391203,
       "latitude": 44.849414,
+      "expected_arrival_seconds": 780,
       "stop_code": "20808"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Filipa Višnjića",
       "longitude": 20.38734,
       "latitude": 44.849931,
+      "expected_arrival_seconds": 900,
       "stop_code": "20810"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Zadrugarska",
       "longitude": 20.381908,
       "latitude": 44.850146,
+      "expected_arrival_seconds": 960,
       "stop_code": "21222"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Glavni poštanski centar",
       "longitude": 20.374422,
       "latitude": 44.848425,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22304"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Ratarski put",
       "longitude": 20.370156,
       "latitude": 44.848212,
+      "expected_arrival_seconds": 1140,
       "stop_code": "22305"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Ugrinovački put",
       "longitude": 20.3674490626,
       "latitude": 44.8500489063,
+      "expected_arrival_seconds": 1260,
       "stop_code": "22306"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Juga Grizelja",
       "longitude": 20.365093,
       "latitude": 44.851665,
+      "expected_arrival_seconds": 1380,
       "stop_code": "22308"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Ljiljane Krstić",
       "longitude": 20.360744,
       "latitude": 44.853697,
+      "expected_arrival_seconds": 1440,
       "stop_code": "22309"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Altina",
       "longitude": 20.354892,
       "latitude": 44.853114,
+      "expected_arrival_seconds": 1560,
       "stop_code": "22317"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Kortesarova",
       "longitude": 20.348625,
       "latitude": 44.852315,
+      "expected_arrival_seconds": 1680,
       "stop_code": "22475"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Konstantina Kavafija",
       "longitude": 20.3466573564,
       "latitude": 44.8535569415,
+      "expected_arrival_seconds": 1740,
       "stop_code": "22476"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Emila Zatopeka",
       "longitude": 20.34396,
       "latitude": 44.855277,
+      "expected_arrival_seconds": 1860,
       "stop_code": "22731"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Dijega Rivere",
       "longitude": 20.340956,
       "latitude": 44.857173,
+      "expected_arrival_seconds": 1920,
       "stop_code": "22478"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Altina 1",
       "longitude": 20.3395,
       "latitude": 44.859301,
+      "expected_arrival_seconds": 2040,
       "stop_code": "22480"
     }
   ],
@@ -161,6 +183,7 @@
       "label": "Altina 1",
       "longitude": 20.3395,
       "latitude": 44.859301,
+      "expected_arrival_seconds": 0,
       "stop_code": "22480"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Dijega Rivere",
       "longitude": 20.3414875387,
       "latitude": 44.8567428609,
+      "expected_arrival_seconds": 120,
       "stop_code": "22479"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Emila Zatopeka",
       "longitude": 20.3445096325,
       "latitude": 44.8548312775,
+      "expected_arrival_seconds": 180,
       "stop_code": "22732"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Konstantina Kavafija",
       "longitude": 20.347144,
       "latitude": 44.853144,
+      "expected_arrival_seconds": 300,
       "stop_code": "22477"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Episkopa Nikolaja",
       "longitude": 20.350044,
       "latitude": 44.851285,
+      "expected_arrival_seconds": 420,
       "stop_code": "22537"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Altina",
       "longitude": 20.355543,
       "latitude": 44.853081,
+      "expected_arrival_seconds": 540,
       "stop_code": "22513"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Ljiljane Krstić",
       "longitude": 20.3622451,
       "latitude": 44.8534399,
+      "expected_arrival_seconds": 600,
       "stop_code": "22514"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Juga Grizelja",
       "longitude": 20.36458,
       "latitude": 44.851895,
+      "expected_arrival_seconds": 720,
       "stop_code": "22515"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Ugrinovački put",
       "longitude": 20.367824,
       "latitude": 44.849697,
+      "expected_arrival_seconds": 840,
       "stop_code": "22516"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Ratarski put",
       "longitude": 20.3696,
       "latitude": 44.84846,
+      "expected_arrival_seconds": 960,
       "stop_code": "22517"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Glavni poštanski centar",
       "longitude": 20.373646,
       "latitude": 44.848103,
+      "expected_arrival_seconds": 1020,
       "stop_code": "22310"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Zadrugarska",
       "longitude": 20.383308,
       "latitude": 44.85015,
+      "expected_arrival_seconds": 1140,
       "stop_code": "21223"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Filipa Višnjića",
       "longitude": 20.386997,
       "latitude": 44.849847,
+      "expected_arrival_seconds": 1260,
       "stop_code": "20811"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Branka Pešića",
       "longitude": 20.3921425123,
       "latitude": 44.8490004859,
+      "expected_arrival_seconds": 1380,
       "stop_code": "20809"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Stadion Zemun",
       "longitude": 20.397039,
       "latitude": 44.847218,
+      "expected_arrival_seconds": 1440,
       "stop_code": "20807"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Novogradska",
       "longitude": 20.401618,
       "latitude": 44.845536,
+      "expected_arrival_seconds": 1560,
       "stop_code": "22507"
     },
     {
@@ -273,6 +311,7 @@
       "label": "KBC Zemun",
       "longitude": 20.407089,
       "latitude": 44.84029,
+      "expected_arrival_seconds": 1680,
       "stop_code": "20314"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Aleksandra Dubčeka",
       "longitude": 20.410979,
       "latitude": 44.83892,
+      "expected_arrival_seconds": 1800,
       "stop_code": "20312"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Džona Kenedija",
       "longitude": 20.4097198784,
       "latitude": 44.8339783387,
+      "expected_arrival_seconds": 1860,
       "stop_code": "20406"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Novi Beograd (Paviljoni)",
       "longitude": 20.404667,
       "latitude": 44.830377,
+      "expected_arrival_seconds": 1980,
       "stop_code": "20377"
     }
   ]

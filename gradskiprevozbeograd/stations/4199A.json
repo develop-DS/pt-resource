@@ -5,6 +5,7 @@
       "label": "Ulica Nikole Pašića",
       "longitude": 20.6935183,
       "latitude": 44.4378817,
+      "expected_arrival_seconds": 0,
       "stop_code": "28357"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Minel",
       "longitude": 20.6918665104,
       "latitude": 44.4339584102,
+      "expected_arrival_seconds": 60,
       "stop_code": "28336"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Selters",
       "longitude": 20.6877811172,
       "latitude": 44.4298843578,
+      "expected_arrival_seconds": 120,
       "stop_code": "28446"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Selters 2",
       "longitude": 20.6838836644,
       "latitude": 44.4306696843,
+      "expected_arrival_seconds": 180,
       "stop_code": "28444"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Vojska - Selters",
       "longitude": 20.68222,
       "latitude": 44.432605,
+      "expected_arrival_seconds": 240,
       "stop_code": "28535"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Auto otpad",
       "longitude": 20.67955,
       "latitude": 44.4347117,
+      "expected_arrival_seconds": 300,
       "stop_code": "28041"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Kovač - Selters",
       "longitude": 20.6746767,
       "latitude": 44.4360483,
+      "expected_arrival_seconds": 360,
       "stop_code": "28534"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Rotor",
       "longitude": 20.6716583,
       "latitude": 44.4366833,
+      "expected_arrival_seconds": 420,
       "stop_code": "28440"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Trstena",
       "longitude": 20.6687469,
       "latitude": 44.4389943,
+      "expected_arrival_seconds": 480,
       "stop_code": "28491"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Male livade",
       "longitude": 20.660913,
       "latitude": 44.443364,
+      "expected_arrival_seconds": 540,
       "stop_code": "28391"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Trstenska",
       "longitude": 20.657609,
       "latitude": 44.445303,
+      "expected_arrival_seconds": 600,
       "stop_code": "28285"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Trstena (Livadarska)",
       "longitude": 20.64725,
       "latitude": 44.44368,
+      "expected_arrival_seconds": 660,
       "stop_code": "28082"
     }
   ],
@@ -91,6 +103,7 @@
       "label": "Trstena (Livadarska)",
       "longitude": 20.64725,
       "latitude": 44.44368,
+      "expected_arrival_seconds": 0,
       "stop_code": "28082"
     },
     {
@@ -98,6 +111,7 @@
       "label": "Trstenska",
       "longitude": 20.658092,
       "latitude": 44.445057,
+      "expected_arrival_seconds": 60,
       "stop_code": "28265"
     },
     {
@@ -105,6 +119,7 @@
       "label": "Male livade",
       "longitude": 20.661212,
       "latitude": 44.443069,
+      "expected_arrival_seconds": 120,
       "stop_code": "28366"
     },
     {
@@ -112,6 +127,7 @@
       "label": "Trstena",
       "longitude": 20.6688217,
       "latitude": 44.438965,
+      "expected_arrival_seconds": 180,
       "stop_code": "28492"
     },
     {
@@ -119,6 +135,7 @@
       "label": "Rotor",
       "longitude": 20.6717933,
       "latitude": 44.4365717,
+      "expected_arrival_seconds": 240,
       "stop_code": "28441"
     },
     {
@@ -126,6 +143,7 @@
       "label": "Kovač - Selters",
       "longitude": 20.6748083,
       "latitude": 44.4359817,
+      "expected_arrival_seconds": 300,
       "stop_code": "28536"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Auto otpad",
       "longitude": 20.6792383,
       "latitude": 44.4348667,
+      "expected_arrival_seconds": 420,
       "stop_code": "28042"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Vojska - Selters",
       "longitude": 20.6821446445,
       "latitude": 44.4326227354,
+      "expected_arrival_seconds": 480,
       "stop_code": "28537"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Selters 2",
       "longitude": 20.6839458896,
       "latitude": 44.4305829695,
+      "expected_arrival_seconds": 540,
       "stop_code": "28445"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Selters",
       "longitude": 20.688242808,
       "latitude": 44.4299531846,
+      "expected_arrival_seconds": 600,
       "stop_code": "28447"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Minel",
       "longitude": 20.6920717,
       "latitude": 44.433945,
+      "expected_arrival_seconds": 660,
       "stop_code": "28338"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Ulica Nikole Pašića",
       "longitude": 20.6937167,
       "latitude": 44.4378703,
+      "expected_arrival_seconds": 720,
       "stop_code": "28356"
     }
   ]

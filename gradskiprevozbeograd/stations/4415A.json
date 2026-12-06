@@ -5,6 +5,7 @@
       "label": "Mali Požarevac - Raskrsnica",
       "longitude": 20.667798,
       "latitude": 44.560035,
+      "expected_arrival_seconds": 0,
       "stop_code": "28649"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Trnava",
       "longitude": 20.6455885467,
       "latitude": 44.4996220327,
+      "expected_arrival_seconds": 300,
       "stop_code": "28721"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Đurinci - Izlaz",
       "longitude": 20.62346987,
       "latitude": 44.5162115079,
+      "expected_arrival_seconds": 600,
       "stop_code": "29771"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Đurinci - Železnička stanica",
       "longitude": 20.6116969228,
       "latitude": 44.5232677513,
+      "expected_arrival_seconds": 900,
       "stop_code": "28579"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Vojska",
       "longitude": 20.5938385331,
       "latitude": 44.5272311756,
+      "expected_arrival_seconds": 1200,
       "stop_code": "28551"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Pijaca",
       "longitude": 20.5826934497,
       "latitude": 44.5261950712,
+      "expected_arrival_seconds": 1500,
       "stop_code": "27179"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Sopot AS",
       "longitude": 20.5768761982,
       "latitude": 44.5223363651,
+      "expected_arrival_seconds": 1800,
       "stop_code": "27094"
     }
   ],

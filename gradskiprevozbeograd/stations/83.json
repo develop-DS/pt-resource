@@ -5,6 +5,7 @@
       "label": "Crveni krst",
       "longitude": 20.485738,
       "latitude": 44.797938,
+      "expected_arrival_seconds": 0,
       "stop_code": "20208"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Vojvode Dragomira",
       "longitude": 20.480184,
       "latitude": 44.798036,
+      "expected_arrival_seconds": 120,
       "stop_code": "20206"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Novopazarska",
       "longitude": 20.474005,
       "latitude": 44.797988,
+      "expected_arrival_seconds": 240,
       "stop_code": "20202"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Katanićeva",
       "longitude": 20.471201,
       "latitude": 44.80008,
+      "expected_arrival_seconds": 360,
       "stop_code": "20204"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Trg Slavija (Nemanjina)",
       "longitude": 20.464396,
       "latitude": 44.803415,
+      "expected_arrival_seconds": 480,
       "stop_code": "20925"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Kneza Miloša",
       "longitude": 20.461305,
       "latitude": 44.805257,
+      "expected_arrival_seconds": 600,
       "stop_code": "21216"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Nemanjina",
       "longitude": 20.458359,
       "latitude": 44.807923,
+      "expected_arrival_seconds": 720,
       "stop_code": "20912"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Kamenička",
       "longitude": 20.456225,
       "latitude": 44.811825,
+      "expected_arrival_seconds": 840,
       "stop_code": "22248"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Brankov most",
       "longitude": 20.452046,
       "latitude": 44.815305,
+      "expected_arrival_seconds": 960,
       "stop_code": "20297"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Šest kaplara",
       "longitude": 20.433457,
       "latitude": 44.815298,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20362"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Palata Srbija",
       "longitude": 20.429616,
       "latitude": 44.81698,
+      "expected_arrival_seconds": 1200,
       "stop_code": "20364"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Španskih boraca",
       "longitude": 20.42338,
       "latitude": 44.819782,
+      "expected_arrival_seconds": 1320,
       "stop_code": "20366"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Blok 30",
       "longitude": 20.416509,
       "latitude": 44.822872,
+      "expected_arrival_seconds": 1440,
       "stop_code": "20368"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Arhiv",
       "longitude": 20.412976,
       "latitude": 44.825594,
+      "expected_arrival_seconds": 1560,
       "stop_code": "20371"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Bulevar maršala Tolbuhina",
       "longitude": 20.411643,
       "latitude": 44.829282,
+      "expected_arrival_seconds": 1680,
       "stop_code": "20373"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Džona Kenedija",
       "longitude": 20.409942,
       "latitude": 44.834283,
+      "expected_arrival_seconds": 1800,
       "stop_code": "20405"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Prve pruge - Retenzija",
       "longitude": 20.410611,
       "latitude": 44.83686,
+      "expected_arrival_seconds": 1920,
       "stop_code": "20407"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Poljoprivredni fakultet",
       "longitude": 20.412999,
       "latitude": 44.839411,
+      "expected_arrival_seconds": 2040,
       "stop_code": "20408"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Zemun (pošta)",
       "longitude": 20.4133157419,
       "latitude": 44.8421231954,
+      "expected_arrival_seconds": 2160,
       "stop_code": "20410"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Trg Branka Radičevića",
       "longitude": 20.409527,
       "latitude": 44.846078,
+      "expected_arrival_seconds": 2280,
       "stop_code": "20413"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Dušanova",
       "longitude": 20.401747,
       "latitude": 44.849029,
+      "expected_arrival_seconds": 2400,
       "stop_code": "20802"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Ugrinovačka",
       "longitude": 20.3993,
       "latitude": 44.84652,
+      "expected_arrival_seconds": 2520,
       "stop_code": "20804"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Stadion Zemun",
       "longitude": 20.39594,
       "latitude": 44.847761,
+      "expected_arrival_seconds": 2640,
       "stop_code": "20806"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Branka Pešića",
       "longitude": 20.391203,
       "latitude": 44.849414,
+      "expected_arrival_seconds": 2760,
       "stop_code": "20808"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Filipa Višnjića",
       "longitude": 20.38734,
       "latitude": 44.849931,
+      "expected_arrival_seconds": 2880,
       "stop_code": "20810"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Zadrugarska",
       "longitude": 20.381908,
       "latitude": 44.850146,
+      "expected_arrival_seconds": 3000,
       "stop_code": "21222"
     },
     {
@@ -187,6 +213,7 @@
       "label": "Zemun (Bačka)",
       "longitude": 20.3791621043,
       "latitude": 44.8484800721,
+      "expected_arrival_seconds": 3120,
       "stop_code": "21224"
     }
   ],
@@ -196,6 +223,7 @@
       "label": "Zemun (Bačka)",
       "longitude": 20.379749,
       "latitude": 44.848658,
+      "expected_arrival_seconds": 0,
       "stop_code": "21236"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Zadrugarska",
       "longitude": 20.383308,
       "latitude": 44.85015,
+      "expected_arrival_seconds": 120,
       "stop_code": "21223"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Filipa Višnjića",
       "longitude": 20.386997,
       "latitude": 44.849847,
+      "expected_arrival_seconds": 240,
       "stop_code": "20811"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Branka Pešića",
       "longitude": 20.3921425123,
       "latitude": 44.8490004859,
+      "expected_arrival_seconds": 360,
       "stop_code": "20809"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Stadion Zemun",
       "longitude": 20.397039,
       "latitude": 44.847218,
+      "expected_arrival_seconds": 480,
       "stop_code": "20807"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Ugrinovačka",
       "longitude": 20.401374,
       "latitude": 44.846023,
+      "expected_arrival_seconds": 600,
       "stop_code": "20805"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Dušanova",
       "longitude": 20.4031605577,
       "latitude": 44.8481806258,
+      "expected_arrival_seconds": 720,
       "stop_code": "20803"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Trg Branka Radičevića",
       "longitude": 20.40858,
       "latitude": 44.846395,
+      "expected_arrival_seconds": 900,
       "stop_code": "20414"
     },
     {
@@ -252,6 +287,7 @@
       "label": "RK Beograd",
       "longitude": 20.4122351664,
       "latitude": 44.8434431945,
+      "expected_arrival_seconds": 1020,
       "stop_code": "20412"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Zemun (pošta)",
       "longitude": 20.414336,
       "latitude": 44.84075,
+      "expected_arrival_seconds": 1140,
       "stop_code": "20411"
     },
     {
@@ -266,6 +303,7 @@
       "label": "22. Oktobra",
       "longitude": 20.411197,
       "latitude": 44.837845,
+      "expected_arrival_seconds": 1260,
       "stop_code": "20409"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Džona Kenedija",
       "longitude": 20.4097198784,
       "latitude": 44.8339783387,
+      "expected_arrival_seconds": 1380,
       "stop_code": "20406"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Bulevar maršala Tolbuhina",
       "longitude": 20.411157,
       "latitude": 44.829702,
+      "expected_arrival_seconds": 1500,
       "stop_code": "20374"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Arhiv",
       "longitude": 20.412074,
       "latitude": 44.826964,
+      "expected_arrival_seconds": 1620,
       "stop_code": "20372"
     },
     {
@@ -294,6 +335,7 @@
       "label": "GO Novi Beograd",
       "longitude": 20.414413,
       "latitude": 44.823534,
+      "expected_arrival_seconds": 1740,
       "stop_code": "20370"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Blok 30",
       "longitude": 20.418648,
       "latitude": 44.821644,
+      "expected_arrival_seconds": 1860,
       "stop_code": "20369"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Španskih boraca",
       "longitude": 20.423252,
       "latitude": 44.81956,
+      "expected_arrival_seconds": 1980,
       "stop_code": "20367"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Palata Srbija",
       "longitude": 20.428828,
       "latitude": 44.817054,
+      "expected_arrival_seconds": 2100,
       "stop_code": "20365"
     },
     {
@@ -322,6 +367,7 @@
       "label": "Šest kaplara",
       "longitude": 20.435501,
       "latitude": 44.814477,
+      "expected_arrival_seconds": 2220,
       "stop_code": "20363"
     },
     {
@@ -329,6 +375,7 @@
       "label": "Brankov most 1",
       "longitude": 20.4528529142,
       "latitude": 44.8146846557,
+      "expected_arrival_seconds": 2340,
       "stop_code": "24119"
     },
     {
@@ -336,6 +383,7 @@
       "label": "Kamenička 1",
       "longitude": 20.456269,
       "latitude": 44.8115755,
+      "expected_arrival_seconds": 2520,
       "stop_code": "24120"
     },
     {
@@ -343,6 +391,7 @@
       "label": "Kneza Miloša",
       "longitude": 20.460656,
       "latitude": 44.805373,
+      "expected_arrival_seconds": 2640,
       "stop_code": "21217"
     },
     {
@@ -350,6 +399,7 @@
       "label": "Trg Slavija (Nemanjina)",
       "longitude": 20.464485,
       "latitude": 44.803013,
+      "expected_arrival_seconds": 2760,
       "stop_code": "20926"
     },
     {
@@ -357,6 +407,7 @@
       "label": "Katanićeva",
       "longitude": 20.471799,
       "latitude": 44.799447,
+      "expected_arrival_seconds": 2880,
       "stop_code": "20201"
     },
     {
@@ -364,6 +415,7 @@
       "label": "Mačvanska",
       "longitude": 20.474088,
       "latitude": 44.797756,
+      "expected_arrival_seconds": 3000,
       "stop_code": "20203"
     },
     {
@@ -371,6 +423,7 @@
       "label": "Vojvode Dragomira",
       "longitude": 20.479111,
       "latitude": 44.797919,
+      "expected_arrival_seconds": 3120,
       "stop_code": "20205"
     },
     {
@@ -378,6 +431,7 @@
       "label": "Crveni krst",
       "longitude": 20.486524,
       "latitude": 44.798003,
+      "expected_arrival_seconds": 3240,
       "stop_code": "20235"
     }
   ]

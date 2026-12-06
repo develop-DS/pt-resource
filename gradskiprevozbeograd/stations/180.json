@@ -5,6 +5,7 @@
       "label": "Lazarevac AS",
       "longitude": 20.2644309822,
       "latitude": 44.3791319545,
+      "expected_arrival_seconds": 0,
       "stop_code": "27467"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Lazarevac (Rasadnik)",
       "longitude": 20.2751783,
       "latitude": 44.3718583,
+      "expected_arrival_seconds": 60,
       "stop_code": "27463"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Stubica I",
       "longitude": 20.2797383,
       "latitude": 44.366885,
+      "expected_arrival_seconds": 180,
       "stop_code": "27606"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Stubica S. kuće",
       "longitude": 20.283815,
       "latitude": 44.3623067,
+      "expected_arrival_seconds": 240,
       "stop_code": "27608"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Stubica - Česma",
       "longitude": 20.2910217,
       "latitude": 44.3585083,
+      "expected_arrival_seconds": 300,
       "stop_code": "27602"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Stubica - Okretnica",
       "longitude": 20.2946402331,
       "latitude": 44.3533261674,
+      "expected_arrival_seconds": 420,
       "stop_code": "27604"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Barzilovica - D. kuće",
       "longitude": 20.296094089,
       "latitude": 44.3479079314,
+      "expected_arrival_seconds": 480,
       "stop_code": "27727"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Barzilovica - Vis",
       "longitude": 20.2994683,
       "latitude": 44.3475233,
+      "expected_arrival_seconds": 540,
       "stop_code": "27303"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Barzilovica - Selo",
       "longitude": 20.3050233,
       "latitude": 44.3387283,
+      "expected_arrival_seconds": 600,
       "stop_code": "27309"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Barzilovica - Centar",
       "longitude": 20.3021483,
       "latitude": 44.3332617,
+      "expected_arrival_seconds": 720,
       "stop_code": "27313"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Brajkovac Ž. kuće",
       "longitude": 20.308215,
       "latitude": 44.3234267,
+      "expected_arrival_seconds": 780,
       "stop_code": "27333"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Brajkovac - M kuće",
       "longitude": 20.3126133,
       "latitude": 44.3164167,
+      "expected_arrival_seconds": 840,
       "stop_code": "27323"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Brajkovac - J. kuće",
       "longitude": 20.3172,
       "latitude": 44.3102817,
+      "expected_arrival_seconds": 960,
       "stop_code": "27321"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Brajkovac - R. kuće",
       "longitude": 20.3222517,
       "latitude": 44.30162,
+      "expected_arrival_seconds": 1020,
       "stop_code": "27327"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Brajkovac - Dom",
       "longitude": 20.32776,
       "latitude": 44.29586,
+      "expected_arrival_seconds": 1080,
       "stop_code": "27319"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Brajkovac - P kuće",
       "longitude": 20.3186133,
       "latitude": 44.2923733,
+      "expected_arrival_seconds": 1200,
       "stop_code": "27325"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Brajkovac II",
       "longitude": 20.3083292,
       "latitude": 44.2931875,
+      "expected_arrival_seconds": 1260,
       "stop_code": "27331"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Barzilovica - I",
       "longitude": 20.3009417,
       "latitude": 44.2945017,
+      "expected_arrival_seconds": 1320,
       "stop_code": "27317"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Barzilovica - II",
       "longitude": 20.2963178043,
       "latitude": 44.2969807158,
+      "expected_arrival_seconds": 1380,
       "stop_code": "27315"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Barzilovica - Kamenica",
       "longitude": 20.2882033,
       "latitude": 44.3010883,
+      "expected_arrival_seconds": 1500,
       "stop_code": "27305"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Barzilovica - III",
       "longitude": 20.2858716,
       "latitude": 44.3008846,
+      "expected_arrival_seconds": 1560,
       "stop_code": "28219"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Barzilovica - Bug. potok",
       "longitude": 20.28266,
       "latitude": 44.3004433,
+      "expected_arrival_seconds": 1620,
       "stop_code": "27307"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Barzilovica - Tom. kuće",
       "longitude": 20.2742983,
       "latitude": 44.2998567,
+      "expected_arrival_seconds": 1740,
       "stop_code": "27311"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Dudovica okretnica",
       "longitude": 20.264003,
       "latitude": 44.297085,
+      "expected_arrival_seconds": 1800,
       "stop_code": "27412"
     }
   ],
@@ -175,6 +199,7 @@
       "label": "Dudovica okretnica",
       "longitude": 20.2641983,
       "latitude": 44.2970783,
+      "expected_arrival_seconds": 0,
       "stop_code": "27413"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Barzilovica - Tom. kuće",
       "longitude": 20.2740683,
       "latitude": 44.2998183,
+      "expected_arrival_seconds": 60,
       "stop_code": "27312"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Barzilovica - Bug. potok",
       "longitude": 20.282605181,
       "latitude": 44.3004713355,
+      "expected_arrival_seconds": 180,
       "stop_code": "27308"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Barzilovica - III",
       "longitude": 20.2858929098,
       "latitude": 44.3008308177,
+      "expected_arrival_seconds": 240,
       "stop_code": "28220"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Barzilovica - Kamenica",
       "longitude": 20.2883617,
       "latitude": 44.30106,
+      "expected_arrival_seconds": 300,
       "stop_code": "27306"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Barzilovica - II",
       "longitude": 20.296255,
       "latitude": 44.296995,
+      "expected_arrival_seconds": 360,
       "stop_code": "27316"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Barzilovica - I",
       "longitude": 20.300892542,
       "latitude": 44.2944549549,
+      "expected_arrival_seconds": 480,
       "stop_code": "27318"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Brajkovac II",
       "longitude": 20.3081444,
       "latitude": 44.2931842,
+      "expected_arrival_seconds": 540,
       "stop_code": "27332"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Brajkovac - P kuće",
       "longitude": 20.3186989595,
       "latitude": 44.2923468566,
+      "expected_arrival_seconds": 600,
       "stop_code": "27326"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Brajkovac - Dom",
       "longitude": 20.3280767,
       "latitude": 44.296025,
+      "expected_arrival_seconds": 660,
       "stop_code": "27320"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Brajkovac - R. kuće",
       "longitude": 20.322155,
       "latitude": 44.3017433,
+      "expected_arrival_seconds": 780,
       "stop_code": "27328"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Brajkovac - Crkva",
       "longitude": 20.319045,
       "latitude": 44.3053867,
+      "expected_arrival_seconds": 840,
       "stop_code": "27330"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Brajkovac - J. kuće",
       "longitude": 20.3171217,
       "latitude": 44.3103683,
+      "expected_arrival_seconds": 900,
       "stop_code": "27322"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Brajkovac - M kuće",
       "longitude": 20.3125967,
       "latitude": 44.3164983,
+      "expected_arrival_seconds": 960,
       "stop_code": "27324"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Brajkovac Ž. kuće",
       "longitude": 20.30827,
       "latitude": 44.32337,
+      "expected_arrival_seconds": 1080,
       "stop_code": "27334"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Barzilovica - Centar",
       "longitude": 20.30225,
       "latitude": 44.33316,
+      "expected_arrival_seconds": 1140,
       "stop_code": "27314"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Barzilovica - Selo",
       "longitude": 20.30526,
       "latitude": 44.3389717,
+      "expected_arrival_seconds": 1200,
       "stop_code": "27310"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Barzilovica - Vis",
       "longitude": 20.2994417,
       "latitude": 44.3475833,
+      "expected_arrival_seconds": 1260,
       "stop_code": "27304"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Barzilovica - D. kuće",
       "longitude": 20.2961066264,
       "latitude": 44.3480131109,
+      "expected_arrival_seconds": 1380,
       "stop_code": "27728"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Stubica - Okretnica",
       "longitude": 20.2945583,
       "latitude": 44.3532717,
+      "expected_arrival_seconds": 1440,
       "stop_code": "27605"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Stubica - Česma",
       "longitude": 20.2906867,
       "latitude": 44.358775,
+      "expected_arrival_seconds": 1500,
       "stop_code": "27603"
     },
     {
@@ -322,6 +367,7 @@
       "label": "Stubica S. kuće",
       "longitude": 20.2837214577,
       "latitude": 44.3624295167,
+      "expected_arrival_seconds": 1560,
       "stop_code": "27609"
     },
     {
@@ -329,6 +375,7 @@
       "label": "Stubica I",
       "longitude": 20.279905,
       "latitude": 44.3667883,
+      "expected_arrival_seconds": 1680,
       "stop_code": "27607"
     },
     {
@@ -336,6 +383,7 @@
       "label": "Lazarevac (Rasadnik)",
       "longitude": 20.2752717,
       "latitude": 44.3718683,
+      "expected_arrival_seconds": 1740,
       "stop_code": "27464"
     },
     {
@@ -343,6 +391,7 @@
       "label": "Lazarevac AS",
       "longitude": 20.2645948393,
       "latitude": 44.3790981385,
+      "expected_arrival_seconds": 1800,
       "stop_code": "27468"
     }
   ]

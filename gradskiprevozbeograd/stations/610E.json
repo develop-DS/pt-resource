@@ -5,6 +5,7 @@
       "label": "Blok 70A",
       "longitude": 20.4001878451,
       "latitude": 44.7982656953,
+      "expected_arrival_seconds": 0,
       "stop_code": "21112"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Jurija Gagarina",
       "longitude": 20.3997281503,
       "latitude": 44.801818034,
+      "expected_arrival_seconds": 120,
       "stop_code": "21114"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Omladinskih brigada",
       "longitude": 20.398118,
       "latitude": 44.804667,
+      "expected_arrival_seconds": 240,
       "stop_code": "20795"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Blok 70",
       "longitude": 20.393624,
       "latitude": 44.804362,
+      "expected_arrival_seconds": 300,
       "stop_code": "20793"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Gandijeva",
       "longitude": 20.386696,
       "latitude": 44.803309,
+      "expected_arrival_seconds": 420,
       "stop_code": "20791"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Nehruova",
       "longitude": 20.379705,
       "latitude": 44.801471,
+      "expected_arrival_seconds": 540,
       "stop_code": "20789"
     },
     {
@@ -47,6 +53,7 @@
       "label": "OŠ Branko Radičević",
       "longitude": 20.374944,
       "latitude": 44.799709,
+      "expected_arrival_seconds": 660,
       "stop_code": "20787"
     },
     {
@@ -54,6 +61,7 @@
       "label": "dr Ivana Ribara",
       "longitude": 20.370333,
       "latitude": 44.799283,
+      "expected_arrival_seconds": 780,
       "stop_code": "21148"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Blok 61",
       "longitude": 20.368369,
       "latitude": 44.801603,
+      "expected_arrival_seconds": 840,
       "stop_code": "21150"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Vinogradska (ulaz)",
       "longitude": 20.361689,
       "latitude": 44.801351,
+      "expected_arrival_seconds": 900,
       "stop_code": "22649"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Surčin (centar)",
       "longitude": 20.269593,
       "latitude": 44.790944,
+      "expected_arrival_seconds": 1200,
       "stop_code": "21778"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Krušedolska",
       "longitude": 20.260934,
       "latitude": 44.789279,
+      "expected_arrival_seconds": 1260,
       "stop_code": "21780"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Surčin (mlin)",
       "longitude": 20.256089,
       "latitude": 44.787185,
+      "expected_arrival_seconds": 1320,
       "stop_code": "21948"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Braće Nikolić",
       "longitude": 20.253876,
       "latitude": 44.78332,
+      "expected_arrival_seconds": 1380,
       "stop_code": "21782"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Put za SRC",
       "longitude": 20.250327,
       "latitude": 44.78121,
+      "expected_arrival_seconds": 1500,
       "stop_code": "23039"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Rimski kanal",
       "longitude": 20.245588,
       "latitude": 44.778434,
+      "expected_arrival_seconds": 1620,
       "stop_code": "21784"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Put za Jakovo",
       "longitude": 20.240293,
       "latitude": 44.776061,
+      "expected_arrival_seconds": 1740,
       "stop_code": "21786"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Silosi",
       "longitude": 20.2430481362,
       "latitude": 44.770161953,
+      "expected_arrival_seconds": 1860,
       "stop_code": "21788"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Jakovo (ulaz)",
       "longitude": 20.248627,
       "latitude": 44.764321,
+      "expected_arrival_seconds": 1920,
       "stop_code": "22850"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Servisi",
       "longitude": 20.252124,
       "latitude": 44.761766,
+      "expected_arrival_seconds": 2040,
       "stop_code": "21790"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Sremska",
       "longitude": 20.254785,
       "latitude": 44.759793,
+      "expected_arrival_seconds": 2160,
       "stop_code": "21792"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Sestara Krstonošić",
       "longitude": 20.258384,
       "latitude": 44.75594,
+      "expected_arrival_seconds": 2280,
       "stop_code": "21794"
     },
     {
@@ -159,6 +181,7 @@
       "label": "MZ Jakovo",
       "longitude": 20.260469,
       "latitude": 44.753716,
+      "expected_arrival_seconds": 2400,
       "stop_code": "21796"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Đorđa Radovića",
       "longitude": 20.26477,
       "latitude": 44.749091,
+      "expected_arrival_seconds": 2460,
       "stop_code": "21798"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Oslobođenja",
       "longitude": 20.265379,
       "latitude": 44.746369,
+      "expected_arrival_seconds": 2580,
       "stop_code": "21800"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Jakovo",
       "longitude": 20.2705712092,
       "latitude": 44.7453687329,
+      "expected_arrival_seconds": 2700,
       "stop_code": "21802"
     }
   ],
@@ -189,6 +215,7 @@
       "label": "Jakovo",
       "longitude": 20.2705712092,
       "latitude": 44.7453687329,
+      "expected_arrival_seconds": 0,
       "stop_code": "21802"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Oslobođenja",
       "longitude": 20.2654587055,
       "latitude": 44.7461411728,
+      "expected_arrival_seconds": 120,
       "stop_code": "21801"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Đorđa Radovića",
       "longitude": 20.264525,
       "latitude": 44.74954,
+      "expected_arrival_seconds": 180,
       "stop_code": "21799"
     },
     {
@@ -210,6 +239,7 @@
       "label": "MZ Jakovo",
       "longitude": 20.259995,
       "latitude": 44.754373,
+      "expected_arrival_seconds": 300,
       "stop_code": "21797"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Sestara Krstonošić",
       "longitude": 20.2576814822,
       "latitude": 44.7568178966,
+      "expected_arrival_seconds": 420,
       "stop_code": "21795"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Sremska",
       "longitude": 20.2551976055,
       "latitude": 44.75957555,
+      "expected_arrival_seconds": 540,
       "stop_code": "21793"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Servisi",
       "longitude": 20.251362,
       "latitude": 44.762451,
+      "expected_arrival_seconds": 600,
       "stop_code": "21791"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Jakovo (ulaz)",
       "longitude": 20.2483003903,
       "latitude": 44.764716817,
+      "expected_arrival_seconds": 720,
       "stop_code": "22851"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Silosi",
       "longitude": 20.243286,
       "latitude": 44.770071,
+      "expected_arrival_seconds": 840,
       "stop_code": "21789"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Put za Jakovo",
       "longitude": 20.241125,
       "latitude": 44.776337,
+      "expected_arrival_seconds": 960,
       "stop_code": "21787"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Rimski kanal",
       "longitude": 20.2469289803,
       "latitude": 44.7788790023,
+      "expected_arrival_seconds": 1020,
       "stop_code": "21785"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Put za SRC",
       "longitude": 20.250273,
       "latitude": 44.781077,
+      "expected_arrival_seconds": 1140,
       "stop_code": "21984"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Braće Nikolić",
       "longitude": 20.254355,
       "latitude": 44.783924,
+      "expected_arrival_seconds": 1260,
       "stop_code": "21783"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Surčin (mlin)",
       "longitude": 20.256282,
       "latitude": 44.787274,
+      "expected_arrival_seconds": 1380,
       "stop_code": "21949"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Krušedolska",
       "longitude": 20.262255,
       "latitude": 44.789445,
+      "expected_arrival_seconds": 1440,
       "stop_code": "21781"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Surčin (centar)",
       "longitude": 20.270356,
       "latitude": 44.790449,
+      "expected_arrival_seconds": 1500,
       "stop_code": "22669"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Vinogradska (ulaz)",
       "longitude": 20.361957,
       "latitude": 44.801031,
+      "expected_arrival_seconds": 1860,
       "stop_code": "22650"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Blok 61",
       "longitude": 20.3665382,
       "latitude": 44.803159,
+      "expected_arrival_seconds": 1920,
       "stop_code": "21151"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Naselje Dr Ivan Ribar",
       "longitude": 20.3695740153,
       "latitude": 44.7997440638,
+      "expected_arrival_seconds": 1980,
       "stop_code": "21149"
     },
     {
@@ -322,6 +367,7 @@
       "label": "dr Ivana Ribara",
       "longitude": 20.372416,
       "latitude": 44.79817,
+      "expected_arrival_seconds": 2040,
       "stop_code": "20771"
     },
     {
@@ -329,6 +375,7 @@
       "label": "OŠ Branko Radičević",
       "longitude": 20.375796,
       "latitude": 44.799648,
+      "expected_arrival_seconds": 2100,
       "stop_code": "20786"
     },
     {
@@ -336,6 +383,7 @@
       "label": "Nehruova",
       "longitude": 20.380098,
       "latitude": 44.801207,
+      "expected_arrival_seconds": 2160,
       "stop_code": "20788"
     },
     {
@@ -343,6 +391,7 @@
       "label": "Gandijeva",
       "longitude": 20.389043,
       "latitude": 44.803392,
+      "expected_arrival_seconds": 2280,
       "stop_code": "20790"
     },
     {
@@ -350,6 +399,7 @@
       "label": "Blok 70",
       "longitude": 20.393984,
       "latitude": 44.804023,
+      "expected_arrival_seconds": 2400,
       "stop_code": "20792"
     },
     {
@@ -357,6 +407,7 @@
       "label": "Omladinskih brigada",
       "longitude": 20.39832,
       "latitude": 44.804302,
+      "expected_arrival_seconds": 2520,
       "stop_code": "20794"
     },
     {
@@ -364,6 +415,7 @@
       "label": "Jurija Gagarina",
       "longitude": 20.3997198895,
       "latitude": 44.8016019847,
+      "expected_arrival_seconds": 2580,
       "stop_code": "21115"
     },
     {
@@ -371,6 +423,7 @@
       "label": "Blok 70A",
       "longitude": 20.4001406214,
       "latitude": 44.7979569843,
+      "expected_arrival_seconds": 2700,
       "stop_code": "21113"
     }
   ]

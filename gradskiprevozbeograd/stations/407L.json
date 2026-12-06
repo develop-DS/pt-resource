@@ -5,6 +5,7 @@
       "label": "Bela reka",
       "longitude": 20.4746006454,
       "latitude": 44.6574714584,
+      "expected_arrival_seconds": 0,
       "stop_code": "21912"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Hajdučki Potok",
       "longitude": 20.48102,
       "latitude": 44.66102,
+      "expected_arrival_seconds": 60,
       "stop_code": "22590"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Naselje Česma",
       "longitude": 20.485645,
       "latitude": 44.664135,
+      "expected_arrival_seconds": 180,
       "stop_code": "21911"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Minel 2",
       "longitude": 20.4888159331,
       "latitude": 44.6673185317,
+      "expected_arrival_seconds": 240,
       "stop_code": "21651"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Minel 3",
       "longitude": 20.492195,
       "latitude": 44.668498,
+      "expected_arrival_seconds": 360,
       "stop_code": "21637"
     },
     {
@@ -40,6 +45,7 @@
       "label": "OŠ Vojvoda Putnik",
       "longitude": 20.498912,
       "latitude": 44.667184,
+      "expected_arrival_seconds": 420,
       "stop_code": "21635"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Kolonija",
       "longitude": 20.504386,
       "latitude": 44.666202,
+      "expected_arrival_seconds": 540,
       "stop_code": "22001"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Železnička stanica Ripanj",
       "longitude": 20.508194,
       "latitude": 44.661774,
+      "expected_arrival_seconds": 600,
       "stop_code": "22003"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Put za Milovanoviće",
       "longitude": 20.511509,
       "latitude": 44.657785,
+      "expected_arrival_seconds": 720,
       "stop_code": "22005"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Timočki put (ulaz)",
       "longitude": 20.510703,
       "latitude": 44.652459,
+      "expected_arrival_seconds": 780,
       "stop_code": "22933"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Timočki put 1.deo",
       "longitude": 20.507189,
       "latitude": 44.649814,
+      "expected_arrival_seconds": 840,
       "stop_code": "22978"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Timočki put 2. deo",
       "longitude": 20.5053879972,
       "latitude": 44.6484348239,
+      "expected_arrival_seconds": 960,
       "stop_code": "22935"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Livadice",
       "longitude": 20.497473,
       "latitude": 44.64785,
+      "expected_arrival_seconds": 1020,
       "stop_code": "22937"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Timočki put (srednji deo)",
       "longitude": 20.494179,
       "latitude": 44.64806,
+      "expected_arrival_seconds": 1140,
       "stop_code": "22939"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Oklisak - trafo",
       "longitude": 20.493106,
       "latitude": 44.644346,
+      "expected_arrival_seconds": 1200,
       "stop_code": "22941"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Palanački potok",
       "longitude": 20.4876445234,
       "latitude": 44.6413857407,
+      "expected_arrival_seconds": 1320,
       "stop_code": "22943"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Put za Zabran",
       "longitude": 20.472531,
       "latitude": 44.637677,
+      "expected_arrival_seconds": 1380,
       "stop_code": "22945"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Timočki put (izlaz)",
       "longitude": 20.4656775123,
       "latitude": 44.6362683723,
+      "expected_arrival_seconds": 1500,
       "stop_code": "22947"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Timočki put",
       "longitude": 20.461822,
       "latitude": 44.635041,
+      "expected_arrival_seconds": 1560,
       "stop_code": "22973"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Drenjak",
       "longitude": 20.4572698474,
       "latitude": 44.6382863484,
+      "expected_arrival_seconds": 1680,
       "stop_code": "22335"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Lipovački put 4 deo",
       "longitude": 20.4534349999,
       "latitude": 44.6443456122,
+      "expected_arrival_seconds": 1740,
       "stop_code": "22337"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Stara Lipovica",
       "longitude": 20.4458291733,
       "latitude": 44.6444662543,
+      "expected_arrival_seconds": 1800,
       "stop_code": "22339"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Petkovići raskrsnica",
       "longitude": 20.441715,
       "latitude": 44.641568,
+      "expected_arrival_seconds": 1920,
       "stop_code": "27879"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Brzačka",
       "longitude": 20.437801,
       "latitude": 44.637025,
+      "expected_arrival_seconds": 1980,
       "stop_code": "23124"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Petkovići - Trafo",
       "longitude": 20.434839,
       "latitude": 44.632915,
+      "expected_arrival_seconds": 2100,
       "stop_code": "27877"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Simić - R",
       "longitude": 20.429264,
       "latitude": 44.626497,
+      "expected_arrival_seconds": 2160,
       "stop_code": "27941"
     },
     {
@@ -187,6 +213,7 @@
       "label": "Kuzmanovići R",
       "longitude": 20.42933,
       "latitude": 44.621107,
+      "expected_arrival_seconds": 2280,
       "stop_code": "27808"
     },
     {
@@ -194,6 +221,7 @@
       "label": "Manastir",
       "longitude": 20.430119,
       "latitude": 44.6166,
+      "expected_arrival_seconds": 2340,
       "stop_code": "27969"
     },
     {
@@ -201,6 +229,7 @@
       "label": "Stara lipovica - Okretnica",
       "longitude": 20.43068,
       "latitude": 44.6139617,
+      "expected_arrival_seconds": 2460,
       "stop_code": "27968"
     },
     {
@@ -208,6 +237,7 @@
       "label": "Manastir",
       "longitude": 20.430603,
       "latitude": 44.616217,
+      "expected_arrival_seconds": 2520,
       "stop_code": "27970"
     },
     {
@@ -215,6 +245,7 @@
       "label": "Kuzmanovići R",
       "longitude": 20.429443,
       "latitude": 44.621213,
+      "expected_arrival_seconds": 2580,
       "stop_code": "27809"
     },
     {
@@ -222,6 +253,7 @@
       "label": "Simić - R",
       "longitude": 20.42934,
       "latitude": 44.626713,
+      "expected_arrival_seconds": 2700,
       "stop_code": "27942"
     },
     {
@@ -229,6 +261,7 @@
       "label": "Petkovići - Trafo",
       "longitude": 20.4350367,
       "latitude": 44.6329917,
+      "expected_arrival_seconds": 2760,
       "stop_code": "27878"
     },
     {
@@ -236,6 +269,7 @@
       "label": "Brzačka",
       "longitude": 20.437946,
       "latitude": 44.637086,
+      "expected_arrival_seconds": 2880,
       "stop_code": "23125"
     },
     {
@@ -243,6 +277,7 @@
       "label": "Petkovići raskrsnica",
       "longitude": 20.441587,
       "latitude": 44.641455,
+      "expected_arrival_seconds": 2940,
       "stop_code": "27880"
     },
     {
@@ -250,6 +285,7 @@
       "label": "Prvomajska",
       "longitude": 20.436433,
       "latitude": 44.646965,
+      "expected_arrival_seconds": 3060,
       "stop_code": "22341"
     },
     {
@@ -257,6 +293,7 @@
       "label": "Trebež",
       "longitude": 20.430568,
       "latitude": 44.648998,
+      "expected_arrival_seconds": 3120,
       "stop_code": "22411"
     },
     {
@@ -264,6 +301,7 @@
       "label": "29. novembra",
       "longitude": 20.427195,
       "latitude": 44.645779,
+      "expected_arrival_seconds": 3240,
       "stop_code": "22975"
     },
     {
@@ -271,6 +309,7 @@
       "label": "Trebež (okretnica)",
       "longitude": 20.428787,
       "latitude": 44.642378,
+      "expected_arrival_seconds": 3300,
       "stop_code": "22977"
     }
   ],
@@ -280,6 +319,7 @@
       "label": "Trebež (okretnica)",
       "longitude": 20.428787,
       "latitude": 44.642378,
+      "expected_arrival_seconds": 0,
       "stop_code": "22977"
     },
     {
@@ -287,6 +327,7 @@
       "label": "29. novembra",
       "longitude": 20.427412,
       "latitude": 44.64596,
+      "expected_arrival_seconds": 60,
       "stop_code": "22976"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Trebež",
       "longitude": 20.430769,
       "latitude": 44.648824,
+      "expected_arrival_seconds": 180,
       "stop_code": "22343"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Prvomajska",
       "longitude": 20.436726,
       "latitude": 44.646793,
+      "expected_arrival_seconds": 240,
       "stop_code": "22342"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Stara Lipovica",
       "longitude": 20.445981,
       "latitude": 44.644412,
+      "expected_arrival_seconds": 360,
       "stop_code": "22340"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Lipovački put 4 deo",
       "longitude": 20.453487,
       "latitude": 44.644035,
+      "expected_arrival_seconds": 420,
       "stop_code": "22338"
     },
     {
@@ -322,6 +367,7 @@
       "label": "Drenjak",
       "longitude": 20.45684,
       "latitude": 44.63854,
+      "expected_arrival_seconds": 480,
       "stop_code": "22336"
     },
     {
@@ -329,6 +375,7 @@
       "label": "Timočki put",
       "longitude": 20.462185,
       "latitude": 44.635137,
+      "expected_arrival_seconds": 600,
       "stop_code": "22974"
     },
     {
@@ -336,6 +383,7 @@
       "label": "Timočki put (izlaz)",
       "longitude": 20.466208,
       "latitude": 44.63616,
+      "expected_arrival_seconds": 660,
       "stop_code": "22948"
     },
     {
@@ -343,6 +391,7 @@
       "label": "Put za Zabran",
       "longitude": 20.471768,
       "latitude": 44.637505,
+      "expected_arrival_seconds": 780,
       "stop_code": "22946"
     },
     {
@@ -350,6 +399,7 @@
       "label": "Palanački potok",
       "longitude": 20.487774,
       "latitude": 44.641411,
+      "expected_arrival_seconds": 840,
       "stop_code": "22944"
     },
     {
@@ -357,6 +407,7 @@
       "label": "Oklisak - trafo",
       "longitude": 20.493407,
       "latitude": 44.644772,
+      "expected_arrival_seconds": 900,
       "stop_code": "22942"
     },
     {
@@ -364,6 +415,7 @@
       "label": "Timočki put (srednji deo)",
       "longitude": 20.494631,
       "latitude": 44.648139,
+      "expected_arrival_seconds": 1020,
       "stop_code": "22940"
     },
     {
@@ -371,6 +423,7 @@
       "label": "Livadice",
       "longitude": 20.49791,
       "latitude": 44.647829,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22938"
     },
     {
@@ -378,6 +431,7 @@
       "label": "Timočki put 2. deo",
       "longitude": 20.505462,
       "latitude": 44.648401,
+      "expected_arrival_seconds": 1200,
       "stop_code": "22936"
     },
     {
@@ -385,6 +439,7 @@
       "label": "Timočki put 1.deo",
       "longitude": 20.50744,
       "latitude": 44.649926,
+      "expected_arrival_seconds": 1260,
       "stop_code": "22979"
     },
     {
@@ -392,6 +447,7 @@
       "label": "Timočki put (ulaz)",
       "longitude": 20.511181,
       "latitude": 44.652948,
+      "expected_arrival_seconds": 1320,
       "stop_code": "22934"
     },
     {
@@ -399,6 +455,7 @@
       "label": "Put za Milovanoviće",
       "longitude": 20.511728,
       "latitude": 44.657566,
+      "expected_arrival_seconds": 1440,
       "stop_code": "22006"
     },
     {
@@ -406,6 +463,7 @@
       "label": "Železnička stanica Ripanj",
       "longitude": 20.507869,
       "latitude": 44.662194,
+      "expected_arrival_seconds": 1500,
       "stop_code": "22004"
     },
     {
@@ -413,6 +471,7 @@
       "label": "Kolonija",
       "longitude": 20.5042883638,
       "latitude": 44.666280857,
+      "expected_arrival_seconds": 1620,
       "stop_code": "22002"
     },
     {
@@ -420,6 +479,7 @@
       "label": "OŠ Vojvoda Putnik",
       "longitude": 20.498434,
       "latitude": 44.667591,
+      "expected_arrival_seconds": 1680,
       "stop_code": "22589"
     },
     {
@@ -427,6 +487,7 @@
       "label": "Minel 3",
       "longitude": 20.4917982643,
       "latitude": 44.6686430124,
+      "expected_arrival_seconds": 1740,
       "stop_code": "21636"
     },
     {
@@ -434,6 +495,7 @@
       "label": "Minel 2",
       "longitude": 20.488338,
       "latitude": 44.667031,
+      "expected_arrival_seconds": 1860,
       "stop_code": "21638"
     },
     {
@@ -441,6 +503,7 @@
       "label": "Naselje Česma",
       "longitude": 20.4851865411,
       "latitude": 44.6640793307,
+      "expected_arrival_seconds": 1920,
       "stop_code": "21779"
     },
     {
@@ -448,6 +511,7 @@
       "label": "Hajdučki Potok",
       "longitude": 20.480428,
       "latitude": 44.660713,
+      "expected_arrival_seconds": 2040,
       "stop_code": "22591"
     },
     {
@@ -455,6 +519,7 @@
       "label": "Bela reka",
       "longitude": 20.4746006454,
       "latitude": 44.6574714584,
+      "expected_arrival_seconds": 2100,
       "stop_code": "21912"
     }
   ]

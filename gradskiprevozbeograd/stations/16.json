@@ -5,6 +5,7 @@
       "label": "Karaburma 2",
       "longitude": 20.521909,
       "latitude": 44.807221,
+      "expected_arrival_seconds": 0,
       "stop_code": "20334"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Salvadora Aljendea",
       "longitude": 20.522131,
       "latitude": 44.810114,
+      "expected_arrival_seconds": 120,
       "stop_code": "20335"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Husinjskih rudara",
       "longitude": 20.517749,
       "latitude": 44.812945,
+      "expected_arrival_seconds": 240,
       "stop_code": "20337"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Stevana Hristića",
       "longitude": 20.513926,
       "latitude": 44.813057,
+      "expected_arrival_seconds": 360,
       "stop_code": "20339"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Diljska",
       "longitude": 20.51037,
       "latitude": 44.813184,
+      "expected_arrival_seconds": 540,
       "stop_code": "20341"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Patrisa Lumumbe",
       "longitude": 20.506292,
       "latitude": 44.81476,
+      "expected_arrival_seconds": 660,
       "stop_code": "20343"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Vuka Vrčevića",
       "longitude": 20.496692,
       "latitude": 44.817918,
+      "expected_arrival_seconds": 780,
       "stop_code": "20346"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Pančevački most",
       "longitude": 20.4879717325,
       "latitude": 44.818095383,
+      "expected_arrival_seconds": 900,
       "stop_code": "20348"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Centar za kulturu Vlada Divljan",
       "longitude": 20.484466,
       "latitude": 44.817683,
+      "expected_arrival_seconds": 1020,
       "stop_code": "20350"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Jovana Avakumovića",
       "longitude": 20.479479,
       "latitude": 44.817352,
+      "expected_arrival_seconds": 1140,
       "stop_code": "20352"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Cvijićeva",
       "longitude": 20.475888,
       "latitude": 44.817189,
+      "expected_arrival_seconds": 1260,
       "stop_code": "20353"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Džordža Vašingtona",
       "longitude": 20.4698412816,
       "latitude": 44.8169444932,
+      "expected_arrival_seconds": 1440,
       "stop_code": "20355"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Skadarska",
       "longitude": 20.463672,
       "latitude": 44.816605,
+      "expected_arrival_seconds": 1560,
       "stop_code": "20357"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Zeleni venac",
       "longitude": 20.4569,
       "latitude": 44.814505,
+      "expected_arrival_seconds": 1680,
       "stop_code": "20359"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Brankov most",
       "longitude": 20.452052,
       "latitude": 44.815175,
+      "expected_arrival_seconds": 1800,
       "stop_code": "20361"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Šest kaplara",
       "longitude": 20.433457,
       "latitude": 44.815298,
+      "expected_arrival_seconds": 1920,
       "stop_code": "20362"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Palata Srbija",
       "longitude": 20.429616,
       "latitude": 44.81698,
+      "expected_arrival_seconds": 2040,
       "stop_code": "20364"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Španskih boraca",
       "longitude": 20.42338,
       "latitude": 44.819782,
+      "expected_arrival_seconds": 2160,
       "stop_code": "20366"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Blok 30",
       "longitude": 20.416509,
       "latitude": 44.822872,
+      "expected_arrival_seconds": 2340,
       "stop_code": "20368"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Arhiv",
       "longitude": 20.412976,
       "latitude": 44.825594,
+      "expected_arrival_seconds": 2460,
       "stop_code": "20371"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Bulevar maršala Tolbuhina",
       "longitude": 20.411643,
       "latitude": 44.829282,
+      "expected_arrival_seconds": 2580,
       "stop_code": "20373"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Novi Beograd (Paviljoni)",
       "longitude": 20.404667,
       "latitude": 44.830377,
+      "expected_arrival_seconds": 2700,
       "stop_code": "20377"
     }
   ],
@@ -161,6 +183,7 @@
       "label": "Novi Beograd (Paviljoni)",
       "longitude": 20.404332,
       "latitude": 44.830035,
+      "expected_arrival_seconds": 0,
       "stop_code": "20378"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Bulevar maršala Tolbuhina",
       "longitude": 20.411157,
       "latitude": 44.829702,
+      "expected_arrival_seconds": 120,
       "stop_code": "20374"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Arhiv",
       "longitude": 20.412074,
       "latitude": 44.826964,
+      "expected_arrival_seconds": 240,
       "stop_code": "20372"
     },
     {
@@ -182,6 +207,7 @@
       "label": "GO Novi Beograd",
       "longitude": 20.414413,
       "latitude": 44.823534,
+      "expected_arrival_seconds": 360,
       "stop_code": "20370"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Blok 30",
       "longitude": 20.418648,
       "latitude": 44.821644,
+      "expected_arrival_seconds": 480,
       "stop_code": "20369"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Španskih boraca",
       "longitude": 20.423252,
       "latitude": 44.81956,
+      "expected_arrival_seconds": 600,
       "stop_code": "20367"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Palata Srbija",
       "longitude": 20.428828,
       "latitude": 44.817054,
+      "expected_arrival_seconds": 720,
       "stop_code": "20365"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Šest kaplara",
       "longitude": 20.435501,
       "latitude": 44.814477,
+      "expected_arrival_seconds": 840,
       "stop_code": "20363"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Brankov most",
       "longitude": 20.452724,
       "latitude": 44.815007,
+      "expected_arrival_seconds": 960,
       "stop_code": "20298"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Zeleni venac",
       "longitude": 20.456928,
       "latitude": 44.814294,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20360"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Dom omladine",
       "longitude": 20.462485,
       "latitude": 44.815415,
+      "expected_arrival_seconds": 1200,
       "stop_code": "20358"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Džordža Vašingtona",
       "longitude": 20.470027,
       "latitude": 44.816815,
+      "expected_arrival_seconds": 1380,
       "stop_code": "20356"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Cvijićeva",
       "longitude": 20.47775,
       "latitude": 44.817132,
+      "expected_arrival_seconds": 1500,
       "stop_code": "20354"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Centar za kulturu Vlada Divljan",
       "longitude": 20.4831829399,
       "latitude": 44.8174014569,
+      "expected_arrival_seconds": 1620,
       "stop_code": "20351"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Pančevački most",
       "longitude": 20.488524,
       "latitude": 44.817869,
+      "expected_arrival_seconds": 1740,
       "stop_code": "20349"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Vuka Vrčevića",
       "longitude": 20.49554,
       "latitude": 44.817657,
+      "expected_arrival_seconds": 1860,
       "stop_code": "20347"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Vojvode Micka Krstića",
       "longitude": 20.5010671576,
       "latitude": 44.8176428127,
+      "expected_arrival_seconds": 1980,
       "stop_code": "20345"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Patrisa Lumumbe",
       "longitude": 20.506258,
       "latitude": 44.814659,
+      "expected_arrival_seconds": 2100,
       "stop_code": "20344"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Diljska",
       "longitude": 20.511018,
       "latitude": 44.813068,
+      "expected_arrival_seconds": 2220,
       "stop_code": "20342"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Stevana Hristića",
       "longitude": 20.5135430928,
       "latitude": 44.8129566294,
+      "expected_arrival_seconds": 2340,
       "stop_code": "20340"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Husinjskih rudara",
       "longitude": 20.518083,
       "latitude": 44.812711,
+      "expected_arrival_seconds": 2460,
       "stop_code": "20338"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Salvadora Aljendea",
       "longitude": 20.521879,
       "latitude": 44.81047,
+      "expected_arrival_seconds": 2580,
       "stop_code": "20336"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Karaburma 2",
       "longitude": 20.521909,
       "latitude": 44.807221,
+      "expected_arrival_seconds": 2700,
       "stop_code": "20334"
     }
   ]

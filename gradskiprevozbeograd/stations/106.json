@@ -5,6 +5,7 @@
       "label": "Omladinski stadion",
       "longitude": 20.490133,
       "latitude": 44.815425,
+      "expected_arrival_seconds": 0,
       "stop_code": "21279"
     },
     {
@@ -12,6 +13,7 @@
       "label": "MZ Krnjača",
       "longitude": 20.494057,
       "latitude": 44.837731,
+      "expected_arrival_seconds": 120,
       "stop_code": "20769"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Blok Branko Momirov",
       "longitude": 20.490967,
       "latitude": 44.841412,
+      "expected_arrival_seconds": 240,
       "stop_code": "20768"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Partizanski blok",
       "longitude": 20.48826,
       "latitude": 44.84642,
+      "expected_arrival_seconds": 360,
       "stop_code": "20766"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Blok Sutjeska",
       "longitude": 20.486353,
       "latitude": 44.849473,
+      "expected_arrival_seconds": 480,
       "stop_code": "20764"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Pirotsko naselje",
       "longitude": 20.483606,
       "latitude": 44.853642,
+      "expected_arrival_seconds": 600,
       "stop_code": "21260"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Pakračka",
       "longitude": 20.480354,
       "latitude": 44.858503,
+      "expected_arrival_seconds": 720,
       "stop_code": "21258"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Sebeš suvi",
       "longitude": 20.47812,
       "latitude": 44.86185,
+      "expected_arrival_seconds": 900,
       "stop_code": "21256"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Sebeška reka",
       "longitude": 20.473747,
       "latitude": 44.868384,
+      "expected_arrival_seconds": 1020,
       "stop_code": "21254"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Sebeš mokri",
       "longitude": 20.4713382479,
       "latitude": 44.8720167765,
+      "expected_arrival_seconds": 1140,
       "stop_code": "21252"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Borča raskršće",
       "longitude": 20.467532,
       "latitude": 44.877622,
+      "expected_arrival_seconds": 1260,
       "stop_code": "21250"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Kosovopoljska",
       "longitude": 20.462593,
       "latitude": 44.884945,
+      "expected_arrival_seconds": 1380,
       "stop_code": "22154"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Bratstva i jedinstva",
       "longitude": 20.460188,
       "latitude": 44.888541,
+      "expected_arrival_seconds": 1500,
       "stop_code": "21280"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Pretok",
       "longitude": 20.457693,
       "latitude": 44.892289,
+      "expected_arrival_seconds": 1620,
       "stop_code": "22156"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Mali zbeg",
       "longitude": 20.455754,
       "latitude": 44.895174,
+      "expected_arrival_seconds": 1740,
       "stop_code": "22210"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Groblje Zbeg",
       "longitude": 20.453756,
       "latitude": 44.898093,
+      "expected_arrival_seconds": 1860,
       "stop_code": "22212"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Zrenjaninski put",
       "longitude": 20.442798,
       "latitude": 44.91275,
+      "expected_arrival_seconds": 1980,
       "stop_code": "21350"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Kovilovo 1",
       "longitude": 20.433382,
       "latitude": 44.909341,
+      "expected_arrival_seconds": 2100,
       "stop_code": "21352"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Kovilovo 2",
       "longitude": 20.430257,
       "latitude": 44.909671,
+      "expected_arrival_seconds": 2220,
       "stop_code": "21354"
     },
     {
@@ -138,6 +157,7 @@
       "label": "PKB Kovilovo",
       "longitude": 20.4213462933,
       "latitude": 44.9080537597,
+      "expected_arrival_seconds": 2340,
       "stop_code": "22214"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Put za Jabučki rit",
       "longitude": 20.442286,
       "latitude": 44.91677,
+      "expected_arrival_seconds": 2520,
       "stop_code": "21356"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Štale PKB",
       "longitude": 20.452773,
       "latitude": 44.921176,
+      "expected_arrival_seconds": 2640,
       "stop_code": "21358"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Glogonjski rit",
       "longitude": 20.474635,
       "latitude": 44.930233,
+      "expected_arrival_seconds": 2760,
       "stop_code": "21360"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Stari aerodrom",
       "longitude": 20.506325,
       "latitude": 44.928776,
+      "expected_arrival_seconds": 2880,
       "stop_code": "21362"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Radenska bara",
       "longitude": 20.544465,
       "latitude": 44.92873,
+      "expected_arrival_seconds": 3000,
       "stop_code": "21364"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Mašinski park",
       "longitude": 20.554186,
       "latitude": 44.920869,
+      "expected_arrival_seconds": 3120,
       "stop_code": "21366"
     },
     {
@@ -187,6 +213,7 @@
       "label": "Jabučki rit",
       "longitude": 20.557757,
       "latitude": 44.91817,
+      "expected_arrival_seconds": 3240,
       "stop_code": "21368"
     }
   ],
@@ -196,6 +223,7 @@
       "label": "Jabučki rit",
       "longitude": 20.557757,
       "latitude": 44.91817,
+      "expected_arrival_seconds": 0,
       "stop_code": "21368"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Mašinski park",
       "longitude": 20.554175,
       "latitude": 44.921001,
+      "expected_arrival_seconds": 180,
       "stop_code": "21367"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Radenska bara",
       "longitude": 20.544194,
       "latitude": 44.929016,
+      "expected_arrival_seconds": 300,
       "stop_code": "21365"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Stari aerodrom",
       "longitude": 20.506254,
       "latitude": 44.928891,
+      "expected_arrival_seconds": 480,
       "stop_code": "21363"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Glogonjski rit",
       "longitude": 20.474247,
       "latitude": 44.930173,
+      "expected_arrival_seconds": 600,
       "stop_code": "21361"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Štale PKB",
       "longitude": 20.452396,
       "latitude": 44.921113,
+      "expected_arrival_seconds": 780,
       "stop_code": "21359"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Put za Jabučki rit",
       "longitude": 20.440464,
       "latitude": 44.91618,
+      "expected_arrival_seconds": 900,
       "stop_code": "21357"
     },
     {
@@ -245,6 +279,7 @@
       "label": "PKB Kovilovo",
       "longitude": 20.4213462933,
       "latitude": 44.9080537597,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22214"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Kovilovo 2",
       "longitude": 20.4304205,
       "latitude": 44.9091851,
+      "expected_arrival_seconds": 1200,
       "stop_code": "21355"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Kovilovo 1",
       "longitude": 20.434343,
       "latitude": 44.909584,
+      "expected_arrival_seconds": 1380,
       "stop_code": "21353"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Put za Kovilovo",
       "longitude": 20.444062,
       "latitude": 44.912299,
+      "expected_arrival_seconds": 1500,
       "stop_code": "21284"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Groblje Zbeg",
       "longitude": 20.452674,
       "latitude": 44.899422,
+      "expected_arrival_seconds": 1680,
       "stop_code": "22213"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Mali zbeg",
       "longitude": 20.456466,
       "latitude": 44.893742,
+      "expected_arrival_seconds": 1800,
       "stop_code": "22211"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Pretok",
       "longitude": 20.458201,
       "latitude": 44.891155,
+      "expected_arrival_seconds": 1980,
       "stop_code": "22157"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Bratstva i jedinstva",
       "longitude": 20.461027,
       "latitude": 44.886899,
+      "expected_arrival_seconds": 2100,
       "stop_code": "21274"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Kosovopoljska",
       "longitude": 20.464126,
       "latitude": 44.882316,
+      "expected_arrival_seconds": 2280,
       "stop_code": "22155"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Borča raskršće",
       "longitude": 20.467574,
       "latitude": 44.877155,
+      "expected_arrival_seconds": 2400,
       "stop_code": "21249"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Sebeš mokri",
       "longitude": 20.470574,
       "latitude": 44.872648,
+      "expected_arrival_seconds": 2580,
       "stop_code": "21251"
     },
     {
@@ -322,6 +367,7 @@
       "label": "Sebeška reka",
       "longitude": 20.473657,
       "latitude": 44.868053,
+      "expected_arrival_seconds": 2700,
       "stop_code": "21253"
     },
     {
@@ -329,6 +375,7 @@
       "label": "Sebeš suvi",
       "longitude": 20.478654,
       "latitude": 44.86059,
+      "expected_arrival_seconds": 2880,
       "stop_code": "21255"
     },
     {
@@ -336,6 +383,7 @@
       "label": "Pakračka",
       "longitude": 20.4808235098,
       "latitude": 44.8573815414,
+      "expected_arrival_seconds": 3000,
       "stop_code": "21257"
     },
     {
@@ -343,6 +391,7 @@
       "label": "Pirotsko naselje",
       "longitude": 20.484113,
       "latitude": 44.852394,
+      "expected_arrival_seconds": 3180,
       "stop_code": "21259"
     },
     {
@@ -350,6 +399,7 @@
       "label": "Blok Sutjeska",
       "longitude": 20.486756,
       "latitude": 44.848414,
+      "expected_arrival_seconds": 3300,
       "stop_code": "21906"
     },
     {
@@ -357,6 +407,7 @@
       "label": "Partizanski blok",
       "longitude": 20.48823,
       "latitude": 44.845902,
+      "expected_arrival_seconds": 3480,
       "stop_code": "20765"
     },
     {
@@ -364,6 +415,7 @@
       "label": "Blok Branko Momirov",
       "longitude": 20.490842,
       "latitude": 44.841051,
+      "expected_arrival_seconds": 3600,
       "stop_code": "20767"
     },
     {
@@ -371,6 +423,7 @@
       "label": "Omladinski stadion (izlaz)",
       "longitude": 20.489426,
       "latitude": 44.815039,
+      "expected_arrival_seconds": 3780,
       "stop_code": "21093"
     }
   ]

@@ -84,6 +84,7 @@
       "label": "Dražanj - Okretnica",
       "longitude": 20.6721191,
       "latitude": 44.5846449,
+      "expected_arrival_seconds": 0,
       "stop_code": "29408"
     },
     {
@@ -91,6 +92,7 @@
       "label": "Dražanj - Škola",
       "longitude": 20.6820831834,
       "latitude": 44.5848279013,
+      "expected_arrival_seconds": 60,
       "stop_code": "29415"
     },
     {
@@ -98,6 +100,7 @@
       "label": "Dražanj - Centar",
       "longitude": 20.689005,
       "latitude": 44.5848417,
+      "expected_arrival_seconds": 120,
       "stop_code": "29767"
     },
     {
@@ -105,6 +108,7 @@
       "label": "Dražanj - Ulaz",
       "longitude": 20.69466,
       "latitude": 44.5816,
+      "expected_arrival_seconds": 180,
       "stop_code": "29413"
     },
     {
@@ -112,6 +116,7 @@
       "label": "Dražanj - Izlaz",
       "longitude": 20.7012833,
       "latitude": 44.5788833,
+      "expected_arrival_seconds": 240,
       "stop_code": "29406"
     },
     {
@@ -119,6 +124,7 @@
       "label": "Umčari izlaz",
       "longitude": 20.7229183,
       "latitude": 44.5790867,
+      "expected_arrival_seconds": 360,
       "stop_code": "29722"
     },
     {
@@ -126,6 +132,7 @@
       "label": "Umčari - Crkva",
       "longitude": 20.7289683,
       "latitude": 44.5835683,
+      "expected_arrival_seconds": 420,
       "stop_code": "29716"
     },
     {
@@ -133,6 +140,7 @@
       "label": "Umčari centar odlazna",
       "longitude": 20.7360830652,
       "latitude": 44.5830609857,
+      "expected_arrival_seconds": 480,
       "stop_code": "29725"
     },
     {
@@ -140,6 +148,7 @@
       "label": "Umčari - Ambulanta",
       "longitude": 20.7389533,
       "latitude": 44.5794217,
+      "expected_arrival_seconds": 540,
       "stop_code": "29712"
     },
     {
@@ -147,6 +156,7 @@
       "label": "Umčari R AP",
       "longitude": 20.7446841197,
       "latitude": 44.5755696448,
+      "expected_arrival_seconds": 660,
       "stop_code": "29723"
     },
     {
@@ -154,6 +164,7 @@
       "label": "Šumice",
       "longitude": 20.5004567,
       "latitude": 44.7837483,
+      "expected_arrival_seconds": 2100,
       "stop_code": "29735"
     }
   ]

@@ -5,6 +5,7 @@
       "label": "Novi Beograd (Paviljoni)",
       "longitude": 20.404332,
       "latitude": 44.830035,
+      "expected_arrival_seconds": 0,
       "stop_code": "20378"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Bulevar maršala Tolbuhina",
       "longitude": 20.411157,
       "latitude": 44.829702,
+      "expected_arrival_seconds": 180,
       "stop_code": "20374"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Arhiv",
       "longitude": 20.412074,
       "latitude": 44.826964,
+      "expected_arrival_seconds": 300,
       "stop_code": "20372"
     },
     {
@@ -26,6 +29,7 @@
       "label": "GO Novi Beograd",
       "longitude": 20.41188,
       "latitude": 44.822976,
+      "expected_arrival_seconds": 480,
       "stop_code": "20404"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Bulevar Zorana Đinđića",
       "longitude": 20.40934,
       "latitude": 44.820162,
+      "expected_arrival_seconds": 660,
       "stop_code": "20402"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Tošin bunar",
       "longitude": 20.399877,
       "latitude": 44.822049,
+      "expected_arrival_seconds": 780,
       "stop_code": "21754"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Bežanijska kosa",
       "longitude": 20.388845,
       "latitude": 44.82707,
+      "expected_arrival_seconds": 960,
       "stop_code": "21852"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Zmaj",
       "longitude": 20.370345,
       "latitude": 44.831413,
+      "expected_arrival_seconds": 1080,
       "stop_code": "21854"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Grmeč",
       "longitude": 20.3608069677,
       "latitude": 44.8325546763,
+      "expected_arrival_seconds": 1260,
       "stop_code": "21856"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Ikarbus",
       "longitude": 20.3470784529,
       "latitude": 44.8338103074,
+      "expected_arrival_seconds": 1440,
       "stop_code": "21858"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Naselje Radiofar",
       "longitude": 20.309796,
       "latitude": 44.834483,
+      "expected_arrival_seconds": 1560,
       "stop_code": "22553"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Put za Soko salaš",
       "longitude": 20.286645,
       "latitude": 44.833657,
+      "expected_arrival_seconds": 1620,
       "stop_code": "21861"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Dobanovačka petlja",
       "longitude": 20.208663,
       "latitude": 44.848649,
+      "expected_arrival_seconds": 1920,
       "stop_code": "22251"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Naselje okrajak",
       "longitude": 20.206066,
       "latitude": 44.852888,
+      "expected_arrival_seconds": 2040,
       "stop_code": "22253"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Partizanska 2",
       "longitude": 20.204931,
       "latitude": 44.860886,
+      "expected_arrival_seconds": 2220,
       "stop_code": "22465"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Partizanska 1",
       "longitude": 20.204179,
       "latitude": 44.870088,
+      "expected_arrival_seconds": 2340,
       "stop_code": "21827"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Ugrinovci (ulaz)",
       "longitude": 20.19966,
       "latitude": 44.87148,
+      "expected_arrival_seconds": 2520,
       "stop_code": "21829"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Beogradska",
       "longitude": 20.193016,
       "latitude": 44.873609,
+      "expected_arrival_seconds": 2700,
       "stop_code": "21831"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Ugrinovci (centar)",
       "longitude": 20.187084,
       "latitude": 44.875746,
+      "expected_arrival_seconds": 2820,
       "stop_code": "21833"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Ugrinovci",
       "longitude": 20.180004,
       "latitude": 44.87806,
+      "expected_arrival_seconds": 3000,
       "stop_code": "21835"
     }
   ],
@@ -147,6 +167,7 @@
       "label": "Ugrinovci",
       "longitude": 20.180004,
       "latitude": 44.87806,
+      "expected_arrival_seconds": 0,
       "stop_code": "21835"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Ugrinovci (centar)",
       "longitude": 20.187694,
       "latitude": 44.875432,
+      "expected_arrival_seconds": 180,
       "stop_code": "21834"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Beogradska",
       "longitude": 20.193803,
       "latitude": 44.873229,
+      "expected_arrival_seconds": 300,
       "stop_code": "21832"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Ugrinovci (ulaz)",
       "longitude": 20.200216,
       "latitude": 44.871246,
+      "expected_arrival_seconds": 480,
       "stop_code": "21830"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Partizanska 1",
       "longitude": 20.204098,
       "latitude": 44.869376,
+      "expected_arrival_seconds": 660,
       "stop_code": "21828"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Partizanska 2",
       "longitude": 20.204821,
       "latitude": 44.859998,
+      "expected_arrival_seconds": 780,
       "stop_code": "22466"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Naselje okrajak",
       "longitude": 20.206144,
       "latitude": 44.852452,
+      "expected_arrival_seconds": 960,
       "stop_code": "22254"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Dobanovačka petlja",
       "longitude": 20.208347,
       "latitude": 44.8488,
+      "expected_arrival_seconds": 1020,
       "stop_code": "22252"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Put za Soko salaš",
       "longitude": 20.285829,
       "latitude": 44.833365,
+      "expected_arrival_seconds": 1320,
       "stop_code": "21862"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Naselje Radiofar",
       "longitude": 20.312075,
       "latitude": 44.834235,
+      "expected_arrival_seconds": 1440,
       "stop_code": "21860"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Ikarbus",
       "longitude": 20.34845,
       "latitude": 44.833356,
+      "expected_arrival_seconds": 1560,
       "stop_code": "21859"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Grmeč",
       "longitude": 20.362249,
       "latitude": 44.832166,
+      "expected_arrival_seconds": 1740,
       "stop_code": "21857"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Zmaj",
       "longitude": 20.371832,
       "latitude": 44.830935,
+      "expected_arrival_seconds": 1920,
       "stop_code": "21855"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Bežanijska kosa",
       "longitude": 20.388801,
       "latitude": 44.826524,
+      "expected_arrival_seconds": 2040,
       "stop_code": "21853"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Tošin bunar",
       "longitude": 20.399803,
       "latitude": 44.8215,
+      "expected_arrival_seconds": 2220,
       "stop_code": "21755"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Bulevar Zorana Đinđića",
       "longitude": 20.409812,
       "latitude": 44.820241,
+      "expected_arrival_seconds": 2340,
       "stop_code": "20401"
     },
     {
@@ -259,6 +295,7 @@
       "label": "GO Novi Beograd",
       "longitude": 20.412728,
       "latitude": 44.823443,
+      "expected_arrival_seconds": 2520,
       "stop_code": "20403"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Arhiv",
       "longitude": 20.412976,
       "latitude": 44.825594,
+      "expected_arrival_seconds": 2700,
       "stop_code": "20371"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Bulevar maršala Tolbuhina",
       "longitude": 20.411643,
       "latitude": 44.829282,
+      "expected_arrival_seconds": 2820,
       "stop_code": "20373"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Novi Beograd (Paviljoni)",
       "longitude": 20.404667,
       "latitude": 44.830377,
+      "expected_arrival_seconds": 3000,
       "stop_code": "20377"
     }
   ]

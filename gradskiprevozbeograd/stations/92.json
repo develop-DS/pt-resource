@@ -5,6 +5,7 @@
       "label": "Beograd na vodi",
       "longitude": 20.444206,
       "latitude": 44.800753,
+      "expected_arrival_seconds": 0,
       "stop_code": "23117"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Sajam",
       "longitude": 20.44137,
       "latitude": 44.796413,
+      "expected_arrival_seconds": 120,
       "stop_code": "20495"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Čukarica",
       "longitude": 20.414389,
       "latitude": 44.786331,
+      "expected_arrival_seconds": 240,
       "stop_code": "21652"
     },
     {
@@ -26,6 +29,7 @@
       "label": "SRC Makiš",
       "longitude": 20.405694,
       "latitude": 44.785013,
+      "expected_arrival_seconds": 360,
       "stop_code": "20687"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Makiška",
       "longitude": 20.394208,
       "latitude": 44.783141,
+      "expected_arrival_seconds": 480,
       "stop_code": "21976"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Reni bunar",
       "longitude": 20.381604,
       "latitude": 44.778563,
+      "expected_arrival_seconds": 600,
       "stop_code": "22218"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Taložnik",
       "longitude": 20.3743759,
       "latitude": 44.7752718,
+      "expected_arrival_seconds": 720,
       "stop_code": "22220"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Vodovod",
       "longitude": 20.369427,
       "latitude": 44.7733995,
+      "expected_arrival_seconds": 840,
       "stop_code": "22222"
     },
     {
@@ -61,6 +69,7 @@
       "label": "MZ Makiš",
       "longitude": 20.361948,
       "latitude": 44.770843,
+      "expected_arrival_seconds": 960,
       "stop_code": "20651"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Neoplanta",
       "longitude": 20.357209,
       "latitude": 44.768074,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22093"
     },
     {
@@ -75,6 +85,7 @@
       "label": "BBP Makiš",
       "longitude": 20.3532613335,
       "latitude": 44.7647563398,
+      "expected_arrival_seconds": 1200,
       "stop_code": "21975"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Brodotehnika",
       "longitude": 20.350897,
       "latitude": 44.762445,
+      "expected_arrival_seconds": 1320,
       "stop_code": "22095"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Privredna zona Makiš",
       "longitude": 20.3463934606,
       "latitude": 44.7578328202,
+      "expected_arrival_seconds": 1440,
       "stop_code": "20962"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Mike Alasa",
       "longitude": 20.342612,
       "latitude": 44.753257,
+      "expected_arrival_seconds": 1560,
       "stop_code": "21929"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Mostogradnja",
       "longitude": 20.338686,
       "latitude": 44.747038,
+      "expected_arrival_seconds": 1680,
       "stop_code": "22109"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Nadvožnjak",
       "longitude": 20.326112,
       "latitude": 44.738452,
+      "expected_arrival_seconds": 1800,
       "stop_code": "22158"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Železnički nadvožnjak",
       "longitude": 20.321395,
       "latitude": 44.735478,
+      "expected_arrival_seconds": 1920,
       "stop_code": "22370"
     },
     {
@@ -124,6 +141,7 @@
       "label": "MZ Ostružnica",
       "longitude": 20.3148311031,
       "latitude": 44.7315406507,
+      "expected_arrival_seconds": 2040,
       "stop_code": "22164"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Savska",
       "longitude": 20.311592,
       "latitude": 44.72674,
+      "expected_arrival_seconds": 2160,
       "stop_code": "22292"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Lole Ribara",
       "longitude": 20.311232,
       "latitude": 44.722933,
+      "expected_arrival_seconds": 2280,
       "stop_code": "22293"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Ostružnica (Karaula)",
       "longitude": 20.30977,
       "latitude": 44.718175,
+      "expected_arrival_seconds": 2400,
       "stop_code": "22294"
     }
   ],
@@ -154,6 +175,7 @@
       "label": "Ostružnica (Karaula)",
       "longitude": 20.30977,
       "latitude": 44.718175,
+      "expected_arrival_seconds": 0,
       "stop_code": "22294"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Lole Ribara",
       "longitude": 20.311563,
       "latitude": 44.723277,
+      "expected_arrival_seconds": 120,
       "stop_code": "22295"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Savska",
       "longitude": 20.3116386344,
       "latitude": 44.7271520307,
+      "expected_arrival_seconds": 180,
       "stop_code": "22296"
     },
     {
@@ -175,6 +199,7 @@
       "label": "MZ Ostružnica",
       "longitude": 20.314969,
       "latitude": 44.731455,
+      "expected_arrival_seconds": 300,
       "stop_code": "22165"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Železnički nadvožnjak",
       "longitude": 20.321743,
       "latitude": 44.735592,
+      "expected_arrival_seconds": 420,
       "stop_code": "22371"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Nadvožnjak",
       "longitude": 20.3266589,
       "latitude": 44.7386173,
+      "expected_arrival_seconds": 540,
       "stop_code": "22159"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Mostogradnja",
       "longitude": 20.338349,
       "latitude": 44.746576,
+      "expected_arrival_seconds": 600,
       "stop_code": "22153"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Mike Alasa",
       "longitude": 20.342879,
       "latitude": 44.753509,
+      "expected_arrival_seconds": 720,
       "stop_code": "22108"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Privredna zona Makiš",
       "longitude": 20.34725,
       "latitude": 44.758532,
+      "expected_arrival_seconds": 840,
       "stop_code": "21919"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Brodotehnika",
       "longitude": 20.3503695963,
       "latitude": 44.7617780358,
+      "expected_arrival_seconds": 960,
       "stop_code": "22094"
     },
     {
@@ -224,6 +255,7 @@
       "label": "BBP Makiš",
       "longitude": 20.3535938344,
       "latitude": 44.7649550473,
+      "expected_arrival_seconds": 1020,
       "stop_code": "21974"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Neoplanta",
       "longitude": 20.3580992853,
       "latitude": 44.7686314926,
+      "expected_arrival_seconds": 1140,
       "stop_code": "22092"
     },
     {
@@ -238,6 +271,7 @@
       "label": "MZ Makiš",
       "longitude": 20.36235,
       "latitude": 44.770897,
+      "expected_arrival_seconds": 1260,
       "stop_code": "20652"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Vodovod",
       "longitude": 20.369997,
       "latitude": 44.77343,
+      "expected_arrival_seconds": 1380,
       "stop_code": "22223"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Taložnik",
       "longitude": 20.374685,
       "latitude": 44.775219,
+      "expected_arrival_seconds": 1440,
       "stop_code": "22221"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Reni bunar",
       "longitude": 20.382361,
       "latitude": 44.778844,
+      "expected_arrival_seconds": 1560,
       "stop_code": "22219"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Makiška",
       "longitude": 20.394892,
       "latitude": 44.783226,
+      "expected_arrival_seconds": 1680,
       "stop_code": "21977"
     },
     {
@@ -273,6 +311,7 @@
       "label": "SRC Makiš",
       "longitude": 20.40626,
       "latitude": 44.784926,
+      "expected_arrival_seconds": 1800,
       "stop_code": "20548"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Čukarica",
       "longitude": 20.415076,
       "latitude": 44.786426,
+      "expected_arrival_seconds": 1860,
       "stop_code": "21653"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Ada Ciganlija",
       "longitude": 20.4200184945,
       "latitude": 44.7884938958,
+      "expected_arrival_seconds": 1980,
       "stop_code": "20503"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Ruska",
       "longitude": 20.43821,
       "latitude": 44.795291,
+      "expected_arrival_seconds": 2100,
       "stop_code": "20498"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Sajam",
       "longitude": 20.4421144469,
       "latitude": 44.7963526039,
+      "expected_arrival_seconds": 2220,
       "stop_code": "20496"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Kula Beograd",
       "longitude": 20.448056,
       "latitude": 44.80299,
+      "expected_arrival_seconds": 2280,
       "stop_code": "23106"
     },
     {
@@ -315,6 +359,7 @@
       "label": "TC Galerija",
       "longitude": 20.445412,
       "latitude": 44.801245,
+      "expected_arrival_seconds": 2400,
       "stop_code": "23108"
     }
   ]

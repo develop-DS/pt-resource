@@ -5,6 +5,7 @@
       "label": "Kej oslobođenja",
       "longitude": 20.415135,
       "latitude": 44.843034,
+      "expected_arrival_seconds": 0,
       "stop_code": "21836"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Zemun (pošta)",
       "longitude": 20.4133157419,
       "latitude": 44.8421231954,
+      "expected_arrival_seconds": 180,
       "stop_code": "20410"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Zemun (Gornji grad)",
       "longitude": 20.378125,
       "latitude": 44.859101,
+      "expected_arrival_seconds": 300,
       "stop_code": "21152"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Coca-Cola",
       "longitude": 20.353751,
       "latitude": 44.869679,
+      "expected_arrival_seconds": 480,
       "stop_code": "21158"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Bolnica",
       "longitude": 20.329425,
       "latitude": 44.880196,
+      "expected_arrival_seconds": 660,
       "stop_code": "23113"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Naselje ekonomija",
       "longitude": 20.308572,
       "latitude": 44.889477,
+      "expected_arrival_seconds": 780,
       "stop_code": "21166"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Belarička",
       "longitude": 20.302008,
       "latitude": 44.892502,
+      "expected_arrival_seconds": 960,
       "stop_code": "21168"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Batajnica (ulaz)",
       "longitude": 20.295365,
       "latitude": 44.895505,
+      "expected_arrival_seconds": 1140,
       "stop_code": "21170"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Maksima Brankovića",
       "longitude": 20.291676,
       "latitude": 44.89727,
+      "expected_arrival_seconds": 1260,
       "stop_code": "21171"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Braće Smiljanić",
       "longitude": 20.285637,
       "latitude": 44.9001,
+      "expected_arrival_seconds": 1440,
       "stop_code": "21173"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Majke Jugovića",
       "longitude": 20.280963,
       "latitude": 44.902652,
+      "expected_arrival_seconds": 1620,
       "stop_code": "21175"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Batajnica (centar)",
       "longitude": 20.274423,
       "latitude": 44.906413,
+      "expected_arrival_seconds": 1740,
       "stop_code": "21961"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Posavska",
       "longitude": 20.266283,
       "latitude": 44.911112,
+      "expected_arrival_seconds": 1920,
       "stop_code": "21724"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Oficirska kolonija",
       "longitude": 20.258341,
       "latitude": 44.914766,
+      "expected_arrival_seconds": 2100,
       "stop_code": "22502"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Moma Stanojlović",
       "longitude": 20.2523799716,
       "latitude": 44.9192011733,
+      "expected_arrival_seconds": 2220,
       "stop_code": "22504"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Aerodrom Pukovnik-pilot Milenko Pavlović",
       "longitude": 20.244941,
       "latitude": 44.927205,
+      "expected_arrival_seconds": 2400,
       "stop_code": "22497"
     }
   ],
@@ -119,6 +135,7 @@
       "label": "Aerodrom Pukovnik-pilot Milenko Pavlović",
       "longitude": 20.244941,
       "latitude": 44.927205,
+      "expected_arrival_seconds": 0,
       "stop_code": "22497"
     },
     {
@@ -126,6 +143,7 @@
       "label": "Moma Stanojlović",
       "longitude": 20.252612,
       "latitude": 44.918733,
+      "expected_arrival_seconds": 180,
       "stop_code": "22505"
     },
     {
@@ -133,6 +151,7 @@
       "label": "Oficirska kolonija",
       "longitude": 20.259895,
       "latitude": 44.914008,
+      "expected_arrival_seconds": 360,
       "stop_code": "22503"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Posavska",
       "longitude": 20.267257,
       "latitude": 44.910397,
+      "expected_arrival_seconds": 540,
       "stop_code": "21890"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Batajnica (centar)",
       "longitude": 20.275234,
       "latitude": 44.905756,
+      "expected_arrival_seconds": 720,
       "stop_code": "21178"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Majke Jugovića",
       "longitude": 20.282524,
       "latitude": 44.901539,
+      "expected_arrival_seconds": 900,
       "stop_code": "21176"
     },
     {
@@ -161,6 +183,7 @@
       "label": "Braće Smiljanić",
       "longitude": 20.287108,
       "latitude": 44.899221,
+      "expected_arrival_seconds": 1080,
       "stop_code": "21174"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Maksima Brankovića",
       "longitude": 20.289789,
       "latitude": 44.897982,
+      "expected_arrival_seconds": 1260,
       "stop_code": "21172"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Batajnica (ulaz)",
       "longitude": 20.296477481,
       "latitude": 44.8948569009,
+      "expected_arrival_seconds": 1440,
       "stop_code": "21169"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Belarička",
       "longitude": 20.300899,
       "latitude": 44.892844,
+      "expected_arrival_seconds": 1620,
       "stop_code": "22630"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Naselje ekonomija",
       "longitude": 20.310106,
       "latitude": 44.888636,
+      "expected_arrival_seconds": 1800,
       "stop_code": "21167"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Bolnica",
       "longitude": 20.331915,
       "latitude": 44.878956,
+      "expected_arrival_seconds": 1980,
       "stop_code": "23114"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Coca-Cola",
       "longitude": 20.35629,
       "latitude": 44.86843,
+      "expected_arrival_seconds": 2160,
       "stop_code": "21159"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Zemun (Gornji grad)",
       "longitude": 20.378385,
       "latitude": 44.858816,
+      "expected_arrival_seconds": 2340,
       "stop_code": "21153"
     },
     {
@@ -217,6 +247,7 @@
       "label": "RK Beograd",
       "longitude": 20.4122351664,
       "latitude": 44.8434431945,
+      "expected_arrival_seconds": 2520,
       "stop_code": "20412"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Kej oslobođenja",
       "longitude": 20.416038,
       "latitude": 44.843615,
+      "expected_arrival_seconds": 2700,
       "stop_code": "21897"
     }
   ]

@@ -5,6 +5,7 @@
       "label": "Kej oslobođenja",
       "longitude": 20.415135,
       "latitude": 44.843034,
+      "expected_arrival_seconds": 0,
       "stop_code": "21836"
     },
     {
@@ -12,6 +13,7 @@
       "label": "22. Oktobra",
       "longitude": 20.411197,
       "latitude": 44.837845,
+      "expected_arrival_seconds": 120,
       "stop_code": "20409"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Džona Kenedija",
       "longitude": 20.4097198784,
       "latitude": 44.8339783387,
+      "expected_arrival_seconds": 240,
       "stop_code": "20406"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Bulevar maršala Tolbuhina",
       "longitude": 20.411157,
       "latitude": 44.829702,
+      "expected_arrival_seconds": 360,
       "stop_code": "20374"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Arhiv",
       "longitude": 20.412074,
       "latitude": 44.826964,
+      "expected_arrival_seconds": 540,
       "stop_code": "20372"
     },
     {
@@ -40,6 +45,7 @@
       "label": "GO Novi Beograd",
       "longitude": 20.41188,
       "latitude": 44.822976,
+      "expected_arrival_seconds": 660,
       "stop_code": "20404"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Bulevar Zorana Đinđića",
       "longitude": 20.40934,
       "latitude": 44.820162,
+      "expected_arrival_seconds": 780,
       "stop_code": "20402"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Tošin bunar",
       "longitude": 20.399877,
       "latitude": 44.822049,
+      "expected_arrival_seconds": 900,
       "stop_code": "21754"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Bežanijska kosa",
       "longitude": 20.388845,
       "latitude": 44.82707,
+      "expected_arrival_seconds": 1020,
       "stop_code": "21852"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Zmaj",
       "longitude": 20.370345,
       "latitude": 44.831413,
+      "expected_arrival_seconds": 1140,
       "stop_code": "21854"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Grmeč",
       "longitude": 20.3608069677,
       "latitude": 44.8325546763,
+      "expected_arrival_seconds": 1260,
       "stop_code": "21856"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Ikarbus",
       "longitude": 20.3470784529,
       "latitude": 44.8338103074,
+      "expected_arrival_seconds": 1440,
       "stop_code": "21858"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Naselje Radiofar",
       "longitude": 20.309796,
       "latitude": 44.834483,
+      "expected_arrival_seconds": 1560,
       "stop_code": "22553"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Put za Soko salaš",
       "longitude": 20.286645,
       "latitude": 44.833657,
+      "expected_arrival_seconds": 1620,
       "stop_code": "21861"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Dobanovci (ulaz)",
       "longitude": 20.21374,
       "latitude": 44.840381,
+      "expected_arrival_seconds": 1860,
       "stop_code": "21826"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Fruškogorska",
       "longitude": 20.215254,
       "latitude": 44.837899,
+      "expected_arrival_seconds": 1920,
       "stop_code": "21824"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Slovački dom",
       "longitude": 20.217132,
       "latitude": 44.835017,
+      "expected_arrival_seconds": 2040,
       "stop_code": "21822"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Žarka Jelića",
       "longitude": 20.219304,
       "latitude": 44.832165,
+      "expected_arrival_seconds": 2160,
       "stop_code": "21820"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Dobanovci (centar)",
       "longitude": 20.223853,
       "latitude": 44.827954,
+      "expected_arrival_seconds": 2340,
       "stop_code": "21866"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Zemunska",
       "longitude": 20.22905,
       "latitude": 44.829923,
+      "expected_arrival_seconds": 2460,
       "stop_code": "21865"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Partizanska",
       "longitude": 20.2337611895,
       "latitude": 44.832040267,
+      "expected_arrival_seconds": 2580,
       "stop_code": "21864"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Dobanovci (groblje)",
       "longitude": 20.236081,
       "latitude": 44.836454,
+      "expected_arrival_seconds": 2700,
       "stop_code": "21863"
     }
   ],
@@ -161,6 +183,7 @@
       "label": "Dobanovci (groblje)",
       "longitude": 20.236389,
       "latitude": 44.837284,
+      "expected_arrival_seconds": 0,
       "stop_code": "22263"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Partizanska",
       "longitude": 20.232028,
       "latitude": 44.83111,
+      "expected_arrival_seconds": 180,
       "stop_code": "22264"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Zemunska",
       "longitude": 20.2283387086,
       "latitude": 44.829733222,
+      "expected_arrival_seconds": 300,
       "stop_code": "22265"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Dobanovci (centar)",
       "longitude": 20.2224055,
       "latitude": 44.8283407,
+      "expected_arrival_seconds": 480,
       "stop_code": "21817"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Žarka Jelića",
       "longitude": 20.2194611,
       "latitude": 44.8321282,
+      "expected_arrival_seconds": 600,
       "stop_code": "21819"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Slovački dom",
       "longitude": 20.217534,
       "latitude": 44.834593,
+      "expected_arrival_seconds": 780,
       "stop_code": "21821"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Fruškogorska",
       "longitude": 20.215625,
       "latitude": 44.837543,
+      "expected_arrival_seconds": 900,
       "stop_code": "21823"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Dobanovci (ulaz)",
       "longitude": 20.213948,
       "latitude": 44.84035,
+      "expected_arrival_seconds": 1080,
       "stop_code": "21825"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Put za Soko salaš",
       "longitude": 20.285829,
       "latitude": 44.833365,
+      "expected_arrival_seconds": 1320,
       "stop_code": "21862"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Naselje Radiofar",
       "longitude": 20.312075,
       "latitude": 44.834235,
+      "expected_arrival_seconds": 1440,
       "stop_code": "21860"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Ikarbus",
       "longitude": 20.34845,
       "latitude": 44.833356,
+      "expected_arrival_seconds": 1560,
       "stop_code": "21859"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Grmeč",
       "longitude": 20.362249,
       "latitude": 44.832166,
+      "expected_arrival_seconds": 1680,
       "stop_code": "21857"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Zmaj",
       "longitude": 20.371832,
       "latitude": 44.830935,
+      "expected_arrival_seconds": 1800,
       "stop_code": "21855"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Bežanijska kosa",
       "longitude": 20.388801,
       "latitude": 44.826524,
+      "expected_arrival_seconds": 1980,
       "stop_code": "21853"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Tošin bunar",
       "longitude": 20.399803,
       "latitude": 44.8215,
+      "expected_arrival_seconds": 2100,
       "stop_code": "21755"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Bulevar Zorana Đinđića",
       "longitude": 20.409812,
       "latitude": 44.820241,
+      "expected_arrival_seconds": 2280,
       "stop_code": "20401"
     },
     {
@@ -273,6 +311,7 @@
       "label": "GO Novi Beograd",
       "longitude": 20.412728,
       "latitude": 44.823443,
+      "expected_arrival_seconds": 2400,
       "stop_code": "20403"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Arhiv",
       "longitude": 20.412976,
       "latitude": 44.825594,
+      "expected_arrival_seconds": 2580,
       "stop_code": "20371"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Bulevar maršala Tolbuhina",
       "longitude": 20.411643,
       "latitude": 44.829282,
+      "expected_arrival_seconds": 2700,
       "stop_code": "20373"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Džona Kenedija",
       "longitude": 20.409942,
       "latitude": 44.834283,
+      "expected_arrival_seconds": 2880,
       "stop_code": "20405"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Prve pruge - Retenzija",
       "longitude": 20.410611,
       "latitude": 44.83686,
+      "expected_arrival_seconds": 3000,
       "stop_code": "20407"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Poljoprivredni fakultet",
       "longitude": 20.412999,
       "latitude": 44.839411,
+      "expected_arrival_seconds": 3180,
       "stop_code": "20408"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Kej oslobođenja",
       "longitude": 20.416038,
       "latitude": 44.843615,
+      "expected_arrival_seconds": 3300,
       "stop_code": "21897"
     }
   ]

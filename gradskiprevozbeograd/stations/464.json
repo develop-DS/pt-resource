@@ -5,6 +5,7 @@
       "label": "Sopot AS",
       "longitude": 20.5771405162,
       "latitude": 44.5224768498,
+      "expected_arrival_seconds": 0,
       "stop_code": "27093"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Pijaca",
       "longitude": 20.5839646356,
       "latitude": 44.5262315288,
+      "expected_arrival_seconds": 60,
       "stop_code": "27178"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Vojska",
       "longitude": 20.5928786736,
       "latitude": 44.5270394609,
+      "expected_arrival_seconds": 120,
       "stop_code": "28550"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Đurinci - Železnička stanica",
       "longitude": 20.6104538718,
       "latitude": 44.523551509,
+      "expected_arrival_seconds": 240,
       "stop_code": "28578"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Đurinci",
       "longitude": 20.613973962,
       "latitude": 44.5235355365,
+      "expected_arrival_seconds": 300,
       "stop_code": "28580"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Karinac",
       "longitude": 20.5986675509,
       "latitude": 44.5367125684,
+      "expected_arrival_seconds": 420,
       "stop_code": "28603"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Dese Marković",
       "longitude": 20.5884184019,
       "latitude": 44.5442027997,
+      "expected_arrival_seconds": 540,
       "stop_code": "28559"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Ralja (Drumine)",
       "longitude": 20.581239,
       "latitude": 44.560526,
+      "expected_arrival_seconds": 660,
       "stop_code": "22567"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Mali Popović - Izlaz",
       "longitude": 20.5935116999,
       "latitude": 44.561077901,
+      "expected_arrival_seconds": 780,
       "stop_code": "28631"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Mali Popović",
       "longitude": 20.6051,
       "latitude": 44.5681983,
+      "expected_arrival_seconds": 900,
       "stop_code": "28633"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Sekulića kraj",
       "longitude": 20.623336,
       "latitude": 44.56945,
+      "expected_arrival_seconds": 1020,
       "stop_code": "28630"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Mali Požarevac - Ulaz",
       "longitude": 20.6397017055,
       "latitude": 44.5615199338,
+      "expected_arrival_seconds": 1140,
       "stop_code": "28621"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Mali Požarevac II",
       "longitude": 20.644039038,
       "latitude": 44.5626843692,
+      "expected_arrival_seconds": 1200,
       "stop_code": "28627"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Mali Požarevac I",
       "longitude": 20.6498901221,
       "latitude": 44.5628591469,
+      "expected_arrival_seconds": 1260,
       "stop_code": "28626"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Mali Požarevac - Centar",
       "longitude": 20.6537707288,
       "latitude": 44.563611389,
+      "expected_arrival_seconds": 1320,
       "stop_code": "28624"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Mali Požarevac - Raskrsnica",
       "longitude": 20.66827,
       "latitude": 44.5594633,
+      "expected_arrival_seconds": 1440,
       "stop_code": "28620"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Mali Požarevac - Naplatna rampa",
       "longitude": 20.6692140663,
       "latitude": 44.5614155446,
+      "expected_arrival_seconds": 1560,
       "stop_code": "29533"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Franše DEperea",
       "longitude": 20.468152,
       "latitude": 44.79093,
+      "expected_arrival_seconds": 4320,
       "stop_code": "20391"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Mostar",
       "longitude": 20.450609,
       "latitude": 44.797846,
+      "expected_arrival_seconds": 4560,
       "stop_code": "20395"
     },
     {
@@ -138,6 +157,7 @@
       "label": "BAS",
       "longitude": 20.413308,
       "latitude": 44.805762,
+      "expected_arrival_seconds": 4800,
       "stop_code": "29559"
     }
   ],

@@ -5,6 +5,7 @@
       "label": "Šumice",
       "longitude": 20.50065,
       "latitude": 44.784036,
+      "expected_arrival_seconds": 0,
       "stop_code": "20744"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Šumice",
       "longitude": 20.502294,
       "latitude": 44.783154,
+      "expected_arrival_seconds": 120,
       "stop_code": "20217"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Petrinjska",
       "longitude": 20.507253,
       "latitude": 44.782565,
+      "expected_arrival_seconds": 180,
       "stop_code": "20219"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Konjarnik",
       "longitude": 20.511325,
       "latitude": 44.782079,
+      "expected_arrival_seconds": 300,
       "stop_code": "20221"
     },
     {
@@ -33,6 +37,7 @@
       "label": "OŠ Desanka Maksimović",
       "longitude": 20.517033,
       "latitude": 44.782374,
+      "expected_arrival_seconds": 420,
       "stop_code": "22573"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Živka Davidovića",
       "longitude": 20.52102,
       "latitude": 44.782757,
+      "expected_arrival_seconds": 480,
       "stop_code": "23023"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Prvomajska",
       "longitude": 20.51994,
       "latitude": 44.781401,
+      "expected_arrival_seconds": 600,
       "stop_code": "22575"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Mage Magazinović",
       "longitude": 20.519327,
       "latitude": 44.779115,
+      "expected_arrival_seconds": 720,
       "stop_code": "22576"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Jerusalimska",
       "longitude": 20.519407,
       "latitude": 44.777173,
+      "expected_arrival_seconds": 780,
       "stop_code": "23052"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Bosanska",
       "longitude": 20.519644,
       "latitude": 44.776149,
+      "expected_arrival_seconds": 900,
       "stop_code": "22577"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Kolarska",
       "longitude": 20.522895,
       "latitude": 44.774205,
+      "expected_arrival_seconds": 1020,
       "stop_code": "22588"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Dvadesetog oktobra",
       "longitude": 20.526641,
       "latitude": 44.774518,
+      "expected_arrival_seconds": 1080,
       "stop_code": "22578"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Mali mokri lug (crkva)",
       "longitude": 20.531076,
       "latitude": 44.774044,
+      "expected_arrival_seconds": 1200,
       "stop_code": "22579"
     }
   ],
@@ -98,6 +111,7 @@
       "label": "Mali mokri lug (crkva)",
       "longitude": 20.531076,
       "latitude": 44.774044,
+      "expected_arrival_seconds": 0,
       "stop_code": "22579"
     },
     {
@@ -105,6 +119,7 @@
       "label": "OŠ Dragojlo Dudić",
       "longitude": 20.533443,
       "latitude": 44.776263,
+      "expected_arrival_seconds": 180,
       "stop_code": "21433"
     },
     {
@@ -112,6 +127,7 @@
       "label": "Narodnog fronta",
       "longitude": 20.529049,
       "latitude": 44.777256,
+      "expected_arrival_seconds": 300,
       "stop_code": "22580"
     },
     {
@@ -119,6 +135,7 @@
       "label": "Pijaca",
       "longitude": 20.523068,
       "latitude": 44.781082,
+      "expected_arrival_seconds": 480,
       "stop_code": "22581"
     },
     {
@@ -126,6 +143,7 @@
       "label": "Živka Davidovića",
       "longitude": 20.52118,
       "latitude": 44.782726,
+      "expected_arrival_seconds": 600,
       "stop_code": "23024"
     },
     {
@@ -133,6 +151,7 @@
       "label": "OŠ Desanka Maksimović",
       "longitude": 20.516646,
       "latitude": 44.782371,
+      "expected_arrival_seconds": 780,
       "stop_code": "22574"
     },
     {
@@ -140,6 +159,7 @@
       "label": "Konjarnik",
       "longitude": 20.51051,
       "latitude": 44.782361,
+      "expected_arrival_seconds": 900,
       "stop_code": "20222"
     },
     {
@@ -147,6 +167,7 @@
       "label": "Petrinjska",
       "longitude": 20.505603,
       "latitude": 44.782976,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20220"
     },
     {
@@ -154,6 +175,7 @@
       "label": "Šumice",
       "longitude": 20.50065,
       "latitude": 44.784036,
+      "expected_arrival_seconds": 1200,
       "stop_code": "20744"
     }
   ]

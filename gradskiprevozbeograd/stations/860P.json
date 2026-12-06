@@ -5,6 +5,7 @@
       "label": "Banovo brdo",
       "longitude": 20.4135799473,
       "latitude": 44.7684368606,
+      "expected_arrival_seconds": 0,
       "stop_code": "29312"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Žarkovo",
       "longitude": 20.415127,
       "latitude": 44.7585,
+      "expected_arrival_seconds": 240,
       "stop_code": "20914"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Jablanička",
       "longitude": 20.411803,
       "latitude": 44.747984,
+      "expected_arrival_seconds": 420,
       "stop_code": "21009"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Kneževac",
       "longitude": 20.419523,
       "latitude": 44.733576,
+      "expected_arrival_seconds": 600,
       "stop_code": "21011"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Naselje Petlovo brdo",
       "longitude": 20.417518,
       "latitude": 44.723522,
+      "expected_arrival_seconds": 720,
       "stop_code": "21692"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Lipovica",
       "longitude": 20.4239490957,
       "latitude": 44.6492564655,
+      "expected_arrival_seconds": 1200,
       "stop_code": "29632"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Lipovica zavod",
       "longitude": 20.4163998901,
       "latitude": 44.6462642713,
+      "expected_arrival_seconds": 1260,
       "stop_code": "29525"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Lipovica (policija)",
       "longitude": 20.411833,
       "latitude": 44.636933,
+      "expected_arrival_seconds": 1320,
       "stop_code": "22823"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Velika Moštanica (r)",
       "longitude": 20.3798607755,
       "latitude": 44.6306236808,
+      "expected_arrival_seconds": 1500,
       "stop_code": "29352"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Meljak",
       "longitude": 20.3722586736,
       "latitude": 44.6249901575,
+      "expected_arrival_seconds": 1560,
       "stop_code": "29545"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Baćevac R Ibarska",
       "longitude": 20.3598259779,
       "latitude": 44.6108219114,
+      "expected_arrival_seconds": 1740,
       "stop_code": "27010"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Šumadinka",
       "longitude": 20.3493140441,
       "latitude": 44.5936757065,
+      "expected_arrival_seconds": 1860,
       "stop_code": "28018"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Šiljakovac R",
       "longitude": 20.3298921399,
       "latitude": 44.5817571909,
+      "expected_arrival_seconds": 2040,
       "stop_code": "28012"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Velike dubrave",
       "longitude": 20.3075837221,
       "latitude": 44.5732210075,
+      "expected_arrival_seconds": 2160,
       "stop_code": "29348"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Baljevac",
       "longitude": 20.3014085018,
       "latitude": 44.5660848376,
+      "expected_arrival_seconds": 2220,
       "stop_code": "29310"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Ibarski cvet",
       "longitude": 20.2990272828,
       "latitude": 44.5548055677,
+      "expected_arrival_seconds": 2340,
       "stop_code": "29476"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Vrbovno (ulaz)",
       "longitude": 20.30052,
       "latitude": 44.54599,
+      "expected_arrival_seconds": 2400,
       "stop_code": "27358"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Vrbovno (4.vojvođanske)",
       "longitude": 20.2984907288,
       "latitude": 44.5352470682,
+      "expected_arrival_seconds": 2460,
       "stop_code": "27360"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Stepojevac",
       "longitude": 20.2945661827,
       "latitude": 44.5129989159,
+      "expected_arrival_seconds": 2700,
       "stop_code": "29268"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Tamnavska - kružni tok",
       "longitude": 20.277508,
       "latitude": 44.482442,
+      "expected_arrival_seconds": 3000,
       "stop_code": "29274"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Brgule - Kolubara",
       "longitude": 20.20899,
       "latitude": 44.51749,
+      "expected_arrival_seconds": 3540,
       "stop_code": "28784"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Poljane (Brđanski put)",
       "longitude": 20.2211056,
       "latitude": 44.5221867,
+      "expected_arrival_seconds": 3600,
       "stop_code": "28792"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Poljane (Škola)",
       "longitude": 20.2229688865,
       "latitude": 44.5246082281,
+      "expected_arrival_seconds": 3660,
       "stop_code": "28790"
     },
     {
@@ -166,6 +189,7 @@
       "label": "Poljane 1",
       "longitude": 20.221669,
       "latitude": 44.527119,
+      "expected_arrival_seconds": 3720,
       "stop_code": "29278"
     },
     {
@@ -173,6 +197,7 @@
       "label": "Poljane 2",
       "longitude": 20.221245146,
       "latitude": 44.5322553842,
+      "expected_arrival_seconds": 3780,
       "stop_code": "29280"
     },
     {
@@ -180,6 +205,7 @@
       "label": "Poljane 3",
       "longitude": 20.2207806736,
       "latitude": 44.5409927352,
+      "expected_arrival_seconds": 3840,
       "stop_code": "29282"
     },
     {
@@ -187,6 +213,7 @@
       "label": "Poljane 4",
       "longitude": 20.219279,
       "latitude": 44.546292,
+      "expected_arrival_seconds": 3900,
       "stop_code": "29284"
     },
     {
@@ -194,6 +221,7 @@
       "label": "Poljane 5",
       "longitude": 20.2185298601,
       "latitude": 44.5507128671,
+      "expected_arrival_seconds": 3960,
       "stop_code": "29286"
     },
     {
@@ -201,6 +229,7 @@
       "label": "Poljane 6",
       "longitude": 20.2163401224,
       "latitude": 44.5552123215,
+      "expected_arrival_seconds": 4020,
       "stop_code": "29288"
     },
     {
@@ -208,6 +237,7 @@
       "label": "Poljane 7",
       "longitude": 20.2152332859,
       "latitude": 44.5592941777,
+      "expected_arrival_seconds": 4080,
       "stop_code": "29290"
     },
     {
@@ -215,6 +245,7 @@
       "label": "Poljane (Donji kraj)",
       "longitude": 20.212429,
       "latitude": 44.56512,
+      "expected_arrival_seconds": 4140,
       "stop_code": "29292"
     }
   ],
@@ -224,6 +255,7 @@
       "label": "Poljane (Donji kraj)",
       "longitude": 20.212429,
       "latitude": 44.56512,
+      "expected_arrival_seconds": 0,
       "stop_code": "29292"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Poljane 7",
       "longitude": 20.2154534742,
       "latitude": 44.5589686041,
+      "expected_arrival_seconds": 60,
       "stop_code": "29291"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Poljane 6",
       "longitude": 20.2162494529,
       "latitude": 44.5556216794,
+      "expected_arrival_seconds": 120,
       "stop_code": "29289"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Poljane 5",
       "longitude": 20.218388,
       "latitude": 44.550815,
+      "expected_arrival_seconds": 180,
       "stop_code": "29287"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Poljane 4",
       "longitude": 20.219039,
       "latitude": 44.546596,
+      "expected_arrival_seconds": 240,
       "stop_code": "29285"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Poljane 3",
       "longitude": 20.2208035742,
       "latitude": 44.5405869559,
+      "expected_arrival_seconds": 300,
       "stop_code": "29283"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Poljane 2",
       "longitude": 20.2211691632,
       "latitude": 44.532247132,
+      "expected_arrival_seconds": 360,
       "stop_code": "29281"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Poljane 1",
       "longitude": 20.221545,
       "latitude": 44.527066,
+      "expected_arrival_seconds": 420,
       "stop_code": "29279"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Poljane (Škola)",
       "longitude": 20.2228167,
       "latitude": 44.52464,
+      "expected_arrival_seconds": 480,
       "stop_code": "28791"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Poljane (Brđanski put)",
       "longitude": 20.2206817,
       "latitude": 44.522,
+      "expected_arrival_seconds": 540,
       "stop_code": "28793"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Brgule - Kolubara",
       "longitude": 20.2092283,
       "latitude": 44.5175517,
+      "expected_arrival_seconds": 600,
       "stop_code": "28785"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Sumeđ - Dom",
       "longitude": 20.25786,
       "latitude": 44.492845,
+      "expected_arrival_seconds": 1020,
       "stop_code": "27611"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Sumeđ - P. kuće",
       "longitude": 20.2581317,
       "latitude": 44.48626,
+      "expected_arrival_seconds": 1080,
       "stop_code": "27610"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Tamnavska - kružni tok",
       "longitude": 20.277833,
       "latitude": 44.482317,
+      "expected_arrival_seconds": 1200,
       "stop_code": "29275"
     },
     {
@@ -322,6 +367,7 @@
       "label": "Stepojevac",
       "longitude": 20.2943103264,
       "latitude": 44.5143020535,
+      "expected_arrival_seconds": 1440,
       "stop_code": "29271"
     },
     {
@@ -329,6 +375,7 @@
       "label": "Vrbovno (4.vojvođanske)",
       "longitude": 20.2986373178,
       "latitude": 44.5352686037,
+      "expected_arrival_seconds": 1680,
       "stop_code": "27359"
     },
     {
@@ -336,6 +383,7 @@
       "label": "Vrbovno (ulaz)",
       "longitude": 20.3007921865,
       "latitude": 44.5452029797,
+      "expected_arrival_seconds": 1740,
       "stop_code": "27357"
     },
     {
@@ -343,6 +391,7 @@
       "label": "Ibarski cvet",
       "longitude": 20.2985388571,
       "latitude": 44.5563742074,
+      "expected_arrival_seconds": 1860,
       "stop_code": "29477"
     },
     {
@@ -350,6 +399,7 @@
       "label": "Baljevac",
       "longitude": 20.3015815043,
       "latitude": 44.5659023447,
+      "expected_arrival_seconds": 1920,
       "stop_code": "29311"
     },
     {
@@ -357,6 +407,7 @@
       "label": "Velike dubrave",
       "longitude": 20.3054959804,
       "latitude": 44.5715977619,
+      "expected_arrival_seconds": 1980,
       "stop_code": "29349"
     },
     {
@@ -364,6 +415,7 @@
       "label": "Šiljakovac R",
       "longitude": 20.330688915,
       "latitude": 44.581781147,
+      "expected_arrival_seconds": 2160,
       "stop_code": "28013"
     },
     {
@@ -371,6 +423,7 @@
       "label": "Šumadinka",
       "longitude": 20.3500572756,
       "latitude": 44.5941519788,
+      "expected_arrival_seconds": 2280,
       "stop_code": "28019"
     },
     {
@@ -378,6 +431,7 @@
       "label": "Baćevac R Ibarska",
       "longitude": 20.3599032244,
       "latitude": 44.6105684697,
+      "expected_arrival_seconds": 2460,
       "stop_code": "27672"
     },
     {
@@ -385,6 +439,7 @@
       "label": "Meljak",
       "longitude": 20.3724924204,
       "latitude": 44.6249659164,
+      "expected_arrival_seconds": 2580,
       "stop_code": "29546"
     },
     {
@@ -392,6 +447,7 @@
       "label": "Velika Moštanica (r)",
       "longitude": 20.3809732859,
       "latitude": 44.6317494327,
+      "expected_arrival_seconds": 2700,
       "stop_code": "29353"
     },
     {
@@ -399,6 +455,7 @@
       "label": "Lipovica (policija)",
       "longitude": 20.412086,
       "latitude": 44.637097,
+      "expected_arrival_seconds": 2880,
       "stop_code": "22824"
     },
     {
@@ -406,6 +463,7 @@
       "label": "Lipovica zavod",
       "longitude": 20.416200765,
       "latitude": 44.6460231103,
+      "expected_arrival_seconds": 2940,
       "stop_code": "29524"
     },
     {
@@ -413,6 +471,7 @@
       "label": "Lipovica",
       "longitude": 20.42303,
       "latitude": 44.64874,
+      "expected_arrival_seconds": 3000,
       "stop_code": "29633"
     },
     {
@@ -420,6 +479,7 @@
       "label": "Naselje Petlovo brdo",
       "longitude": 20.41827,
       "latitude": 44.724228,
+      "expected_arrival_seconds": 3480,
       "stop_code": "21693"
     },
     {
@@ -427,6 +487,7 @@
       "label": "Kneževac",
       "longitude": 20.419357,
       "latitude": 44.735228,
+      "expected_arrival_seconds": 3660,
       "stop_code": "21012"
     },
     {
@@ -434,6 +495,7 @@
       "label": "Jablanička",
       "longitude": 20.412295,
       "latitude": 44.749764,
+      "expected_arrival_seconds": 3780,
       "stop_code": "21010"
     },
     {
@@ -441,6 +503,7 @@
       "label": "Žarkovo",
       "longitude": 20.415476,
       "latitude": 44.759554,
+      "expected_arrival_seconds": 3900,
       "stop_code": "20725"
     },
     {
@@ -448,6 +511,7 @@
       "label": "Banovo brdo",
       "longitude": 20.4135236209,
       "latitude": 44.7681500524,
+      "expected_arrival_seconds": 4080,
       "stop_code": "29313"
     }
   ]

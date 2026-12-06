@@ -5,6 +5,7 @@
       "label": "Topčidersko brdo (Senjak)",
       "longitude": 20.443086,
       "latitude": 44.795738,
+      "expected_arrival_seconds": 0,
       "stop_code": "20780"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Vojislava Vučkovića",
       "longitude": 20.4418739676,
       "latitude": 44.7926483804,
+      "expected_arrival_seconds": 120,
       "stop_code": "20778"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Vase Pelagića",
       "longitude": 20.440855,
       "latitude": 44.788729,
+      "expected_arrival_seconds": 180,
       "stop_code": "20776"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Topčiderska zvezda",
       "longitude": 20.444243,
       "latitude": 44.788756,
+      "expected_arrival_seconds": 300,
       "stop_code": "20774"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Ortopedski zavod",
       "longitude": 20.449598,
       "latitude": 44.79322,
+      "expected_arrival_seconds": 420,
       "stop_code": "22849"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Železnička stanica BGD centar",
       "longitude": 20.453811,
       "latitude": 44.792705,
+      "expected_arrival_seconds": 480,
       "stop_code": "21041"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Gučevska",
       "longitude": 20.457979,
       "latitude": 44.792508,
+      "expected_arrival_seconds": 600,
       "stop_code": "22314"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Bulevar kneza Aleksandra Karađorđevića",
       "longitude": 20.456022,
       "latitude": 44.790013,
+      "expected_arrival_seconds": 720,
       "stop_code": "21043"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Stadion Partizan",
       "longitude": 20.456972,
       "latitude": 44.78722,
+      "expected_arrival_seconds": 780,
       "stop_code": "20277"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Pedagoška akademija",
       "longitude": 20.457972,
       "latitude": 44.781708,
+      "expected_arrival_seconds": 900,
       "stop_code": "21994"
     },
     {
@@ -75,6 +85,7 @@
       "label": "Bolnica Dragiša Mišović",
       "longitude": 20.458143,
       "latitude": 44.777537,
+      "expected_arrival_seconds": 1020,
       "stop_code": "20279"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Paje Adamova",
       "longitude": 20.4626621687,
       "latitude": 44.7727202712,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20281"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Vojna akademija",
       "longitude": 20.466124,
       "latitude": 44.769358,
+      "expected_arrival_seconds": 1200,
       "stop_code": "20283"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Dedinje (Ortopedska bolnica)",
       "longitude": 20.463558,
       "latitude": 44.766198,
+      "expected_arrival_seconds": 1320,
       "stop_code": "22861"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Flore Sends",
       "longitude": 20.4616454,
       "latitude": 44.7635896,
+      "expected_arrival_seconds": 1380,
       "stop_code": "22841"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Miloja Đaka",
       "longitude": 20.459308,
       "latitude": 44.764545,
+      "expected_arrival_seconds": 1500,
       "stop_code": "22863"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Omladinska",
       "longitude": 20.458644,
       "latitude": 44.767971,
+      "expected_arrival_seconds": 1620,
       "stop_code": "22865"
     },
     {
@@ -124,6 +141,7 @@
       "label": "Baje Pivljanina",
       "longitude": 20.455779,
       "latitude": 44.769526,
+      "expected_arrival_seconds": 1680,
       "stop_code": "20760"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Pivljanina Baje",
       "longitude": 20.454451,
       "latitude": 44.765736,
+      "expected_arrival_seconds": 1800,
       "stop_code": "22416"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Pivljanina Baje 1",
       "longitude": 20.453293,
       "latitude": 44.761397,
+      "expected_arrival_seconds": 1920,
       "stop_code": "22569"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Milana Blagojevića Španca",
       "longitude": 20.452569,
       "latitude": 44.757929,
+      "expected_arrival_seconds": 1980,
       "stop_code": "22417"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Pere Velimirovića",
       "longitude": 20.460011,
       "latitude": 44.757153,
+      "expected_arrival_seconds": 2100,
       "stop_code": "20863"
     }
   ],
@@ -161,6 +183,7 @@
       "label": "Pere Velimirovića",
       "longitude": 20.459906,
       "latitude": 44.757843,
+      "expected_arrival_seconds": 0,
       "stop_code": "22418"
     },
     {
@@ -168,6 +191,7 @@
       "label": "Milana Blagojevića Španca",
       "longitude": 20.451655,
       "latitude": 44.75808,
+      "expected_arrival_seconds": 120,
       "stop_code": "22419"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Pivljanina Baje 1",
       "longitude": 20.452988,
       "latitude": 44.760549,
+      "expected_arrival_seconds": 180,
       "stop_code": "22519"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Pivljanina Baje",
       "longitude": 20.454556,
       "latitude": 44.765882,
+      "expected_arrival_seconds": 300,
       "stop_code": "22420"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Baje Pivljanina",
       "longitude": 20.455359,
       "latitude": 44.769559,
+      "expected_arrival_seconds": 360,
       "stop_code": "20759"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Omladinska",
       "longitude": 20.4585,
       "latitude": 44.767827,
+      "expected_arrival_seconds": 480,
       "stop_code": "22866"
     },
     {
@@ -203,6 +231,7 @@
       "label": "Miloja Đaka",
       "longitude": 20.459769,
       "latitude": 44.76399,
+      "expected_arrival_seconds": 600,
       "stop_code": "22864"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Flore Sends",
       "longitude": 20.461866,
       "latitude": 44.7638706,
+      "expected_arrival_seconds": 660,
       "stop_code": "22842"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Dedinje (Ortopedska bolnica)",
       "longitude": 20.463976,
       "latitude": 44.766301,
+      "expected_arrival_seconds": 780,
       "stop_code": "22862"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Vojna akademija",
       "longitude": 20.46567,
       "latitude": 44.769944,
+      "expected_arrival_seconds": 840,
       "stop_code": "20284"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Paje Adamova",
       "longitude": 20.461931,
       "latitude": 44.773786,
+      "expected_arrival_seconds": 960,
       "stop_code": "20282"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Bolnica Dragiša Mišović",
       "longitude": 20.458509,
       "latitude": 44.77768,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20280"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Pedagoška akademija",
       "longitude": 20.458037,
       "latitude": 44.782607,
+      "expected_arrival_seconds": 1140,
       "stop_code": "21995"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Stadion Partizan",
       "longitude": 20.457649,
       "latitude": 44.786079,
+      "expected_arrival_seconds": 1260,
       "stop_code": "20278"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Bulevar kneza Aleksandra Karađorđevića",
       "longitude": 20.456013,
       "latitude": 44.789854,
+      "expected_arrival_seconds": 1320,
       "stop_code": "21044"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Gučevska",
       "longitude": 20.457577,
       "latitude": 44.792488,
+      "expected_arrival_seconds": 1440,
       "stop_code": "22904"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Železnička stanica Beograd centar",
       "longitude": 20.454287,
       "latitude": 44.792745,
+      "expected_arrival_seconds": 1500,
       "stop_code": "22903"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Kozjačka",
       "longitude": 20.447831,
       "latitude": 44.79372,
+      "expected_arrival_seconds": 1620,
       "stop_code": "20770"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Topčiderska zvezda",
       "longitude": 20.443873,
       "latitude": 44.789342,
+      "expected_arrival_seconds": 1740,
       "stop_code": "20773"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Vase Pelagića",
       "longitude": 20.440898,
       "latitude": 44.789016,
+      "expected_arrival_seconds": 1800,
       "stop_code": "20775"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Vojislava Vučkovića",
       "longitude": 20.441502,
       "latitude": 44.791759,
+      "expected_arrival_seconds": 1920,
       "stop_code": "20777"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Senjačka",
       "longitude": 20.442596,
       "latitude": 44.794346,
+      "expected_arrival_seconds": 1980,
       "stop_code": "20779"
     },
     {
@@ -315,6 +359,7 @@
       "label": "Topčidersko brdo (Senjak)",
       "longitude": 20.443086,
       "latitude": 44.795738,
+      "expected_arrival_seconds": 2100,
       "stop_code": "20780"
     }
   ]
