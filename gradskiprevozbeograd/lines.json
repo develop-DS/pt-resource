@@ -4,7 +4,10 @@
         "type": "EKO",
         "title": "Trg Slavija - Aerodrom Nikola Tesla",
         "info": [
-            "Važi od: 01-09-2024"
+            "Važi od: 01-09-2024",
+            "Do aerodroma: smer Trg Slavija → Aerodrom",
+            "Nije besplatna: 400 din, plaća se vozaču, samo gotovina",
+            "Vožnja do aerodroma traje oko 30 min"
         ],
         "weekday": {
             "starting_points_a": [
@@ -313,6 +316,14 @@
                 "19:45",
                 "21:15",
                 "22:45"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2024",
+                "To the airport: direction Trg Slavija → Airport",
+                "Not free: 400 RSD, pay the driver, cash only",
+                "The ride to the airport takes about 30 min"
             ]
         }
     },
@@ -6970,7 +6981,7 @@
     {
         "id": "10",
         "type": "TRA",
-        "title": "Kalemegdan /Donji grad/ - Banjica ",
+        "title": "Kalemegdan /Donji grad/ - Banjica",
         "info": [
             "Važi od: 01-09-2026"
         ],
@@ -8837,6 +8848,44 @@
                 "23:30"
             ],
             "starting_points_b": []
+        }
+    },
+    {
+        "id": "15N",
+        "type": "BUS",
+        "title": "Trg Republike - Zemun/Novi Grad/ - Železnička stanica \"Zemun polje\"",
+        "info": [
+            "Važi od: 01-09-2025"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:30",
+                "02:30"
+            ],
+            "starting_points_b": [
+                "01:30",
+                "03:30"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:30",
+                "02:30"
+            ],
+            "starting_points_b": [
+                "01:30",
+                "03:30"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:30",
+                "02:30"
+            ],
+            "starting_points_b": [
+                "01:30",
+                "03:30"
+            ]
         }
     },
     {
@@ -11168,6 +11217,44 @@
                 "22:25",
                 "22:45",
                 "23:15"
+            ]
+        }
+    },
+    {
+        "id": "18N",
+        "type": "BUS",
+        "title": "Medaković 3 - Zemun (Bačka)",
+        "info": [
+            "Važi od: 01-09-2025"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:30",
+                "02:30"
+            ],
+            "starting_points_b": [
+                "01:30",
+                "03:30"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:30",
+                "02:30"
+            ],
+            "starting_points_b": [
+                "01:30",
+                "03:30"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:30",
+                "02:30"
+            ],
+            "starting_points_b": [
+                "01:30",
+                "03:30"
             ]
         }
     },
@@ -16144,6 +16231,68 @@
         }
     },
     {
+        "id": "26N",
+        "type": "BUS",
+        "title": "Dorćol/Dunavska/ - Braće Jerković",
+        "info": [
+            "Važi od: 01-09-2026"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:05",
+                "00:45",
+                "01:25",
+                "02:05",
+                "02:45",
+                "03:25"
+            ],
+            "starting_points_b": [
+                "00:45",
+                "01:25",
+                "02:05",
+                "02:45",
+                "03:25",
+                "04:00*"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:05",
+                "00:45",
+                "01:25",
+                "02:05",
+                "02:45",
+                "03:25"
+            ],
+            "starting_points_b": [
+                "00:45",
+                "01:25",
+                "02:05",
+                "02:45",
+                "03:25",
+                "04:00*"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:05",
+                "00:45",
+                "01:25",
+                "02:05",
+                "02:45",
+                "03:25"
+            ],
+            "starting_points_b": [
+                "00:45",
+                "01:25",
+                "02:05",
+                "02:45",
+                "03:25",
+                "04:00*"
+            ]
+        }
+    },
+    {
         "id": "27",
         "type": "BUS",
         "title": "Trg Republike - Mirijevo 3",
@@ -17752,6 +17901,68 @@
                 "23:15",
                 "23:30",
                 "23:50"
+            ]
+        }
+    },
+    {
+        "id": "27N",
+        "type": "BUS",
+        "title": "Trg Republike - Mirijevo 3",
+        "info": [
+            "Važi od: 01-02-2026"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:00",
+                "00:30",
+                "01:10",
+                "01:40",
+                "02:20",
+                "02:50"
+            ],
+            "starting_points_b": [
+                "00:35",
+                "01:05",
+                "01:45",
+                "02:15",
+                "02:55",
+                "03:25"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:00",
+                "00:30",
+                "01:10",
+                "01:40",
+                "02:20",
+                "02:50"
+            ],
+            "starting_points_b": [
+                "00:35",
+                "01:05",
+                "01:45",
+                "02:15",
+                "02:55",
+                "03:25"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:00",
+                "00:30",
+                "01:10",
+                "01:40",
+                "02:20",
+                "02:50"
+            ],
+            "starting_points_b": [
+                "00:35",
+                "01:05",
+                "01:45",
+                "02:15",
+                "02:55",
+                "03:25"
             ]
         }
     },
@@ -19863,6 +20074,53 @@
         }
     },
     {
+        "id": "29N",
+        "type": "BUS",
+        "title": "Studentski Trg - Medaković 3",
+        "info": [
+            "Važi od: 16-09-2023"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:08",
+                "01:08",
+                "02:08",
+                "03:08"
+            ],
+            "starting_points_b": [
+                "00:40",
+                "01:40",
+                "02:40"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:08",
+                "01:08",
+                "02:08",
+                "03:08"
+            ],
+            "starting_points_b": [
+                "00:40",
+                "01:40",
+                "02:40"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:08",
+                "01:08",
+                "02:08",
+                "03:08"
+            ],
+            "starting_points_b": [
+                "00:40",
+                "01:40",
+                "02:40"
+            ]
+        }
+    },
+    {
         "id": "30",
         "type": "BUS",
         "title": "Birčaninova - Medaković 2",
@@ -21282,6 +21540,50 @@
         }
     },
     {
+        "id": "31N",
+        "type": "BUS",
+        "title": "Studentski Trg - Konjarnik",
+        "info": [
+            "Važi od: 16-09-2023"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:08",
+                "01:08",
+                "02:08"
+            ],
+            "starting_points_b": [
+                "00:40",
+                "01:40",
+                "02:40"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:08",
+                "01:08",
+                "02:08"
+            ],
+            "starting_points_b": [
+                "00:40",
+                "01:40",
+                "02:40"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:08",
+                "01:08",
+                "02:08"
+            ],
+            "starting_points_b": [
+                "00:40",
+                "01:40",
+                "02:40"
+            ]
+        }
+    },
+    {
         "id": "32",
         "type": "BUS",
         "title": "Vukov spomenik - Višnjica",
@@ -21975,6 +22277,50 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        }
+    },
+    {
+        "id": "32N",
+        "type": "BUS",
+        "title": "Trg Republike - Višnjica",
+        "info": [
+            "Važi od: 17-08-2026"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:00",
+                "01:10",
+                "02:15"
+            ],
+            "starting_points_b": [
+                "00:35",
+                "01:45",
+                "02:45"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:00",
+                "01:10",
+                "02:15"
+            ],
+            "starting_points_b": [
+                "00:35",
+                "01:45",
+                "02:45"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:00",
+                "01:10",
+                "02:15"
+            ],
+            "starting_points_b": [
+                "00:35",
+                "01:45",
+                "02:45"
+            ]
         }
     },
     {
@@ -22908,6 +23254,50 @@
                 "23:15",
                 "23:30",
                 "23:45"
+            ]
+        }
+    },
+    {
+        "id": "33N",
+        "type": "BUS",
+        "title": "Studentski Trg - Kumodraž",
+        "info": [
+            "Važi od: 01-09-2025"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:05",
+                "01:05",
+                "02:05"
+            ],
+            "starting_points_b": [
+                "00:35",
+                "01:35",
+                "02:35"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:05",
+                "01:05",
+                "02:05"
+            ],
+            "starting_points_b": [
+                "00:35",
+                "01:35",
+                "02:35"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:05",
+                "01:05",
+                "02:05"
+            ],
+            "starting_points_b": [
+                "00:35",
+                "01:35",
+                "02:35"
             ]
         }
     },
@@ -23916,7 +24306,7 @@
     {
         "id": "36",
         "type": "BUS",
-        "title": "Ž.Ct. Bgd (Centar) - Ž.Ct. Bgd (Centar)",
+        "title": "Železnička stanica „Beograd centar“ - Železnička stanica „Beograd centar“",
         "info": [
             "Važi od: 29-04-2026"
         ],
@@ -25015,6 +25405,50 @@
         }
     },
     {
+        "id": "37N",
+        "type": "BUS",
+        "title": "Trg Republike - Kneževac",
+        "info": [
+            "Važi od: 16-09-2023"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:00",
+                "01:10",
+                "02:20"
+            ],
+            "starting_points_b": [
+                "00:35",
+                "01:45",
+                "02:55"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:00",
+                "01:10",
+                "02:20"
+            ],
+            "starting_points_b": [
+                "00:35",
+                "01:45",
+                "02:55"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:00",
+                "01:10",
+                "02:20"
+            ],
+            "starting_points_b": [
+                "00:35",
+                "01:45",
+                "02:55"
+            ]
+        }
+    },
+    {
         "id": "38",
         "type": "BUS",
         "title": "Šumice - Pogon Kosmaj - Veliki Mokri lug",
@@ -25382,7 +25816,7 @@
     {
         "id": "38L",
         "type": "BUS",
-        "title": "Pogon Kosmaj - Ž.St. Bgd (Centar)",
+        "title": "Pogon Kosmaj - Železnička stanica „Beograd centar“",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -31860,6 +32294,56 @@
         }
     },
     {
+        "id": "47N",
+        "type": "BUS",
+        "title": "Trg Republike - Resnik /Železnička Stanica/",
+        "info": [
+            "* polasci saobraćaju na trasi Trg Slavija - Resnik /Železnička Stanica/\nVaži od: 16-09-2023"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:00",
+                "01:00",
+                "02:00",
+                "02:40*"
+            ],
+            "starting_points_b": [
+                "01:00",
+                "02:00*",
+                "02:50",
+                "03:20"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:00",
+                "01:00",
+                "02:00",
+                "02:40*"
+            ],
+            "starting_points_b": [
+                "01:00",
+                "02:00*",
+                "02:50",
+                "03:20"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:00",
+                "01:00",
+                "02:00",
+                "02:40*"
+            ],
+            "starting_points_b": [
+                "01:00",
+                "02:00*",
+                "02:50",
+                "03:20"
+            ]
+        }
+    },
+    {
         "id": "48",
         "type": "BUS",
         "title": "Železnička stanica Pančevački most - Miljakovac 3",
@@ -34846,6 +35330,50 @@
                 "23:05",
                 "23:25",
                 "23:45"
+            ]
+        }
+    },
+    {
+        "id": "51N",
+        "type": "BUS",
+        "title": "Trg Republike - Bele Vode",
+        "info": [
+            "Važi od: 16-09-2023"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:15",
+                "01:45",
+                "03:10"
+            ],
+            "starting_points_b": [
+                "01:00",
+                "02:30",
+                "03:50"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:15",
+                "01:45",
+                "03:10"
+            ],
+            "starting_points_b": [
+                "01:00",
+                "02:30",
+                "03:50"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:15",
+                "01:45",
+                "03:10"
+            ],
+            "starting_points_b": [
+                "01:00",
+                "02:30",
+                "03:30"
             ]
         }
     },
@@ -37953,6 +38481,50 @@
         }
     },
     {
+        "id": "56N",
+        "type": "BUS",
+        "title": "Trg Republike - Rušanj",
+        "info": [
+            "Važi od: 01-09-2025"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:10",
+                "01:15",
+                "02:10"
+            ],
+            "starting_points_b": [
+                "01:10",
+                "02:15",
+                "03:05"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:10",
+                "01:15",
+                "02:10"
+            ],
+            "starting_points_b": [
+                "01:10",
+                "02:15",
+                "03:05"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:10",
+                "01:15",
+                "02:10"
+            ],
+            "starting_points_b": [
+                "01:10",
+                "02:15",
+                "03:05"
+            ]
+        }
+    },
+    {
         "id": "57",
         "type": "BUS",
         "title": "Banovo Brdo - Naselje GOLF - Banovo Brdo",
@@ -38559,7 +39131,7 @@
     {
         "id": "59",
         "type": "BUS",
-        "title": "Slavija/Birčaninova - Petlovo brdo ",
+        "title": "Slavija/Birčaninova - Petlovo brdo",
         "info": [
             "Važi od: 01-12-2025"
         ],
@@ -42407,7 +42979,11 @@
         "type": "BUS",
         "title": "Zeleni Venac - Aerodrom Nikola Tesla",
         "info": [
-            "Važi od: 01-09-2025"
+            "Važi od: 01-09-2025",
+            "Do aerodroma: smer Zeleni venac → Aerodrom",
+            "Besplatna vožnja",
+            "Vožnja do aerodroma traje 30–40 min",
+            "Noću vozi linija 72N (Trg republike – Aerodrom)"
         ],
         "weekday": {
             "starting_points_a": [
@@ -42704,6 +43280,68 @@
                 "22:40",
                 "23:05",
                 "23:30"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025",
+                "To the airport: direction Zeleni Venac → Airport",
+                "Free ride",
+                "The ride to the airport takes 30–40 min",
+                "At night, take line 72N (Trg Republike – Airport)"
+            ]
+        }
+    },
+    {
+        "id": "72N",
+        "type": "BUS",
+        "title": "Trg republike - Aerodrom \"Nikola Tesla\"",
+        "info": [
+            "Važi od: 01-09-2025",
+            "Noćna linija do aerodroma: smer Trg republike → Aerodrom",
+            "Besplatna vožnja"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:30",
+                "01:30",
+                "02:30"
+            ],
+            "starting_points_b": [
+                "00:30",
+                "01:30",
+                "02:30"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:30",
+                "01:30",
+                "02:30"
+            ],
+            "starting_points_b": [
+                "00:30",
+                "01:30",
+                "02:30"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:30",
+                "01:30",
+                "02:30"
+            ],
+            "starting_points_b": [
+                "00:30",
+                "01:30",
+                "02:30"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025",
+                "Night line to the airport: direction Trg Republike → Airport",
+                "Free ride"
             ]
         }
     },
@@ -46256,7 +46894,7 @@
     {
         "id": "81",
         "type": "BUS",
-        "title": "Novi Beograd/Paviljoni/ - Altina1",
+        "title": "Novi Beograd/Paviljoni/ - Altina 1",
         "info": [
             "Važi od: 30-09-2024"
         ],
@@ -46521,7 +47159,7 @@
     {
         "id": "81L",
         "type": "BUS",
-        "title": "Novi Beograd /Paviljoni/ - Altina1",
+        "title": "Novi Beograd /Paviljoni/ - Altina 1",
         "info": [
             "Važi od: 30-09-2024"
         ],
@@ -52227,6 +52865,50 @@
         }
     },
     {
+        "id": "95N",
+        "type": "BUS",
+        "title": "Novi Beograd (Blok 45) - Trg republike - Borča 3",
+        "info": [
+            "Važi od: 01-09-2025"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:10",
+                "01:30",
+                "02:30"
+            ],
+            "starting_points_b": [
+                "00:25",
+                "01:20",
+                "02:40"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:10",
+                "01:30",
+                "02:30"
+            ],
+            "starting_points_b": [
+                "00:25",
+                "01:20",
+                "02:40"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:10",
+                "01:30",
+                "02:30"
+            ],
+            "starting_points_b": [
+                "00:25",
+                "01:20",
+                "02:40"
+            ]
+        }
+    },
+    {
         "id": "96",
         "type": "BUS",
         "title": "ŽS Pančevački most - Borča 3",
@@ -52886,7 +53568,7 @@
     {
         "id": "101",
         "type": "BUS",
-        "title": "Omladinski Stadion - Padinska Skela ",
+        "title": "Omladinski Stadion - Padinska Skela",
         "info": [
             "Važi od: 01-09-2024"
         ],
@@ -53510,6 +54192,50 @@
         }
     },
     {
+        "id": "101N",
+        "type": "BUS",
+        "title": "Trg Republike - Padinska Skela",
+        "info": [
+            "Važi od: 01-09-2025"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:00",
+                "01:00",
+                "01:40"
+            ],
+            "starting_points_b": [
+                "01:00*",
+                "02:00*",
+                "02:40"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:00",
+                "01:00",
+                "01:40"
+            ],
+            "starting_points_b": [
+                "01:00*",
+                "02:00*",
+                "02:40"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:00",
+                "01:00",
+                "01:40"
+            ],
+            "starting_points_b": [
+                "01:00*",
+                "02:00*",
+                "02:40"
+            ]
+        }
+    },
+    {
         "id": "102",
         "type": "BUS",
         "title": "Padinska Skela - Vrbovski/Široka greda/",
@@ -53969,7 +54695,7 @@
     {
         "id": "104",
         "type": "BUS",
-        "title": "Omladinski Stadion - Crvenka ",
+        "title": "Omladinski Stadion - Crvenka",
         "info": [
             "Važi od: 01-09-2024"
         ],
@@ -54861,6 +55587,50 @@
                 "22:05",
                 "22:35",
                 "23:05"
+            ]
+        }
+    },
+    {
+        "id": "105N",
+        "type": "BUS",
+        "title": "Studentski trg - Kotež - Ovča",
+        "info": [
+            "Važi od: 01-09-2025"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:10",
+                "01:10",
+                "02:00"
+            ],
+            "starting_points_b": [
+                "01:00",
+                "02:00",
+                "03:10"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:10",
+                "01:10",
+                "02:00"
+            ],
+            "starting_points_b": [
+                "01:00",
+                "02:00",
+                "03:10"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:10",
+                "01:10",
+                "02:00"
+            ],
+            "starting_points_b": [
+                "01:00",
+                "02:00",
+                "03:10"
             ]
         }
     },
@@ -57343,7 +58113,7 @@
     {
         "id": "202",
         "type": "BUS",
-        "title": "Omladinski Stadion - Veliko Selo ",
+        "title": "Omladinski Stadion - Veliko Selo",
         "info": [
             "Važi od: 02-09-2024"
         ],
@@ -57630,6 +58400,44 @@
                 "22:05",
                 "22:40",
                 "23:20"
+            ]
+        }
+    },
+    {
+        "id": "202N",
+        "type": "BUS",
+        "title": "Trg Republike - Veliko Selo",
+        "info": [
+            "Važi od: 16-09-2023"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:10",
+                "01:30"
+            ],
+            "starting_points_b": [
+                "00:50",
+                "02:10"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:10",
+                "01:30"
+            ],
+            "starting_points_b": [
+                "00:50",
+                "02:10"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:10",
+                "01:30"
+            ],
+            "starting_points_b": [
+                "00:50",
+                "02:10"
             ]
         }
     },
@@ -58073,6 +58881,38 @@
                 "22:50",
                 "23:20",
                 "23:55"
+            ]
+        }
+    },
+    {
+        "id": "302N",
+        "type": "BUS",
+        "title": "Studentski trg - Vrčin - Zaklopača - Grocka - Begaljica",
+        "info": [
+            "Važi od: 01-09-2025"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "01:00"
+            ],
+            "starting_points_b": [
+                "02:25"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "01:00"
+            ],
+            "starting_points_b": [
+                "02:25"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "01:00"
+            ],
+            "starting_points_b": [
+                "02:25"
             ]
         }
     },
@@ -58540,6 +59380,50 @@
                 "21:12",
                 "21:55",
                 "23:00"
+            ]
+        }
+    },
+    {
+        "id": "304N",
+        "type": "BUS",
+        "title": "Trg Republike - Ritopek",
+        "info": [
+            "* polasci saobraćaju na trasi Studentski trg - Veliki mokri lug - Kaluđerica - Grocka\nVaži od: 01-09-2025"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:10",
+                "01:10",
+                "02:30*"
+            ],
+            "starting_points_b": [
+                "01:20",
+                "02:20",
+                "03:35*"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:10",
+                "01:10",
+                "02:30*"
+            ],
+            "starting_points_b": [
+                "01:20",
+                "02:20",
+                "03:35*"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:10",
+                "01:10",
+                "02:30*"
+            ],
+            "starting_points_b": [
+                "01:20",
+                "02:20",
+                "03:35*"
             ]
         }
     },
@@ -59725,6 +60609,44 @@
                 "22:05",
                 "22:35",
                 "23:10"
+            ]
+        }
+    },
+    {
+        "id": "307N",
+        "type": "BUS",
+        "title": "Studentski trg - Kaluđerica - Vinča",
+        "info": [
+            "* polasci saobraćaju na trasi Studentski trg - Kaluđerica -Vinča\nVaži od: 02-12-2025"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:00*",
+                "01:45*"
+            ],
+            "starting_points_b": [
+                "01:00",
+                "02:45*"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:00*",
+                "01:45*"
+            ],
+            "starting_points_b": [
+                "01:00",
+                "02:45*"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:00*",
+                "01:45*"
+            ],
+            "starting_points_b": [
+                "01:00",
+                "02:45*"
             ]
         }
     },
@@ -63084,7 +64006,7 @@
     {
         "id": "354A",
         "type": "BUS",
-        "title": "Šumice - Vrčin-Zaklopača-Grocka",
+        "title": "Šumice - Vrčin - Zaklopača - Grocka",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -63870,6 +64792,44 @@
                 "21:45",
                 "22:25",
                 "23:05"
+            ]
+        }
+    },
+    {
+        "id": "401N",
+        "type": "BUS",
+        "title": "Dorćol/Dunavska/ - Pinosava",
+        "info": [
+            "Važi od: 16-09-2023"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:40",
+                "02:20"
+            ],
+            "starting_points_b": [
+                "01:30",
+                "03:10"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:40",
+                "02:20"
+            ],
+            "starting_points_b": [
+                "01:30",
+                "03:10"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:40",
+                "02:20"
+            ],
+            "starting_points_b": [
+                "01:30",
+                "03:10"
             ]
         }
     },
@@ -65145,6 +66105,38 @@
         }
     },
     {
+        "id": "405N",
+        "type": "BUS",
+        "title": "Trg Slavija - Ripanj - Barajevo",
+        "info": [
+            "Važi od: 01-09-2025"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "01:15"
+            ],
+            "starting_points_b": [
+                "02:30"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "01:15"
+            ],
+            "starting_points_b": [
+                "02:30"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "01:15"
+            ],
+            "starting_points_b": [
+                "02:30"
+            ]
+        }
+    },
+    {
         "id": "406",
         "type": "BUS",
         "title": "Voždovac - Institut",
@@ -66137,7 +67129,7 @@
     {
         "id": "409",
         "type": "BUS",
-        "title": "Voždovac-Jajinci-Ulica Ruža - Voždovac",
+        "title": "Voždovac - Jajinci - Ulica Ruža - Voždovac",
         "info": [
             "Važi od: 14-10-2024"
         ],
@@ -66355,7 +67347,7 @@
     {
         "id": "450",
         "type": "BUS",
-        "title": "Voždovac- Sopot (Avalskim putem)",
+        "title": "Voždovac - Sopot (Avalskim putem)",
         "info": [
             "Važi od: 01-06-2025"
         ],
@@ -68395,6 +69387,38 @@
         }
     },
     {
+        "id": "493N",
+        "type": "BUS",
+        "title": "BAS - Trg Slavija - Mladenovac - Sopot",
+        "info": [
+            "Važi od: 09-11-2025"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "01:30"
+            ],
+            "starting_points_b": [
+                "02:30"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "01:30"
+            ],
+            "starting_points_b": [
+                "02:30"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "01:30"
+            ],
+            "starting_points_b": [
+                "02:30"
+            ]
+        }
+    },
+    {
         "id": "494A",
         "type": "BUS",
         "title": "Mladenovac - Senaja - Mali Požarevac - BAS",
@@ -68611,7 +69635,7 @@
     {
         "id": "502",
         "type": "BUS",
-        "title": "Miljakovac 1 - ORLOVAČA /GROBLjE/",
+        "title": "Miljakovac 1 - Orlovača (groblje)",
         "info": [
             "Važi od: 21-10-2024"
         ],
@@ -71429,6 +72453,56 @@
                 "23:00",
                 "23:25",
                 "23:55"
+            ]
+        }
+    },
+    {
+        "id": "511N",
+        "type": "BUS",
+        "title": "Trg Republike - Sremčica",
+        "info": [
+            "* polasci saobraćaju na trasi Studentski trg - Sremčica\n** polasci saobraćaju na trasi Trg Republike - Novi Železnik\nVaži od: 01-09-2025"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:10",
+                "01:00",
+                "02:10",
+                "03:05**"
+            ],
+            "starting_points_b": [
+                "01:10*",
+                "02:10",
+                "03:10",
+                "03:30**"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:10",
+                "01:00",
+                "02:10",
+                "03:05**"
+            ],
+            "starting_points_b": [
+                "01:10*",
+                "02:10",
+                "03:10",
+                "03:30**"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:10",
+                "01:00",
+                "02:10",
+                "03:05**"
+            ],
+            "starting_points_b": [
+                "01:10*",
+                "02:10",
+                "03:10",
+                "03:30**"
             ]
         }
     },
@@ -74763,6 +75837,38 @@
         }
     },
     {
+        "id": "581N",
+        "type": "BUS",
+        "title": "Trg Slavija - Lazarevac",
+        "info": [
+            "Važi od: 01-09-2025"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:45"
+            ],
+            "starting_points_b": [
+                "02:15"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:45"
+            ],
+            "starting_points_b": [
+                "02:15"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:45"
+            ],
+            "starting_points_b": [
+                "02:15"
+            ]
+        }
+    },
+    {
         "id": "583",
         "type": "BUS",
         "title": "BAS - Kruševica - Trbušnica",
@@ -75229,7 +76335,10 @@
         "type": "BUS",
         "title": "Železnička stanica Beograd (centar) - Aerodrom Nikola Tesla",
         "info": [
-            "Važi od: 01-06-2025"
+            "Važi od: 01-06-2025",
+            "Do aerodroma: smer Železnička stanica → Aerodrom",
+            "Besplatna vožnja",
+            "Vožnja do aerodroma traje 30–40 min"
         ],
         "weekday": {
             "starting_points_a": [
@@ -75472,6 +76581,14 @@
                 "22:25",
                 "23:00",
                 "23:55"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025",
+                "To the airport: direction Railway Station → Airport",
+                "Free ride",
+                "The ride to the airport takes 30–40 min"
             ]
         }
     },
@@ -76008,6 +77125,44 @@
         }
     },
     {
+        "id": "601N",
+        "type": "BUS",
+        "title": "Trg Slavija - Dobanovci",
+        "info": [
+            "* polasci saobraćaju na trasi GO Novi Beograd - Surčin\nVaži od: 22-04-2026"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:00",
+                "02:00*"
+            ],
+            "starting_points_b": [
+                "01:25",
+                "02:25*"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:00",
+                "02:00*"
+            ],
+            "starting_points_b": [
+                "01:25",
+                "02:25*"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:00",
+                "02:00*"
+            ],
+            "starting_points_b": [
+                "01:25",
+                "02:25*"
+            ]
+        }
+    },
+    {
         "id": "602",
         "type": "BUS",
         "title": "Blok 44 - SRC Surčin",
@@ -76426,6 +77581,44 @@
                 "21:05",
                 "22:05",
                 "23:30"
+            ]
+        }
+    },
+    {
+        "id": "603N",
+        "type": "BUS",
+        "title": "Trg Republike - Dobanovci - Ugrinovci",
+        "info": [
+            "* polasci saobraćaju na trasi Studentski trg - Ugrinovci\nVaži od: 01-11-2025"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:40",
+                "02:25*"
+            ],
+            "starting_points_b": [
+                "01:40",
+                "03:20*"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:40",
+                "02:25*"
+            ],
+            "starting_points_b": [
+                "01:40",
+                "03:20*"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:40",
+                "02:25*"
+            ],
+            "starting_points_b": [
+                "01:40",
+                "03:20*"
             ]
         }
     },
@@ -77219,7 +78412,10 @@
         "type": "BUS",
         "title": "Banovo Brdo - Aerodrom Nikola Tesla",
         "info": [
-            "Važi od: 01-06-2025"
+            "Važi od: 01-06-2025",
+            "Do aerodroma: smer Banovo brdo → Aerodrom",
+            "Besplatna vožnja",
+            "Vožnja do aerodroma traje 30–40 min"
         ],
         "weekday": {
             "starting_points_a": [
@@ -77468,6 +78664,14 @@
                 "22:00",
                 "22:35",
                 "23:10"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025",
+                "To the airport: direction Banovo Brdo → Airport",
+                "Free ride",
+                "The ride to the airport takes 30–40 min"
             ]
         }
     },
@@ -79257,7 +80461,7 @@
     {
         "id": "703",
         "type": "BUS",
-        "title": "Zemun /Kej osl. /Batajn. /Ž C/ - Ugrinovci",
+        "title": "Zemun (Kej oslobođenja) - Batajnica (železnička stanica) - Ugrinovci",
         "info": [
             "Važi od: 01-09-2024"
         ],
@@ -79599,7 +80803,7 @@
     {
         "id": "704",
         "type": "BUS",
-        "title": "Zeleni Venac - Zemun Polje ",
+        "title": "Zeleni Venac - Zemun Polje",
         "info": [
             "Važi od: 01-09-2025"
         ],
@@ -80732,6 +81936,44 @@
         }
     },
     {
+        "id": "706N",
+        "type": "BUS",
+        "title": "Trg Republike - Batajnica",
+        "info": [
+            "Važi od: 01-09-2025"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:10",
+                "02:10"
+            ],
+            "starting_points_b": [
+                "01:10",
+                "03:10"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:10",
+                "02:10"
+            ],
+            "starting_points_b": [
+                "01:10",
+                "03:10"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:10",
+                "02:10"
+            ],
+            "starting_points_b": [
+                "01:10",
+                "03:10"
+            ]
+        }
+    },
+    {
         "id": "707",
         "type": "BUS",
         "title": "Zeleni Venac - Zemun Polje",
@@ -80960,6 +82202,44 @@
                 "23:45"
             ],
             "starting_points_b": []
+        }
+    },
+    {
+        "id": "707N",
+        "type": "BUS",
+        "title": "Studentski trg - Altina - Zemun polje",
+        "info": [
+            "Važi od: 01-09-2025"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "00:00",
+                "01:50"
+            ],
+            "starting_points_b": [
+                "01:00",
+                "02:45"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "00:00",
+                "01:50"
+            ],
+            "starting_points_b": [
+                "01:00",
+                "02:45"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "00:00",
+                "01:50"
+            ],
+            "starting_points_b": [
+                "01:00",
+                "02:45"
+            ]
         }
     },
     {
@@ -83946,6 +85226,41 @@
         }
     },
     {
+        "id": "860N",
+        "type": "BUS",
+        "title": "Trg Slavija - Obrenovac",
+        "info": [
+            "Važi od: 01-09-2025"
+        ],
+        "weekday": {
+            "starting_points_a": [
+                "01:00",
+                "03:25"
+            ],
+            "starting_points_b": [
+                "02:15"
+            ]
+        },
+        "saturday": {
+            "starting_points_a": [
+                "01:00",
+                "03:25"
+            ],
+            "starting_points_b": [
+                "02:15"
+            ]
+        },
+        "sunday": {
+            "starting_points_a": [
+                "01:00",
+                "03:25"
+            ],
+            "starting_points_b": [
+                "02:15"
+            ]
+        }
+    },
+    {
         "id": "860P",
         "type": "BUS",
         "title": "Banovo brdo - Poljane (Donji kraj)",
@@ -85053,7 +86368,7 @@
     {
         "id": "912",
         "type": "BUS",
-        "title": "GAJ - Naselje Sava - Rojkovac - Zvečka (Čede Todorovića)",
+        "title": "Gaj - Naselje Sava - Rojkovac - Zvečka (Čede Todorovića)",
         "info": [
             "Važi od: 21-09-2026"
         ],
@@ -86560,7 +87875,7 @@
     {
         "id": "4112",
         "type": "BUS",
-        "title": "Mladenovac - Rabrovac (Šume-Simići-Joksimovića put) - Mladenovac",
+        "title": "Mladenovac - Rabrovac (Šume - Simići - Joksimovića put) - Mladenovac",
         "info": [
             "Važi od: 01-06-2025"
         ],
@@ -86609,7 +87924,7 @@
     {
         "id": "4112B",
         "type": "BUS",
-        "title": "Mladenovac - Lug - Rabrovac (Šume-Simići-Joksimovića put) - Mladenovac",
+        "title": "Mladenovac - Lug - Rabrovac (Šume - Simići - Joksimovića put) - Mladenovac",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -86755,7 +88070,7 @@
     {
         "id": "4121",
         "type": "BUS",
-        "title": "Mladenovac - Lug - Jagnjilo (Straževica-Beljakovići) - Klenac - Mladenovac",
+        "title": "Mladenovac - Lug - Jagnjilo (Straževica - Beljakovići) - Klenac - Mladenovac",
         "info": [
             "Važi od: 01-12-2025"
         ],
@@ -86807,7 +88122,7 @@
     {
         "id": "4125",
         "type": "BUS",
-        "title": "Mladenovac -Pružatovac - Međulužje - Mladenovac",
+        "title": "Mladenovac - Pružatovac - Međulužje - Mladenovac",
         "info": [
             "Važi od: 01-12-2022"
         ],
@@ -87137,7 +88452,7 @@
     {
         "id": "4151",
         "type": "BUS",
-        "title": "Mladenovac - Amerić I - Amerić II  - Mladenovac ",
+        "title": "Mladenovac - Amerić I - Amerić II - Mladenovac",
         "info": [
             "Važi od: 01-12-2025"
         ],
@@ -87177,7 +88492,7 @@
     {
         "id": "4152",
         "type": "BUS",
-        "title": "Mladenovac - Amerić II - Amerić I  - Mladenovac",
+        "title": "Mladenovac - Amerić II - Amerić I - Mladenovac",
         "info": [
             "Važi od: 01-06-2025"
         ],
@@ -87589,7 +88904,7 @@
     {
         "id": "4191B",
         "type": "BUS",
-        "title": "Ul. Nikole Pašića - Progres",
+        "title": "Ulica Nikole Pašića - Progres",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -88135,7 +89450,7 @@
     {
         "id": "4401",
         "type": "BUS",
-        "title": "Sopot - Parcani \t",
+        "title": "Sopot - Parcani",
         "info": [
             "Važi od: 01-09-2026"
         ],
@@ -88549,7 +89864,7 @@
     {
         "id": "4406A",
         "type": "BUS",
-        "title": "Sopot - Rogača - Drlupa -  Sibnica",
+        "title": "Sopot - Rogača - Drlupa - Sibnica",
         "info": [
             "Važi od: 01-06-2025"
         ],
@@ -89215,7 +90530,7 @@
     {
         "id": "4428",
         "type": "BUS",
-        "title": "Sopot - Sibnica - Rogača - Drlupa -  Barajevo",
+        "title": "Sopot - Sibnica - Rogača - Drlupa - Barajevo",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -89324,7 +90639,7 @@
     {
         "id": "4435",
         "type": "BUS",
-        "title": "Sopot - Guberevac \t",
+        "title": "Sopot - Guberevac",
         "info": [
             "Važi od: 30-01-2025"
         ],
@@ -89366,7 +90681,7 @@
     {
         "id": "4444",
         "type": "BUS",
-        "title": "Sopot - Senja - Đurinci -  Ropočevo",
+        "title": "Sopot - Senja - Đurinci - Ropočevo",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -90318,7 +91633,7 @@
     {
         "id": "5533V",
         "type": "BUS",
-        "title": "Barajevo - Srednji kraj - Karaula - Stara Lipovica - Trebež -  Barajevo",
+        "title": "Barajevo - Srednji kraj - Karaula - Stara Lipovica - Trebež - Barajevo",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -90709,7 +92024,7 @@
     {
         "id": "5538",
         "type": "BUS",
-        "title": "Barajevo - Sremčica - Meljak - Baćevac -  Barajevo",
+        "title": "Barajevo - Sremčica - Meljak - Baćevac - Barajevo",
         "info": [
             "Važi od: 30-01-2025"
         ],
@@ -90965,7 +92280,7 @@
     {
         "id": "912A1",
         "type": "BUS",
-        "title": "OŠ J.J.Zmaj - Šabačkim putem - TENT A",
+        "title": "OŠ „Jovan Jovanović Zmaj“ - Šabačkim putem - TENT A",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -91114,7 +92429,7 @@
     {
         "id": "44331",
         "type": "BUS",
-        "title": "Stojnik -  Sopot\t",
+        "title": "Stojnik - Sopot",
         "info": [
             "Važi od: 01-09-2026"
         ],
@@ -91209,7 +92524,7 @@
     {
         "id": "55251",
         "type": "BUS",
-        "title": "Barajevo - Rogača\t",
+        "title": "Barajevo - Rogača",
         "info": [
             "Važi od: 16-09-2023"
         ],

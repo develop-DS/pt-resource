@@ -350,11 +350,19 @@
                 "23:05NRG",
                 "00:00NRG"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "GL = Gornje Livade",
+                "J = Jegrička",
+                "NRG = low-floor bus with ramp, Gornje Livade",
+                "NRJ = low-floor bus with ramp, Jegrička"
+            ]
         }
     },
     {
         "id": "2",
-        "title": "Centar - Novo Naselje",
+        "title": "Centar - Novo naselje",
         "type": "BUS",
         "info": [],
         "weekday": {
@@ -1039,7 +1047,7 @@
     },
     {
         "id": "3A",
-        "title": "Zel.stanica - Pobed",
+        "title": "Železnička stanica - Pobeda",
         "type": "BUS",
         "info": [],
         "weekday": {
@@ -1059,7 +1067,7 @@
     },
     {
         "id": "3B",
-        "title": "Petrovaradin (O.s. J.ducic) - Puckaros",
+        "title": "Petrovaradin (OŠ „Jovan Dučić“) - Puckaroš",
         "type": "BUS",
         "info": [],
         "weekday": {
@@ -1115,7 +1123,7 @@
     },
     {
         "id": "4",
-        "title": "Liman Iv - Centar - Ž.stanica",
+        "title": "Liman IV - Centar - Železnička stanica",
         "type": "BUS",
         "info": [],
         "weekday": {
@@ -1548,7 +1556,7 @@
     },
     {
         "id": "5",
-        "title": "Temerinski Put - Centar - Avijatičar.n",
+        "title": "Temerinski put - Centar - Avijatičarsko naselje",
         "type": "BUS",
         "info": [],
         "weekday": {
@@ -1928,7 +1936,7 @@
     },
     {
         "id": "5N",
-        "title": "Z.stanica - Najlon - Tem.put",
+        "title": "Železnička stanica - Najlon pijaca - Temerinski put",
         "type": "BUS",
         "info": [],
         "weekday": {
@@ -2387,11 +2395,18 @@
                 "23:24",
                 "00:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "D = to Danubius, port zone",
+                "NĐ = to Novitet, school service",
+                "NRD = low-floor bus with ramp, to Danubius"
+            ]
         }
     },
     {
         "id": "6A",
-        "title": "Adice - Veternik (O.s.marija Trandafil)",
+        "title": "Adice - Veternik (OŠ „Marija Trandafil“)",
         "type": "BUS",
         "info": [
             "SSD = S.S. D. OBRADOVIC DJACKI"
@@ -2426,11 +2441,16 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "SSD = D. Obradović secondary school, school service"
+            ]
         }
     },
     {
         "id": "7",
-        "title": "N.n - Ž.stan - F.pija - Liman4 - N.n",
+        "title": "Novo naselje - Železnička stanica - Futoška pijaca - Liman IV - Novo naselje",
         "type": "BUS",
         "weekday": {
             "starting_points_a": [
@@ -2848,11 +2868,20 @@
                 "23:33"
             ]
         },
-        "info": []
+        "info": [
+            "Smer A = 7A (Novo naselje → Železnička stanica → Futoška pijaca → Liman IV)",
+            "Smer B = 7B (Novo naselje → Liman IV → Futoška pijaca → Železnička stanica)"
+        ],
+        "info_translations": {
+            "en": [
+                "Direction A = 7A (Novo naselje → Railway Station → Futoška pijaca → Liman IV)",
+                "Direction B = 7B (Novo naselje → Liman IV → Futoška pijaca → Railway Station)"
+            ]
+        }
     },
     {
         "id": "8",
-        "title": "Novo Naselje - Centar - Liman I",
+        "title": "Novo naselje - Centar - Liman I",
         "type": "BUS",
         "info": [],
         "weekday": {
@@ -3215,7 +3244,7 @@
     },
     {
         "id": "9",
-        "title": "Novo Naselje - Liman - Petrovaradin",
+        "title": "Novo naselje - Liman - Petrovaradin",
         "type": "BUS",
         "info": [
             "ALI = ALIBEGOVAC"
@@ -3544,11 +3573,16 @@
                 "23:00",
                 "00:00ALI"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "ALI = Alibegovac"
+            ]
         }
     },
     {
         "id": "10",
-        "title": "Centar - Indust.zona Jug",
+        "title": "Centar - Industrijska zona Jug",
         "type": "BUS",
         "info": [
             "AL = ALBUS",
@@ -3601,11 +3635,21 @@
                 "21:30ZKR"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "AL = Albus",
+                "ALM = Albus and Mašinoremont",
+                "APT = Aptiv, from and to the railway station",
+                "MAL = Mašinoremont and Albus",
+                "MR = Mašinoremont",
+                "RP = marshalling yard station / car park"
+            ]
         }
     },
     {
         "id": "11",
-        "title": "Ž.stanica - Bolnica - Liman - Ž.stanica",
+        "title": "Železnička stanica - Bolnica - Liman - Železnička stanica",
         "type": "BUS",
         "weekday": {
             "starting_points_a": [
@@ -3938,8 +3982,18 @@
         },
         "info": [
             "MDJ = DO MEDICINSKE SKOLE DJACKI",
-            "DJM = DJACKI OD MEDICINSKE SKOLE"
-        ]
+            "DJM = DJACKI OD MEDICINSKE SKOLE",
+            "Smer A = 11A (Železnička stanica → Bolnica → Liman)",
+            "Smer B = 11B (Železnička stanica → Liman → Bolnica)"
+        ],
+        "info_translations": {
+            "en": [
+                "MDJ = to the Medical School, school service",
+                "DJM = school service from the Medical School",
+                "Direction A = 11A (Railway Station → Hospital → Liman)",
+                "Direction B = 11B (Railway Station → Liman → Hospital)"
+            ]
+        }
     },
     {
         "id": "12",
@@ -4287,7 +4341,7 @@
     },
     {
         "id": "13",
-        "title": "Detelinara - Grbavica - Univerzitet",
+        "title": "Detelinara - Liman - Univerzitet",
         "type": "BUS",
         "info": [
             "UDJ = BUL.EVROPE K.T-UNIVERZITET DJACKI"
@@ -4606,11 +4660,16 @@
                 "23:30",
                 "00:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "UDJ = Bulevar Evrope – University, school service"
+            ]
         }
     },
     {
         "id": "14",
-        "title": "Centar - Sajlovo",
+        "title": "Centar - Sajlovo - Veternik",
         "type": "BUS",
         "info": [
             "DDJ = OD SAJLOVA DO DETELINARE DJACKI",
@@ -4917,11 +4976,19 @@
                 "23:22",
                 "00:00NRS"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "DDJ = from Sajlovo to Detelinara, school service",
+                "NGS = low-floor bus via Gornje Sajlovo",
+                "NRS = low-floor bus with ramp, Sajlovo",
+                "S = Sajlovo"
+            ]
         }
     },
     {
         "id": "15",
-        "title": "Centar - Industr.zona Sever",
+        "title": "Centar - Industrijska zona Sever",
         "type": "BUS",
         "info": [
             "APT = APTIV SA I DO Z.STANICE",
@@ -4995,11 +5062,19 @@
                 "18:15KN",
                 "22:15KN"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "APT = Aptiv, from and to the railway station",
+                "KN = from Koteksprodukt, past Neoplanta",
+                "NK = to Neoplanta and Koteksprodukt",
+                "NP = Neoplanta"
+            ]
         }
     },
     {
         "id": "16",
-        "title": "Žele.stanica - Pristanisna Zona",
+        "title": "Železnička stanica - Pristanišna zona",
         "type": "BUS",
         "info": [],
         "weekday": {
@@ -5026,7 +5101,7 @@
     },
     {
         "id": "17",
-        "title": "Big Tc - Centar",
+        "title": "BIG TC - Centar",
         "type": "BUS",
         "info": [],
         "weekday": {
@@ -5148,7 +5223,7 @@
     },
     {
         "id": "18",
-        "title": "N.n - Detelinara - Centar - Liman - N.n",
+        "title": "Novo naselje - Detelinara - Centar - Liman - Novo naselje",
         "type": "BUS",
         "weekday": {
             "starting_points_a": [
@@ -5195,11 +5270,20 @@
                 "04:00"
             ]
         },
-        "info": []
+        "info": [
+            "Smer A = 18A (Novo naselje → Detelinara → Centar → Liman)",
+            "Smer B = 18B (Novo naselje → Liman → Centar → Detelinara)"
+        ],
+        "info_translations": {
+            "en": [
+                "Direction A = 18A (Novo naselje → Detelinara → Centre → Liman)",
+                "Direction B = 18B (Novo naselje → Liman → Centre → Detelinara)"
+            ]
+        }
     },
     {
         "id": "19",
-        "title": "Z.stanica - Miseluk (Bolnica)",
+        "title": "Železnička stanica - RTV - Mišeluk (Bolnica)",
         "type": "BUS",
         "info": [],
         "weekday": {
@@ -5284,26 +5368,8 @@
         }
     },
     {
-        "id": "20",
-        "title": "Zel.stanica - Lesnina",
-        "type": "BUS",
-        "info": [],
-        "weekday": {
-            "starting_points_a": [],
-            "starting_points_b": []
-        },
-        "saturday": {
-            "starting_points_a": [],
-            "starting_points_b": []
-        },
-        "sunday": {
-            "starting_points_a": [],
-            "starting_points_b": []
-        }
-    },
-    {
         "id": "21",
-        "title": "Žele.stanica - Šangaj",
+        "title": "Železnička stanica - Šangaj",
         "type": "BUS",
         "info": [
             "NIS = PARKING NIS",
@@ -5450,11 +5516,17 @@
                 "22:05",
                 "23:05"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "NIS = NIS car park",
+                "TET = Termoelektrana-Toplana (power plant)"
+            ]
         }
     },
     {
         "id": "22",
-        "title": "Žele.stanica - Kać",
+        "title": "Železnička stanica - Kać",
         "type": "BUS",
         "info": [
             "C = DO CENTRA N.SADA"
@@ -5546,11 +5618,16 @@
                 "19:00",
                 "23:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "C = to Novi Sad centre"
+            ]
         }
     },
     {
         "id": "23",
-        "title": "Žele.stanica - Budisava",
+        "title": "Železnička stanica - Budisava",
         "type": "BUS",
         "info": [
             "C = DO CENTRA N.SADA",
@@ -5643,11 +5720,17 @@
                 "16:30",
                 "21:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "C = to Novi Sad centre",
+                "KA = via Kać"
+            ]
         }
     },
     {
         "id": "24",
-        "title": "Žele.stanica - Kovilj",
+        "title": "Železnička stanica - Kovilj",
         "type": "BUS",
         "info": [
             "AKN = OD ALBUSA KOTEKSPRO.I NEOPLANTE",
@@ -5817,29 +5900,19 @@
                 "23:30C",
                 "02:45C"
             ]
-        }
-    },
-    {
-        "id": "25",
-        "title": "Z.stanica - Zona Sever Iv",
-        "type": "BUS",
-        "info": [],
-        "weekday": {
-            "starting_points_a": [],
-            "starting_points_b": []
         },
-        "saturday": {
-            "starting_points_a": [],
-            "starting_points_b": []
-        },
-        "sunday": {
-            "starting_points_a": [],
-            "starting_points_b": []
+        "info_translations": {
+            "en": [
+                "AKN = from Albus, Koteksprodukt and Neoplanta",
+                "C = to Novi Sad centre",
+                "KA = via Kać",
+                "NKA = to Neoplanta, Koteksprodukt and Albus"
+            ]
         }
     },
     {
         "id": "30",
-        "title": "Žele.stanica - Pejićevi Salaši",
+        "title": "Železnička stanica - Pejićevi salaši",
         "type": "BUS",
         "info": [],
         "weekday": {
@@ -5887,7 +5960,7 @@
     },
     {
         "id": "31",
-        "title": "Mas - Bački Jarak",
+        "title": "MAS - Bački Jarak",
         "type": "BUS",
         "info": [
             "ĐK = ĐAČKI KOLONIJA"
@@ -5905,11 +5978,16 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "ĐK = school service, Kolonija"
+            ]
         }
     },
     {
         "id": "32",
-        "title": "Mas - Temerin",
+        "title": "MAS - Temerin",
         "type": "BUS",
         "info": [
             "ML = PORED MLEKARE"
@@ -6023,11 +6101,16 @@
                 "21:30",
                 "02:45"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "ML = past the dairy"
+            ]
         }
     },
     {
         "id": "33",
-        "title": "Mas - Gospođinci",
+        "title": "MAS - Gospođinci",
         "type": "BUS",
         "info": [
             "DT = DO TEMERINA",
@@ -6131,11 +6214,17 @@
                 "20:30",
                 "22:40"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "DT = to Temerin",
+                "T = via Telep in Temerin"
+            ]
         }
     },
     {
         "id": "35",
-        "title": "Žele.stanica - Čenej",
+        "title": "Železnička stanica - Čenej",
         "type": "BUS",
         "info": [
             "ČL = KROZ LIS",
@@ -6235,11 +6324,17 @@
                 "21:15",
                 "23:20"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "ČL = via LIS",
+                "ČLĐ = via LIS, school service"
+            ]
         }
     },
     {
         "id": "41",
-        "title": "Žele.stanica - Rumenka",
+        "title": "Železnička stanica - Rumenka",
         "type": "BUS",
         "info": [],
         "weekday": {
@@ -6307,7 +6402,7 @@
     },
     {
         "id": "42",
-        "title": "Žele.stanica - Kisac",
+        "title": "Železnička stanica - Kisač",
         "type": "BUS",
         "info": [
             "KN = OD KOTEKSPROD.PORED NEOPLANTE",
@@ -6426,11 +6521,19 @@
                 "20:35KR",
                 "02:45KR"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "KN = from Koteksprodukt, past Neoplanta",
+                "KR = via Rumenka",
+                "NK = to Neoplanta and Koteksprodukt",
+                "VID = see note"
+            ]
         }
     },
     {
         "id": "43",
-        "title": "Žele.stanica - Stepanićevo",
+        "title": "Železnička stanica - Stepanovićevo",
         "type": "BUS",
         "info": [
             "KR = KROZ RUMENKU",
@@ -6537,47 +6640,18 @@
                 "23:40TK",
                 "02:30TK"
             ]
-        }
-    },
-    {
-        "id": "51A",
-        "title": "Polasci Za Veternik A",
-        "type": "BUS",
-        "info": [],
-        "weekday": {
-            "starting_points_a": [],
-            "starting_points_b": []
         },
-        "saturday": {
-            "starting_points_a": [],
-            "starting_points_b": []
-        },
-        "sunday": {
-            "starting_points_a": [],
-            "starting_points_b": []
-        }
-    },
-    {
-        "id": "51B",
-        "title": "Polasci Za Veternik B",
-        "type": "BUS",
-        "info": [],
-        "weekday": {
-            "starting_points_a": [],
-            "starting_points_b": []
-        },
-        "saturday": {
-            "starting_points_a": [],
-            "starting_points_b": []
-        },
-        "sunday": {
-            "starting_points_a": [],
-            "starting_points_b": []
+        "info_translations": {
+            "en": [
+                "KR = via Rumenka",
+                "RTK = via Rumenka and Tankosićeva street in Kisač",
+                "TK = via Tankosićeva street in Kisač"
+            ]
         }
     },
     {
         "id": "52",
-        "title": "Žele.stanica - Veternik",
+        "title": "Železnička stanica - Veternik",
         "type": "BUS",
         "info": [],
         "weekday": {
@@ -6731,7 +6805,7 @@
     },
     {
         "id": "53",
-        "title": "Žele.stanica - Futog Stari",
+        "title": "Železnička stanica - Stari Futog",
         "type": "BUS",
         "info": [
             "CG = CENTRALNO GROBLJE"
@@ -6844,11 +6918,16 @@
                 "22:30",
                 "03:10"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "CG = Central Cemetery"
+            ]
         }
     },
     {
         "id": "54",
-        "title": "Žele.stanica - Futog(Grmečka)",
+        "title": "Železnička stanica - Futog (Grmečka)",
         "type": "BUS",
         "info": [
             "\"A\" = AROMA-NE SAOBRAĆA GRMEČKOM",
@@ -6943,11 +7022,19 @@
                 "18:05",
                 "19:45"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "\"A\" = Aroma, does not run along Grmečka",
+                "AZG = from Aroma via Železnička and Grmečka to Novi Sad",
+                "KF = from the canal through Novi Futog",
+                "ZA = and along Železnička to Aroma"
+            ]
         }
     },
     {
         "id": "55",
-        "title": "Žele.stanica - Futog(Braće Bošnjak)",
+        "title": "Železnička stanica - Futog (Braće Bošnjak)",
         "type": "BUS",
         "info": [
             "CG = CENTRALNO GROBLJE",
@@ -7179,11 +7266,18 @@
                 "21:55",
                 "22:50"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "CG = Central Cemetery",
+                "KN = from Koteksprodukt, past Neoplanta",
+                "NK = to Neoplanta and Koteksprodukt"
+            ]
         }
     },
     {
         "id": "56",
-        "title": "Žele.stanica - Begeč",
+        "title": "Železnička stanica - Begeč",
         "type": "BUS",
         "info": [
             "C = DO CENTRA N.SADA",
@@ -7346,11 +7440,18 @@
                 "23:40BB",
                 "03:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "C = to Novi Sad centre",
+                "SF = Stari Futog",
+                "BB = Braće Bošnjak"
+            ]
         }
     },
     {
         "id": "60",
-        "title": "Mas - Sremski Karlovci(Belilo Ii)",
+        "title": "MAS - Sremski Karlovci (Belilo II)",
         "type": "BUS",
         "info": [],
         "weekday": {
@@ -7379,7 +7480,7 @@
     },
     {
         "id": "61",
-        "title": "Mas - Sremski Karlovci(Vinogrdska)",
+        "title": "MAS - Sremski Karlovci (Vinogradarska)",
         "type": "BUS",
         "info": [
             "CKR = KROZ CENTAR KARLOVACA",
@@ -7464,11 +7565,17 @@
                 "22:10",
                 "23:35"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "CKR = via Sremski Karlovci centre",
+                "KD = via Dudara"
+            ]
         }
     },
     {
         "id": "62",
-        "title": "Mas - Sremski Karlovci(Dudara)",
+        "title": "MAS - Sremski Karlovci (Dudara)",
         "type": "BUS",
         "info": [
             "KVG = KROZ VINOGRADARSKU"
@@ -7585,11 +7692,16 @@
                 "23:25",
                 "04:45KVG"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "KVG = via Vinogradarska street"
+            ]
         }
     },
     {
         "id": "63",
-        "title": "Mas - Čortanovci",
+        "title": "MAS - Čortanovci",
         "type": "BUS",
         "info": [],
         "weekday": {
@@ -7637,7 +7749,7 @@
     },
     {
         "id": "64",
-        "title": "Žele.stanica - Bukovac",
+        "title": "Železnička stanica - Bukovac",
         "type": "BUS",
         "info": [],
         "weekday": {
@@ -7810,7 +7922,7 @@
     },
     {
         "id": "68",
-        "title": "Žele.stanica - Sremska Kamenica(Vojinovo)",
+        "title": "Železnička stanica - Sremska Kamenica (Vojinovo)",
         "type": "BUS",
         "info": [
             "IS = KROZ INSTITUT",
@@ -7869,11 +7981,17 @@
                 "17:55",
                 "19:15IS"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "IS = via the Institute",
+                "KP = via Paragovo"
+            ]
         }
     },
     {
         "id": "69",
-        "title": "Žele.stanica - Sremska Kamenica(Čardak)",
+        "title": "Železnička stanica - Sremska Kamenica (Čardak)",
         "type": "BUS",
         "info": [
             "DJS = DJACKI PREKO MOSTA SLOBODE"
@@ -7962,11 +8080,16 @@
                 "18:40",
                 "22:05"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "DJS = school service via Most slobode (Liberty Bridge)"
+            ]
         }
     },
     {
         "id": "71",
-        "title": "Žele.stanica - Sremska Kamenica(Bocke)",
+        "title": "Železnička stanica - Sremska Kamenica (Bocke)",
         "type": "BUS",
         "info": [
             "Č = KROZ ČARDAK",
@@ -8154,11 +8277,19 @@
                 "23:35",
                 "00:05"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Č = via Čardak",
+                "IS = via the Institute",
+                "VMC = via Varadin Bridge and Čardak",
+                "CT = via Čardak and Trandžament"
+            ]
         }
     },
     {
         "id": "72",
-        "title": "Žele.stanica - Sremska Kamenica(Paragovo)",
+        "title": "Železnička stanica - Sremska Kamenica (Paragovo)",
         "type": "BUS",
         "info": [
             "CDJ = KROZ CARDAK DJACKI",
@@ -8298,11 +8429,17 @@
                 "22:15",
                 "23:25"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "CDJ = via Čardak, school service",
+                "IS = via the Institute"
+            ]
         }
     },
     {
         "id": "73",
-        "title": "Žele.stanica - Sremska Kamenica(Mošina Vila)",
+        "title": "Železnička stanica - Sremska Kamenica (Mošina vila)",
         "type": "BUS",
         "info": [
             "IS = KROZ INSTITUT"
@@ -8347,11 +8484,16 @@
                 "11:00",
                 "15:20"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "IS = via the Institute"
+            ]
         }
     },
     {
         "id": "74",
-        "title": "Žele.stanica - Sremska Kamenica(Popovica)",
+        "title": "Železnička stanica - Sremska Kamenica (Popovica)",
         "type": "BUS",
         "info": [
             "IS = KROZ INSTITUT"
@@ -8474,11 +8616,16 @@
                 "21:45",
                 "22:50"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "IS = via the Institute"
+            ]
         }
     },
     {
         "id": "76",
-        "title": "Žele.stanica - Stari Ledinci",
+        "title": "Železnička stanica - Stari Ledinci",
         "type": "BUS",
         "info": [
             "NL = KROZ N.LEDINCE",
@@ -8612,11 +8759,17 @@
                 "22:00",
                 "23:30"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "NL = via Novi Ledinci",
+                "TLB = along the route of line 71 (Bocke)"
+            ]
         }
     },
     {
         "id": "77",
-        "title": "Mas - Stari Rakovac",
+        "title": "MAS - Stari Rakovac",
         "type": "BUS",
         "info": [],
         "weekday": {
@@ -8655,7 +8808,7 @@
     },
     {
         "id": "78",
-        "title": "Mas - Beočin Selo",
+        "title": "MAS - Beočin Selo",
         "type": "BUS",
         "info": [
             "SR = KROZ STARI RAKOVAC"
@@ -8713,11 +8866,16 @@
                 "15:00SR",
                 "18:50SR"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "SR = via Stari Rakovac"
+            ]
         }
     },
     {
         "id": "79",
-        "title": "Mas - Čerević",
+        "title": "MAS - Čerević",
         "type": "BUS",
         "info": [
             "BS = KROZ BEOČIN SELO",
@@ -8821,11 +8979,21 @@
                 "21:50",
                 "23:40DB"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "BS = via Beočin Selo",
+                "DB = to BAS (Beočin cement plant)",
+                "ĐBS = school service via Beočin Selo",
+                "SR = via Stari Rakovac",
+                "BA = to Banoštor",
+                "IB = from Banoštor"
+            ]
         }
     },
     {
         "id": "80",
-        "title": "Mas - Beočin(B.a.s.)",
+        "title": "MAS - Beočin (autobuska stanica)",
         "type": "BUS",
         "info": [],
         "weekday": {
@@ -8856,7 +9024,7 @@
     },
     {
         "id": "81",
-        "title": "Mas - Banoštor",
+        "title": "MAS - Banoštor",
         "type": "BUS",
         "info": [
             "DN = KROZ DUNAV NASELJE DJACKI"
@@ -8884,11 +9052,16 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "DN = via Dunav naselje, school service"
+            ]
         }
     },
     {
         "id": "84",
-        "title": "Mas - Lug",
+        "title": "MAS - Lug",
         "type": "BUS",
         "info": [
             "DB = DO B.A.S.-A",
@@ -8955,11 +9128,19 @@
                 "21:25",
                 "22:50"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "DB = to BAS (Beočin cement plant)",
+                "DN = via Dunav naselje, school service",
+                "GR = via Grabovo",
+                "SV = via Sviloš"
+            ]
         }
     },
     {
         "id": "86",
-        "title": "Mas - Vrdnik",
+        "title": "MAS - Vrdnik",
         "type": "BUS",
         "info": [],
         "weekday": {
