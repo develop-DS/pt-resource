@@ -203,7 +203,11 @@
         "url": "https://subus.rs/sr/servisne-informacije/clanak/izmena-trase-na-liniji-3-i-13/108",
         "title_translations": {
             "en": "CHANGE OF ROUTE ON LINES 3 and 13"
-        }
+        },
+        "lines": [
+            "3",
+            "13"
+        ]
     },
     {
         "date": "22.12.2025.",
@@ -261,7 +265,10 @@
         "url": "https://subus.rs/sr/servisne-informacije/clanak/obavestenje-za-korisnike-javnog-prevoza/58",
         "title_translations": {
             "en": "Notice for public transport users"
-        }
+        },
+        "lines": [
+            "30"
+        ]
     },
     {
         "date": "30.07.2025.",

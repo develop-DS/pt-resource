@@ -351,6 +351,9 @@
                 "00:00NRG"
             ]
         },
+        "title_translations": {
+            "en": "Klisa - City Centre - Liman I"
+        },
         "info_translations": {
             "en": [
                 "GL = Gornje Livade",
@@ -358,9 +361,6 @@
                 "NRG = low-floor bus with ramp, Gornje Livade",
                 "NRJ = low-floor bus with ramp, Jegrička"
             ]
-        },
-        "title_translations": {
-            "en": "Klisa - City Centre - Liman I"
         }
     },
     {
@@ -2417,15 +2417,15 @@
                 "00:00"
             ]
         },
+        "title_translations": {
+            "en": "Podbara - City Centre - Adice"
+        },
         "info_translations": {
             "en": [
                 "D = to Danubius, port zone",
                 "NĐ = to Novitet, school service",
                 "NRD = low-floor bus with ramp, to Danubius"
             ]
-        },
-        "title_translations": {
-            "en": "Podbara - City Centre - Adice"
         }
     },
     {
@@ -2896,14 +2896,14 @@
             "Smer A = 7A (Novo naselje → Železnička stanica → Futoška pijaca → Liman IV)",
             "Smer B = 7B (Novo naselje → Liman IV → Futoška pijaca → Železnička stanica)"
         ],
+        "title_translations": {
+            "en": "Novo naselje - Railway Station - Futoška Market - Liman IV - Novo naselje"
+        },
         "info_translations": {
             "en": [
                 "Direction A = 7A (Novo naselje → Railway Station → Futoška pijaca → Liman IV)",
                 "Direction B = 7B (Novo naselje → Liman IV → Futoška pijaca → Railway Station)"
             ]
-        },
-        "title_translations": {
-            "en": "Novo naselje - Railway Station - Futoška Market - Liman IV - Novo naselje"
         }
     },
     {
@@ -3666,6 +3666,9 @@
             ],
             "starting_points_b": []
         },
+        "title_translations": {
+            "en": "City Centre - Industrial Zone South"
+        },
         "info_translations": {
             "en": [
                 "AL = Albus",
@@ -3675,9 +3678,6 @@
                 "MR = Mašinoremont",
                 "RP = marshalling yard station / car park"
             ]
-        },
-        "title_translations": {
-            "en": "City Centre - Industrial Zone South"
         }
     },
     {
@@ -4019,6 +4019,9 @@
             "Smer A = 11A (Železnička stanica → Bolnica → Liman)",
             "Smer B = 11B (Železnička stanica → Liman → Bolnica)"
         ],
+        "title_translations": {
+            "en": "Railway Station - Hospital - Liman - Railway Station"
+        },
         "info_translations": {
             "en": [
                 "MDJ = to the Medical School, school service",
@@ -4026,9 +4029,6 @@
                 "Direction A = 11A (Railway Station → Hospital → Liman)",
                 "Direction B = 11B (Railway Station → Liman → Hospital)"
             ]
-        },
-        "title_translations": {
-            "en": "Railway Station - Hospital - Liman - Railway Station"
         }
     },
     {
@@ -4700,13 +4700,13 @@
                 "00:00"
             ]
         },
+        "title_translations": {
+            "en": "Detelinara - Liman - University"
+        },
         "info_translations": {
             "en": [
                 "UDJ = Bulevar Evrope – University, school service"
             ]
-        },
-        "title_translations": {
-            "en": "Detelinara - Liman - University"
         }
     },
     {
@@ -5019,6 +5019,9 @@
                 "00:00NRS"
             ]
         },
+        "title_translations": {
+            "en": "City Centre - Sajlovo - Veternik"
+        },
         "info_translations": {
             "en": [
                 "DDJ = from Sajlovo to Detelinara, school service",
@@ -5026,9 +5029,6 @@
                 "NRS = low-floor bus with ramp, Sajlovo",
                 "S = Sajlovo"
             ]
-        },
-        "title_translations": {
-            "en": "City Centre - Sajlovo - Veternik"
         }
     },
     {
@@ -5108,6 +5108,9 @@
                 "22:15KN"
             ]
         },
+        "title_translations": {
+            "en": "City Centre - Industrial Zone North"
+        },
         "info_translations": {
             "en": [
                 "APT = Aptiv, from and to the railway station",
@@ -5115,9 +5118,6 @@
                 "NK = to Neoplanta and Koteksprodukt",
                 "NP = Neoplanta"
             ]
-        },
-        "title_translations": {
-            "en": "City Centre - Industrial Zone North"
         }
     },
     {
@@ -5328,14 +5328,14 @@
             "Smer A = 18A (Novo naselje → Detelinara → Centar → Liman)",
             "Smer B = 18B (Novo naselje → Liman → Centar → Detelinara)"
         ],
+        "title_translations": {
+            "en": "Novo naselje - Detelinara - City Centre - Liman - Novo naselje"
+        },
         "info_translations": {
             "en": [
                 "Direction A = 18A (Novo naselje → Detelinara → Centre → Liman)",
                 "Direction B = 18B (Novo naselje → Liman → Centre → Detelinara)"
             ]
-        },
-        "title_translations": {
-            "en": "Novo naselje - Detelinara - City Centre - Liman - Novo naselje"
         }
     },
     {
@@ -5577,14 +5577,14 @@
                 "23:05"
             ]
         },
+        "title_translations": {
+            "en": "Railway Station - Šangaj"
+        },
         "info_translations": {
             "en": [
                 "NIS = NIS car park",
                 "TET = Termoelektrana-Toplana (power plant)"
             ]
-        },
-        "title_translations": {
-            "en": "Railway Station - Šangaj"
         }
     },
     {
@@ -5682,13 +5682,13 @@
                 "23:00"
             ]
         },
+        "title_translations": {
+            "en": "Railway Station - Kać"
+        },
         "info_translations": {
             "en": [
                 "C = to Novi Sad centre"
             ]
-        },
-        "title_translations": {
-            "en": "Railway Station - Kać"
         }
     },
     {
@@ -5787,14 +5787,14 @@
                 "21:00"
             ]
         },
+        "title_translations": {
+            "en": "Railway Station - Budisava"
+        },
         "info_translations": {
             "en": [
                 "C = to Novi Sad centre",
                 "KA = via Kać"
             ]
-        },
-        "title_translations": {
-            "en": "Railway Station - Budisava"
         }
     },
     {
@@ -5970,6 +5970,9 @@
                 "02:45C"
             ]
         },
+        "title_translations": {
+            "en": "Railway Station - Kovilj"
+        },
         "info_translations": {
             "en": [
                 "AKN = from Albus, Koteksprodukt and Neoplanta",
@@ -5977,9 +5980,6 @@
                 "KA = via Kać",
                 "NKA = to Neoplanta, Koteksprodukt and Albus"
             ]
-        },
-        "title_translations": {
-            "en": "Railway Station - Kovilj"
         }
     },
     {
@@ -6054,13 +6054,13 @@
             "starting_points_a": [],
             "starting_points_b": []
         },
+        "title_translations": {
+            "en": "Intercity Bus Station (MAS) - Bački Jarak"
+        },
         "info_translations": {
             "en": [
                 "ĐK = school service, Kolonija"
             ]
-        },
-        "title_translations": {
-            "en": "Intercity Bus Station (MAS) - Bački Jarak"
         }
     },
     {
@@ -6180,13 +6180,13 @@
                 "02:45"
             ]
         },
+        "title_translations": {
+            "en": "Intercity Bus Station (MAS) - Temerin"
+        },
         "info_translations": {
             "en": [
                 "ML = past the dairy"
             ]
-        },
-        "title_translations": {
-            "en": "Intercity Bus Station (MAS) - Temerin"
         }
     },
     {
@@ -6296,14 +6296,14 @@
                 "22:40"
             ]
         },
+        "title_translations": {
+            "en": "Intercity Bus Station (MAS) - Gospođinci"
+        },
         "info_translations": {
             "en": [
                 "DT = to Temerin",
                 "T = via Telep in Temerin"
             ]
-        },
-        "title_translations": {
-            "en": "Intercity Bus Station (MAS) - Gospođinci"
         }
     },
     {
@@ -6409,14 +6409,14 @@
                 "23:20"
             ]
         },
+        "title_translations": {
+            "en": "Railway Station - Čenej"
+        },
         "info_translations": {
             "en": [
                 "ČL = via LIS",
                 "ČLĐ = via LIS, school service"
             ]
-        },
-        "title_translations": {
-            "en": "Railway Station - Čenej"
         }
     },
     {
@@ -6612,6 +6612,9 @@
                 "02:45KR"
             ]
         },
+        "title_translations": {
+            "en": "Railway Station - Kisač"
+        },
         "info_translations": {
             "en": [
                 "KN = from Koteksprodukt, past Neoplanta",
@@ -6619,9 +6622,6 @@
                 "NK = to Neoplanta and Koteksprodukt",
                 "VID = see note"
             ]
-        },
-        "title_translations": {
-            "en": "Railway Station - Kisač"
         }
     },
     {
@@ -6734,15 +6734,15 @@
                 "02:30TK"
             ]
         },
+        "title_translations": {
+            "en": "Railway Station - Stepanovićevo"
+        },
         "info_translations": {
             "en": [
                 "KR = via Rumenka",
                 "RTK = via Rumenka and Tankosićeva street in Kisač",
                 "TK = via Tankosićeva street in Kisač"
             ]
-        },
-        "title_translations": {
-            "en": "Railway Station - Stepanovićevo"
         }
     },
     {
@@ -7018,13 +7018,13 @@
                 "03:10"
             ]
         },
+        "title_translations": {
+            "en": "Railway Station - Stari Futog"
+        },
         "info_translations": {
             "en": [
                 "CG = Central Cemetery"
             ]
-        },
-        "title_translations": {
-            "en": "Railway Station - Stari Futog"
         }
     },
     {
@@ -7125,6 +7125,9 @@
                 "19:45"
             ]
         },
+        "title_translations": {
+            "en": "Railway Station - Futog (Grmečka)"
+        },
         "info_translations": {
             "en": [
                 "\"A\" = Aroma, does not run along Grmečka",
@@ -7132,9 +7135,6 @@
                 "KF = from the canal through Novi Futog",
                 "ZA = and along Železnička to Aroma"
             ]
-        },
-        "title_translations": {
-            "en": "Railway Station - Futog (Grmečka)"
         }
     },
     {
@@ -7372,15 +7372,15 @@
                 "22:50"
             ]
         },
+        "title_translations": {
+            "en": "Railway Station - Futog (Braće Bošnjak)"
+        },
         "info_translations": {
             "en": [
                 "CG = Central Cemetery",
                 "KN = from Koteksprodukt, past Neoplanta",
                 "NK = to Neoplanta and Koteksprodukt"
             ]
-        },
-        "title_translations": {
-            "en": "Railway Station - Futog (Braće Bošnjak)"
         }
     },
     {
@@ -7549,15 +7549,15 @@
                 "03:00"
             ]
         },
+        "title_translations": {
+            "en": "Railway Station - Begeč"
+        },
         "info_translations": {
             "en": [
                 "C = to Novi Sad centre",
                 "SF = Stari Futog",
                 "BB = Braće Bošnjak"
             ]
-        },
-        "title_translations": {
-            "en": "Railway Station - Begeč"
         }
     },
     {
@@ -7680,14 +7680,14 @@
                 "23:35"
             ]
         },
+        "title_translations": {
+            "en": "Intercity Bus Station (MAS) - Sremski Karlovci (Vinogradarska)"
+        },
         "info_translations": {
             "en": [
                 "CKR = via Sremski Karlovci centre",
                 "KD = via Dudara"
             ]
-        },
-        "title_translations": {
-            "en": "Intercity Bus Station (MAS) - Sremski Karlovci (Vinogradarska)"
         }
     },
     {
@@ -7810,13 +7810,13 @@
                 "04:45KVG"
             ]
         },
+        "title_translations": {
+            "en": "Intercity Bus Station (MAS) - Sremski Karlovci (Dudara)"
+        },
         "info_translations": {
             "en": [
                 "KVG = via Vinogradarska street"
             ]
-        },
-        "title_translations": {
-            "en": "Intercity Bus Station (MAS) - Sremski Karlovci (Dudara)"
         }
     },
     {
@@ -8108,14 +8108,14 @@
                 "19:15IS"
             ]
         },
+        "title_translations": {
+            "en": "Railway Station - Sremska Kamenica (Vojinovo)"
+        },
         "info_translations": {
             "en": [
                 "IS = via the Institute",
                 "KP = via Paragovo"
             ]
-        },
-        "title_translations": {
-            "en": "Railway Station - Sremska Kamenica (Vojinovo)"
         }
     },
     {
@@ -8210,13 +8210,13 @@
                 "22:05"
             ]
         },
+        "title_translations": {
+            "en": "Railway Station - Sremska Kamenica (Čardak)"
+        },
         "info_translations": {
             "en": [
                 "DJS = school service via Most slobode (Liberty Bridge)"
             ]
-        },
-        "title_translations": {
-            "en": "Railway Station - Sremska Kamenica (Čardak)"
         }
     },
     {
@@ -8410,6 +8410,9 @@
                 "00:05"
             ]
         },
+        "title_translations": {
+            "en": "Railway Station - Sremska Kamenica (Bocke)"
+        },
         "info_translations": {
             "en": [
                 "Č = via Čardak",
@@ -8417,9 +8420,6 @@
                 "VMC = via Varadin Bridge and Čardak",
                 "CT = via Čardak and Trandžament"
             ]
-        },
-        "title_translations": {
-            "en": "Railway Station - Sremska Kamenica (Bocke)"
         }
     },
     {
@@ -8565,14 +8565,14 @@
                 "23:25"
             ]
         },
+        "title_translations": {
+            "en": "Railway Station - Sremska Kamenica (Paragovo)"
+        },
         "info_translations": {
             "en": [
                 "CDJ = via Čardak, school service",
                 "IS = via the Institute"
             ]
-        },
-        "title_translations": {
-            "en": "Railway Station - Sremska Kamenica (Paragovo)"
         }
     },
     {
@@ -8623,13 +8623,13 @@
                 "15:20"
             ]
         },
+        "title_translations": {
+            "en": "Railway Station - Sremska Kamenica (Mošina vila)"
+        },
         "info_translations": {
             "en": [
                 "IS = via the Institute"
             ]
-        },
-        "title_translations": {
-            "en": "Railway Station - Sremska Kamenica (Mošina vila)"
         }
     },
     {
@@ -8758,13 +8758,13 @@
                 "22:50"
             ]
         },
+        "title_translations": {
+            "en": "Railway Station - Sremska Kamenica (Popovica)"
+        },
         "info_translations": {
             "en": [
                 "IS = via the Institute"
             ]
-        },
-        "title_translations": {
-            "en": "Railway Station - Sremska Kamenica (Popovica)"
         }
     },
     {
@@ -8904,14 +8904,14 @@
                 "23:30"
             ]
         },
+        "title_translations": {
+            "en": "Railway Station - Stari Ledinci"
+        },
         "info_translations": {
             "en": [
                 "NL = via Novi Ledinci",
                 "TLB = along the route of line 71 (Bocke)"
             ]
-        },
-        "title_translations": {
-            "en": "Railway Station - Stari Ledinci"
         }
     },
     {
@@ -9017,13 +9017,13 @@
                 "18:50SR"
             ]
         },
+        "title_translations": {
+            "en": "Intercity Bus Station (MAS) - Beočin Selo"
+        },
         "info_translations": {
             "en": [
                 "SR = via Stari Rakovac"
             ]
-        },
-        "title_translations": {
-            "en": "Intercity Bus Station (MAS) - Beočin Selo"
         }
     },
     {
@@ -9133,6 +9133,9 @@
                 "23:40DB"
             ]
         },
+        "title_translations": {
+            "en": "Intercity Bus Station (MAS) - Čerević"
+        },
         "info_translations": {
             "en": [
                 "BS = via Beočin Selo",
@@ -9142,9 +9145,6 @@
                 "BA = to Banoštor",
                 "IB = from Banoštor"
             ]
-        },
-        "title_translations": {
-            "en": "Intercity Bus Station (MAS) - Čerević"
         }
     },
     {
@@ -9212,13 +9212,13 @@
             "starting_points_a": [],
             "starting_points_b": []
         },
+        "title_translations": {
+            "en": "Intercity Bus Station (MAS) - Banoštor"
+        },
         "info_translations": {
             "en": [
                 "DN = via Dunav naselje, school service"
             ]
-        },
-        "title_translations": {
-            "en": "Intercity Bus Station (MAS) - Banoštor"
         }
     },
     {
@@ -9291,6 +9291,9 @@
                 "22:50"
             ]
         },
+        "title_translations": {
+            "en": "Intercity Bus Station (MAS) - Lug"
+        },
         "info_translations": {
             "en": [
                 "DB = to BAS (Beočin cement plant)",
@@ -9298,9 +9301,6 @@
                 "GR = via Grabovo",
                 "SV = via Sviloš"
             ]
-        },
-        "title_translations": {
-            "en": "Intercity Bus Station (MAS) - Lug"
         }
     },
     {

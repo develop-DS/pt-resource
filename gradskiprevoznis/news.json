@@ -34,7 +34,11 @@
         },
         "title_translations": {
             "en": "Timetable change on line 21 PAS Niš - Gornja Studena from Tuesday, November 24, 2026"
-        }
+        },
+        "lines": [
+            "21",
+            "21L"
+        ]
     },
     {
         "date": "9. novembar 2026.",
@@ -157,7 +161,10 @@
         },
         "title_translations": {
             "en": "Change of timetable on line no. 4 Bubanj-Čalija from 01.11.2026."
-        }
+        },
+        "lines": [
+            "4"
+        ]
     },
     {
         "date": "28. oktobar 2026.",
@@ -335,6 +342,9 @@
         },
         "title_translations": {
             "en": "Change of timetable on line number 8 Gabrovačka reka-Novo groblje from Monday 10/19/2026"
-        }
+        },
+        "lines": [
+            "8"
+        ]
     }
 ]

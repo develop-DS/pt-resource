@@ -2331,14 +2331,14 @@
             ]
         },
         "type": "BUS",
+        "title_translations": {
+            "en": "Railway Station - Bulevar Svetog Pantelejmona"
+        },
         "info_translations": {
             "en": [
                 "* - runs from the Railway Station to T.K. Alexandra",
                 "** - runs from T.K. Aleksandar to Somborska"
             ]
-        },
-        "title_translations": {
-            "en": "Railway Station - Bulevar Svetog Pantelejmona"
         }
     },
     {
@@ -2889,6 +2889,9 @@
             ]
         },
         "type": "BUS",
+        "title_translations": {
+            "en": "Railway Station - Duvanište - Duvanište"
+        },
         "info_translations": {
             "en": [
                 "* - departures marked with an asterisk travel to SKOPSKA",
@@ -2896,9 +2899,6 @@
                 "*** - runs from Railway Station to King Aleksandar Square",
                 "**** - runs from Trg Kralja Aleksandra to Duvanište"
             ]
-        },
-        "title_translations": {
-            "en": "Railway Station - Duvanište - Duvanište"
         }
     },
     {
@@ -6698,11 +6698,8 @@
     },
     {
         "id": "34",
-        "title": "Aerodrom - Autobuska stanica - Železnička stanica - Aerodrom - Železnička stanica - Autobuska stanica",
+        "title": "Aerodrom - Autobuska stanica - Železnička stanica - Aerodrom",
         "info": [
-            "34 - KRUŽNA LINIJA SMER A",
-            "AERODROM-Autobuska stanica-Železnička stanica-Palilulska pijaca-Gradska bolnica-Trošarina-Merkator-Knjaževačka-Tehnički fakulteti-AERODROM",
-            "34A",
             "* - polasci u povratku na Aerodrom svraćaju ulicom Vazduhoplovaca prilaz 1 do industrijske zone",
             "** - polasci u polasku sa Aerodroma svraćaju ulicom Vazduhoplovaca prilaz 1 do industrijske zone",
             "Besplatna vožnja (sav gradski prevoz u Nišu je besplatan)",
@@ -6938,11 +6935,11 @@
             ]
         },
         "type": "BUS",
+        "title_translations": {
+            "en": "Airport - Bus Station - Railway Station - Airport"
+        },
         "info_translations": {
             "en": [
-                "34 - CIRCULAR LINE DIRECTION A",
-                "AERODROM-Autobuska stanica-Železnička stanica-Palilulska pijaca-Gradska bolnica-Trošarina-Merkator-Knjaževačka-Tehnički fakulteti-AERODROM",
-                "34A",
                 "* - departures on the way back to the Airport stop at Vazduhoplovaca Street, approach 1 to the industrial zone",
                 "** - departures departing from the Airport stop at Vazduhoplovaca street, approach 1 to the industrial zone",
                 "Free ride (all city transport in Niš is free)",
@@ -6951,9 +6948,6 @@
                 "To the airport from the bus or railway station: direction B (34B)",
                 "The Aerodrom stop is next to the passenger terminal"
             ]
-        },
-        "title_translations": {
-            "en": "Airport - Bus Station - Railway Station - Airport - Railway Station - Bus Station"
         }
     },
     {

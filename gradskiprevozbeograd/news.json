@@ -67,7 +67,22 @@
         "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/1161",
         "title_translations": {
             "en": "Information about the change in the mode of operation of public transport lines during the execution of works in Bulevar Mihajla Pupina Street - Phase 1"
-        }
+        },
+        "lines": [
+            "16",
+            "17",
+            "73",
+            "85",
+            "88",
+            "610",
+            "611",
+            "82",
+            "83",
+            "706N",
+            "707N",
+            "613",
+            "711"
+        ]
     },
     {
         "date": "07/05/2026 - 31/12/2026",
@@ -143,7 +158,14 @@
         "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/962",
         "title_translations": {
             "en": "Information about the change in the mode of operation of public transport lines during the execution of works in Banatska Street"
-        }
+        },
+        "lines": [
+            "85",
+            "103",
+            "105L",
+            "112",
+            "612"
+        ]
     },
     {
         "date": "17/11/2026 - 31/12/2026",
@@ -253,7 +275,15 @@
         "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/1151",
         "title_translations": {
             "en": "Information about the change in the mode of operation of public transport lines during the construction of the \"Sremčica\" turnpike"
-        }
+        },
+        "lines": [
+            "511",
+            "511N",
+            "551",
+            "560A",
+            "560",
+            "5538"
+        ]
     },
     {
         "date": "14/11/2026 - 16/12/2026",
@@ -333,7 +363,12 @@
         "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/1160",
         "title_translations": {
             "en": "Information about the change in the mode of operation of public transport lines during the works on the Road to the Airport"
-        }
+        },
+        "lines": [
+            "A1",
+            "600",
+            "607"
+        ]
     },
     {
         "date": "30/11/2026 - 21/02/2027",
@@ -391,7 +426,17 @@
         "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/1159",
         "title_translations": {
             "en": "Information about the change in the mode of operation of the lines during the works in Karađorđeva Street - Phase 3"
-        }
+        },
+        "lines": [
+            "EKO2",
+            "2L",
+            "2A",
+            "51",
+            "511",
+            "601",
+            "51N",
+            "601N"
+        ]
     },
     {
         "date": "12/10/2026 - 31/12/2026",
@@ -437,7 +482,11 @@
         "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/1133",
         "title_translations": {
             "en": "Information about the change in the mode of operation of public transport lines during the execution of works in Surčinska Street - Section 4"
-        }
+        },
+        "lines": [
+            "71",
+            "603"
+        ]
     },
     {
         "date": "03/10/2026 - 30/04/2027",
@@ -495,7 +544,12 @@
         "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/1121",
         "title_translations": {
             "en": "Information about the change in the mode of operation of public transport lines during the works on the reconstruction of the road bridge in the settlement of Grabovac (GO Obrenovac)"
-        }
+        },
+        "lines": [
+            "860G",
+            "977A",
+            "860U1"
+        ]
     },
     {
         "date": "30/09/2026 - 13/12/2026",
@@ -565,7 +619,13 @@
         "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/1119",
         "title_translations": {
             "en": "Information about the change in the mode of operation of public transport lines during the execution of works in Teodora Herzla Street"
-        }
+        },
+        "lines": [
+            "15",
+            "18",
+            "78",
+            "15N"
+        ]
     },
     {
         "date": "23/09/2026 - 15/12/2026",
@@ -647,7 +707,31 @@
         "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/1108",
         "title_translations": {
             "en": "Information about the change in the mode of operation of public transport lines during the reconstruction of the bridge structure in Đorđa Stanojevića Street"
-        }
+        },
+        "lines": [
+            "EKO1",
+            "7L",
+            "9L",
+            "7A",
+            "600",
+            "18N",
+            "460",
+            "460A",
+            "465",
+            "465A",
+            "466A",
+            "493",
+            "493A",
+            "493B",
+            "494A",
+            "499",
+            "581",
+            "581A",
+            "581E",
+            "4414A",
+            "493N",
+            "860I"
+        ]
     },
     {
         "date": "08/09/2026 - 31/12/2026",
@@ -687,7 +771,12 @@
         "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/1094",
         "title_translations": {
             "en": "Information about the change in the mode of operation of public transport lines during the execution of works in Kraljice Marije Street"
-        }
+        },
+        "lines": [
+            "EKO1",
+            "32",
+            "66"
+        ]
     },
     {
         "date": "26/10/2026 - 31/12/2026",
@@ -715,7 +804,10 @@
         "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/1143",
         "title_translations": {
             "en": "Information on the change of mode of operation of public transport line no. 76"
-        }
+        },
+        "lines": [
+            "76"
+        ]
     },
     {
         "date": "22/09/2026 - 01/04/2027",
@@ -743,7 +835,26 @@
         "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/1109",
         "title_translations": {
             "en": "Information on the change of mode of operation of public transport lines during the execution of works on the state road IIA-147"
-        }
+        },
+        "lines": [
+            "4101",
+            "4102",
+            "4105",
+            "4106",
+            "4111",
+            "4112",
+            "4112A",
+            "4112B",
+            "4113",
+            "4113A",
+            "4113B",
+            "4113V",
+            "4121",
+            "4121A",
+            "4195",
+            "41021",
+            "41022"
+        ]
     },
     {
         "date": "01/09/2026 - 31/12/2026",
@@ -819,7 +930,11 @@
         "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/1090",
         "title_translations": {
             "en": "Information about the change in the mode of operation of public transport lines during the execution of works in Vojvođanska Street"
-        }
+        },
+        "lines": [
+            "604",
+            "605"
+        ]
     },
     {
         "date": "29/08/2026 - 31/03/2027",
@@ -865,7 +980,11 @@
         "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/1083",
         "title_translations": {
             "en": "Information about the change in the mode of operation of public transport lines during the works on the extension of Jurija Gagarina Street towards the Miloš Veliki highway"
-        }
+        },
+        "lines": [
+            "9A",
+            "89"
+        ]
     },
     {
         "date": "09/06/2026 - 02/09/2027",
@@ -911,7 +1030,11 @@
         "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/996",
         "title_translations": {
             "en": "Information about the change in the mode of operation of public transport lines during the execution of the new phase of works in the area of ​​Zemunski put street"
-        }
+        },
+        "lines": [
+            "9A",
+            "60"
+        ]
     },
     {
         "date": "21/04/2026 - 10/02/2027",
@@ -1005,7 +1128,14 @@
         "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/951",
         "title_translations": {
             "en": "Information about the change in the mode of operation of public transport lines during the construction of the tunnel connection from Karađorđeva Street to Dunavska padina - Phase 1"
-        }
+        },
+        "lines": [
+            "33",
+            "48",
+            "58",
+            "96",
+            "44"
+        ]
     },
     {
         "date": "01/08/2026 - 31/12/2026",
@@ -1039,7 +1169,10 @@
         "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/1073",
         "title_translations": {
             "en": "Information on the change of mode of operation of public transport lines no. 860U due to damage to the bridge above the canal in the street of Gola Bara in the settlement of Ušće - Municipality of Obrenovac"
-        }
+        },
+        "lines": [
+            "860U"
+        ]
     },
     {
         "date": "02/11/2024 - 02/09/2027",
@@ -1055,7 +1188,12 @@
         "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/617",
         "title_translations": {
             "en": "Information about the change in the traffic regime and the mode of operation of public transport lines during the works on the removal of the Old Sava Bridge"
-        }
+        },
+        "lines": [
+            "9A",
+            "78",
+            "83"
+        ]
     },
     {
         "date": "20/12/2024 - 31/05/2027",
@@ -1083,6 +1221,14 @@
         "url": "https://www.bgprevoz.rs/linije/aktuelne-izmene/649",
         "title_translations": {
             "en": "Information about the cancellation of the \"Savski trg (Savska)\" stop during the reconstruction of the Post Office building in Savska Street"
-        }
+        },
+        "lines": [
+            "36",
+            "51",
+            "511",
+            "601",
+            "581N",
+            "860N"
+        ]
     }
 ]

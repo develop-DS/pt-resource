@@ -318,6 +318,9 @@
                 "22:45"
             ]
         },
+        "title_translations": {
+            "en": "Trg Slavija - Nikola Tesla Airport"
+        },
         "info_translations": {
             "en": [
                 "Valid from: 01-09-2024",
@@ -325,9 +328,6 @@
                 "Not free: 400 RSD, pay the driver, cash only",
                 "The ride to the airport takes about 30 min"
             ]
-        },
-        "title_translations": {
-            "en": "Trg Slavija - Nikola Tesla Airport"
         }
     },
     {
@@ -624,6 +624,11 @@
                 "23:00",
                 "23:45"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -878,6 +883,11 @@
         },
         "title_translations": {
             "en": "Beograd (jug) - University Clinical Centre of Serbia - Beograd (jug)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 29-04-2026"
+            ]
         }
     },
     {
@@ -1117,6 +1127,11 @@
                 "21:55"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-10-2026"
+            ]
         }
     },
     {
@@ -1575,6 +1590,11 @@
                 "23:25",
                 "23:50"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from 28-06-2026 to 21-02-2027"
+            ]
         }
     },
     {
@@ -1851,6 +1871,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 30-10-2024"
+            ]
         }
     },
     {
@@ -2404,6 +2429,11 @@
                 "23:15",
                 "23:30",
                 "23:45"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
             ]
         }
     },
@@ -3085,12 +3115,17 @@
                 "23:25",
                 "23:45"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-05-2025"
+            ]
         }
     },
     {
         "id": "5",
         "type": "TRA",
-        "title": "Kalemegdan /Donji grad/ - Ustanička",
+        "title": "Kalemegdan (Donji grad) - Ustanička",
         "info": [
             "Važi od: 01-09-2026"
         ],
@@ -3630,6 +3665,11 @@
                 "23:22",
                 "23:40"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -4106,12 +4146,17 @@
                 "23:00",
                 "23:35"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-05-2025"
+            ]
         }
     },
     {
         "id": "E6",
         "type": "EKO",
-        "title": "Mirijevo 4 - Novi Beograd /Blok 45/",
+        "title": "Mirijevo 4 - Novi Beograd (Blok 45)",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -4314,6 +4359,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -4672,12 +4722,17 @@
                 "23:30"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from 30-05-2026 to 31-12-2026"
+            ]
         }
     },
     {
         "id": "7L",
         "type": "TRA",
-        "title": "Ustanička - Pogon \"Sava\"",
+        "title": "Ustanička - Pogon „Sava“",
         "info": [
             "Važi od: 01-09-2026 do 31-12-2026"
         ],
@@ -5542,6 +5597,11 @@
                 "23:15",
                 "23:35"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from 01-09-2026 to 31-12-2026"
+            ]
         }
     },
     {
@@ -5881,6 +5941,11 @@
                 "22:38",
                 "23:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -6170,12 +6235,17 @@
                 "23:55"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from 09-06-2026 to 02-09-2027"
+            ]
         }
     },
     {
         "id": "9L",
         "type": "TRA",
-        "title": "Banjica - Pogon \"Sava\"",
+        "title": "Banjica - Pogon „Sava“",
         "info": [
             "Važi od: 01-09-2026 do 31-12-2026"
         ],
@@ -6812,12 +6882,17 @@
                 "23:10",
                 "23:30"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from 01-09-2026 to 31-12-2026"
+            ]
         }
     },
     {
         "id": "E9",
         "type": "EKO",
-        "title": "Kumodraž - Studentski Trg",
+        "title": "Kumodraž - Studentski trg",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -6982,12 +7057,17 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
         "id": "10",
         "type": "TRA",
-        "title": "Kalemegdan /Donji grad/ - Banjica",
+        "title": "Kalemegdan (Donji grad) - Banjica",
         "info": [
             "Važi od: 01-09-2026"
         ],
@@ -7430,6 +7510,11 @@
                 "23:05",
                 "23:22",
                 "23:40"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
             ]
         }
     },
@@ -8057,6 +8142,11 @@
                 "23:25",
                 "23:50"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -8399,12 +8489,17 @@
                 "22:49",
                 "23:10"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
         "id": "15",
         "type": "BUS",
-        "title": "Zemun /Novi grad/ - Zeleni venac - Zemun /Novi grad/",
+        "title": "Zemun (Novi grad) - Zeleni venac - Zemun (Novi grad)",
         "info": [
             "Važi od: 12-10-2026 do 13-12-2026"
         ],
@@ -8854,12 +8949,17 @@
                 "23:30"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from 12-10-2026 to 13-12-2026"
+            ]
         }
     },
     {
         "id": "15N",
         "type": "BUS",
-        "title": "Trg Republike - Zemun/Novi Grad/ - Železnička stanica \"Zemun polje\"",
+        "title": "Trg republike - Zemun (Novi grad) - Železnička stanica „Zemun polje“",
         "info": [
             "Važi od: 01-09-2025"
         ],
@@ -8894,13 +8994,18 @@
             ]
         },
         "title_translations": {
-            "en": "Trg Republike - Zemun/Novi Grad/ - Zemun Polje Railway Station"
+            "en": "Trg republike - Zemun (Novi grad) - Zemun Polje Railway Station"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
         "id": "16",
         "type": "BUS",
-        "title": "Karaburma 2 - Novi Beograd /Paviljoni/",
+        "title": "Karaburma 2 - Novi Beograd (Paviljoni)",
         "info": [
             "Važi od: 01-05-2026"
         ],
@@ -9749,12 +9854,17 @@
                 "23:24",
                 "23:40"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-05-2026"
+            ]
         }
     },
     {
         "id": "17",
         "type": "BUS",
-        "title": "Konjarnik - Zemun /Gornji grad/",
+        "title": "Konjarnik - Zemun (Gornji grad)",
         "info": [
             "Važi od: 12-05-2025"
         ],
@@ -10570,12 +10680,17 @@
                 "23:15",
                 "23:30"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 12-05-2025"
+            ]
         }
     },
     {
         "id": "18",
         "type": "BUS",
-        "title": "Medaković 3 - Zemun /Bačka/",
+        "title": "Medaković 3 - Zemun (Bačka)",
         "info": [
             "Važi od: 12-05-2025"
         ],
@@ -11227,6 +11342,11 @@
                 "22:45",
                 "23:15"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 12-05-2025"
+            ]
         }
     },
     {
@@ -11264,6 +11384,11 @@
             "starting_points_b": [
                 "01:30",
                 "03:30"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
             ]
         }
     },
@@ -11530,6 +11655,11 @@
                 "21:40",
                 "22:10",
                 "22:40"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
             ]
         }
     },
@@ -11921,6 +12051,11 @@
                 "22:55",
                 "23:25",
                 "23:55"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 07-10-2024"
             ]
         }
     },
@@ -12399,6 +12534,11 @@
                 "22:14",
                 "22:40",
                 "23:10"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-12-2025"
             ]
         }
     },
@@ -12947,6 +13087,11 @@
                 "23:05",
                 "23:25",
                 "23:45"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
             ]
         }
     },
@@ -13776,12 +13921,17 @@
                 "23:30",
                 "23:45"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
         "id": "24",
         "type": "BUS",
-        "title": "Dorćol /SRC Milan Gale Muškatirović/ - Neimar",
+        "title": "Dorćol (SRC Milan Gale Muškatirović) - Neimar",
         "info": [
             "Važi od: 01-12-2024"
         ],
@@ -14098,6 +14248,11 @@
                 "22:44",
                 "23:09",
                 "23:34"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-12-2024"
             ]
         }
     },
@@ -14769,12 +14924,17 @@
                 "23:20",
                 "23:45"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-05-2025"
+            ]
         }
     },
     {
         "id": "25P",
         "type": "BUS",
-        "title": "Mirijevo 4 - Kumodraž /Stepina kuća/",
+        "title": "Mirijevo 4 - Kumodraž (Stepina kuća)",
         "info": [
             "Važi od: 01-05-2025"
         ],
@@ -15255,12 +15415,17 @@
                 "23:20",
                 "23:50"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-05-2025"
+            ]
         }
     },
     {
         "id": "26",
         "type": "BUS",
-        "title": "Dorćol /Dunavska/ - Naselje Braće Jerković",
+        "title": "Dorćol (Dunavska) - Naselje Braće Jerković",
         "info": [
             "Važi od: 04-05-2026"
         ],
@@ -16237,12 +16402,17 @@
                 "23:05",
                 "23:20"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 04-05-2026"
+            ]
         }
     },
     {
         "id": "26N",
         "type": "BUS",
-        "title": "Dorćol/Dunavska/ - Braće Jerković",
+        "title": "Dorćol (Dunavska) - Braće Jerković",
         "info": [
             "Važi od: 01-09-2026"
         ],
@@ -16299,12 +16469,17 @@
                 "03:25",
                 "04:00*"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
         "id": "27",
         "type": "BUS",
-        "title": "Trg Republike - Mirijevo 3",
+        "title": "Trg republike - Mirijevo 3",
         "info": [
             "Važi od: 01-10-2025"
         ],
@@ -17144,6 +17319,11 @@
                 "23:30",
                 "23:45"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-10-2025"
+            ]
         }
     },
     {
@@ -17911,12 +18091,17 @@
                 "23:30",
                 "23:50"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-04-2026"
+            ]
         }
     },
     {
         "id": "27N",
         "type": "BUS",
-        "title": "Trg Republike - Mirijevo 3",
+        "title": "Trg republike - Mirijevo 3",
         "info": [
             "Važi od: 01-02-2026"
         ],
@@ -17973,12 +18158,17 @@
                 "02:55",
                 "03:25"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-02-2026"
+            ]
         }
     },
     {
         "id": "28",
         "type": "TRO",
-        "title": "Studentski Trg - Zvezdara",
+        "title": "Studentski trg - Zvezdara",
         "info": [
             "Važi od: 06-04-2026"
         ],
@@ -18760,12 +18950,17 @@
                 "23:49",
                 "23:55"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 06-04-2026"
+            ]
         }
     },
     {
         "id": "29",
         "type": "TRO",
-        "title": "Studentski Trg - Medaković 3",
+        "title": "Studentski trg - Medaković 3",
         "info": [
             "Važi od: 01-09-2025"
         ],
@@ -20080,12 +20275,17 @@
                 "23:36",
                 "23:48"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
         "id": "29N",
         "type": "BUS",
-        "title": "Studentski Trg - Medaković 3",
+        "title": "Studentski trg - Medaković 3",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -20126,6 +20326,11 @@
                 "00:40",
                 "01:40",
                 "02:40"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
             ]
         }
     },
@@ -20470,6 +20675,11 @@
                 "22:10",
                 "22:35",
                 "23:00"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 19-10-2024"
             ]
         }
     },
@@ -21546,12 +21756,17 @@
                 "23:15",
                 "23:30"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2024"
+            ]
         }
     },
     {
         "id": "31N",
         "type": "BUS",
-        "title": "Studentski Trg - Konjarnik",
+        "title": "Studentski trg - Konjarnik",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -21589,6 +21804,11 @@
                 "00:40",
                 "01:40",
                 "02:40"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
             ]
         }
     },
@@ -22210,12 +22430,17 @@
                 "22:50",
                 "23:15"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 17-03-2025"
+            ]
         }
     },
     {
         "id": "32E",
         "type": "BUS",
-        "title": "Trg Republike - Višnjica",
+        "title": "Trg republike - Višnjica",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -22286,12 +22511,17 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
         "id": "32N",
         "type": "BUS",
-        "title": "Trg Republike - Višnjica",
+        "title": "Trg republike - Višnjica",
         "info": [
             "Važi od: 17-08-2026"
         ],
@@ -22329,6 +22559,11 @@
                 "00:35",
                 "01:45",
                 "02:45"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 17-08-2026"
             ]
         }
     },
@@ -23264,12 +23499,17 @@
                 "23:30",
                 "23:45"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 14-10-2024"
+            ]
         }
     },
     {
         "id": "33N",
         "type": "BUS",
-        "title": "Studentski Trg - Kumodraž",
+        "title": "Studentski trg - Kumodraž",
         "info": [
             "Važi od: 01-09-2025"
         ],
@@ -23307,6 +23547,11 @@
                 "00:35",
                 "01:35",
                 "02:35"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
             ]
         }
     },
@@ -23617,12 +23862,17 @@
                 "22:10",
                 "22:45"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-10-2024"
+            ]
         }
     },
     {
         "id": "35",
         "type": "BUS",
-        "title": "Novi Beograd (Blok 20) - Lešće /groblje/",
+        "title": "Novi Beograd (Blok 20) - Lešće (groblje)",
         "info": [
             "Važi od: 01-06-2026"
         ],
@@ -24313,6 +24563,11 @@
         },
         "title_translations": {
             "en": "Novi Beograd (Blok 20) - Lešće (Cemetery)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2026"
+            ]
         }
     },
     {
@@ -24750,6 +25005,11 @@
         },
         "title_translations": {
             "en": "Belgrade Centre Railway Station - Belgrade Centre Railway Station"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 29-04-2026"
+            ]
         }
     },
     {
@@ -25420,12 +25680,17 @@
         },
         "title_translations": {
             "en": "Pančevački most Railway Station - Kneževac"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 08-11-2026"
+            ]
         }
     },
     {
         "id": "37N",
         "type": "BUS",
-        "title": "Trg Republike - Kneževac",
+        "title": "Trg republike - Kneževac",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -25463,6 +25728,11 @@
                 "00:35",
                 "01:45",
                 "02:55"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
             ]
         }
     },
@@ -25829,6 +26099,11 @@
                 "23:05",
                 "23:45"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-01-2026"
+            ]
         }
     },
     {
@@ -26050,6 +26325,11 @@
         },
         "title_translations": {
             "en": "Pogon Kosmaj - Belgrade Centre Railway Station"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -26749,6 +27029,11 @@
                 "22:22",
                 "22:40",
                 "23:00"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 07-10-2024"
             ]
         }
     },
@@ -27460,6 +27745,11 @@
                 "23:10",
                 "23:30",
                 "23:50"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 06-04-2026"
             ]
         }
     },
@@ -28582,6 +28872,11 @@
                 "23:30",
                 "23:50"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-12-2025"
+            ]
         }
     },
     {
@@ -28853,12 +29148,17 @@
                 "23:05"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
         "id": "43",
         "type": "BUS",
-        "title": "Trg Republike - Kotež",
+        "title": "Trg republike - Kotež",
         "info": [
             "Važi od: 01-09-2026"
         ],
@@ -29611,12 +29911,17 @@
                 "22:55",
                 "23:10"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
         "id": "44",
         "type": "BUS",
-        "title": "Topčidersko brdo /Senjak/ - Železnička stanica Dunav",
+        "title": "Topčidersko brdo (Senjak) - Železnička stanica Dunav",
         "info": [
             "* polasci saobraćaju na trasi Topčideresko brdo /Senjak/ - \"Luka Beograd\" - Viline vode - ŽS Dunav Stanica\nVaži od: 16-09-2023"
         ],
@@ -29854,13 +30159,18 @@
             ]
         },
         "title_translations": {
-            "en": "Topčidersko brdo /Senjak/ - Dunav Railway Station"
+            "en": "Topčidersko brdo (Senjak) - Dunav Railway Station"
+        },
+        "info_translations": {
+            "en": [
+                "* departures run on the route Topčideresko brdo /Senjak/ - \"Luka Beograd\" - Viline vode - ŽS Dunav Stanica\nValid from: 16-09-2023"
+            ]
         }
     },
     {
         "id": "45",
         "type": "BUS",
-        "title": "Blok 44 - Zemun /Novi grad/",
+        "title": "Blok 44 - Zemun (Novi grad)",
         "info": [
             "Važi od: 30-09-2024"
         ],
@@ -30629,6 +30939,11 @@
                 "22:15",
                 "22:35",
                 "23:00"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 30-09-2024"
             ]
         }
     },
@@ -31504,6 +31819,11 @@
                 "23:20",
                 "23:40"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -32318,12 +32638,17 @@
         },
         "title_translations": {
             "en": "Birčaninova - Resnik Railway Station"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 07-10-2024"
+            ]
         }
     },
     {
         "id": "47N",
         "type": "BUS",
-        "title": "Trg Republike - Resnik /Železnička Stanica/",
+        "title": "Trg republike - Resnik (Železnička stanica)",
         "info": [
             "* polasci saobraćaju na trasi Trg Slavija - Resnik /Železnička Stanica/\nVaži od: 16-09-2023"
         ],
@@ -32370,7 +32695,12 @@
             ]
         },
         "title_translations": {
-            "en": "Trg Republike - Resnik (Railway Station)"
+            "en": "Trg republike - Resnik (Railway Station)"
+        },
+        "info_translations": {
+            "en": [
+                "* departures run on the route Trg Slavija - Resnik /Železnička Stanica/\nValid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -33281,6 +33611,11 @@
         },
         "title_translations": {
             "en": "Pančevački most Railway Station - Miljakovac 3"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 07-10-2024"
+            ]
         }
     },
     {
@@ -33765,6 +34100,11 @@
                 "22:20",
                 "22:40",
                 "23:00"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 12-08-2025"
             ]
         }
     },
@@ -34807,6 +35147,11 @@
                 "23:35",
                 "23:50"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 15-06-2025"
+            ]
         }
     },
     {
@@ -35364,12 +35709,17 @@
                 "23:25",
                 "23:45"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 15-06-2025"
+            ]
         }
     },
     {
         "id": "51N",
         "type": "BUS",
-        "title": "Trg Republike - Bele Vode",
+        "title": "Trg republike - Bele Vode",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -35407,6 +35757,11 @@
                 "01:00",
                 "02:30",
                 "03:30"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
             ]
         }
     },
@@ -36202,6 +36557,11 @@
                 "23:30",
                 "23:45"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
@@ -36864,6 +37224,11 @@
                 "23:20",
                 "23:40"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
@@ -37065,6 +37430,11 @@
                 "21:50",
                 "22:35",
                 "23:20"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 15-06-2025"
             ]
         }
     },
@@ -37591,6 +37961,11 @@
                 "22:30",
                 "23:00",
                 "23:30"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-05-2025"
             ]
         }
     },
@@ -38511,12 +38886,17 @@
                 "23:20",
                 "23:35"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-05-2025"
+            ]
         }
     },
     {
         "id": "56N",
         "type": "BUS",
-        "title": "Trg Republike - Rušanj",
+        "title": "Trg republike - Rušanj",
         "info": [
             "Važi od: 01-09-2025"
         ],
@@ -38554,6 +38934,11 @@
                 "01:10",
                 "02:15",
                 "03:05"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
             ]
         }
     },
@@ -38797,6 +39182,11 @@
                 "23:50"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-12-2025"
+            ]
         }
     },
     {
@@ -39162,6 +39552,11 @@
         },
         "title_translations": {
             "en": "Pančevački most Railway Station - Novi Železnik"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 17-03-2025"
+            ]
         }
     },
     {
@@ -39969,12 +40364,17 @@
                 "23:00",
                 "23:15"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-12-2025"
+            ]
         }
     },
     {
         "id": "60",
         "type": "BUS",
-        "title": "Zeleni Venac - Novi Beograd /Toplana/",
+        "title": "Zeleni Venac - Novi Beograd (Toplana)",
         "info": [
             "* polasci saobraćaju na trasi Zeleni Venac - Novi Beograd /Toplana/\nVaži od: 25-11-2025"
         ],
@@ -40062,6 +40462,11 @@
                 "16:10",
                 "17:05",
                 "18:00"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "* departures run on the route Zeleni Venac - Novi Beograd /Toplana/\nValid from: 25-11-2025"
             ]
         }
     },
@@ -40346,6 +40751,11 @@
                 "21:40",
                 "22:15",
                 "22:50"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 10-08-2026"
             ]
         }
     },
@@ -40654,6 +41064,11 @@
         },
         "title_translations": {
             "en": "Ustanička - Lešće (Cemetery)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -40860,12 +41275,17 @@
                 "22:40",
                 "23:20"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-10-2024"
+            ]
         }
     },
     {
         "id": "65",
         "type": "BUS",
-        "title": "Zvezdara 2 - Novo Bežanijsko Groblje",
+        "title": "Zvezdara 2 - Novo Bežanijsko groblje",
         "info": [
             "Važi od: 01-11-2025"
         ],
@@ -41605,6 +42025,11 @@
                 "23:15",
                 "23:35"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-11-2025"
+            ]
         }
     },
     {
@@ -41919,12 +42344,17 @@
                 "21:45",
                 "22:05"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 14-10-2024"
+            ]
         }
     },
     {
         "id": "67",
         "type": "BUS",
-        "title": "Novi Beograd /Blok 70A/ - Zeleni Venac - Novi Beograd /Blok 70A/",
+        "title": "Novi Beograd (Blok 70A) - Zeleni Venac - Novi Beograd (Blok 70A)",
         "info": [
             "Važi od: 25-03-2025"
         ],
@@ -42080,12 +42510,17 @@
                 "23:20"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 25-03-2025"
+            ]
         }
     },
     {
         "id": "68",
         "type": "BUS",
-        "title": "Novi Beograd /Blok 70/ - Zeleni Venac - Novi Beograd /Blok 70/",
+        "title": "Novi Beograd (Blok 70) - Zeleni Venac - Novi Beograd (Blok 70)",
         "info": [
             "Važi od: 25-03-2025"
         ],
@@ -42214,6 +42649,11 @@
                 "23:10"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 25-03-2025"
+            ]
         }
     },
     {
@@ -42492,12 +42932,17 @@
                 "22:45",
                 "23:30"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-10-2024"
+            ]
         }
     },
     {
         "id": "71",
         "type": "BUS",
-        "title": "Zeleni Venac - Bežanija /Ledine/",
+        "title": "Zeleni Venac - Bežanija (Ledine)",
         "info": [
             "Važi od: 01-09-2026"
         ],
@@ -43011,6 +43456,11 @@
                 "22:45",
                 "23:05"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -43321,6 +43771,9 @@
                 "23:30"
             ]
         },
+        "title_translations": {
+            "en": "Zeleni Venac - Nikola Tesla Airport"
+        },
         "info_translations": {
             "en": [
                 "Valid from: 01-09-2025",
@@ -43329,15 +43782,12 @@
                 "The ride to the airport takes 30–40 min",
                 "At night, take line 72N (Trg Republike – Airport)"
             ]
-        },
-        "title_translations": {
-            "en": "Zeleni Venac - Nikola Tesla Airport"
         }
     },
     {
         "id": "72N",
         "type": "BUS",
-        "title": "Trg republike - Aerodrom \"Nikola Tesla\"",
+        "title": "Trg republike - Aerodrom Nikola Tesla",
         "info": [
             "Važi od: 01-09-2025",
             "Noćna linija do aerodroma: smer Trg republike → Aerodrom",
@@ -43379,21 +43829,21 @@
                 "02:30"
             ]
         },
+        "title_translations": {
+            "en": "Trg republike - Nikola Tesla Airport"
+        },
         "info_translations": {
             "en": [
                 "Valid from: 01-09-2025",
                 "Night line to the airport: direction Trg Republike → Airport",
                 "Free ride"
             ]
-        },
-        "title_translations": {
-            "en": "Trg republike - Nikola Tesla Airport"
         }
     },
     {
         "id": "73",
         "type": "BUS",
-        "title": "Novi Beograd/Blok 45/ - Batajnica /Železnička Stanica/",
+        "title": "Novi Beograd (Blok 45) - Batajnica (Železnička stanica)",
         "info": [
             "Važi od: 01-09-2025"
         ],
@@ -43969,7 +44419,12 @@
             ]
         },
         "title_translations": {
-            "en": "Novi Beograd/Blok 45/ - Batajnica (Railway Station)"
+            "en": "Novi Beograd (Blok 45) - Batajnica (Railway Station)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
@@ -44487,6 +44942,11 @@
                 "22:40",
                 "23:05",
                 "23:30"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-05-2025"
             ]
         }
     },
@@ -45111,12 +45571,17 @@
                 "23:10",
                 "23:30"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 09-02-2026"
+            ]
         }
     },
     {
         "id": "76",
         "type": "BUS",
-        "title": "Novi Beograd /Blok 70A/ - Bežanijska Kosa/Bolnica/",
+        "title": "Novi Beograd (Blok 70A) - Bežanijska Kosa (bolnica)",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -45227,13 +45692,18 @@
             ]
         },
         "title_translations": {
-            "en": "Novi Beograd /Blok 70A/ - Bežanijska Kosa (Hospital)"
+            "en": "Novi Beograd (Blok 70A) - Bežanijska Kosa (Hospital)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
         "id": "77",
         "type": "BUS",
-        "title": "Zvezdara - Bežanijska Kosa /Bolnica/",
+        "title": "Zvezdara - Bežanijska Kosa (bolnica)",
         "info": [
             "Važi od: 12-05-2025"
         ],
@@ -45716,12 +46186,17 @@
         },
         "title_translations": {
             "en": "Zvezdara - Bežanijska Kosa (Hospital)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 12-05-2025"
+            ]
         }
     },
     {
         "id": "78",
         "type": "BUS",
-        "title": "Banjica 2 - Zemun /Novi Grad/",
+        "title": "Banjica 2 - Zemun (Novi grad)",
         "info": [
             "Važi od: 01-05-2025"
         ],
@@ -46169,12 +46644,17 @@
                 "22:10",
                 "22:40"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-05-2025"
+            ]
         }
     },
     {
         "id": "79",
         "type": "BUS",
-        "title": "Dorćol /SRC Milan Gale Muškatirović/ - Mirijevo 4",
+        "title": "Dorćol (SRC Milan Gale Muškatirović) - Mirijevo 4",
         "info": [
             "Važi od: 19-10-2024"
         ],
@@ -46689,6 +47169,11 @@
                 "22:40",
                 "23:10"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 19-10-2024"
+            ]
         }
     },
     {
@@ -46943,12 +47428,17 @@
                 "22:50",
                 "23:20"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-12-2025"
+            ]
         }
     },
     {
         "id": "81",
         "type": "BUS",
-        "title": "Novi Beograd/Paviljoni/ - Altina 1",
+        "title": "Novi Beograd (Paviljoni) - Altina 1",
         "info": [
             "Važi od: 30-09-2024"
         ],
@@ -47208,12 +47698,17 @@
                 "21:15",
                 "22:20"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 30-09-2024"
+            ]
         }
     },
     {
         "id": "81L",
         "type": "BUS",
-        "title": "Novi Beograd /Paviljoni/ - Altina 1",
+        "title": "Novi Beograd (Paviljoni) - Altina 1",
         "info": [
             "Važi od: 30-09-2024"
         ],
@@ -47477,12 +47972,17 @@
                 "22:50",
                 "23:55"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 30-09-2024"
+            ]
         }
     },
     {
         "id": "82",
         "type": "BUS",
-        "title": "Zemun /Kej Oslobođenja/ - Blok 44",
+        "title": "Zemun (Kej oslobođenja) - Blok 44",
         "info": [
             "Važi od: 21-05-2025"
         ],
@@ -47840,12 +48340,17 @@
                 "22:20",
                 "23:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 21-05-2025"
+            ]
         }
     },
     {
         "id": "83",
         "type": "BUS",
-        "title": "Crveni Krst - Zemun /Bačka/",
+        "title": "Crveni Krst - Zemun (Bačka)",
         "info": [
             "Važi od: 01-01-2026"
         ],
@@ -48430,6 +48935,11 @@
                 "23:25",
                 "23:50"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-01-2026"
+            ]
         }
     },
     {
@@ -48811,6 +49321,11 @@
                 "23:25"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 10-04-2025"
+            ]
         }
     },
     {
@@ -49223,6 +49738,11 @@
                 "22:55",
                 "23:30"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-01-2026"
+            ]
         }
     },
     {
@@ -49327,6 +49847,11 @@
                 "20:20"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -49416,12 +49941,17 @@
                 "20:00"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
         "id": "88",
         "type": "BUS",
-        "title": "Zemun /Kej Oslobođenja/ - Novi Železnik",
+        "title": "Zemun (Kej oslobođenja) - Novi Železnik",
         "info": [
             "Važi od: 01-09-2025"
         ],
@@ -50285,12 +50815,17 @@
                 "23:30",
                 "23:45"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
         "id": "89",
         "type": "BUS",
-        "title": "Vidikovac - Novi Beograd /Blok 72/",
+        "title": "Vidikovac - Novi Beograd (Blok 72)",
         "info": [
             "Važi od: 01-05-2025"
         ],
@@ -50815,12 +51350,17 @@
                 "22:55",
                 "23:35"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-05-2025"
+            ]
         }
     },
     {
         "id": "91",
         "type": "BUS",
-        "title": "Beograd na vodi - Ostružnica /Novo Naselje/",
+        "title": "Beograd na vodi - Ostružnica (Novo Naselje)",
         "info": [
             "* polasci saobraćaju na trasi Ostružnica /česma/ - Ostružnica /Novo naselje/ - Beograd na vodi\nVaži od: 22-09-2025"
         ],
@@ -51102,12 +51642,17 @@
                 "22:00",
                 "22:35"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "* departures run on the route Ostružnica /česma/ - Ostružnica /Novo naselje/ - Beograd na vodi\nValid from: 22-09-2025"
+            ]
         }
     },
     {
         "id": "92",
         "type": "BUS",
-        "title": "Beograd na vodi - Ostružnica /Karaula/",
+        "title": "Beograd na vodi - Ostružnica (Karaula)",
         "info": [
             "Važi od: 22-09-2025"
         ],
@@ -51397,12 +51942,17 @@
                 "22:20",
                 "22:50"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 22-09-2025"
+            ]
         }
     },
     {
         "id": "94",
         "type": "BUS",
-        "title": "Novi Beograd /Blok 45/ - Resnik /Edvarda Griga/",
+        "title": "Novi Beograd (Blok 45) - Resnik (Edvarda Griga)",
         "info": [
             "Važi od: 22-09-2025"
         ],
@@ -52008,12 +52558,17 @@
                 "23:20",
                 "23:45"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 22-09-2025"
+            ]
         }
     },
     {
         "id": "95",
         "type": "BUS",
-        "title": "Novi Beograd /Blok 45/ - Borča 3",
+        "title": "Novi Beograd (Blok 45) - Borča 3",
         "info": [
             "Važi od: 01-05-2025"
         ],
@@ -52916,6 +53471,11 @@
                 "22:57",
                 "23:15"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-05-2025"
+            ]
         }
     },
     {
@@ -52959,6 +53519,11 @@
                 "00:25",
                 "01:20",
                 "02:40"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
             ]
         }
     },
@@ -53617,12 +54182,17 @@
                 "23:20",
                 "23:50"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2024"
+            ]
         }
     },
     {
         "id": "101",
         "type": "BUS",
-        "title": "Omladinski Stadion - Padinska Skela",
+        "title": "Omladinski stadion - Padinska Skela",
         "info": [
             "Važi od: 01-09-2024"
         ],
@@ -54243,12 +54813,17 @@
                 "23:30",
                 "23:55"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2024"
+            ]
         }
     },
     {
         "id": "101N",
         "type": "BUS",
-        "title": "Trg Republike - Padinska Skela",
+        "title": "Trg republike - Padinska Skela",
         "info": [
             "Važi od: 01-09-2025"
         ],
@@ -54287,12 +54862,17 @@
                 "02:00*",
                 "02:40"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
         "id": "102",
         "type": "BUS",
-        "title": "Padinska Skela - Vrbovski/Široka greda/",
+        "title": "Padinska Skela - Vrbovski (Široka greda)",
         "info": [
             "** polasci saobraćaju na trasi Padinska skela - Široka greda - Padinska skela\nVaži od: 01-09-2024"
         ],
@@ -54434,6 +55014,11 @@
                 "21:50",
                 "22:55"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "** departures run on the route Padinska skela - Široka greda - Padinska skela\nValid from: 01-09-2024"
+            ]
         }
     },
     {
@@ -54562,12 +55147,17 @@
                 "20:30",
                 "21:30"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 15-09-2024"
+            ]
         }
     },
     {
         "id": "103",
         "type": "BUS",
-        "title": "Zemun /Bačka/ - Padinska skela",
+        "title": "Zemun (Bačka) - Padinska skela",
         "info": [
             "Važi od: 15-09-2024"
         ],
@@ -54744,12 +55334,17 @@
                 "20:25",
                 "21:05"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 15-09-2024"
+            ]
         }
     },
     {
         "id": "104",
         "type": "BUS",
-        "title": "Omladinski Stadion - Crvenka",
+        "title": "Omladinski stadion - Crvenka",
         "info": [
             "Važi od: 01-09-2024"
         ],
@@ -55022,12 +55617,17 @@
                 "22:50",
                 "23:25"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2024"
+            ]
         }
     },
     {
         "id": "105",
         "type": "BUS",
-        "title": "Omladinski Stadion - Ovča /Železnička Stanica/",
+        "title": "Omladinski stadion - Ovča (Železnička stanica)",
         "info": [
             "Važi od: 02-09-2024"
         ],
@@ -55363,7 +55963,12 @@
             ]
         },
         "title_translations": {
-            "en": "Omladinski Stadion - Ovča (Railway Station)"
+            "en": "Omladinski stadion - Ovča (Railway Station)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 02-09-2024"
+            ]
         }
     },
     {
@@ -55648,6 +56253,11 @@
         },
         "title_translations": {
             "en": "Zemun (Bačka) - Ovča (Railway Station)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-10-2024"
+            ]
         }
     },
     {
@@ -55692,12 +56302,17 @@
                 "02:00",
                 "03:10"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
         "id": "106",
         "type": "BUS",
-        "title": "Omladinski Stadion - Jabučki Rit",
+        "title": "Omladinski stadion - Jabučki Rit",
         "info": [
             "Važi od: 01-09-2024"
         ],
@@ -55867,6 +56482,11 @@
                 "22:25",
                 "23:20"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2024"
+            ]
         }
     },
     {
@@ -56010,12 +56630,17 @@
                 "22:00",
                 "23:15"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "* departures run on the route Padinska skela - Besni fok - Dunavac\nValid from: 01-09-2024"
+            ]
         }
     },
     {
         "id": "108",
         "type": "BUS",
-        "title": "Omladinski Stadion - Reva /Duboka Bara/",
+        "title": "Omladinski stadion - Reva (Duboka bara)",
         "info": [
             "Važi od: 01-09-2024"
         ],
@@ -56300,6 +56925,11 @@
                 "23:00",
                 "23:30"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2024"
+            ]
         }
     },
     {
@@ -56412,6 +57042,11 @@
                 "20:21",
                 "21:46",
                 "23:06"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2024"
             ]
         }
     },
@@ -56529,6 +57164,11 @@
                 "22:05",
                 "23:25"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2024"
+            ]
         }
     },
     {
@@ -56627,12 +57267,17 @@
                 "19:00",
                 "20:15"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2024"
+            ]
         }
     },
     {
         "id": "112",
         "type": "BUS",
-        "title": "Zemun /Bačka/ - Reva /Duboka bara/",
+        "title": "Zemun (Bačka) - Reva (Duboka bara)",
         "info": [
             "Važi od: 15-09-2024"
         ],
@@ -56813,6 +57458,11 @@
                 "21:20",
                 "22:10"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 15-09-2024"
+            ]
         }
     },
     {
@@ -56858,6 +57508,11 @@
                 "10:10",
                 "12:20",
                 "19:30"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
             ]
         }
     },
@@ -56921,6 +57576,11 @@
         },
         "title_translations": {
             "en": "Lazarevac Railway Station - Lazarevac Bus Station - Lazarevac Railway Station"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -56977,6 +57637,11 @@
                 "17:15",
                 "21:15",
                 "23:30"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
             ]
         }
     },
@@ -57044,6 +57709,11 @@
                 "16:00",
                 "18:30",
                 "19:15"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
             ]
         }
     },
@@ -57116,6 +57786,11 @@
                 "19:40",
                 "21:25"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -57138,6 +57813,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -57208,6 +57888,11 @@
                 "17:15",
                 "18:50"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -57241,6 +57926,11 @@
             "starting_points_b": [
                 "07:30",
                 "20:10"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-04-2024"
             ]
         }
     },
@@ -57298,6 +57988,11 @@
                 "16:10",
                 "19:30"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
@@ -57351,6 +58046,11 @@
                 "13:00",
                 "17:10"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -57379,6 +58079,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -57438,6 +58143,11 @@
                 "09:20",
                 "10:20",
                 "17:20"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-02-2026"
             ]
         }
     },
@@ -57518,6 +58228,11 @@
                 "18:15",
                 "19:30"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 22-06-2026"
+            ]
         }
     },
     {
@@ -57556,6 +58271,11 @@
             ],
             "starting_points_b": [
                 "17:30"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
             ]
         }
     },
@@ -57621,6 +58341,11 @@
                 "17:30",
                 "20:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -57677,6 +58402,11 @@
                 "17:10",
                 "19:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -57724,6 +58454,11 @@
                 "12:35",
                 "19:15"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 10-09-2026"
+            ]
         }
     },
     {
@@ -57757,6 +58492,11 @@
                 "21:15"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -57790,6 +58530,11 @@
                 "16:15"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -57850,6 +58595,11 @@
                 "20:05",
                 "21:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 10-09-2026"
+            ]
         }
     },
     {
@@ -57896,6 +58646,11 @@
                 "00:15",
                 "08:15",
                 "16:15"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
             ]
         }
     },
@@ -57988,6 +58743,11 @@
                 "18:30",
                 "20:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -58025,6 +58785,11 @@
                 "20:10"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -58113,6 +58878,11 @@
                 "17:15",
                 "20:55"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -58149,6 +58919,11 @@
                 "10:00",
                 "18:30"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -58171,12 +58946,17 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
         "id": "202",
         "type": "BUS",
-        "title": "Omladinski Stadion - Veliko Selo",
+        "title": "Omladinski stadion - Veliko Selo",
         "info": [
             "Važi od: 02-09-2024"
         ],
@@ -58464,12 +59244,17 @@
                 "22:40",
                 "23:20"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 02-09-2024"
+            ]
         }
     },
     {
         "id": "202N",
         "type": "BUS",
-        "title": "Trg Republike - Veliko Selo",
+        "title": "Trg republike - Veliko Selo",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -58501,6 +59286,11 @@
             "starting_points_b": [
                 "00:50",
                 "02:10"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
             ]
         }
     },
@@ -58945,6 +59735,11 @@
                 "23:20",
                 "23:55"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "* departures run on the route Ustanička - Zaklopača - Begaljica\n** departures run on the route Ustanička - Boleč - Begaljica\nValid from: 19-10-2024"
+            ]
         }
     },
     {
@@ -58976,6 +59771,11 @@
             ],
             "starting_points_b": [
                 "02:25"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
             ]
         }
     },
@@ -59191,6 +59991,11 @@
                 "20:45",
                 "21:45",
                 "23:00"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
             ]
         }
     },
@@ -59444,12 +60249,17 @@
                 "21:55",
                 "23:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 14-10-2024"
+            ]
         }
     },
     {
         "id": "304N",
         "type": "BUS",
-        "title": "Trg Republike - Ritopek",
+        "title": "Trg republike - Ritopek",
         "info": [
             "* polasci saobraćaju na trasi Studentski trg - Veliki mokri lug - Kaluđerica - Grocka\nVaži od: 01-09-2025"
         ],
@@ -59487,6 +60297,11 @@
                 "01:20",
                 "02:20",
                 "03:35*"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "* departures run on the route Studentski trg - Veliki mokri lug - Kaluđerica - Grocka\nValid from: 01-09-2025"
             ]
         }
     },
@@ -59913,6 +60728,11 @@
                 "23:10",
                 "23:40*"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "* departures run on the route Boleč - Ritopek - Ustanička\nValid from: 01-09-2025"
+            ]
         }
     },
     {
@@ -60196,6 +61016,11 @@
                 "22:11",
                 "22:48",
                 "23:24"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "* departures run on the route Ustanička - Leštane - Bubanj potok\n** departures run on the route Ustanička - Vinča - Leštane\nValid from: 14-10-2024"
             ]
         }
     },
@@ -60673,6 +61498,11 @@
                 "22:35",
                 "23:10"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 19-10-2024"
+            ]
         }
     },
     {
@@ -60710,6 +61540,11 @@
             "starting_points_b": [
                 "01:00",
                 "02:45*"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "* departures run on the route Studentski trg - Kaluđerica -Vinča\nValid from: 02-12-2025"
             ]
         }
     },
@@ -61338,12 +62173,17 @@
                 "23:00",
                 "23:30"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 19-10-2024"
+            ]
         }
     },
     {
         "id": "309",
         "type": "BUS",
-        "title": "Zvezdara /Pijaca/ - Kaluđerica",
+        "title": "Zvezdara (pijaca) - Kaluđerica",
         "info": [
             "Važi od: 01-01-2026"
         ],
@@ -62360,6 +63200,11 @@
                 "23:10",
                 "23:30"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-01-2026"
+            ]
         }
     },
     {
@@ -62625,6 +63470,11 @@
                 "22:00",
                 "22:40",
                 "23:20"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-10-2024"
             ]
         }
     },
@@ -63012,6 +63862,11 @@
                 "23:25",
                 "23:45"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 14-10-2024"
+            ]
         }
     },
     {
@@ -63331,6 +64186,11 @@
                 "23:05",
                 "23:45"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 14-10-2024"
+            ]
         }
     },
     {
@@ -63519,6 +64379,11 @@
                 "22:45"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 15-11-2025"
+            ]
         }
     },
     {
@@ -63827,6 +64692,11 @@
                 "21:00",
                 "22:20"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 20-04-2026"
+            ]
         }
     },
     {
@@ -63867,6 +64737,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 10-09-2026"
+            ]
         }
     },
     {
@@ -63959,6 +64834,11 @@
                 "15:00",
                 "16:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 07-09-2026"
+            ]
         }
     },
     {
@@ -63996,6 +64876,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 04-09-2026"
+            ]
         }
     },
     {
@@ -64020,6 +64905,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-11-2023"
+            ]
         }
     },
     {
@@ -64042,6 +64932,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -64064,6 +64959,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -64086,6 +64986,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -64120,6 +65025,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-12-2025"
+            ]
         }
     },
     {
@@ -64145,6 +65055,11 @@
             ],
             "starting_points_b": [
                 "18:45"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
             ]
         }
     },
@@ -64172,6 +65087,11 @@
                 "23:00"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -64206,6 +65126,11 @@
                 "17:00",
                 "20:20"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -64228,6 +65153,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -64253,6 +65183,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -64275,6 +65210,11 @@
                 "04:30"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -64297,6 +65237,11 @@
                 "16:15"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -64319,6 +65264,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -64348,6 +65298,11 @@
             "starting_points_b": [
                 "16:20",
                 "20:15"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
             ]
         }
     },
@@ -64400,6 +65355,11 @@
                 "06:00",
                 "12:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -64437,6 +65397,11 @@
             "starting_points_b": [
                 "11:00",
                 "11:00*"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "* departures run on the route Živkovac - Kamendol - Brestovik - Grocka\nValid from: 16-09-2023"
             ]
         }
     },
@@ -64478,6 +65443,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -64508,6 +65478,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -64532,12 +65507,17 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-12-2025"
+            ]
         }
     },
     {
         "id": "401",
         "type": "BUS",
-        "title": "Slavija /Birčaninova/ - Pinosava",
+        "title": "Slavija (Birčaninova) - Pinosava",
         "info": [
             "* polasci saobraćaju na trasi Trg Slavija /Birčaninova/ - Beli potok - Pinosava\nVaži od: 01-05-2025"
         ],
@@ -64856,12 +65836,17 @@
                 "22:25",
                 "23:05"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "* departures run on the route Trg Slavija /Birčaninova/ - Beli potok - Pinosava\nValid from: 01-05-2025"
+            ]
         }
     },
     {
         "id": "401N",
         "type": "BUS",
-        "title": "Dorćol/Dunavska/ - Pinosava",
+        "title": "Dorćol (Dunavska) - Pinosava",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -64894,12 +65879,17 @@
                 "01:30",
                 "03:10"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
         "id": "402",
         "type": "BUS",
-        "title": "Slavija /Birčaninova/ - Beli potok",
+        "title": "Slavija (Birčaninova) - Beli potok",
         "info": [
             "Važi od: 01-05-2025"
         ],
@@ -65212,6 +66202,11 @@
                 "22:05",
                 "22:45"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-05-2025"
+            ]
         }
     },
     {
@@ -65478,12 +66473,17 @@
                 "23:00",
                 "23:55"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
         "id": "404",
         "type": "BUS",
-        "title": "Bela reka - Trešnja /okretnica/",
+        "title": "Bela reka - Trešnja (okretnica)",
         "info": [
             "Važi od: 01-05-2025"
         ],
@@ -65686,6 +66686,11 @@
                 "22:30",
                 "23:05",
                 "23:40"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-05-2025"
             ]
         }
     },
@@ -66058,6 +67063,11 @@
                 "23:00",
                 "23:30"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
@@ -66165,6 +67175,11 @@
                 "23:00"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 14-10-2024"
+            ]
         }
     },
     {
@@ -66196,6 +67211,11 @@
             ],
             "starting_points_b": [
                 "02:30"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
             ]
         }
     },
@@ -66403,12 +67423,17 @@
                 "21:45",
                 "22:55"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-05-2025"
+            ]
         }
     },
     {
         "id": "406L",
         "type": "BUS",
-        "title": "Voždovac - Zemljoradnička - Beli potok /Igralište/",
+        "title": "Voždovac - Zemljoradnička - Beli potok (Igralište)",
         "info": [
             "Važi od: 01-10-2024"
         ],
@@ -66632,6 +67657,11 @@
                 "22:40",
                 "23:15",
                 "23:55"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-10-2024"
             ]
         }
     },
@@ -66815,6 +67845,11 @@
                 "22:45",
                 "23:30"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-10-2024"
+            ]
         }
     },
     {
@@ -66979,12 +68014,17 @@
                 "21:05",
                 "22:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-10-2024"
+            ]
         }
     },
     {
         "id": "408",
         "type": "BUS",
-        "title": "Voždovac - Ralja /Drumine/",
+        "title": "Voždovac - Ralja (Drumine)",
         "info": [
             "Važi od: 01-05-2025"
         ],
@@ -67186,6 +68226,11 @@
                 "21:55",
                 "22:40",
                 "23:25"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-05-2025"
             ]
         }
     },
@@ -67405,6 +68450,11 @@
                 "23:10",
                 "23:45"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 14-10-2024"
+            ]
         }
     },
     {
@@ -67493,6 +68543,11 @@
                 "19:40",
                 "22:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -67540,6 +68595,11 @@
                 "04:20",
                 "05:20"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -67570,6 +68630,11 @@
                 "17:25"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -67607,6 +68672,11 @@
         },
         "title_translations": {
             "en": "Belgrade Bus Station (BAS) - Mala Ivanča (autoputem)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -67636,6 +68706,11 @@
         },
         "title_translations": {
             "en": "Belgrade Bus Station (BAS) - Mali Popović - Mala Ivanča (autoputem)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -67832,6 +68907,11 @@
                 "22:40",
                 "23:45"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 07-09-2026"
+            ]
         }
     },
     {
@@ -67870,6 +68950,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -67899,6 +68984,11 @@
                 "17:00"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-11-2023"
+            ]
         }
     },
     {
@@ -67930,6 +69020,11 @@
         },
         "title_translations": {
             "en": "Sopot - Mali Popović - Mali Požarevac - Belgrade Bus Station (BAS)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -68105,6 +69200,11 @@
         },
         "title_translations": {
             "en": "Sopot (Stanojevac) - Belgrade Bus Station (BAS)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
@@ -68140,6 +69240,11 @@
         },
         "title_translations": {
             "en": "Belgrade Bus Station (BAS) - SP Lasta - Mali Požarevac - Sopot"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
@@ -68188,6 +69293,11 @@
         },
         "title_translations": {
             "en": "Voždovac - Jaričište - Vrčin (Centre)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -68213,6 +69323,11 @@
         },
         "title_translations": {
             "en": "Belgrade Bus Station (BAS) - Vrčin (Centre)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -68257,6 +69372,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-10-2023"
+            ]
         }
     },
     {
@@ -68328,6 +69448,11 @@
                 "22:35",
                 "23:55"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -68355,6 +69480,11 @@
                 "22:25"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -68393,6 +69523,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 02-11-2026"
+            ]
         }
     },
     {
@@ -68554,6 +69689,11 @@
                 "21:30",
                 "22:30"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -68580,6 +69720,11 @@
                 "00:00"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -68869,6 +70014,11 @@
         },
         "title_translations": {
             "en": "Šumice - Mladenovac Bus Station"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-02-2026"
+            ]
         }
     },
     {
@@ -69206,6 +70356,11 @@
         },
         "title_translations": {
             "en": "Belgrade Bus Station (BAS) - Mladenovac (autoputem)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
@@ -69235,6 +70390,11 @@
         },
         "title_translations": {
             "en": "Belgrade Bus Station (BAS) - Mladenovac (autoputem)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -69283,12 +70443,17 @@
         },
         "title_translations": {
             "en": "Belgrade Bus Station (BAS) - SP Lasta - Mali Požarevac - Mladenovac (autoputem)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-01-2025"
+            ]
         }
     },
     {
         "id": "493K",
         "type": "BUS",
-        "title": "Mladenovac AS - Beograd ( Mostarska Petlja) - Mladenovac AS",
+        "title": "Mladenovac AS - Beograd (Mostarska petlja) - Mladenovac AS",
         "info": [
             "Važi od: 01-06-2025"
         ],
@@ -69482,7 +70647,12 @@
             "starting_points_b": []
         },
         "title_translations": {
-            "en": "Mladenovac Bus Station - Beograd ( Mostarska Petlja) - Mladenovac Bus Station"
+            "en": "Mladenovac Bus Station - Beograd (Mostarska petlja) - Mladenovac Bus Station"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -69518,6 +70688,11 @@
         },
         "title_translations": {
             "en": "Belgrade Bus Station (BAS) - Trg Slavija - Mladenovac - Sopot"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 09-11-2025"
+            ]
         }
     },
     {
@@ -69549,6 +70724,11 @@
         },
         "title_translations": {
             "en": "Mladenovac - Senaja - Mali Požarevac - Belgrade Bus Station (BAS)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -69604,6 +70784,11 @@
         },
         "title_translations": {
             "en": "Mladenovac - Dubona - Šepšin - Senaja - Belgrade Bus Station (BAS)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-01-2026"
+            ]
         }
     },
     {
@@ -69737,6 +70922,11 @@
                 "20:30",
                 "21:35",
                 "22:40"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 14-10-2024"
             ]
         }
     },
@@ -70061,12 +71251,17 @@
         },
         "title_translations": {
             "en": "Miljakovac 1 - Orlovača (Cemetery)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 21-10-2024"
+            ]
         }
     },
     {
         "id": "503",
         "type": "BUS",
-        "title": "Voždovac - Resnik/Železnička Stanica/",
+        "title": "Voždovac - Resnik (Železnička stanica)",
         "info": [
             "Važi od: 01-09-2025"
         ],
@@ -70246,12 +71441,17 @@
         },
         "title_translations": {
             "en": "Voždovac - Resnik (Railway Station)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
         "id": "504",
         "type": "BUS",
-        "title": "Vidikovac - Resnik /Železnička Stanica/",
+        "title": "Vidikovac - Resnik (Železnička stanica)",
         "info": [
             "Važi od: 21-10-2024"
         ],
@@ -70617,6 +71817,11 @@
         },
         "title_translations": {
             "en": "Vidikovac - Resnik (Railway Station)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 21-10-2024"
+            ]
         }
     },
     {
@@ -71176,6 +72381,11 @@
                 "23:30",
                 "23:50"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 14-10-2024"
+            ]
         }
     },
     {
@@ -71510,6 +72720,11 @@
                 "22:45",
                 "23:15"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 14-10-2024"
+            ]
         }
     },
     {
@@ -71793,6 +73008,11 @@
                 "21:45",
                 "22:25",
                 "23:05"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 22-09-2025"
             ]
         }
     },
@@ -72571,12 +73791,17 @@
                 "23:25",
                 "23:55"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from 10-11-2026 to 10-12-2026"
+            ]
         }
     },
     {
         "id": "511N",
         "type": "BUS",
-        "title": "Trg Republike - Sremčica",
+        "title": "Trg republike - Sremčica",
         "info": [
             "* polasci saobraćaju na trasi Studentski trg - Sremčica\n** polasci saobraćaju na trasi Trg Republike - Novi Železnik\nVaži od: 01-09-2025"
         ],
@@ -72621,12 +73846,17 @@
                 "03:10",
                 "03:30**"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "* departures run on the route Studentski trg - Sremčica\n** departures run on the route Trg Republike - Novi Železnik\nValid from: 01-09-2025"
+            ]
         }
     },
     {
         "id": "512",
         "type": "BUS",
-        "title": "Banovo Brdo - Sremčica /Naselje Gorica/",
+        "title": "Banovo Brdo - Sremčica (Naselje Gorica)",
         "info": [
             "Važi od: 01-09-2025"
         ],
@@ -72889,12 +74119,17 @@
                 "22:40",
                 "23:20"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
         "id": "513",
         "type": "BUS",
-        "title": "Cremčica /Naselje Gorica/ - Velika Moštanica",
+        "title": "Sremčica (Naselje Gorica) - Velika Moštanica",
         "info": [
             "Važi od: 14-10-2024"
         ],
@@ -73039,12 +74274,17 @@
                 "17:50",
                 "18:30"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 14-10-2024"
+            ]
         }
     },
     {
         "id": "521",
         "type": "BUS",
-        "title": "Vidikovac - Železnik /Taraiš/",
+        "title": "Vidikovac - Železnik (Taraiš)",
         "info": [
             "* polasci saobraćaju na trasi Vidikovac - Bora Kečić - Železnik /Taraiš/\nVaži od: 01-12-2025"
         ],
@@ -73322,6 +74562,11 @@
                 "22:00",
                 "22:30"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "* departures run on the route Vidikovac - Bora Kečić - Železnik /Taraiš/\nValid from: 01-12-2025"
+            ]
         }
     },
     {
@@ -73491,12 +74736,17 @@
                 "23:30"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-12-2025"
+            ]
         }
     },
     {
         "id": "531",
         "type": "BUS",
-        "title": "Banovo Brdo - Rušanj /13. septembra/",
+        "title": "Banovo Brdo - Rušanj (13. septembra)",
         "info": [
             "* polasci saobraćaju na trasi Banovo brdo - Orlovača /Groblje/ - Rušanj /13. septembar/\nVaži od: 01-09-2025"
         ],
@@ -73792,12 +75042,17 @@
                 "22:30",
                 "23:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "* departures run on the route Banovo brdo - Orlovača /Groblje/ - Rušanj /13. septembar/\nValid from: 01-09-2025"
+            ]
         }
     },
     {
         "id": "532",
         "type": "BUS",
-        "title": "Banovo Brdo - Rušanj /Oslobođenja/",
+        "title": "Banovo Brdo - Rušanj (oslobođenja)",
         "info": [
             "* polasci saobraćaju na trasi Banovo brdo - Rušanj /Oslobođenja/\nVaži od: 01-09-2025"
         ],
@@ -74083,12 +75338,17 @@
                 "21:45",
                 "23:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "* departures run on the route Banovo brdo - Rušanj /Oslobođenja/\nValid from: 01-09-2025"
+            ]
         }
     },
     {
         "id": "533",
         "type": "BUS",
-        "title": "Banovo Brdo - Orlovača /Groblje/",
+        "title": "Banovo Brdo - Orlovača (groblje)",
         "info": [
             "Važi od: 21-10-2024"
         ],
@@ -74310,12 +75570,17 @@
         },
         "title_translations": {
             "en": "Banovo Brdo - Orlovača (Cemetery)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 21-10-2024"
+            ]
         }
     },
     {
         "id": "534",
         "type": "BUS",
-        "title": "Cerak Vinogradi - Ripanj /groblje/",
+        "title": "Cerak Vinogradi - Ripanj (groblje)",
         "info": [
             "Važi od: 22-09-2025"
         ],
@@ -74561,6 +75826,11 @@
         },
         "title_translations": {
             "en": "Cerak Vinogradi - Ripanj (Cemetery)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 22-09-2025"
+            ]
         }
     },
     {
@@ -74903,6 +76173,11 @@
                 "22:38",
                 "23:10"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 22-09-2025"
+            ]
         }
     },
     {
@@ -75012,6 +76287,11 @@
                 "17:05",
                 "18:39",
                 "20:13"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 21-10-2024"
             ]
         }
     },
@@ -75435,6 +76715,11 @@
                 "23:15",
                 "23:50"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-02-2026"
+            ]
         }
     },
     {
@@ -75461,6 +76746,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -75491,6 +76781,11 @@
         },
         "title_translations": {
             "en": "Belgrade Bus Station (BAS) - Barajevo"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -75515,6 +76810,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-01-2024"
+            ]
         }
     },
     {
@@ -75542,6 +76842,11 @@
                 "06:00"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-01-2024"
+            ]
         }
     },
     {
@@ -75591,6 +76896,11 @@
         },
         "title_translations": {
             "en": "Belgrade Bus Station (BAS) - Lazarevac"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-12-2025"
+            ]
         }
     },
     {
@@ -75870,6 +77180,11 @@
         },
         "title_translations": {
             "en": "Belgrade Bus Station (BAS) - Lazarevac"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -75920,6 +77235,11 @@
         },
         "title_translations": {
             "en": "Belgrade Bus Station (BAS) - Lazarevac (Health Centre)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
@@ -75972,6 +77292,11 @@
         },
         "title_translations": {
             "en": "Belgrade Bus Station (BAS) - Lazarevac (ekspres)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -76004,6 +77329,11 @@
             "starting_points_b": [
                 "02:15"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
@@ -76030,6 +77360,11 @@
         },
         "title_translations": {
             "en": "Belgrade Bus Station (BAS) - Kruševica - Trbušnica"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -76055,6 +77390,11 @@
         },
         "title_translations": {
             "en": "Belgrade Bus Station (BAS) - Kruševica"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -76129,6 +77469,11 @@
                 "18:35",
                 "21:40"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -76156,6 +77501,11 @@
         },
         "title_translations": {
             "en": "Belgrade Bus Station (BAS) - Mirosaljci (Gunjevac)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -76186,6 +77536,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -76213,6 +77568,11 @@
         },
         "title_translations": {
             "en": "Belgrade Bus Station (BAS) - Mirosaljci"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -76323,6 +77683,11 @@
                 "19:00",
                 "21:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 26-03-2026"
+            ]
         }
     },
     {
@@ -76345,6 +77710,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -76407,6 +77777,11 @@
                 "16:30",
                 "20:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -76434,6 +77809,11 @@
                 "06:00"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-11-2023"
+            ]
         }
     },
     {
@@ -76456,6 +77836,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-01-2024"
+            ]
         }
     },
     {
@@ -76478,6 +77863,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -76733,6 +78123,9 @@
                 "23:55"
             ]
         },
+        "title_translations": {
+            "en": "Belgrade Centre Railway Station - Nikola Tesla Airport"
+        },
         "info_translations": {
             "en": [
                 "Valid from: 01-06-2025",
@@ -76740,9 +78133,6 @@
                 "Free ride",
                 "The ride to the airport takes 30–40 min"
             ]
-        },
-        "title_translations": {
-            "en": "Belgrade Centre Railway Station - Nikola Tesla Airport"
         }
     },
     {
@@ -77275,6 +78665,11 @@
                 "22:30",
                 "23:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -77312,6 +78707,11 @@
             "starting_points_b": [
                 "01:25",
                 "02:25*"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "* departures run on the route GO Novi Beograd - Surčin\nValid from: 22-04-2026"
             ]
         }
     },
@@ -77538,12 +78938,17 @@
                 "22:10",
                 "23:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
         "id": "603",
         "type": "BUS",
-        "title": "Bežanija/Ledine/ - Ugrinovci",
+        "title": "Bežanija (Ledine) - Ugrinovci",
         "info": [
             "Važi od: 13-10-2026 do 31-12-2026"
         ],
@@ -77735,12 +79140,17 @@
                 "22:05",
                 "23:30"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from 13-10-2026 to 31-12-2026"
+            ]
         }
     },
     {
         "id": "603N",
         "type": "BUS",
-        "title": "Trg Republike - Dobanovci - Ugrinovci",
+        "title": "Trg republike - Dobanovci - Ugrinovci",
         "info": [
             "* polasci saobraćaju na trasi Studentski trg - Ugrinovci\nVaži od: 01-11-2025"
         ],
@@ -77773,12 +79183,17 @@
                 "01:40",
                 "03:20*"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "* departures run on the route Studentski trg - Ugrinovci\nValid from: 01-11-2025"
+            ]
         }
     },
     {
         "id": "604",
         "type": "BUS",
-        "title": "Novi Beograd /Blok 45/ - Preka Kaldrma",
+        "title": "Novi Beograd (Blok 45) - Preka Kaldrma",
         "info": [
             "Važi od: 01-09-2025"
         ],
@@ -78085,12 +79500,17 @@
                 "22:20",
                 "23:15"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
         "id": "605",
         "type": "BUS",
-        "title": "Novi Beograd /Blok 45/ - Progar",
+        "title": "Novi Beograd (Blok 45) - Progar",
         "info": [
             "Važi od: 01-06-2025"
         ],
@@ -78355,6 +79775,11 @@
                 "22:30",
                 "23:15"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -78557,6 +79982,11 @@
                 "22:10",
                 "22:50",
                 "23:30"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
             ]
         }
     },
@@ -78819,6 +80249,9 @@
                 "23:10"
             ]
         },
+        "title_translations": {
+            "en": "Banovo Brdo - Nikola Tesla Airport"
+        },
         "info_translations": {
             "en": [
                 "Valid from: 01-06-2025",
@@ -78826,15 +80259,12 @@
                 "Free ride",
                 "The ride to the airport takes 30–40 min"
             ]
-        },
-        "title_translations": {
-            "en": "Banovo Brdo - Nikola Tesla Airport"
         }
     },
     {
         "id": "610",
         "type": "BUS",
-        "title": "Zemun /Kej Oslobođenja/ - Jakovo",
+        "title": "Zemun (Kej oslobođenja) - Jakovo",
         "info": [
             "Važi od: 01-06-2025"
         ],
@@ -79134,12 +80564,17 @@
                 "22:45",
                 "23:25"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
         "id": "610E",
         "type": "BUS",
-        "title": "Novi Beograd /Blok 70A/ - Jakovo",
+        "title": "Novi Beograd (Blok 70A) - Jakovo",
         "info": [
             "* polasci saobraćaju na trasi Novi Beograd /Blok 70A/ - Petlja „Jakovo“ - Jakovo\n* polasci saobraćaju samo ponedeljkom od 05:55 do 12:30 na trasi Novi Beograd /Blok 70A/ - Petlja „Jakovo“ - Jakovo\nVaži od: 01-06-2025"
         ],
@@ -79328,12 +80763,17 @@
                 "21:45",
                 "22:30"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "* departures run on the route Novi Beograd /Blok 70A/ - Petlja „Jakovo“ - Jakovo\n* polasci saobraćaju samo ponedeljkom od 05:55 do 12:30 na trasi Novi Beograd /Blok 70A/ - Petlja „Jakovo“ - Jakovo\nValid from: 01-06-2025"
+            ]
         }
     },
     {
         "id": "611",
         "type": "BUS",
-        "title": "Zemun /Kej Oslobođenja/ - Dobanovci",
+        "title": "Zemun (Kej oslobođenja) - Dobanovci",
         "info": [
             "Važi od: 01-06-2025"
         ],
@@ -79710,12 +81150,17 @@
                 "22:45",
                 "23:20"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
         "id": "612",
         "type": "BUS",
-        "title": "Novi Beograd /Paviljoni/ - Nova Galenika",
+        "title": "Novi Beograd (Paviljoni) - Nova Galenika",
         "info": [
             "Važi od: 01-11-2025"
         ],
@@ -79982,12 +81427,17 @@
                 "22:15",
                 "23:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-11-2025"
+            ]
         }
     },
     {
         "id": "613",
         "type": "BUS",
-        "title": "Novi Beograd /Paviljoni/ - Radiofar",
+        "title": "Novi Beograd (Paviljoni) - Radiofar",
         "info": [
             "Važi od: 30-09-2024"
         ],
@@ -80112,12 +81562,17 @@
                 "17:30",
                 "19:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 30-09-2024"
+            ]
         }
     },
     {
         "id": "700",
         "type": "BUS",
-        "title": "Batajnica /Železnička Stanica/ - Batajnica /Železnička Stanica/",
+        "title": "Batajnica (Železnička stanica) - Batajnica (Železnička stanica)",
         "info": [
             "Važi od: 01-07-2024"
         ],
@@ -80273,12 +81728,17 @@
         },
         "title_translations": {
             "en": "Batajnica (Railway Station) - Batajnica (Railway Station)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-07-2024"
+            ]
         }
     },
     {
         "id": "702",
         "type": "BUS",
-        "title": "Batajnica /Železnička Stanica/ - Busije /Crkva/",
+        "title": "Batajnica (Železnička stanica) - Busije (crkva)",
         "info": [
             "Važi od: 01-09-2025"
         ],
@@ -80617,7 +82077,12 @@
             ]
         },
         "title_translations": {
-            "en": "Batajnica (Railway Station) - Busije /Crkva/"
+            "en": "Batajnica (Railway Station) - Busije (crkva)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
@@ -80963,6 +82428,11 @@
         },
         "title_translations": {
             "en": "Zemun (Kej oslobođenja) - Batajnica (Railway Station) - Ugrinovci"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2024"
+            ]
         }
     },
     {
@@ -81223,12 +82693,17 @@
                 "23:05"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
         "id": "705",
         "type": "BUS",
-        "title": "Zemun / Kej Oslobođenja - 13 Maj",
+        "title": "Zemun / Kej oslobođenja - 13 Maj",
         "info": [
             "Važi od: 02-07-2024"
         ],
@@ -81482,6 +82957,11 @@
                 "22:00",
                 "22:25",
                 "23:15"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 02-07-2024"
             ]
         }
     },
@@ -81993,12 +83473,17 @@
                 "22:45",
                 "23:15"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
         "id": "706E",
         "type": "BUS",
-        "title": "Zemun /Kej Oslobođenja/ - Aerodrom Batajnica",
+        "title": "Zemun (Kej oslobođenja) - Aerodrom Batajnica",
         "info": [
             "Važi od: 17-09-2025"
         ],
@@ -82098,12 +83583,17 @@
                 "19:00",
                 "21:10"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 17-09-2025"
+            ]
         }
     },
     {
         "id": "706N",
         "type": "BUS",
-        "title": "Trg Republike - Batajnica",
+        "title": "Trg republike - Batajnica",
         "info": [
             "Važi od: 01-09-2025"
         ],
@@ -82135,6 +83625,11 @@
             "starting_points_b": [
                 "01:10",
                 "03:10"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
             ]
         }
     },
@@ -82367,6 +83862,11 @@
                 "23:45"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
@@ -82405,12 +83905,17 @@
                 "01:00",
                 "02:45"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
         "id": "708",
         "type": "BUS",
-        "title": "Novi Beograd /Blok 70A/ - Zemun Polje",
+        "title": "Novi Beograd (Blok 70A) - Zemun Polje",
         "info": [
             "Važi od: 01-09-2024"
         ],
@@ -82642,12 +84147,17 @@
                 "22:30",
                 "23:20"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2024"
+            ]
         }
     },
     {
         "id": "709",
         "type": "BUS",
-        "title": "Zemun /Novi Grad/ - Zemun Polje",
+        "title": "Zemun (Novi grad) - Zemun Polje",
         "info": [
             "Važi od: 01-09-2024"
         ],
@@ -82904,12 +84414,17 @@
                 "23:00",
                 "23:50"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2024"
+            ]
         }
     },
     {
         "id": "711",
         "type": "BUS",
-        "title": "Novi Beograd/Paviljoni/ - Ugrinovci",
+        "title": "Novi Beograd (Paviljoni) - Ugrinovci",
         "info": [
             "Važi od: 01-07-2024"
         ],
@@ -83119,6 +84634,11 @@
                 "21:30",
                 "22:20",
                 "23:10"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-07-2024"
             ]
         }
     },
@@ -83662,6 +85182,11 @@
                 "23:15",
                 "23:45"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
@@ -83755,6 +85280,11 @@
         },
         "title_translations": {
             "en": "Belgrade Bus Station (BAS) - Rucka - Mala Moštanica - Barič (ambulanta)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -83901,6 +85431,11 @@
                 "19:25",
                 "20:45"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -83948,6 +85483,11 @@
                 "04:15",
                 "07:40",
                 "12:15"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
             ]
         }
     },
@@ -84034,6 +85574,11 @@
         },
         "title_translations": {
             "en": "Belgrade Bus Station (BAS) - Baričkih boraca - Industrijska zona Barič"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -84171,6 +85716,11 @@
                 "16:35",
                 "17:45",
                 "19:50"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
             ]
         }
     },
@@ -84513,6 +86063,11 @@
                 "21:15",
                 "21:40"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -84612,6 +86167,11 @@
         },
         "title_translations": {
             "en": "Obrenovac Bus Station - Grabovac (Donji kraj) - Dren (Iverić)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
@@ -84838,6 +86398,11 @@
         },
         "title_translations": {
             "en": "Belgrade Bus Station (BAS) - Surčin - Industrijska zona Barič"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -84923,6 +86488,11 @@
         },
         "title_translations": {
             "en": "Belgrade Bus Station (BAS) - Jasenak (puž)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -84996,6 +86566,11 @@
                 "16:00",
                 "19:00",
                 "22:00"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 23-08-2023"
             ]
         }
     },
@@ -85143,12 +86718,17 @@
                 "19:30",
                 "20:35"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
         "id": "860MV",
         "type": "BUS",
-        "title": "BAS - Naselje  Sava  (preko autoputa  Miloš Veliki )",
+        "title": "BAS - Naselje Sava (preko autoputa Miloš Veliki)",
         "info": [
             "Važi od: 01-11-2025"
         ],
@@ -85405,7 +86985,12 @@
             ]
         },
         "title_translations": {
-            "en": "Belgrade Bus Station (BAS) - Naselje  Sava  (preko autoputa  Miloš Veliki )"
+            "en": "Belgrade Bus Station (BAS) - Naselje Sava (preko autoputa Miloš Veliki)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-11-2025"
+            ]
         }
     },
     {
@@ -85440,6 +87025,11 @@
             ],
             "starting_points_b": [
                 "02:15"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
             ]
         }
     },
@@ -85506,6 +87096,11 @@
                 "11:20",
                 "14:30",
                 "17:40"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
             ]
         }
     },
@@ -85590,6 +87185,11 @@
                 "22:15"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -85667,6 +87267,11 @@
         },
         "title_translations": {
             "en": "Belgrade Bus Station (BAS) - Mislođin - Stepojevac"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -85789,6 +87394,11 @@
                 "20:00",
                 "21:30"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -85886,6 +87496,11 @@
                 "19:30",
                 "21:30",
                 "23:30"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
             ]
         }
     },
@@ -86025,6 +87640,11 @@
                 "21:50",
                 "23:40"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -86098,6 +87718,11 @@
                 "12:40",
                 "15:20",
                 "18:00"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
             ]
         }
     },
@@ -86223,6 +87848,11 @@
                 "20:00",
                 "22:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -86321,6 +87951,11 @@
                 "21:35",
                 "23:05"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -86400,6 +88035,11 @@
                 "16:12",
                 "17:42",
                 "19:02"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
             ]
         }
     },
@@ -86499,6 +88139,11 @@
                 "18:00",
                 "19:10"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -86549,6 +88194,11 @@
                 "16:25",
                 "20:10"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -86598,6 +88248,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 21-09-2026"
+            ]
         }
     },
     {
@@ -86657,6 +88312,11 @@
                 "17:35",
                 "19:35"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 21-09-2026"
+            ]
         }
     },
     {
@@ -86681,6 +88341,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -86712,6 +88377,11 @@
             "starting_points_a": [],
             "starting_points_b": [
                 "22:55"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-04-2026"
             ]
         }
     },
@@ -86750,6 +88420,11 @@
         },
         "title_translations": {
             "en": "Obrenovac Bus Station - Zvečka (Čede Todorovića)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 29-04-2025"
+            ]
         }
     },
     {
@@ -86774,6 +88449,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-04-2026"
+            ]
         }
     },
     {
@@ -86796,6 +88476,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -86818,6 +88503,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -86841,6 +88531,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -86871,6 +88566,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-04-2026"
+            ]
         }
     },
     {
@@ -86897,6 +88597,11 @@
                 "17:30"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-04-2026"
+            ]
         }
     },
     {
@@ -86921,6 +88626,11 @@
                 "13:20"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-04-2026"
+            ]
         }
     },
     {
@@ -86948,6 +88658,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-04-2026"
+            ]
         }
     },
     {
@@ -86971,6 +88686,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-04-2026"
+            ]
         }
     },
     {
@@ -87033,6 +88753,11 @@
                 "16:30",
                 "18:40"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-04-2026"
+            ]
         }
     },
     {
@@ -87057,6 +88782,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -87088,6 +88818,11 @@
                 "09:00"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -87116,6 +88851,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -87138,6 +88878,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -87195,6 +88940,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -87217,6 +88967,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -87253,6 +89008,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -87296,6 +89056,11 @@
                 "23:10"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -87374,6 +89139,11 @@
                 "18:10",
                 "22:15"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 21-09-2026"
+            ]
         }
     },
     {
@@ -87399,6 +89169,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2026"
+            ]
         }
     },
     {
@@ -87443,6 +89218,11 @@
                 "21:40"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -87465,6 +89245,11 @@
                 "05:46"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -87599,6 +89384,11 @@
                 "22:40",
                 "23:35"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2026"
+            ]
         }
     },
     {
@@ -87626,6 +89416,11 @@
                 "04:50"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2026"
+            ]
         }
     },
     {
@@ -87663,6 +89458,11 @@
             "starting_points_b": [
                 "10:00",
                 "12:00"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 09-11-2023"
             ]
         }
     },
@@ -87708,6 +89508,11 @@
                 "16:35",
                 "20:35"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -87730,6 +89535,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2026"
+            ]
         }
     },
     {
@@ -87757,6 +89567,11 @@
             "starting_points_b": [
                 "05:35",
                 "07:40"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2026"
             ]
         }
     },
@@ -87786,6 +89601,11 @@
                 "07:05"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -87903,6 +89723,11 @@
                 "20:12",
                 "22:02"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -87927,6 +89752,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -88013,6 +89843,11 @@
             "starting_points_b": [
                 "06:35"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -88035,6 +89870,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-12-2022"
+            ]
         }
     },
     {
@@ -88059,6 +89899,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -88086,6 +89931,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -88108,6 +89958,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -88130,6 +89985,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -88163,6 +90023,11 @@
                 "08:30"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-12-2025"
+            ]
         }
     },
     {
@@ -88195,6 +90060,11 @@
                 "14:30"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -88225,6 +90095,11 @@
                 "21:20"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -88254,6 +90129,11 @@
                 "23:20"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-04-2024"
+            ]
         }
     },
     {
@@ -88284,6 +90164,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-12-2025"
+            ]
         }
     },
     {
@@ -88306,6 +90191,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -88328,6 +90218,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-12-2022"
+            ]
         }
     },
     {
@@ -88382,6 +90277,11 @@
                 "18:10",
                 "21:10"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -88405,6 +90305,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -88431,6 +90336,11 @@
                 "07:20"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -88460,6 +90370,11 @@
                 "13:15"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -88482,6 +90397,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -88504,6 +90424,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -88584,6 +90509,11 @@
                 "20:15",
                 "22:05"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-12-2025"
+            ]
         }
     },
     {
@@ -88610,6 +90540,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2025"
+            ]
         }
     },
     {
@@ -88636,6 +90571,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 20-09-2023"
+            ]
         }
     },
     {
@@ -88676,6 +90616,11 @@
                 "21:20"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-12-2025"
+            ]
         }
     },
     {
@@ -88705,6 +90650,11 @@
                 "09:00"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -88748,6 +90698,11 @@
                 "09:30",
                 "12:10",
                 "17:30"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
             ]
         }
     },
@@ -88811,6 +90766,11 @@
                 "20:05",
                 "21:55"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-12-2025"
+            ]
         }
     },
     {
@@ -88856,6 +90816,11 @@
                 "21:20"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -88884,6 +90849,11 @@
                 "05:30"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -88911,6 +90881,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -88935,6 +90910,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-11-2022"
+            ]
         }
     },
     {
@@ -88963,6 +90943,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -88993,6 +90978,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -89036,6 +91026,11 @@
                 "21:20"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -89058,6 +91053,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-11-2023"
+            ]
         }
     },
     {
@@ -89088,6 +91088,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -89112,6 +91117,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -89175,6 +91185,11 @@
                 "18:00"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 17-11-2026"
+            ]
         }
     },
     {
@@ -89197,6 +91212,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -89244,6 +91264,11 @@
                 "12:15"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 26-03-2026"
+            ]
         }
     },
     {
@@ -89277,6 +91302,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-02-2026"
+            ]
         }
     },
     {
@@ -89318,6 +91348,11 @@
         },
         "title_translations": {
             "en": "Selo Mladenovac - Mladenovac Bus Station"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 02-02-2026"
+            ]
         }
     },
     {
@@ -89375,6 +91410,11 @@
                 "07:18",
                 "10:33",
                 "16:28"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
             ]
         }
     },
@@ -89440,6 +91480,11 @@
                 "18:00"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -89463,12 +91508,17 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
         "id": "4199",
         "type": "BUS",
-        "title": "Granice - Trstena /Livadarska/",
+        "title": "Granice - Trstena (Livadarska)",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -89501,12 +91551,17 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
         "id": "4199A",
         "type": "BUS",
-        "title": "Nikole Pašića - Trstena /Livadarska/",
+        "title": "Nikole Pašića - Trstena (Livadarska)",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -89533,12 +91588,17 @@
                 "09:35",
                 "12:35"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
         "id": "4199B",
         "type": "BUS",
-        "title": "Granice (vinogradi) - Trstena /Livadarska/)",
+        "title": "Granice (vinogradi) - Trstena (Livadarska)",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -89571,6 +91631,11 @@
                 "12:00"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -89602,6 +91667,11 @@
                 "11:41"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -89637,6 +91707,11 @@
                 "17:50"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -89680,6 +91755,11 @@
                 "06:20",
                 "14:40"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -89702,6 +91782,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -89729,6 +91814,11 @@
                 "19:45"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -89757,6 +91847,11 @@
                 "06:20",
                 "11:40"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -89781,6 +91876,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-12-2024"
+            ]
         }
     },
     {
@@ -89815,6 +91915,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-11-2023"
+            ]
         }
     },
     {
@@ -89849,12 +91954,17 @@
                 "04:45"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
         "id": "4404A",
         "type": "BUS",
-        "title": "Sopot - Sibnica /groblje/ - Mirosaljci - Junkovac",
+        "title": "Sopot - Sibnica (groblje) - Mirosaljci - Junkovac",
         "info": [
             "Važi od: 14-02-2023"
         ],
@@ -89876,6 +91986,11 @@
         },
         "title_translations": {
             "en": "Sopot - Sibnica (Cemetery) - Mirosaljci - Junkovac"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 14-02-2023"
+            ]
         }
     },
     {
@@ -89903,6 +92018,11 @@
         },
         "title_translations": {
             "en": "Sopot - Mirosaljci - Sibnica (Cemetery)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 14-02-2023"
+            ]
         }
     },
     {
@@ -89928,6 +92048,11 @@
             "starting_points_a": [],
             "starting_points_b": [
                 "18:25"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
             ]
         }
     },
@@ -89955,6 +92080,11 @@
                 "11:45"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-11-2023"
+            ]
         }
     },
     {
@@ -90029,6 +92159,11 @@
                 "17:48",
                 "20:30"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-11-2023"
+            ]
         }
     },
     {
@@ -90057,6 +92192,11 @@
             "starting_points_b": [
                 "04:30"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -90079,6 +92219,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -90105,6 +92250,11 @@
             "starting_points_b": [
                 "12:25"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-11-2023"
+            ]
         }
     },
     {
@@ -90127,6 +92277,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -90162,6 +92317,11 @@
                 "17:40"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -90188,6 +92348,11 @@
             "starting_points_a": [],
             "starting_points_b": [
                 "05:15"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
             ]
         }
     },
@@ -90220,6 +92385,11 @@
                 "08:00",
                 "11:15",
                 "14:15"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
             ]
         }
     },
@@ -90287,6 +92457,11 @@
                 "18:00",
                 "20:40"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-11-2023"
+            ]
         }
     },
     {
@@ -90319,6 +92494,11 @@
             "starting_points_b": [
                 "07:40"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -90342,6 +92522,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -90444,6 +92629,11 @@
                 "19:30",
                 "22:15"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -90476,6 +92666,11 @@
             "starting_points_b": [
                 "19:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -90507,6 +92702,11 @@
             "starting_points_b": [
                 "06:10"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -90533,6 +92733,11 @@
                 "15:50"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -90555,6 +92760,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -90596,6 +92806,11 @@
         },
         "title_translations": {
             "en": "Sopot - Mala Ivanča - Mali Požarevac - Belgrade Bus Station (BAS)"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 08-10-2026"
+            ]
         }
     },
     {
@@ -90618,6 +92833,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -90642,6 +92862,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -90678,6 +92903,11 @@
             "starting_points_b": [
                 "21:40"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -90700,6 +92930,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -90726,6 +92961,11 @@
                 "16:40"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -90748,6 +92988,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -90779,6 +93024,11 @@
             ],
             "starting_points_b": [
                 "10:25"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
             ]
         }
     },
@@ -90813,6 +93063,11 @@
                 "15:15"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 18-03-2025"
+            ]
         }
     },
     {
@@ -90835,6 +93090,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -90877,6 +93137,11 @@
                 "06:35",
                 "14:05"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 30-01-2025"
+            ]
         }
     },
     {
@@ -90915,6 +93180,11 @@
                 "12:00"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -90949,6 +93219,11 @@
                 "20:45"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -90972,6 +93247,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -90996,6 +93276,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -91046,6 +93331,11 @@
                 "14:15",
                 "22:35"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 09-11-2023"
+            ]
         }
     },
     {
@@ -91092,6 +93382,11 @@
                 "16:56",
                 "19:26"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-11-2023"
+            ]
         }
     },
     {
@@ -91121,6 +93416,11 @@
                 "20:25"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 06-02-2025"
+            ]
         }
     },
     {
@@ -91150,6 +93450,11 @@
             "starting_points_b": [
                 "04:25",
                 "07:15"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-11-2023"
             ]
         }
     },
@@ -91201,6 +93506,11 @@
                 "05:00",
                 "06:50",
                 "11:00"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-11-2023"
             ]
         }
     },
@@ -91294,6 +93604,11 @@
                 "19:40",
                 "22:00"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -91316,6 +93631,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -91338,6 +93658,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -91360,6 +93685,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -91383,12 +93713,17 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
         "id": "5526A",
         "type": "BUS",
-        "title": "Barajevo/Arnajevo/ - Termoelektrana",
+        "title": "Barajevo (Arnajevo) - Termoelektrana",
         "info": [
             "Važi od: 01-06-2025"
         ],
@@ -91411,6 +93746,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -91463,6 +93803,11 @@
                 "10:55",
                 "16:15"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -91511,6 +93856,11 @@
         },
         "title_translations": {
             "en": "Barajevo Bus Station - Manić - Rožanci - Arnajevo"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -91553,6 +93903,11 @@
             "starting_points_b": [
                 "10:00",
                 "16:35"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
             ]
         }
     },
@@ -91599,6 +93954,11 @@
         },
         "title_translations": {
             "en": "Barajevo Bus Station - Manić - Rožanci"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 22-11-2024"
+            ]
         }
     },
     {
@@ -91641,6 +94001,11 @@
                 "15:40"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 22-11-2024"
+            ]
         }
     },
     {
@@ -91667,6 +94032,11 @@
                 "09:20"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -91689,6 +94059,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -91711,6 +94086,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -91733,6 +94113,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -91757,6 +94142,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -91779,6 +94169,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -91805,6 +94200,11 @@
                 "14:50"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -91835,6 +94235,11 @@
                 "05:40"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -91857,6 +94262,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -91895,6 +94305,11 @@
                 "20:45"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -91926,6 +94341,11 @@
                 "19:10"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -92134,6 +94554,11 @@
                 "21:50",
                 "23:50"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 26-03-2026"
+            ]
         }
     },
     {
@@ -92167,6 +94592,11 @@
             ],
             "starting_points_b": [
                 "22:30"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-12-2025"
             ]
         }
     },
@@ -92226,6 +94656,11 @@
                 "12:40",
                 "17:25"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-12-2025"
+            ]
         }
     },
     {
@@ -92248,6 +94683,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 30-01-2025"
+            ]
         }
     },
     {
@@ -92289,6 +94729,11 @@
             "starting_points_b": [
                 "09:15",
                 "12:30"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
             ]
         }
     },
@@ -92379,6 +94824,11 @@
         },
         "title_translations": {
             "en": "Obrenovac Bus Station - Staro Ušće"
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 03-10-2026"
+            ]
         }
     },
     {
@@ -92485,6 +94935,11 @@
                 "18:10",
                 "20:40"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-06-2025"
+            ]
         }
     },
     {
@@ -92513,6 +94968,11 @@
                 "18:45"
             ],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -92535,6 +94995,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -92557,6 +95022,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     },
     {
@@ -92597,6 +95067,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
+            ]
         }
     },
     {
@@ -92633,6 +95108,11 @@
             "starting_points_b": [
                 "06:20",
                 "11:15"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
             ]
         }
     },
@@ -92677,6 +95157,11 @@
                 "21:15",
                 "22:20",
                 "23:55"
+            ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 01-09-2026"
             ]
         }
     },
@@ -92729,6 +95214,11 @@
                 "19:40",
                 "22:40"
             ]
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 28-01-2025"
+            ]
         }
     },
     {
@@ -92751,6 +95241,11 @@
         "sunday": {
             "starting_points_a": [],
             "starting_points_b": []
+        },
+        "info_translations": {
+            "en": [
+                "Valid from: 16-09-2023"
+            ]
         }
     }
 ]
