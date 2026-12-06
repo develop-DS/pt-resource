@@ -3,196 +3,235 @@
     {
       "id": "_1",
       "label": "Batajnica (železnička stanica)",
-      "longitude": 20.2709673852804,
-      "latitude": 44.9001800762709
+      "longitude": 20.270942,
+      "latitude": 44.899933,
+      "stop_code": "22285"
     },
     {
       "id": "_2",
       "label": "Batajnica (železnička rampa)",
-      "longitude": 20.2700669319617,
-      "latitude": 44.9021020125563
+      "longitude": 20.270427,
+      "latitude": 44.902413,
+      "stop_code": "21180"
     },
     {
       "id": "_3",
       "label": "Batajnica (centar)",
-      "longitude": 20.2744451852882,
-      "latitude": 44.9063811224187
+      "longitude": 20.274423,
+      "latitude": 44.906413,
+      "stop_code": "21961"
     },
     {
       "id": "_4",
       "label": "Kralja Stefana Tomaša",
-      "longitude": 20.2676944732666,
-      "latitude": 44.9059982299805
+      "longitude": 20.26773,
+      "latitude": 44.90596,
+      "stop_code": "22641"
     },
     {
       "id": "_5",
       "label": "Šangajska",
-      "longitude": 20.2595036706187,
-      "latitude": 44.9011253043192
+      "longitude": 20.259219,
+      "latitude": 44.901036,
+      "stop_code": "21876"
     },
     {
       "id": "_6",
       "label": "Stevana Simića",
-      "longitude": 20.2500834292811,
-      "latitude": 44.8977612677984
+      "longitude": 20.249719,
+      "latitude": 44.897624,
+      "stop_code": "21950"
     },
     {
       "id": "_7",
       "label": "Dr Đorđa Šulce",
-      "longitude": 20.2426140177875,
-      "latitude": 44.8951743120512
+      "longitude": 20.242448,
+      "latitude": 44.895138,
+      "stop_code": "22467"
     },
     {
       "id": "_8",
       "label": "Busije (ulaz)",
-      "longitude": 20.2325483285674,
-      "latitude": 44.8927044971628
+      "longitude": 20.2324709,
+      "latitude": 44.8927629,
+      "stop_code": "22345"
     },
     {
       "id": "_9",
       "label": "Prote Jeftimija Ivanovića",
-      "longitude": 20.230384771058,
-      "latitude": 44.896028760501
+      "longitude": 20.2304034945,
+      "latitude": 44.896014633,
+      "stop_code": "22346"
     },
     {
       "id": "_10",
       "label": "Savke Subotić",
-      "longitude": 20.2299455073569,
-      "latitude": 44.8985924351433
+      "longitude": 20.230165,
+      "latitude": 44.898621,
+      "stop_code": "22348"
     },
     {
       "id": "_11",
       "label": "Stanka Koraća",
-      "longitude": 20.2349244604092,
-      "latitude": 44.9002906756504
+      "longitude": 20.235032,
+      "latitude": 44.900313,
+      "stop_code": "22491"
     },
     {
       "id": "_12",
       "label": "Trandafila Duke",
-      "longitude": 20.2339051793475,
-      "latitude": 44.9022979272481
+      "longitude": 20.233958,
+      "latitude": 44.902286,
+      "stop_code": "22492"
     },
     {
       "id": "_13",
       "label": "Stanka Opačića Ćanice",
-      "longitude": 20.230955551077,
-      "latitude": 44.901288235459
+      "longitude": 20.230985,
+      "latitude": 44.901276,
+      "stop_code": "22349"
     },
     {
       "id": "_14",
       "label": "Nikole Begovića",
-      "longitude": 20.2257249794835,
-      "latitude": 44.8994711300588
+      "longitude": 20.225718,
+      "latitude": 44.899467,
+      "stop_code": "22350"
     },
     {
       "id": "_15",
       "label": "Busije (crkva)",
-      "longitude": 20.2216792522038,
-      "latitude": 44.898075811417
+      "longitude": 20.221626,
+      "latitude": 44.89804,
+      "stop_code": "22351"
     },
     {
       "id": "_16",
       "label": "Dr Živka Bertića",
-      "longitude": 20.219971287169,
-      "latitude": 44.899666087067
+      "longitude": 20.219996,
+      "latitude": 44.899625,
+      "stop_code": "22352"
     },
     {
       "id": "_17",
       "label": "Simeona Zlokovića",
-      "longitude": 20.2174072265625,
-      "latitude": 44.9024047851563
+      "longitude": 20.21736,
+      "latitude": 44.90242,
+      "stop_code": "23201"
     },
     {
       "id": "_18",
-      "label": "Busije",
-      "longitude": 20.2139434814453,
-      "latitude": 44.9012031555176
+      "label": "Busije (terminus)",
+      "longitude": 20.21389,
+      "latitude": 44.90123,
+      "stop_code": "23202"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Busije",
-      "longitude": 20.2139434814453,
-      "latitude": 44.9012031555176
+      "label": "Busije (terminus)",
+      "longitude": 20.21389,
+      "latitude": 44.90123,
+      "stop_code": "23202"
     },
     {
       "id": "_2",
       "label": "Bude Budisavljevića",
-      "longitude": 20.2164859771729,
-      "latitude": 44.8986701965332
+      "longitude": 20.21645,
+      "latitude": 44.89874,
+      "stop_code": "23203"
     },
     {
       "id": "_3",
-      "label": "Dr Živka Bertića",
-      "longitude": 20.2202033996582,
-      "latitude": 44.8999862670898
+      "label": "dr Živka Bertića",
+      "longitude": 20.220226,
+      "latitude": 44.900006,
+      "stop_code": "23204"
     },
     {
       "id": "_4",
       "label": "Sekule Vitkovića",
-      "longitude": 20.2232321878289,
-      "latitude": 44.9010489482322
+      "longitude": 20.223305,
+      "latitude": 44.901111,
+      "stop_code": "22493"
     },
     {
       "id": "_5",
       "label": "Dr Laze Kostića",
-      "longitude": 20.2273078455904,
-      "latitude": 44.9004105523307
+      "longitude": 20.227412,
+      "latitude": 44.900406,
+      "stop_code": "22494"
     },
     {
       "id": "_6",
-      "label": "Prote Jeftimija Ivanovića",
-      "longitude": 20.2306933313769,
-      "latitude": 44.8952946823653
+      "label": "Stefana Kneževića",
+      "longitude": 20.228637,
+      "latitude": 44.898584,
+      "stop_code": "22495"
     },
     {
       "id": "_7",
-      "label": "Busije",
-      "longitude": 20.2338353551491,
-      "latitude": 44.8920759530722
+      "label": "Prote Jeftimija Ivanovića",
+      "longitude": 20.230752,
+      "latitude": 44.895263,
+      "stop_code": "22347"
     },
     {
       "id": "_8",
-      "label": "Dr Đorđa Šulce",
-      "longitude": 20.2439313427273,
-      "latitude": 44.8955177891959
+      "label": "Busije",
+      "longitude": 20.233703,
+      "latitude": 44.892017,
+      "stop_code": "21870"
     },
     {
       "id": "_9",
-      "label": "Stevana Simića",
-      "longitude": 20.2502664166942,
-      "latitude": 44.8977102687426
+      "label": "Dr Đorđa Šulce",
+      "longitude": 20.243958,
+      "latitude": 44.895533,
+      "stop_code": "22468"
     },
     {
       "id": "_10",
-      "label": "Šangajska",
-      "longitude": 20.260291756844,
-      "latitude": 44.9012851835676
+      "label": "Stevana Simića",
+      "longitude": 20.250382,
+      "latitude": 44.897726,
+      "stop_code": "21951"
     },
     {
       "id": "_11",
-      "label": "Kralja Stefana Tomaša",
-      "longitude": 20.2688255310059,
-      "latitude": 44.906665802002
+      "label": "Šangajska",
+      "longitude": 20.260439,
+      "latitude": 44.90131,
+      "stop_code": "21877"
     },
     {
       "id": "_12",
-      "label": "Batajnica (centar)",
-      "longitude": 20.2743514670595,
-      "latitude": 44.9057757709355
+      "label": "Kralja Stefana Tomaša",
+      "longitude": 20.26883,
+      "latitude": 44.90666,
+      "stop_code": "22643"
     },
     {
       "id": "_13",
-      "label": "Batajnica (železnička rampa)",
-      "longitude": 20.2696135241678,
-      "latitude": 44.9019083367916
+      "label": "Batajnica (centar)",
+      "longitude": 20.274271,
+      "latitude": 44.905701,
+      "stop_code": "21177"
     },
     {
       "id": "_14",
+      "label": "Batajnica (železnička rampa)",
+      "longitude": 20.269699,
+      "latitude": 44.901901,
+      "stop_code": "21179"
+    },
+    {
+      "id": "_15",
       "label": "Batajnica (železnička stanica)",
-      "longitude": 20.2709091733221,
-      "latitude": 44.8999763198169
+      "longitude": 20.270942,
+      "latitude": 44.899933,
+      "stop_code": "22285"
     }
   ]
 }

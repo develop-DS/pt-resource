@@ -1,0 +1,321 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Obrenovac AS",
+      "longitude": 20.1980820281,
+      "latitude": 44.656226339,
+      "stop_code": "29086"
+    },
+    {
+      "id": "_2",
+      "label": "Cara Lazara",
+      "longitude": 20.1890833,
+      "latitude": 44.6481917,
+      "stop_code": "29081"
+    },
+    {
+      "id": "_3",
+      "label": "Filipovića kraj",
+      "longitude": 20.184765,
+      "latitude": 44.644315,
+      "stop_code": "29246"
+    },
+    {
+      "id": "_4",
+      "label": "Cveja puškara",
+      "longitude": 20.1823533,
+      "latitude": 44.6361667,
+      "stop_code": "29250"
+    },
+    {
+      "id": "_5",
+      "label": "Zvečka - Čivija",
+      "longitude": 20.1785383,
+      "latitude": 44.6280066,
+      "stop_code": "29255"
+    },
+    {
+      "id": "_6",
+      "label": "Zvečka - rampa",
+      "longitude": 20.1732286534,
+      "latitude": 44.6223490272,
+      "stop_code": "28935"
+    },
+    {
+      "id": "_7",
+      "label": "Stubline - Magacin",
+      "longitude": 20.1625483,
+      "latitude": 44.614285,
+      "stop_code": "29199"
+    },
+    {
+      "id": "_8",
+      "label": "Stubline - Sremčevići",
+      "longitude": 20.148225,
+      "latitude": 44.6010833,
+      "stop_code": "29180"
+    },
+    {
+      "id": "_9",
+      "label": "Stubline - Jadrani",
+      "longitude": 20.1472878,
+      "latitude": 44.5919659,
+      "stop_code": "28946"
+    },
+    {
+      "id": "_10",
+      "label": "Stubline - Vojna ekonomija",
+      "longitude": 20.1497433,
+      "latitude": 44.5865883,
+      "stop_code": "29195"
+    },
+    {
+      "id": "_11",
+      "label": "Stubline - Ekonomija",
+      "longitude": 20.1526583,
+      "latitude": 44.5791233,
+      "stop_code": "29197"
+    },
+    {
+      "id": "_12",
+      "label": "Stubline - Centar",
+      "longitude": 20.15141,
+      "latitude": 44.57231,
+      "stop_code": "27900"
+    },
+    {
+      "id": "_13",
+      "label": "Veprovica",
+      "longitude": 20.1771933,
+      "latitude": 44.554815,
+      "stop_code": "28824"
+    },
+    {
+      "id": "_14",
+      "label": "Tamnavski most",
+      "longitude": 20.189995,
+      "latitude": 44.5431683,
+      "stop_code": "29210"
+    },
+    {
+      "id": "_15",
+      "label": "Liso polje",
+      "longitude": 20.1958533,
+      "latitude": 44.5368067,
+      "stop_code": "29026"
+    },
+    {
+      "id": "_16",
+      "label": "Brgulice",
+      "longitude": 20.2013775656,
+      "latitude": 44.5292072817,
+      "stop_code": "28788"
+    },
+    {
+      "id": "_17",
+      "label": "Brgule",
+      "longitude": 20.2051473147,
+      "latitude": 44.5176070499,
+      "stop_code": "28786"
+    },
+    {
+      "id": "_18",
+      "label": "Brgule - Kolubara",
+      "longitude": 20.20899,
+      "latitude": 44.51749,
+      "stop_code": "28784"
+    },
+    {
+      "id": "_19",
+      "label": "Poljane (Brđanski put)",
+      "longitude": 20.2211056,
+      "latitude": 44.5221867,
+      "stop_code": "28792"
+    },
+    {
+      "id": "_20",
+      "label": "Poljane (Škola)",
+      "longitude": 20.2229688865,
+      "latitude": 44.5246082281,
+      "stop_code": "28790"
+    },
+    {
+      "id": "_21",
+      "label": "Acina kuća",
+      "longitude": 20.2338183,
+      "latitude": 44.5254133,
+      "stop_code": "28742"
+    },
+    {
+      "id": "_22",
+      "label": "Poljane - Okretnica",
+      "longitude": 20.2366312312,
+      "latitude": 44.5226160202,
+      "stop_code": "29123"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Poljane - Okretnica",
+      "longitude": 20.2366467,
+      "latitude": 44.5225267,
+      "stop_code": "29124"
+    },
+    {
+      "id": "_2",
+      "label": "Acina kuća",
+      "longitude": 20.2338133,
+      "latitude": 44.5255117,
+      "stop_code": "28743"
+    },
+    {
+      "id": "_3",
+      "label": "Poljane (Škola)",
+      "longitude": 20.2228167,
+      "latitude": 44.52464,
+      "stop_code": "28791"
+    },
+    {
+      "id": "_4",
+      "label": "Poljane (Brđanski put)",
+      "longitude": 20.2206817,
+      "latitude": 44.522,
+      "stop_code": "28793"
+    },
+    {
+      "id": "_5",
+      "label": "Brgule - Kolubara",
+      "longitude": 20.2092283,
+      "latitude": 44.5175517,
+      "stop_code": "28785"
+    },
+    {
+      "id": "_6",
+      "label": "Brgule",
+      "longitude": 20.205155,
+      "latitude": 44.5179233,
+      "stop_code": "28787"
+    },
+    {
+      "id": "_7",
+      "label": "Brgulice",
+      "longitude": 20.20141,
+      "latitude": 44.529405,
+      "stop_code": "28789"
+    },
+    {
+      "id": "_8",
+      "label": "Liso polje",
+      "longitude": 20.1957983,
+      "latitude": 44.5369467,
+      "stop_code": "29027"
+    },
+    {
+      "id": "_9",
+      "label": "Tamnavski most",
+      "longitude": 20.1900733,
+      "latitude": 44.5431467,
+      "stop_code": "29211"
+    },
+    {
+      "id": "_10",
+      "label": "Veprovica",
+      "longitude": 20.1771067,
+      "latitude": 44.5549883,
+      "stop_code": "28825"
+    },
+    {
+      "id": "_11",
+      "label": "Stubline - Centar",
+      "longitude": 20.1513431,
+      "latitude": 44.5722744,
+      "stop_code": "27901"
+    },
+    {
+      "id": "_12",
+      "label": "Stubline - Ekonomija",
+      "longitude": 20.1523346264,
+      "latitude": 44.5802626284,
+      "stop_code": "29198"
+    },
+    {
+      "id": "_13",
+      "label": "Stubline - Vojna ekonomija",
+      "longitude": 20.1498786494,
+      "latitude": 44.5864625102,
+      "stop_code": "29196"
+    },
+    {
+      "id": "_14",
+      "label": "Stubline - Jadrani",
+      "longitude": 20.1471014,
+      "latitude": 44.5923429,
+      "stop_code": "28947"
+    },
+    {
+      "id": "_15",
+      "label": "Stubline - Sremčevići",
+      "longitude": 20.1487433,
+      "latitude": 44.60189,
+      "stop_code": "29181"
+    },
+    {
+      "id": "_16",
+      "label": "Stubline - Magacin",
+      "longitude": 20.1616329245,
+      "latitude": 44.6136075237,
+      "stop_code": "29201"
+    },
+    {
+      "id": "_17",
+      "label": "Zvečka - rampa",
+      "longitude": 20.1743476822,
+      "latitude": 44.6232008912,
+      "stop_code": "28936"
+    },
+    {
+      "id": "_18",
+      "label": "Zvečka - Čivija",
+      "longitude": 20.1791574288,
+      "latitude": 44.6286744823,
+      "stop_code": "29256"
+    },
+    {
+      "id": "_19",
+      "label": "Cveja puškara",
+      "longitude": 20.182227587,
+      "latitude": 44.635314001,
+      "stop_code": "29251"
+    },
+    {
+      "id": "_20",
+      "label": "Filipovića kraj",
+      "longitude": 20.1860181632,
+      "latitude": 44.6451497335,
+      "stop_code": "29247"
+    },
+    {
+      "id": "_21",
+      "label": "Cara Lazara",
+      "longitude": 20.1891742509,
+      "latitude": 44.6480795527,
+      "stop_code": "29082"
+    },
+    {
+      "id": "_22",
+      "label": "Stočna pijaca",
+      "longitude": 20.1913741875,
+      "latitude": 44.649685718,
+      "stop_code": "29193"
+    },
+    {
+      "id": "_23",
+      "label": "Obrenovac AS",
+      "longitude": 20.1957961137,
+      "latitude": 44.6552555931,
+      "stop_code": "29087"
+    }
+  ]
+}

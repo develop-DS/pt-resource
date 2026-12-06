@@ -2,137 +2,159 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Šumice (Terminus)",
-      "longitude": 20.5008437908852,
-      "latitude": 44.7837860928328
+      "label": "Šumice",
+      "longitude": 20.50065,
+      "latitude": 44.784036,
+      "stop_code": "20744"
     },
     {
       "id": "_2",
       "label": "Šumice",
-      "longitude": 20.5022492654904,
-      "latitude": 44.7831622259354
+      "longitude": 20.502294,
+      "latitude": 44.783154,
+      "stop_code": "20217"
     },
     {
       "id": "_3",
       "label": "Petrinjska",
-      "longitude": 20.5071650444596,
-      "latitude": 44.7825444661776
+      "longitude": 20.507253,
+      "latitude": 44.782565,
+      "stop_code": "20219"
     },
     {
       "id": "_4",
       "label": "Konjarnik",
-      "longitude": 20.5113646280986,
-      "latitude": 44.7820314434885
+      "longitude": 20.511325,
+      "latitude": 44.782079,
+      "stop_code": "20221"
     },
     {
       "id": "_5",
       "label": "OŠ Desanka Maksimović",
-      "longitude": 20.5170860006677,
-      "latitude": 44.7823760370229
+      "longitude": 20.517033,
+      "latitude": 44.782374,
+      "stop_code": "22573"
     },
     {
       "id": "_6",
       "label": "Živka Davidovića",
-      "longitude": 20.521002743422,
-      "latitude": 44.7827470277229
+      "longitude": 20.52102,
+      "latitude": 44.782757,
+      "stop_code": "23023"
     },
     {
       "id": "_7",
       "label": "Prvomajska",
-      "longitude": 20.5199093674958,
-      "latitude": 44.7814069244403
+      "longitude": 20.51994,
+      "latitude": 44.781401,
+      "stop_code": "22575"
     },
     {
       "id": "_8",
       "label": "Mage Magazinović",
-      "longitude": 20.5193065728361,
-      "latitude": 44.7791167102164
+      "longitude": 20.519327,
+      "latitude": 44.779115,
+      "stop_code": "22576"
     },
     {
       "id": "_9",
       "label": "Jerusalimska",
-      "longitude": 20.5193851356648,
-      "latitude": 44.7772523264392
+      "longitude": 20.519407,
+      "latitude": 44.777173,
+      "stop_code": "23052"
     },
     {
       "id": "_10",
       "label": "Bosanska",
-      "longitude": 20.5196164738348,
-      "latitude": 44.7761661452408
+      "longitude": 20.519644,
+      "latitude": 44.776149,
+      "stop_code": "22577"
     },
     {
       "id": "_11",
       "label": "Kolarska",
-      "longitude": 20.5229030438399,
-      "latitude": 44.7741351438701
+      "longitude": 20.522895,
+      "latitude": 44.774205,
+      "stop_code": "22588"
     },
     {
       "id": "_12",
-      "label": "20. oktobra",
-      "longitude": 20.5266096141417,
-      "latitude": 44.7744960696629
+      "label": "Dvadesetog oktobra",
+      "longitude": 20.526641,
+      "latitude": 44.774518,
+      "stop_code": "22578"
     },
     {
       "id": "_13",
-      "label": "Mali Mokri Lug (crkva)",
-      "longitude": 20.5311112747408,
-      "latitude": 44.7740321628076
+      "label": "Mali mokri lug (crkva)",
+      "longitude": 20.531076,
+      "latitude": 44.774044,
+      "stop_code": "22579"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Mali Mokri Lug (crkva)",
-      "longitude": 20.5311112747408,
-      "latitude": 44.7740321628076
+      "label": "Mali mokri lug (crkva)",
+      "longitude": 20.531076,
+      "latitude": 44.774044,
+      "stop_code": "22579"
     },
     {
       "id": "_2",
       "label": "OŠ Dragojlo Dudić",
-      "longitude": 20.5335783691153,
-      "latitude": 44.7761373133847
+      "longitude": 20.533443,
+      "latitude": 44.776263,
+      "stop_code": "21433"
     },
     {
       "id": "_3",
       "label": "Narodnog fronta",
-      "longitude": 20.5291143276598,
-      "latitude": 44.7772440416485
+      "longitude": 20.529049,
+      "latitude": 44.777256,
+      "stop_code": "22580"
     },
     {
       "id": "_4",
       "label": "Pijaca",
-      "longitude": 20.5230713440269,
-      "latitude": 44.7810475201527
+      "longitude": 20.523068,
+      "latitude": 44.781082,
+      "stop_code": "22581"
     },
     {
       "id": "_5",
       "label": "Živka Davidovića",
-      "longitude": 20.5211950324782,
-      "latitude": 44.7827208310648
+      "longitude": 20.52118,
+      "latitude": 44.782726,
+      "stop_code": "23024"
     },
     {
       "id": "_6",
       "label": "OŠ Desanka Maksimović",
-      "longitude": 20.5166285510837,
-      "latitude": 44.7823777117947
+      "longitude": 20.516646,
+      "latitude": 44.782371,
+      "stop_code": "22574"
     },
     {
       "id": "_7",
       "label": "Konjarnik",
-      "longitude": 20.5108922777747,
-      "latitude": 44.7823030190255
+      "longitude": 20.51051,
+      "latitude": 44.782361,
+      "stop_code": "20222"
     },
     {
       "id": "_8",
       "label": "Petrinjska",
-      "longitude": 20.5055970497212,
-      "latitude": 44.7829697032573
+      "longitude": 20.505603,
+      "latitude": 44.782976,
+      "stop_code": "20220"
     },
     {
       "id": "_9",
-      "label": "Šumice (Terminus)",
-      "longitude": 20.5008437908852,
-      "latitude": 44.7837860928328
+      "label": "Šumice",
+      "longitude": 20.50065,
+      "latitude": 44.784036,
+      "stop_code": "20744"
     }
   ]
 }

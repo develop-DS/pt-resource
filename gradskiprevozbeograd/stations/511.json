@@ -2,371 +2,397 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Sremčica",
-      "longitude": 20.4039412301242,
-      "latitude": 44.650650421652
+      "label": "Beograd na vodi",
+      "longitude": 20.443949,
+      "latitude": 44.801368,
+      "stop_code": "23110"
     },
     {
       "id": "_2",
-      "label": "Sremčica (izlaz)",
-      "longitude": 20.3990146225862,
-      "latitude": 44.6559975763644
+      "label": "TC Galerija",
+      "longitude": 20.4465,
+      "latitude": 44.801699,
+      "stop_code": "23109"
     },
     {
       "id": "_3",
-      "label": "Vašarska",
-      "longitude": 20.3976903799216,
-      "latitude": 44.660431113522
+      "label": "Kula Beograd",
+      "longitude": 20.449217,
+      "latitude": 44.803314,
+      "stop_code": "23107"
     },
     {
       "id": "_4",
-      "label": "Mirkovićeva",
-      "longitude": 20.3986616252028,
-      "latitude": 44.6633431322397
+      "label": "Savski park",
+      "longitude": 20.45164,
+      "latitude": 44.807627,
+      "stop_code": "23105"
     },
     {
       "id": "_5",
-      "label": "Tesarska",
-      "longitude": 20.3995768212108,
-      "latitude": 44.6658282595486
+      "label": "Palata pravde",
+      "longitude": 20.452884,
+      "latitude": 44.804391,
+      "stop_code": "20706"
     },
     {
       "id": "_6",
-      "label": "Tomaška",
-      "longitude": 20.3962509601812,
-      "latitude": 44.6708632587685
+      "label": "Durmitorska",
+      "longitude": 20.451025,
+      "latitude": 44.8021285,
+      "stop_code": "21219"
     },
     {
       "id": "_7",
-      "label": "Jeličićev venac",
-      "longitude": 20.3940620462969,
-      "latitude": 44.6739710254803
+      "label": "Sajam",
+      "longitude": 20.44137,
+      "latitude": 44.796413,
+      "stop_code": "20495"
     },
     {
       "id": "_8",
-      "label": "Sremčica (centar)",
-      "longitude": 20.3906728221413,
-      "latitude": 44.6770093792689
+      "label": "Čukarica",
+      "longitude": 20.414389,
+      "latitude": 44.786331,
+      "stop_code": "21652"
     },
     {
       "id": "_9",
-      "label": "Obrenovačka",
-      "longitude": 20.3860459794723,
-      "latitude": 44.6811101796167
+      "label": "Put za Železnik",
+      "longitude": 20.360229,
+      "latitude": 44.741787,
+      "stop_code": "21351"
     },
     {
       "id": "_10",
-      "label": "Šumske ekonomije",
-      "longitude": 20.3827480022077,
-      "latitude": 44.6854609424165
+      "label": "Kongrap",
+      "longitude": 20.36202,
+      "latitude": 44.7332,
+      "stop_code": "21654"
     },
     {
       "id": "_11",
-      "label": "Sremčica (ulaz)",
-      "longitude": 20.3815543741844,
-      "latitude": 44.6885774140809
+      "label": "Železnik (Savska)",
+      "longitude": 20.366413,
+      "latitude": 44.730525,
+      "stop_code": "21979"
     },
     {
       "id": "_12",
-      "label": "Gorica",
-      "longitude": 20.3803438152524,
-      "latitude": 44.6932759292628
+      "label": "Ivo Lola Ribar",
+      "longitude": 20.3684605399,
+      "latitude": 44.7272363349,
+      "stop_code": "21656"
     },
     {
       "id": "_13",
-      "label": "Sare Bernar",
-      "longitude": 20.3782571773501,
-      "latitude": 44.6972821038149
+      "label": "Nićiforovićeva",
+      "longitude": 20.368816,
+      "latitude": 44.723258,
+      "stop_code": "21657"
     },
     {
       "id": "_14",
-      "label": "Žikice Jovanovića",
-      "longitude": 20.3682200016937,
-      "latitude": 44.7141448596952
+      "label": "Železnička rampa",
+      "longitude": 20.367482,
+      "latitude": 44.72029,
+      "stop_code": "21659"
     },
     {
       "id": "_15",
       "label": "Stevana Filipovića",
-      "longitude": 20.3682337964369,
-      "latitude": 44.7175306131515
+      "longitude": 20.3681984196,
+      "latitude": 44.7166256456,
+      "stop_code": "21661"
     },
     {
       "id": "_16",
-      "label": "Železnička rampa",
-      "longitude": 20.3673719962228,
-      "latitude": 44.72064334705
+      "label": "Žikice Jovanovića",
+      "longitude": 20.3682079153,
+      "latitude": 44.7146807403,
+      "stop_code": "21663"
     },
     {
       "id": "_17",
-      "label": "Nićiforovićeva",
-      "longitude": 20.3687731925329,
-      "latitude": 44.7229693828654
+      "label": "Sare Bernar",
+      "longitude": 20.3783548564,
+      "latitude": 44.6966311073,
+      "stop_code": "21665"
     },
     {
       "id": "_18",
-      "label": "Ivo Lola Ribar",
-      "longitude": 20.3681757295203,
-      "latitude": 44.7275451190615
+      "label": "Gorica",
+      "longitude": 20.380539,
+      "latitude": 44.692134,
+      "stop_code": "21387"
     },
     {
       "id": "_19",
-      "label": "Železnik (Savska)",
-      "longitude": 20.3661724737743,
-      "latitude": 44.7308891339087
+      "label": "Sremčica (ulaz)",
+      "longitude": 20.381482,
+      "latitude": 44.68762,
+      "stop_code": "21668"
     },
     {
       "id": "_20",
-      "label": "Kongrap",
-      "longitude": 20.3621920829937,
-      "latitude": 44.7332825676823
+      "label": "Šumske ekonomije",
+      "longitude": 20.383602,
+      "latitude": 44.683884,
+      "stop_code": "21670"
     },
     {
       "id": "_21",
-      "label": "Put za Železnik",
-      "longitude": 20.3604494938084,
-      "latitude": 44.7418153195525
+      "label": "Obrenovačka",
+      "longitude": 20.385108,
+      "latitude": 44.682005,
+      "stop_code": "21672"
     },
     {
       "id": "_22",
-      "label": "Čukarica",
-      "longitude": 20.4151354377319,
-      "latitude": 44.786451881637
+      "label": "Sremčica (centar)",
+      "longitude": 20.391032,
+      "latitude": 44.676533,
+      "stop_code": "21674"
     },
     {
       "id": "_23",
-      "label": "Ada Ciganlija",
-      "longitude": 20.4199404372204,
-      "latitude": 44.7884471855672
+      "label": "Jeličićev venac",
+      "longitude": 20.39413,
+      "latitude": 44.673603,
+      "stop_code": "21676"
     },
     {
       "id": "_24",
-      "label": "Sajam",
-      "longitude": 20.4420563488721,
-      "latitude": 44.7963250729334
+      "label": "Tomaška",
+      "longitude": 20.396396,
+      "latitude": 44.670448,
+      "stop_code": "21678"
     },
     {
       "id": "_25",
-      "label": "Durmitorska",
-      "longitude": 20.45156951314,
-      "latitude": 44.8021722742319
+      "label": "Tesarska",
+      "longitude": 20.399499962,
+      "latitude": 44.6654455626,
+      "stop_code": "21680"
     },
     {
       "id": "_26",
-      "label": "Palata pravde",
-      "longitude": 20.453773328507,
-      "latitude": 44.8049402456002
+      "label": "Mirkovićeva",
+      "longitude": 20.3982510963,
+      "latitude": 44.6629421227,
+      "stop_code": "21682"
     },
     {
       "id": "_27",
-      "label": "Savski trg",
-      "longitude": 20.4554103831243,
-      "latitude": 44.806963923035
+      "label": "Vašarska",
+      "longitude": 20.397605,
+      "latitude": 44.659635,
+      "stop_code": "21684"
     },
     {
       "id": "_28",
-      "label": "Savski most",
-      "longitude": 20.4522672077257,
-      "latitude": 44.8099970348462
+      "label": "Sremčica (izlaz)",
+      "longitude": 20.399449,
+      "latitude": 44.655271,
+      "stop_code": "21686"
     },
     {
       "id": "_29",
-      "label": "Kula Beograd",
-      "longitude": 20.4486263639051,
-      "latitude": 44.8032813106928
-    },
-    {
-      "id": "_30",
-      "label": "TC Galerija",
-      "longitude": 20.4456286208991,
-      "latitude": 44.8013535627872
-    },
-    {
-      "id": "_31",
-      "label": "Beograd na vodi",
-      "longitude": 20.4444301246075,
-      "latitude": 44.8010946414438
+      "label": "Sremčica",
+      "longitude": 20.403877,
+      "latitude": 44.650453,
+      "stop_code": "21688"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Beograd na vodi",
-      "longitude": 20.4444301246075,
-      "latitude": 44.8010946414438
+      "label": "Sremčica",
+      "longitude": 20.403843,
+      "latitude": 44.650649,
+      "stop_code": "21689"
     },
     {
       "id": "_2",
-      "label": "TC Galerija",
-      "longitude": 20.4461890099644,
-      "latitude": 44.8014426648003
+      "label": "Sremčica (izlaz)",
+      "longitude": 20.398982,
+      "latitude": 44.656058,
+      "stop_code": "21687"
     },
     {
       "id": "_3",
-      "label": "Kula Beograd",
-      "longitude": 20.4490089204697,
-      "latitude": 44.8031967529456
+      "label": "Vašarska",
+      "longitude": 20.397739,
+      "latitude": 44.660408,
+      "stop_code": "21685"
     },
     {
       "id": "_4",
-      "label": "Savski park",
-      "longitude": 20.4514809503669,
-      "latitude": 44.8057267978316
+      "label": "Mirkovićeva",
+      "longitude": 20.398722,
+      "latitude": 44.663349,
+      "stop_code": "21683"
     },
     {
       "id": "_5",
-      "label": "Savski most",
-      "longitude": 20.4528071405128,
-      "latitude": 44.8101245281499
+      "label": "Tesarska",
+      "longitude": 20.3996000632,
+      "latitude": 44.665803709,
+      "stop_code": "21681"
     },
     {
       "id": "_6",
-      "label": "Savski trg",
-      "longitude": 20.4551155399825,
-      "latitude": 44.8071299145412
+      "label": "Tomaška",
+      "longitude": 20.396305,
+      "latitude": 44.670834,
+      "stop_code": "21679"
     },
     {
       "id": "_7",
-      "label": "Palata pravde",
-      "longitude": 20.4528657838574,
-      "latitude": 44.8043923494829
+      "label": "Jeličićev venac",
+      "longitude": 20.394044,
+      "latitude": 44.674001,
+      "stop_code": "21677"
     },
     {
       "id": "_8",
-      "label": "Sajam",
-      "longitude": 20.4415906546322,
-      "latitude": 44.7964130286058
+      "label": "Sremčica (centar)",
+      "longitude": 20.3906856074,
+      "latitude": 44.6770020947,
+      "stop_code": "21675"
     },
     {
       "id": "_9",
-      "label": "Čukarica",
-      "longitude": 20.4145017152671,
-      "latitude": 44.7863856515716
+      "label": "Obrenovačka",
+      "longitude": 20.386033,
+      "latitude": 44.68119,
+      "stop_code": "21673"
     },
     {
       "id": "_10",
-      "label": "Put za Železnik",
-      "longitude": 20.3602750077101,
-      "latitude": 44.7418359452787
+      "label": "Šumske ekonomije",
+      "longitude": 20.38275,
+      "latitude": 44.685501,
+      "stop_code": "21671"
     },
     {
       "id": "_11",
-      "label": "Kongrap",
-      "longitude": 20.3620484353252,
-      "latitude": 44.7332565695253
+      "label": "Sremčica (ulaz)",
+      "longitude": 20.381602,
+      "latitude": 44.688651,
+      "stop_code": "21669"
     },
     {
       "id": "_12",
-      "label": "Železnik (Savska)",
-      "longitude": 20.3664030200553,
-      "latitude": 44.7305862198754
+      "label": "Gorica",
+      "longitude": 20.38041,
+      "latitude": 44.693243,
+      "stop_code": "21667"
     },
     {
       "id": "_13",
-      "label": "Ivo Lola Ribar",
-      "longitude": 20.3684515017316,
-      "latitude": 44.727260449222
+      "label": "Sare Bernar",
+      "longitude": 20.378303,
+      "latitude": 44.697291,
+      "stop_code": "21666"
     },
     {
       "id": "_14",
-      "label": "Nićiforovićeva",
-      "longitude": 20.3687852793162,
-      "latitude": 44.723252038817
+      "label": "Žikice Jovanovića",
+      "longitude": 20.368245,
+      "latitude": 44.714104,
+      "stop_code": "21664"
     },
     {
       "id": "_15",
-      "label": "Železnička rampa",
-      "longitude": 20.3674155515417,
-      "latitude": 44.7203519981372
+      "label": "Stevana Filipovića",
+      "longitude": 20.3682193877,
+      "latitude": 44.7176340716,
+      "stop_code": "21662"
     },
     {
       "id": "_16",
-      "label": "Stevana Filipovića",
-      "longitude": 20.3681417208355,
-      "latitude": 44.7167093356986
+      "label": "Železnička rampa",
+      "longitude": 20.367315,
+      "latitude": 44.720711,
+      "stop_code": "21660"
     },
     {
       "id": "_17",
-      "label": "Žikice Jovanovića",
-      "longitude": 20.3681386982941,
-      "latitude": 44.7146591931956
+      "label": "Nićiforovićeva",
+      "longitude": 20.368867,
+      "latitude": 44.723122,
+      "stop_code": "21658"
     },
     {
       "id": "_18",
-      "label": "Sare Bernar",
-      "longitude": 20.3782640636061,
-      "latitude": 44.6966359624108
+      "label": "Ivo Lola Ribar",
+      "longitude": 20.368059,
+      "latitude": 44.72759,
+      "stop_code": "20960"
     },
     {
       "id": "_19",
-      "label": "Gorica",
-      "longitude": 20.3805063699559,
-      "latitude": 44.6922256413411
+      "label": "Železnik (Savska)",
+      "longitude": 20.366196,
+      "latitude": 44.730895,
+      "stop_code": "21910"
     },
     {
       "id": "_20",
-      "label": "Sremčica (ulaz)",
-      "longitude": 20.3814500516285,
-      "latitude": 44.6877074786876
+      "label": "Kongrap",
+      "longitude": 20.362228,
+      "latitude": 44.733273,
+      "stop_code": "21655"
     },
     {
       "id": "_21",
-      "label": "Šumske ekonomije",
-      "longitude": 20.3835030316087,
-      "latitude": 44.6839674499762
+      "label": "Put za Železnik",
+      "longitude": 20.360451,
+      "latitude": 44.741962,
+      "stop_code": "21931"
     },
     {
       "id": "_22",
-      "label": "Obrenovačka",
-      "longitude": 20.3850362693173,
-      "latitude": 44.6821217387664
+      "label": "Čukarica",
+      "longitude": 20.415076,
+      "latitude": 44.786426,
+      "stop_code": "21653"
     },
     {
       "id": "_23",
-      "label": "Sremčica (centar)",
-      "longitude": 20.3909236740775,
-      "latitude": 44.6766615220655
+      "label": "Ada Ciganlija",
+      "longitude": 20.4200184945,
+      "latitude": 44.7884938958,
+      "stop_code": "20503"
     },
     {
       "id": "_24",
-      "label": "Jeličićev venac",
-      "longitude": 20.394118285206,
-      "latitude": 44.6736563316899
+      "label": "Sajam",
+      "longitude": 20.4421144469,
+      "latitude": 44.7963526039,
+      "stop_code": "20496"
     },
     {
       "id": "_25",
-      "label": "Tomaška",
-      "longitude": 20.3963580758952,
-      "latitude": 44.6705056327438
+      "label": "Durmitorska",
+      "longitude": 20.451601,
+      "latitude": 44.802245,
+      "stop_code": "22498"
     },
     {
       "id": "_26",
-      "label": "Tesarska",
-      "longitude": 20.3994628742908,
-      "latitude": 44.6655205992824
+      "label": "Kula Beograd",
+      "longitude": 20.448056,
+      "latitude": 44.80299,
+      "stop_code": "23106"
     },
     {
       "id": "_27",
-      "label": "Mirkovićeva",
-      "longitude": 20.3982263279668,
-      "latitude": 44.662998858303
-    },
-    {
-      "id": "_28",
-      "label": "Vašarska",
-      "longitude": 20.3975717495712,
-      "latitude": 44.6597069095947
-    },
-    {
-      "id": "_29",
-      "label": "Sremčica (izlaz)",
-      "longitude": 20.3993898118444,
-      "latitude": 44.6553155593345
-    },
-    {
-      "id": "_30",
-      "label": "Sremčica",
-      "longitude": 20.4038242662481,
-      "latitude": 44.6504986174882
+      "label": "TC Galerija",
+      "longitude": 20.445412,
+      "latitude": 44.801245,
+      "stop_code": "23108"
     }
   ]
 }

@@ -3,112 +3,130 @@
     {
       "id": "_1",
       "label": "Banovo brdo",
-      "longitude": 20.4137007918389,
-      "latitude": 44.768049418063
+      "longitude": 20.413788,
+      "latitude": 44.768196,
+      "stop_code": "21027"
     },
     {
       "id": "_2",
       "label": "Julino brdo",
-      "longitude": 20.4140163733096,
-      "latitude": 44.7625522766069
+      "longitude": 20.414078,
+      "latitude": 44.762429,
+      "stop_code": "20722"
     },
     {
       "id": "_3",
       "label": "Žarkovo",
-      "longitude": 20.4151557283503,
-      "latitude": 44.7585334682741
+      "longitude": 20.415127,
+      "latitude": 44.7585,
+      "stop_code": "20914"
     },
     {
       "id": "_4",
       "label": "Braće Vučković",
-      "longitude": 20.4136230290898,
-      "latitude": 44.7534444620054
+      "longitude": 20.413568,
+      "latitude": 44.753444,
+      "stop_code": "20915"
     },
     {
       "id": "_5",
       "label": "Jablanička",
-      "longitude": 20.4118393017084,
-      "latitude": 44.7479779594282
+      "longitude": 20.411803,
+      "latitude": 44.747984,
+      "stop_code": "21009"
     },
     {
       "id": "_6",
       "label": "Kneževac",
-      "longitude": 20.4195843210249,
-      "latitude": 44.7336791921276
+      "longitude": 20.419523,
+      "latitude": 44.733576,
+      "stop_code": "21011"
     },
     {
       "id": "_7",
       "label": "Naselje Petlovo brdo",
-      "longitude": 20.4175269197565,
-      "latitude": 44.7237165824988
+      "longitude": 20.417518,
+      "latitude": 44.723522,
+      "stop_code": "21692"
     },
     {
       "id": "_8",
       "label": "Orlovača (ulaz)",
-      "longitude": 20.4124006288453,
-      "latitude": 44.7073419877414
+      "longitude": 20.412375,
+      "latitude": 44.70721,
+      "stop_code": "22243"
     },
     {
       "id": "_9",
-      "label": "Orlovača (groblje)",
-      "longitude": 20.4125676242833,
-      "latitude": 44.7095567660037
+      "label": "Orlovača groblje",
+      "longitude": 20.41261,
+      "latitude": 44.709501,
+      "stop_code": "22257"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Orlovača groblje",
-      "longitude": 20.4116219900317,
-      "latitude": 44.7094673220366
+      "longitude": 20.411639,
+      "latitude": 44.709394,
+      "stop_code": "21716"
     },
     {
       "id": "_2",
       "label": "Orlovača (izlaz)",
-      "longitude": 20.4122389711539,
-      "latitude": 44.7071035676953
+      "longitude": 20.412219,
+      "latitude": 44.707,
+      "stop_code": "22244"
     },
     {
       "id": "_3",
       "label": "Naselje Petlovo brdo",
-      "longitude": 20.4181229965482,
-      "latitude": 44.7240081587061
+      "longitude": 20.41827,
+      "latitude": 44.724228,
+      "stop_code": "21693"
     },
     {
       "id": "_4",
       "label": "Kneževac",
-      "longitude": 20.4193354172285,
-      "latitude": 44.7350908768268
+      "longitude": 20.419357,
+      "latitude": 44.735228,
+      "stop_code": "21012"
     },
     {
       "id": "_5",
       "label": "Jablanička",
-      "longitude": 20.4121628799153,
-      "latitude": 44.7497021461355
+      "longitude": 20.412295,
+      "latitude": 44.749764,
+      "stop_code": "21010"
     },
     {
       "id": "_6",
       "label": "Braće Vučković",
-      "longitude": 20.4146695050241,
-      "latitude": 44.754630556559
+      "longitude": 20.414722511,
+      "latitude": 44.7546649267,
+      "stop_code": "20916"
     },
     {
       "id": "_7",
       "label": "Žarkovo",
-      "longitude": 20.4154615894523,
-      "latitude": 44.7595213843687
+      "longitude": 20.415476,
+      "latitude": 44.759554,
+      "stop_code": "20725"
     },
     {
       "id": "_8",
       "label": "Julino brdo",
-      "longitude": 20.4139046683313,
-      "latitude": 44.7636100589606
+      "longitude": 20.413928,
+      "latitude": 44.763709,
+      "stop_code": "20723"
     },
     {
       "id": "_9",
       "label": "Banovo brdo",
-      "longitude": 20.4137007918389,
-      "latitude": 44.768049418063
+      "longitude": 20.413788,
+      "latitude": 44.768196,
+      "stop_code": "21027"
     }
   ]
 }

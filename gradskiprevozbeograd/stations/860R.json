@@ -1,0 +1,467 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Industrijska zona Barič",
+      "longitude": 20.2486636356,
+      "latitude": 44.655344276,
+      "stop_code": "28763"
+    },
+    {
+      "id": "_2",
+      "label": "Mislođinski kanal",
+      "longitude": 20.2436492331,
+      "latitude": 44.6522068162,
+      "stop_code": "28729"
+    },
+    {
+      "id": "_3",
+      "label": "Barič - Izlaz",
+      "longitude": 20.2348513411,
+      "latitude": 44.6499098632,
+      "stop_code": "28761"
+    },
+    {
+      "id": "_4",
+      "label": "Mislođin r",
+      "longitude": 20.2242826675,
+      "latitude": 44.651623127,
+      "stop_code": "29064"
+    },
+    {
+      "id": "_5",
+      "label": "Bazeni",
+      "longitude": 20.216426589,
+      "latitude": 44.6551809201,
+      "stop_code": "28848"
+    },
+    {
+      "id": "_6",
+      "label": "Naselje Dudovi",
+      "longitude": 20.2087930638,
+      "latitude": 44.6586813358,
+      "stop_code": "28876"
+    },
+    {
+      "id": "_7",
+      "label": "Kupinačka",
+      "longitude": 20.19921,
+      "latitude": 44.65891,
+      "stop_code": "28651"
+    },
+    {
+      "id": "_8",
+      "label": "Novo Groblje",
+      "longitude": 20.19241,
+      "latitude": 44.66074,
+      "stop_code": "28601"
+    },
+    {
+      "id": "_9",
+      "label": "Branislava Nušića",
+      "longitude": 20.19512,
+      "latitude": 44.65774,
+      "stop_code": "28668"
+    },
+    {
+      "id": "_10",
+      "label": "Vrtić",
+      "longitude": 20.18846,
+      "latitude": 44.64948,
+      "stop_code": "28635"
+    },
+    {
+      "id": "_11",
+      "label": "Vidovdanska",
+      "longitude": 20.18562,
+      "latitude": 44.64648,
+      "stop_code": "28637"
+    },
+    {
+      "id": "_12",
+      "label": "Momčila Kalajdžića Muje",
+      "longitude": 20.1833,
+      "latitude": 44.64415,
+      "stop_code": "28639"
+    },
+    {
+      "id": "_13",
+      "label": "Slobodana Tankosića",
+      "longitude": 20.18145,
+      "latitude": 44.64088,
+      "stop_code": "28641"
+    },
+    {
+      "id": "_14",
+      "label": "Solunskog fronta",
+      "longitude": 20.17995,
+      "latitude": 44.63744,
+      "stop_code": "28643"
+    },
+    {
+      "id": "_15",
+      "label": "Matije Gupca",
+      "longitude": 20.17807,
+      "latitude": 44.6331,
+      "stop_code": "28645"
+    },
+    {
+      "id": "_16",
+      "label": "Žive Borjanovića",
+      "longitude": 20.17626,
+      "latitude": 44.62889,
+      "stop_code": "29494"
+    },
+    {
+      "id": "_17",
+      "label": "Žive Borjanovića (izlaz)",
+      "longitude": 20.17475,
+      "latitude": 44.62524,
+      "stop_code": "28647"
+    },
+    {
+      "id": "_18",
+      "label": "Zvečka - rampa",
+      "longitude": 20.1732286534,
+      "latitude": 44.6223490272,
+      "stop_code": "28935"
+    },
+    {
+      "id": "_19",
+      "label": "Stubline - Magacin",
+      "longitude": 20.1625483,
+      "latitude": 44.614285,
+      "stop_code": "29199"
+    },
+    {
+      "id": "_20",
+      "label": "Stubline - Sremčevići",
+      "longitude": 20.148225,
+      "latitude": 44.6010833,
+      "stop_code": "29180"
+    },
+    {
+      "id": "_21",
+      "label": "Stubline - Jadrani",
+      "longitude": 20.1472878,
+      "latitude": 44.5919659,
+      "stop_code": "28946"
+    },
+    {
+      "id": "_22",
+      "label": "Stubline - Vojna ekonomija",
+      "longitude": 20.1497433,
+      "latitude": 44.5865883,
+      "stop_code": "29195"
+    },
+    {
+      "id": "_23",
+      "label": "Stubline - Ekonomija",
+      "longitude": 20.1526583,
+      "latitude": 44.5791233,
+      "stop_code": "29197"
+    },
+    {
+      "id": "_24",
+      "label": "Stubline - Centar",
+      "longitude": 20.1509902,
+      "latitude": 44.57186,
+      "stop_code": "29204"
+    },
+    {
+      "id": "_25",
+      "label": "Vrtić",
+      "longitude": 20.148829,
+      "latitude": 44.567947,
+      "stop_code": "29338"
+    },
+    {
+      "id": "_26",
+      "label": "Gajići",
+      "longitude": 20.140667,
+      "latitude": 44.56819,
+      "stop_code": "29341"
+    },
+    {
+      "id": "_27",
+      "label": "Carska",
+      "longitude": 20.135847,
+      "latitude": 44.568413,
+      "stop_code": "29342"
+    },
+    {
+      "id": "_28",
+      "label": "Stublinska",
+      "longitude": 20.13099,
+      "latitude": 44.567186,
+      "stop_code": "29343"
+    },
+    {
+      "id": "_29",
+      "label": "Igralište",
+      "longitude": 20.124895,
+      "latitude": 44.56832,
+      "stop_code": "29344"
+    },
+    {
+      "id": "_30",
+      "label": "Petrovići",
+      "longitude": 20.1181,
+      "latitude": 44.57104,
+      "stop_code": "29345"
+    },
+    {
+      "id": "_31",
+      "label": "Kalinčevići",
+      "longitude": 20.11452,
+      "latitude": 44.56483,
+      "stop_code": "29346"
+    },
+    {
+      "id": "_32",
+      "label": "Trstenica (Kalinčevići)",
+      "longitude": 20.108898,
+      "latitude": 44.563799,
+      "stop_code": "29270"
+    },
+    {
+      "id": "_33",
+      "label": "Trstenica - Karići",
+      "longitude": 20.1014967,
+      "latitude": 44.56469,
+      "stop_code": "29230"
+    },
+    {
+      "id": "_34",
+      "label": "Trstenica - O desno",
+      "longitude": 20.0927067,
+      "latitude": 44.5662067,
+      "stop_code": "29231"
+    },
+    {
+      "id": "_35",
+      "label": "Trstenica - O pravo",
+      "longitude": 20.0833433,
+      "latitude": 44.5609167,
+      "stop_code": "29232"
+    },
+    {
+      "id": "_36",
+      "label": "Trstenica - Vićentići",
+      "longitude": 20.0961933,
+      "latitude": 44.5600685,
+      "stop_code": "29223"
+    },
+    {
+      "id": "_37",
+      "label": "Trstenica - Dom",
+      "longitude": 20.1112483,
+      "latitude": 44.5610083,
+      "stop_code": "29227"
+    },
+    {
+      "id": "_38",
+      "label": "Trstenica - Živanovići",
+      "longitude": 20.11809,
+      "latitude": 44.5590533,
+      "stop_code": "29229"
+    },
+    {
+      "id": "_39",
+      "label": "Trstenica (trafo)",
+      "longitude": 20.1239464,
+      "latitude": 44.5568695,
+      "stop_code": "29277"
+    },
+    {
+      "id": "_40",
+      "label": "Trstenica - Vrabac",
+      "longitude": 20.1306817,
+      "latitude": 44.5527533,
+      "stop_code": "29225"
+    },
+    {
+      "id": "_41",
+      "label": "Piroman - centar",
+      "longitude": 20.1386839597,
+      "latitude": 44.5486541842,
+      "stop_code": "29114"
+    },
+    {
+      "id": "_42",
+      "label": "Piroman - Keserovići",
+      "longitude": 20.14607,
+      "latitude": 44.553665,
+      "stop_code": "28985"
+    },
+    {
+      "id": "_43",
+      "label": "Stubline - Radio stanica",
+      "longitude": 20.1480066,
+      "latitude": 44.5629166,
+      "stop_code": "29203"
+    },
+    {
+      "id": "_44",
+      "label": "Stubline - Centar",
+      "longitude": 20.1510661098,
+      "latitude": 44.5717263678,
+      "stop_code": "29205"
+    },
+    {
+      "id": "_45",
+      "label": "Stubline - Ekonomija",
+      "longitude": 20.1523346264,
+      "latitude": 44.5802626284,
+      "stop_code": "29198"
+    },
+    {
+      "id": "_46",
+      "label": "Stubline - Vojna ekonomija",
+      "longitude": 20.1498786494,
+      "latitude": 44.5864625102,
+      "stop_code": "29196"
+    },
+    {
+      "id": "_47",
+      "label": "Stubline - Jadrani",
+      "longitude": 20.1471014,
+      "latitude": 44.5923429,
+      "stop_code": "28947"
+    },
+    {
+      "id": "_48",
+      "label": "Stubline - Sremčevići",
+      "longitude": 20.1487433,
+      "latitude": 44.60189,
+      "stop_code": "29181"
+    },
+    {
+      "id": "_49",
+      "label": "Stubline - Magacin",
+      "longitude": 20.1616329245,
+      "latitude": 44.6136075237,
+      "stop_code": "29201"
+    },
+    {
+      "id": "_50",
+      "label": "Žive Borjanovića (izlaz)",
+      "longitude": 20.1748,
+      "latitude": 44.62544,
+      "stop_code": "28648"
+    },
+    {
+      "id": "_51",
+      "label": "Žive Borjanovića",
+      "longitude": 20.17634,
+      "latitude": 44.62898,
+      "stop_code": "29493"
+    },
+    {
+      "id": "_52",
+      "label": "Matije Gupca",
+      "longitude": 20.17816,
+      "latitude": 44.6332,
+      "stop_code": "28646"
+    },
+    {
+      "id": "_53",
+      "label": "Solunskog fronta",
+      "longitude": 20.18014,
+      "latitude": 44.63773,
+      "stop_code": "28644"
+    },
+    {
+      "id": "_54",
+      "label": "Slobodana Tankosića",
+      "longitude": 20.18159,
+      "latitude": 44.64107,
+      "stop_code": "28642"
+    },
+    {
+      "id": "_55",
+      "label": "Momčila Kalajdžića Muje",
+      "longitude": 20.18322,
+      "latitude": 44.64387,
+      "stop_code": "28640"
+    },
+    {
+      "id": "_56",
+      "label": "Vidovdanska",
+      "longitude": 20.18567,
+      "latitude": 44.64641,
+      "stop_code": "28638"
+    },
+    {
+      "id": "_57",
+      "label": "Vrtić",
+      "longitude": 20.18888,
+      "latitude": 44.64985,
+      "stop_code": "28636"
+    },
+    {
+      "id": "_58",
+      "label": "Branislava Nušića",
+      "longitude": 20.19523,
+      "latitude": 44.65819,
+      "stop_code": "28669"
+    },
+    {
+      "id": "_59",
+      "label": "Novo Groblje",
+      "longitude": 20.19258,
+      "latitude": 44.6601,
+      "stop_code": "28602"
+    },
+    {
+      "id": "_60",
+      "label": "Kupinačka",
+      "longitude": 20.19965,
+      "latitude": 44.65885,
+      "stop_code": "28670"
+    },
+    {
+      "id": "_61",
+      "label": "Naselje Dudovi",
+      "longitude": 20.2077243325,
+      "latitude": 44.6587786123,
+      "stop_code": "28873"
+    },
+    {
+      "id": "_62",
+      "label": "Bazeni",
+      "longitude": 20.2166914577,
+      "latitude": 44.6553947362,
+      "stop_code": "28847"
+    },
+    {
+      "id": "_63",
+      "label": "Mislođin - r",
+      "longitude": 20.2250640625,
+      "latitude": 44.6513275923,
+      "stop_code": "29062"
+    },
+    {
+      "id": "_64",
+      "label": "Barič - Izlaz",
+      "longitude": 20.2355276822,
+      "latitude": 44.6499143112,
+      "stop_code": "28760"
+    },
+    {
+      "id": "_65",
+      "label": "Mislođinski kanal",
+      "longitude": 20.24398,
+      "latitude": 44.651441,
+      "stop_code": "28758"
+    },
+    {
+      "id": "_66",
+      "label": "Industrijska zona Barič",
+      "longitude": 20.2493736135,
+      "latitude": 44.6552768837,
+      "stop_code": "28762"
+    }
+  ],
+  "direction_b": []
+}

@@ -3,226 +3,277 @@
     {
       "id": "_1",
       "label": "Lazarevac AS",
-      "longitude": 20.2642204355983,
-      "latitude": 44.3791656580426
+      "longitude": 20.2644309822,
+      "latitude": 44.3791319545,
+      "stop_code": "27467"
     },
     {
       "id": "_2",
       "label": "Lazarevac (centar)",
-      "longitude": 20.2593684453285,
-      "latitude": 44.3805995918902
+      "longitude": 20.2594119184,
+      "latitude": 44.380584447,
+      "stop_code": "27451"
     },
     {
       "id": "_3",
       "label": "Lazarevac - Rampa",
-      "longitude": 20.2542936878954,
-      "latitude": 44.3862391353889
+      "longitude": 20.254381565,
+      "latitude": 44.386220208,
+      "stop_code": "27465"
     },
     {
       "id": "_4",
       "label": "Šopić - Dom",
-      "longitude": 20.2522713100026,
-      "latitude": 44.3917976370545
+      "longitude": 20.2523124196,
+      "latitude": 44.391760709,
+      "stop_code": "27622"
     },
     {
       "id": "_5",
       "label": "Šopić - Krivaja",
-      "longitude": 20.258156112535,
-      "latitude": 44.4032043290209
+      "longitude": 20.2580818507,
+      "latitude": 44.4031772219,
+      "stop_code": "27624"
     },
     {
       "id": "_6",
-      "label": "Staklenik",
-      "longitude": 20.2719050954003,
-      "latitude": 44.4135052363069
+      "label": "Šopić (Milana Topalovića)",
+      "longitude": 20.264606,
+      "latitude": 44.407214,
+      "stop_code": "27569"
     },
     {
       "id": "_7",
-      "label": "Peštan",
-      "longitude": 20.2772748650075,
-      "latitude": 44.4202948720428
+      "label": "Staklenik",
+      "longitude": 20.2718580521,
+      "latitude": 44.4134959338,
+      "stop_code": "27578"
     },
     {
       "id": "_8",
-      "label": "Vreoci - Zavod",
-      "longitude": 20.2795761926379,
-      "latitude": 44.4301062651598
+      "label": "Peštan",
+      "longitude": 20.2772172843,
+      "latitude": 44.4202790936,
+      "stop_code": "27544"
     },
     {
       "id": "_9",
-      "label": "Vreoci - Sušara",
-      "longitude": 20.2797585828509,
-      "latitude": 44.433339334995
+      "label": "Vreoci - Zavod",
+      "longitude": 20.2792848541,
+      "latitude": 44.4287325129,
+      "stop_code": "27422"
     },
     {
       "id": "_10",
-      "label": "Vreoci - Dom",
-      "longitude": 20.2825695507392,
-      "latitude": 44.4427732070176
+      "label": "Vreoci - Sušara",
+      "longitude": 20.2798073142,
+      "latitude": 44.4333262134,
+      "stop_code": "27379"
     },
     {
       "id": "_11",
-      "label": "Vreoci - Stara toplana",
-      "longitude": 20.2816844294686,
-      "latitude": 44.4485867470762
+      "label": "Vreoci - Dom",
+      "longitude": 20.2825566949,
+      "latitude": 44.4428187551,
+      "stop_code": "27373"
     },
     {
       "id": "_12",
-      "label": "Vreoci - Vaga",
-      "longitude": 20.2827948845458,
-      "latitude": 44.4534270926003
+      "label": "Vreoci - Stara toplana",
+      "longitude": 20.2816602332,
+      "latitude": 44.4485882995,
+      "stop_code": "27375"
     },
     {
       "id": "_13",
-      "label": "Veliki crljeni - Dom",
-      "longitude": 20.2841466845037,
-      "latitude": 44.4672604567474
+      "label": "Vreoci - Vaga",
+      "longitude": 20.2827408157,
+      "latitude": 44.4536148889,
+      "stop_code": "29754"
     },
     {
       "id": "_14",
-      "label": "Veliki Crljeni - Vaga",
-      "longitude": 20.2902138310228,
-      "latitude": 44.4772208991646
+      "label": "Veliki crljeni - Dom",
+      "longitude": 20.2841670497,
+      "latitude": 44.4673020134,
+      "stop_code": "27353"
     },
     {
       "id": "_15",
-      "label": "Termoelektrana",
-      "longitude": 20.2901280003344,
-      "latitude": 44.4803365378298
+      "label": "Veliki Crljeni - Vaga",
+      "longitude": 20.2901601313,
+      "latitude": 44.4772366968,
+      "stop_code": "27723"
     },
     {
       "id": "_16",
-      "label": "Veliki Crljeni - Matića kuća",
-      "longitude": 20.2914316052781,
-      "latitude": 44.4884769852247
+      "label": "Termoelektrana",
+      "longitude": 20.2902723844,
+      "latitude": 44.4802310058,
+      "stop_code": "27349"
     },
     {
       "id": "_17",
-      "label": "Stepojevac - Železnička stanica",
-      "longitude": 20.2929443300725,
-      "latitude": 44.4968573590973
+      "label": "Veliki Crljeni - Matića kuća",
+      "longitude": 20.2913442509,
+      "latitude": 44.4884088912,
+      "stop_code": "27347"
     },
     {
       "id": "_18",
+      "label": "Put za Žel. st. Stepojevac",
+      "longitude": 20.2929083,
+      "latitude": 44.4967533,
+      "stop_code": "27587"
+    },
+    {
+      "id": "_19",
       "label": "Stepojevac - pijaca",
-      "longitude": 20.2946609130246,
-      "latitude": 44.5135724160142
+      "longitude": 20.2947768203,
+      "latitude": 44.5135652787,
+      "stop_code": "27581"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Stepojevac - pijaca",
-      "longitude": 20.294795059429,
-      "latitude": 44.5136565721748
+      "longitude": 20.2947691399,
+      "latitude": 44.5136607322,
+      "stop_code": "27582"
     },
     {
       "id": "_2",
       "label": "Stepojevac",
-      "longitude": 20.2946716148953,
-      "latitude": 44.5125854846983
+      "longitude": 20.2945661827,
+      "latitude": 44.5129989159,
+      "stop_code": "29268"
     },
     {
       "id": "_3",
-      "label": "Stepojevac - Železnička stanica",
-      "longitude": 20.2927457849704,
-      "latitude": 44.496822921669
+      "label": "Put za Žel. st. Stepojevac",
+      "longitude": 20.2928143002,
+      "latitude": 44.4968047545,
+      "stop_code": "27588"
     },
     {
       "id": "_4",
       "label": "Veliki Crljeni - Matića kuća",
-      "longitude": 20.2913134699477,
-      "latitude": 44.488714254382
+      "longitude": 20.2912999073,
+      "latitude": 44.4887183942,
+      "stop_code": "27348"
     },
     {
       "id": "_5",
       "label": "Termoelektrana",
-      "longitude": 20.289945581872,
-      "latitude": 44.4803327103659
+      "longitude": 20.2899180796,
+      "latitude": 44.4805064454,
+      "stop_code": "27350"
     },
     {
       "id": "_6",
       "label": "Veliki Crljeni - Vaga",
-      "longitude": 20.2900743150641,
-      "latitude": 44.477071619917
+      "longitude": 20.290012954,
+      "latitude": 44.4770752138,
+      "stop_code": "27724"
     },
     {
       "id": "_7",
       "label": "Veliki crljeni - Dom",
-      "longitude": 20.2840607998846,
-      "latitude": 44.4674135894041
+      "longitude": 20.2840488104,
+      "latitude": 44.4673963694,
+      "stop_code": "27354"
     },
     {
       "id": "_8",
       "label": "Vreoci - Vaga",
-      "longitude": 20.2824407071177,
-      "latitude": 44.4528948273995
+      "longitude": 20.2824132276,
+      "latitude": 44.4528881768,
+      "stop_code": "29755"
     },
     {
       "id": "_9",
       "label": "Vreoci - Stara toplana",
-      "longitude": 20.2815227508545,
-      "latitude": 44.448356628418
+      "longitude": 20.2815353699,
+      "latitude": 44.4483640443,
+      "stop_code": "27376"
     },
     {
       "id": "_10",
       "label": "Vreoci - Dom",
-      "longitude": 20.2823737237998,
-      "latitude": 44.4434281208813
+      "longitude": 20.2823367258,
+      "latitude": 44.4434397851,
+      "stop_code": "27374"
     },
     {
       "id": "_11",
       "label": "Vreoci - Sušara",
-      "longitude": 20.2796297109801,
-      "latitude": 44.4340824560989
+      "longitude": 20.2796255601,
+      "latitude": 44.4341790673,
+      "stop_code": "27380"
     },
     {
       "id": "_12",
       "label": "Vreoci - Zavod",
-      "longitude": 20.2790879869391,
-      "latitude": 44.4286045889612
+      "longitude": 20.2790811748,
+      "latitude": 44.4286475662,
+      "stop_code": "27423"
     },
     {
       "id": "_13",
       "label": "Peštan",
-      "longitude": 20.2771675304207,
-      "latitude": 44.4204711161966
+      "longitude": 20.2771203938,
+      "latitude": 44.4204614892,
+      "stop_code": "27545"
     },
     {
       "id": "_14",
       "label": "Staklenik",
-      "longitude": 20.2715295167989,
-      "latitude": 44.4133711215667
+      "longitude": 20.2715513503,
+      "latitude": 44.4133868287,
+      "stop_code": "27579"
     },
     {
       "id": "_15",
-      "label": "Šopić - Krivaja",
-      "longitude": 20.2568149412563,
-      "latitude": 44.4022078652796
+      "label": "Šopić (Milana Topalovića)",
+      "longitude": 20.264438,
+      "latitude": 44.40709,
+      "stop_code": "27580"
     },
     {
       "id": "_16",
-      "label": "Šopić - Dom",
-      "longitude": 20.2520727777411,
-      "latitude": 44.3924569553333
+      "label": "Šopić - Krivaja",
+      "longitude": 20.2565871435,
+      "latitude": 44.4020199963,
+      "stop_code": "27625"
     },
     {
       "id": "_17",
-      "label": "Lazarevac - Rampa",
-      "longitude": 20.2538108466146,
-      "latitude": 44.3866608333294
+      "label": "Šopić - Dom",
+      "longitude": 20.252092538,
+      "latitude": 44.3923601276,
+      "stop_code": "27623"
     },
     {
       "id": "_18",
-      "label": "Lazarevac (centar)",
-      "longitude": 20.259395234033,
-      "latitude": 44.3803848874534
+      "label": "Lazarevac - Rampa",
+      "longitude": 20.253844408,
+      "latitude": 44.3866537072,
+      "stop_code": "27466"
     },
     {
       "id": "_19",
+      "label": "Lazarevac (centar)",
+      "longitude": 20.2594535951,
+      "latitude": 44.3803917215,
+      "stop_code": "27452"
+    },
+    {
+      "id": "_20",
       "label": "Lazarevac AS",
-      "longitude": 20.2643036136112,
-      "latitude": 44.3794934722192
+      "longitude": 20.2645948393,
+      "latitude": 44.3790981385,
+      "stop_code": "27468"
     }
   ]
 }

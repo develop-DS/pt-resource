@@ -3,208 +3,242 @@
     {
       "id": "_1",
       "label": "Banovo brdo",
-      "longitude": 20.4137161014555,
-      "latitude": 44.7687467281234
+      "longitude": 20.413888,
+      "latitude": 44.76861,
+      "stop_code": "22129"
     },
     {
       "id": "_2",
       "label": "Trebevićka",
-      "longitude": 20.4143679959541,
-      "latitude": 44.7715482675454
+      "longitude": 20.414326,
+      "latitude": 44.771524,
+      "stop_code": "20188"
     },
     {
       "id": "_3",
       "label": "Kijevska",
-      "longitude": 20.4138574029671,
-      "latitude": 44.7758312615877
+      "longitude": 20.4138221332,
+      "latitude": 44.775816381,
+      "stop_code": "20186"
     },
     {
       "id": "_4",
       "label": "Dom zdravlja",
-      "longitude": 20.4159577149361,
-      "latitude": 44.7790656243339
+      "longitude": 20.415941,
+      "latitude": 44.779039,
+      "stop_code": "20184"
     },
     {
       "id": "_5",
       "label": "Škola Josif Pančić",
-      "longitude": 20.4177988662816,
-      "latitude": 44.7814508718708
+      "longitude": 20.417828,
+      "latitude": 44.78154,
+      "stop_code": "20182"
     },
     {
       "id": "_6",
-      "label": "Kneza Višeslava",
-      "longitude": 20.4226646802812,
-      "latitude": 44.7833977738671
+      "label": "Šumarski fakultet",
+      "longitude": 20.4226938871,
+      "latitude": 44.7834294073,
+      "stop_code": "20180"
     },
     {
       "id": "_7",
       "label": "Petlja Radnička",
-      "longitude": 20.4273900602908,
-      "latitude": 44.7911744097922
+      "longitude": 20.427398,
+      "latitude": 44.791391,
+      "stop_code": "23026"
     },
     {
       "id": "_8",
-      "label": "dr Agostina Neta",
-      "longitude": 20.4059430956841,
-      "latitude": 44.8117781097946
+      "label": "Dr Agostina Neta",
+      "longitude": 20.405942,
+      "latitude": 44.811747,
+      "stop_code": "23215"
     },
     {
       "id": "_9",
       "label": "Blok 65",
-      "longitude": 20.4014074801192,
-      "latitude": 44.8136771013427
+      "longitude": 20.401403,
+      "latitude": 44.81366,
+      "stop_code": "23213"
     },
     {
       "id": "_10",
       "label": "Železnička stanica Tošin bunar",
-      "longitude": 20.3977811337724,
-      "latitude": 44.8153572190827
+      "longitude": 20.397787,
+      "latitude": 44.815321,
+      "stop_code": "23211"
     },
     {
       "id": "_11",
       "label": "Generala Nedeljkovića",
-      "longitude": 20.3889763275072,
-      "latitude": 44.8170003330754
+      "longitude": 20.388995,
+      "latitude": 44.817029,
+      "stop_code": "21200"
     },
     {
       "id": "_12",
       "label": "Nikole Dobrovića",
-      "longitude": 20.3859879984617,
-      "latitude": 44.8190884584444
+      "longitude": 20.386004,
+      "latitude": 44.819126,
+      "stop_code": "21188"
     },
     {
       "id": "_13",
       "label": "Stojana Aralice",
-      "longitude": 20.3882200888873,
-      "latitude": 44.822055827201
+      "longitude": 20.388241,
+      "latitude": 44.822095,
+      "stop_code": "21186"
     },
     {
       "id": "_14",
       "label": "Bežanijska kosa",
-      "longitude": 20.3888959117271,
-      "latitude": 44.827048755914
+      "longitude": 20.388845,
+      "latitude": 44.82707,
+      "stop_code": "21852"
     },
     {
       "id": "_15",
       "label": "Naselje Radiofar",
-      "longitude": 20.3098743529498,
-      "latitude": 44.8344762879114
+      "longitude": 20.309796,
+      "latitude": 44.834483,
+      "stop_code": "22553"
     },
     {
       "id": "_16",
-      "label": "Aerodrom Nikola Tesla",
-      "longitude": 20.2908553153935,
-      "latitude": 44.8192180286035
+      "label": "Aerodrom Nikola Tesla (polasci)",
+      "longitude": 20.2910514405,
+      "latitude": 44.8199455015,
+      "stop_code": "21045"
     },
     {
       "id": "_17",
       "label": "Aerodrom Nikola Tesla (dolasci)",
-      "longitude": 20.2906134768662,
-      "latitude": 44.8201708754185
+      "longitude": 20.2903080225,
+      "latitude": 44.8203982299,
+      "stop_code": "22303"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Aerodrom Nikola Tesla",
-      "longitude": 20.2908553153935,
-      "latitude": 44.8192180286035
+      "label": "Aerodrom Nikola Tesla (dolasci)",
+      "longitude": 20.2903080225,
+      "latitude": 44.8203982299,
+      "stop_code": "22303"
     },
     {
       "id": "_2",
       "label": "Naselje Radiofar",
-      "longitude": 20.3118811707684,
-      "latitude": 44.8341586397701
+      "longitude": 20.312075,
+      "latitude": 44.834235,
+      "stop_code": "21860"
     },
     {
       "id": "_3",
       "label": "Bežanijska kosa",
-      "longitude": 20.3886733908055,
-      "latitude": 44.826563396766
+      "longitude": 20.388801,
+      "latitude": 44.826524,
+      "stop_code": "21853"
     },
     {
       "id": "_4",
       "label": "Stojana Aralice",
-      "longitude": 20.3885133877361,
-      "latitude": 44.8227827518357
+      "longitude": 20.388504,
+      "latitude": 44.822745,
+      "stop_code": "21185"
     },
     {
       "id": "_5",
       "label": "Nikole Dobrovića",
-      "longitude": 20.3861960216156,
-      "latitude": 44.8180690271801
+      "longitude": 20.38627,
+      "latitude": 44.818006,
+      "stop_code": "21187"
     },
     {
       "id": "_6",
       "label": "Generala Nedeljkovića",
-      "longitude": 20.3890347208839,
-      "latitude": 44.8167378582987
+      "longitude": 20.3890721638,
+      "latitude": 44.8167280015,
+      "stop_code": "21201"
     },
     {
       "id": "_7",
-      "label": "Železniča stanica Tošin bunar",
-      "longitude": 20.3962306976318,
-      "latitude": 44.8156967163086
+      "label": "Železnička stanica Tošin bunar",
+      "longitude": 20.396224,
+      "latitude": 44.815753,
+      "stop_code": "23210"
     },
     {
       "id": "_8",
       "label": "Blok 65",
-      "longitude": 20.3997176741179,
-      "latitude": 44.8141299578285
+      "longitude": 20.399763,
+      "latitude": 44.814157,
+      "stop_code": "23212"
     },
     {
       "id": "_9",
       "label": "Omladinskih brigada",
-      "longitude": 20.4042345240283,
-      "latitude": 44.8121034925451
+      "longitude": 20.40425,
+      "latitude": 44.812122,
+      "stop_code": "23214"
     },
     {
       "id": "_10",
-      "label": "dr Agostina Neta",
-      "longitude": 20.4084938593067,
-      "latitude": 44.8104346972491
+      "label": "Dr Agostina Neta",
+      "longitude": 20.408544,
+      "latitude": 44.810454,
+      "stop_code": "23216"
     },
     {
       "id": "_11",
       "label": "Petlja Radnička",
-      "longitude": 20.427127199238,
-      "latitude": 44.7908546195408
+      "longitude": 20.4271,
+      "latitude": 44.791008,
+      "stop_code": "23025"
     },
     {
       "id": "_12",
-      "label": "Kneza Višeslava",
-      "longitude": 20.4211209252658,
-      "latitude": 44.7831002074612
+      "label": "Šumarski fakultet",
+      "longitude": 20.421064,
+      "latitude": 44.783044,
+      "stop_code": "20179"
     },
     {
       "id": "_13",
       "label": "Škola Josif Pančić",
-      "longitude": 20.4171984049806,
-      "latitude": 44.7810968392086
+      "longitude": 20.417185,
+      "latitude": 44.780991,
+      "stop_code": "20181"
     },
     {
       "id": "_14",
       "label": "Dom zdravlja",
-      "longitude": 20.4144724285048,
-      "latitude": 44.77774411363
+      "longitude": 20.4145009809,
+      "latitude": 44.7777267163,
+      "stop_code": "20183"
     },
     {
       "id": "_15",
       "label": "Kijevska",
-      "longitude": 20.4135459176844,
-      "latitude": 44.775395889586
+      "longitude": 20.413588,
+      "latitude": 44.775349,
+      "stop_code": "20185"
     },
     {
       "id": "_16",
       "label": "Trebevićka",
-      "longitude": 20.4140922912439,
-      "latitude": 44.7713254696764
+      "longitude": 20.414137,
+      "latitude": 44.771236,
+      "stop_code": "20187"
     },
     {
       "id": "_17",
       "label": "Banovo brdo",
-      "longitude": 20.4136250154943,
-      "latitude": 44.7678517247831
+      "longitude": 20.413888,
+      "latitude": 44.76861,
+      "stop_code": "22129"
     }
   ]
 }

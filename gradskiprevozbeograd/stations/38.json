@@ -2,125 +2,145 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Šumice (Terminus)",
-      "longitude": 20.5008437908852,
-      "latitude": 44.7837860928328
+      "label": "Šumice",
+      "longitude": 20.50065,
+      "latitude": 44.784036,
+      "stop_code": "20744"
     },
     {
       "id": "_2",
       "label": "Šumice",
-      "longitude": 20.5013687183876,
-      "latitude": 44.78298921242
+      "longitude": 20.501421,
+      "latitude": 44.782861,
+      "stop_code": "20258"
     },
     {
       "id": "_3",
       "label": "Medaković 2",
-      "longitude": 20.4997769722313,
-      "latitude": 44.7770533666556
+      "longitude": 20.499609,
+      "latitude": 44.77711,
+      "stop_code": "23022"
     },
     {
       "id": "_4",
       "label": "Baza Voždovac",
-      "longitude": 20.4971821167997,
-      "latitude": 44.7790543350656
+      "longitude": 20.497181,
+      "latitude": 44.779018,
+      "stop_code": "21933"
     },
     {
       "id": "_5",
       "label": "Pogon Kosmaj",
-      "longitude": 20.5178666704556,
-      "latitude": 44.7717220150215
+      "longitude": 20.517979,
+      "latitude": 44.771656,
+      "stop_code": "20745"
     },
     {
       "id": "_6",
       "label": "Milošev kladenac",
-      "longitude": 20.5179703942558,
-      "latitude": 44.7674314450617
+      "longitude": 20.518043,
+      "latitude": 44.767434,
+      "stop_code": "22832"
     },
     {
       "id": "_7",
       "label": "Ristin potok",
-      "longitude": 20.5207317589461,
-      "latitude": 44.7656160870666
+      "longitude": 20.520751,
+      "latitude": 44.765642,
+      "stop_code": "22834"
     },
     {
       "id": "_8",
       "label": "Vinjage",
-      "longitude": 20.5257992733142,
-      "latitude": 44.7622892764369
+      "longitude": 20.525873,
+      "latitude": 44.762239,
+      "stop_code": "22836"
     },
     {
       "id": "_9",
-      "label": "MZ VML",
-      "longitude": 20.5252044903782,
-      "latitude": 44.7602511077882
+      "label": "M.Z. VML",
+      "longitude": 20.5252260315,
+      "latitude": 44.760257811,
+      "stop_code": "21572"
     },
     {
       "id": "_10",
-      "label": "Vizantijska",
-      "longitude": 20.5254063681446,
-      "latitude": 44.7577968491516
+      "label": "Vizantijska ulica",
+      "longitude": 20.52545,
+      "latitude": 44.757857,
+      "stop_code": "21574"
     },
     {
       "id": "_11",
       "label": "VML",
-      "longitude": 20.5292411104202,
-      "latitude": 44.7562359031719
+      "longitude": 20.529162,
+      "latitude": 44.75627,
+      "stop_code": "21576"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "VML",
-      "longitude": 20.5292411104202,
-      "latitude": 44.7562359031719
+      "longitude": 20.529162,
+      "latitude": 44.75627,
+      "stop_code": "21576"
     },
     {
       "id": "_2",
-      "label": "Vizantijska",
-      "longitude": 20.5255945667829,
-      "latitude": 44.7579524201915
+      "label": "Vizantijska ulica",
+      "longitude": 20.525593,
+      "latitude": 44.757948,
+      "stop_code": "21575"
     },
     {
       "id": "_3",
-      "label": "MZ VML",
-      "longitude": 20.5254135895288,
-      "latitude": 44.7600125827056
+      "label": "M.Z. VML",
+      "longitude": 20.525396,
+      "latitude": 44.760081,
+      "stop_code": "21573"
     },
     {
       "id": "_4",
       "label": "Vinjage",
-      "longitude": 20.5251899722011,
-      "latitude": 44.7629635285887
+      "longitude": 20.525086,
+      "latitude": 44.763004,
+      "stop_code": "22837"
     },
     {
       "id": "_5",
       "label": "Ristin potok",
-      "longitude": 20.5198818534514,
-      "latitude": 44.7660427169208
+      "longitude": 20.519867,
+      "latitude": 44.766036,
+      "stop_code": "22835"
     },
     {
       "id": "_6",
       "label": "Milošev kladenac",
-      "longitude": 20.5178375793217,
-      "latitude": 44.767909665819
+      "longitude": 20.517787,
+      "latitude": 44.767991,
+      "stop_code": "22833"
     },
     {
       "id": "_7",
       "label": "SP Lasta",
-      "longitude": 20.5184292058015,
-      "latitude": 44.7718359708436
+      "longitude": 20.51843,
+      "latitude": 44.771841,
+      "stop_code": "20696"
     },
     {
       "id": "_8",
       "label": "Vladimira Tomanovića",
-      "longitude": 20.5020656605764,
-      "latitude": 44.7818762908247
+      "longitude": 20.50207,
+      "latitude": 44.781869,
+      "stop_code": "20259"
     },
     {
       "id": "_9",
-      "label": "Šumice (Terminus)",
-      "longitude": 20.5008437908852,
-      "latitude": 44.7837860928328
+      "label": "Šumice",
+      "longitude": 20.50065,
+      "latitude": 44.784036,
+      "stop_code": "20744"
     }
   ]
 }

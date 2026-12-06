@@ -3,166 +3,193 @@
     {
       "id": "_1",
       "label": "Mladenovac AS",
-      "longitude": 20.6924056772144,
-      "latitude": 44.4396862042175
+      "longitude": 20.692476,
+      "latitude": 44.439839,
+      "stop_code": "28343"
     },
     {
       "id": "_2",
       "label": "Petar Drapšin",
-      "longitude": 20.6866550548282,
-      "latitude": 44.4484910083486
+      "longitude": 20.686711443,
+      "latitude": 44.448419155,
+      "stop_code": "28390"
     },
     {
       "id": "_3",
       "label": "Vlaško polje (centar)",
-      "longitude": 20.6654897042799,
-      "latitude": 44.47439983957
+      "longitude": 20.6655411,
+      "latitude": 44.47441,
+      "stop_code": "28345"
     },
     {
       "id": "_4",
       "label": "Vlaško polje - Železnička stanica",
-      "longitude": 20.6608790544444,
-      "latitude": 44.4809833756156
+      "longitude": 20.6607923123,
+      "latitude": 44.4810284879,
+      "stop_code": "29360"
     },
     {
       "id": "_5",
       "label": "Stanojevac",
-      "longitude": 20.6574511299548,
-      "latitude": 44.4900785333064
+      "longitude": 20.657453327,
+      "latitude": 44.4909857739,
+      "stop_code": "29663"
     },
     {
       "id": "_6",
       "label": "Mali Požarevac - Škola",
-      "longitude": 20.6571750640869,
-      "latitude": 44.5635147094727
+      "longitude": 20.6571743,
+      "latitude": 44.5635146,
+      "stop_code": "29534"
     },
     {
       "id": "_7",
       "label": "Kvantaška pijaca",
-      "longitude": 20.6720714569092,
-      "latitude": 44.5551605224609
+      "longitude": 20.6722003,
+      "latitude": 44.5551408,
+      "stop_code": "29356"
     },
     {
       "id": "_8",
       "label": "Senaja",
-      "longitude": 20.6673860472883,
-      "latitude": 44.5459023839159
+      "longitude": 20.667405,
+      "latitude": 44.545921,
+      "stop_code": "29647"
     },
     {
       "id": "_9",
       "label": "Kvantaška pijaca",
-      "longitude": 20.6721872091293,
-      "latitude": 44.5552186793336
+      "longitude": 20.6721076669,
+      "latitude": 44.5551407782,
+      "stop_code": "29357"
     },
     {
       "id": "_10",
       "label": "Mali Požarevac - Naplatna rampa",
-      "longitude": 20.6691616902011,
-      "latitude": 44.5614146999564
+      "longitude": 20.6692140663,
+      "latitude": 44.5614155446,
+      "stop_code": "29533"
     },
     {
       "id": "_11",
-      "label": "Franše D'Eperea",
-      "longitude": 20.4682170383353,
-      "latitude": 44.7908590058077
+      "label": "Franše DEperea",
+      "longitude": 20.468152,
+      "latitude": 44.79093,
+      "stop_code": "20391"
     },
     {
       "id": "_12",
       "label": "Mostar",
-      "longitude": 20.4506983085648,
-      "latitude": 44.7977835288804
+      "longitude": 20.450609,
+      "latitude": 44.797846,
+      "stop_code": "20395"
     },
     {
       "id": "_13",
       "label": "BAS",
-      "longitude": 20.413362884315,
-      "latitude": 44.8057246427
+      "longitude": 20.413308,
+      "latitude": 44.805762,
+      "stop_code": "29559"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "BAS",
-      "longitude": 20.413362884315,
-      "latitude": 44.8057246427
+      "longitude": 20.413308,
+      "latitude": 44.805762,
+      "stop_code": "29559"
     },
     {
       "id": "_2",
       "label": "Sava centar",
-      "longitude": 20.4310428058399,
-      "latitude": 44.8071624502829
+      "longitude": 20.43115,
+      "latitude": 44.807129,
+      "stop_code": "20398"
     },
     {
       "id": "_3",
       "label": "Mostar",
-      "longitude": 20.450601984349,
-      "latitude": 44.7975436797197
+      "longitude": 20.450664,
+      "latitude": 44.797491,
+      "stop_code": "20396"
     },
     {
       "id": "_4",
-      "label": "Autokomanda",
-      "longitude": 20.467342376709,
-      "latitude": 44.7908630371094
+      "label": "Beograd (Jug)",
+      "longitude": 20.4716079,
+      "latitude": 44.7880833,
+      "stop_code": "27052"
     },
     {
       "id": "_5",
       "label": "Mali Požarevac - Naplatna rampa",
-      "longitude": 20.669016822665,
-      "latitude": 44.5614758541819
+      "longitude": 20.6688884264,
+      "latitude": 44.5612917364,
+      "stop_code": "28618"
     },
     {
       "id": "_6",
       "label": "Kvantaška pijaca",
-      "longitude": 20.6720714569092,
-      "latitude": 44.5551605224609
+      "longitude": 20.6722003,
+      "latitude": 44.5551408,
+      "stop_code": "29356"
     },
     {
       "id": "_7",
       "label": "Senaja",
-      "longitude": 20.6673860472883,
-      "latitude": 44.5459023839159
+      "longitude": 20.667405,
+      "latitude": 44.545921,
+      "stop_code": "29647"
     },
     {
       "id": "_8",
       "label": "Kvantaška pijaca",
-      "longitude": 20.6721872091293,
-      "latitude": 44.5552186793336
+      "longitude": 20.6721076669,
+      "latitude": 44.5551407782,
+      "stop_code": "29357"
     },
     {
       "id": "_9",
       "label": "Mali Požarevac - Škola",
-      "longitude": 20.6570112345693,
-      "latitude": 44.5634251114399
+      "longitude": 20.6571432264,
+      "latitude": 44.5634360751,
+      "stop_code": "29535"
     },
     {
       "id": "_10",
       "label": "Stanojevac",
-      "longitude": 20.6573062493116,
-      "latitude": 44.4911213336866
+      "longitude": 20.6573532804,
+      "latitude": 44.4899505466,
+      "stop_code": "29662"
     },
     {
       "id": "_11",
       "label": "Vlaško polje - Železnička stanica",
-      "longitude": 20.6604873517714,
-      "latitude": 44.4812742589095
+      "longitude": 20.6606504865,
+      "latitude": 44.4810441808,
+      "stop_code": "29361"
     },
     {
       "id": "_12",
       "label": "Vlaško polje (centar)",
-      "longitude": 20.6653743443009,
-      "latitude": 44.47439983957
+      "longitude": 20.6654447669,
+      "latitude": 44.4742509275,
+      "stop_code": "28346"
     },
     {
       "id": "_13",
       "label": "Petar Drapšin",
-      "longitude": 20.6867247331957,
-      "latitude": 44.4480620969228
+      "longitude": 20.6866908896,
+      "latitude": 44.4481184029,
+      "stop_code": "29591"
     },
     {
       "id": "_14",
       "label": "Mladenovac AS",
-      "longitude": 20.6920462792596,
-      "latitude": 44.4398317489562
+      "longitude": 20.6920445245,
+      "latitude": 44.4398051069,
+      "stop_code": "28344"
     }
   ]
 }

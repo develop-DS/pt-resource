@@ -3,148 +3,158 @@
     {
       "id": "_1",
       "label": "Šumice",
-      "longitude": 20.500804979919,
-      "latitude": 44.7839063581867
+      "longitude": 20.5004567,
+      "latitude": 44.7837483,
+      "stop_code": "29735"
     },
     {
       "id": "_2",
       "label": "Umčari R AP",
-      "longitude": 20.7469322934462,
-      "latitude": 44.5740130237716
+      "longitude": 20.7468991895,
+      "latitude": 44.5740804959,
+      "stop_code": "27965"
     },
     {
       "id": "_3",
       "label": "Umčari - Ambulanta",
-      "longitude": 20.7390386371656,
-      "latitude": 44.5794676927506
+      "longitude": 20.738996562,
+      "latitude": 44.5794700275,
+      "stop_code": "27966"
     },
     {
       "id": "_4",
       "label": "Umčari centar odlazna",
-      "longitude": 20.7359594459735,
-      "latitude": 44.583078383025
+      "longitude": 20.7361644896,
+      "latitude": 44.5830968378,
+      "stop_code": "29724"
     },
     {
       "id": "_5",
       "label": "Umčari - Crkva",
-      "longitude": 20.7287603525328,
-      "latitude": 44.5835903569324
+      "longitude": 20.7287409902,
+      "latitude": 44.5835774034,
+      "stop_code": "29715"
     },
     {
       "id": "_6",
       "label": "Umčari izlaz",
-      "longitude": 20.7228433679534,
-      "latitude": 44.5791811204258
+      "longitude": 20.7228646558,
+      "latitude": 44.5791325517,
+      "stop_code": "29721"
     },
     {
       "id": "_7",
-      "label": "Umčari - Šefkać",
-      "longitude": 20.715435141481,
-      "latitude": 44.5786232555827
+      "label": "Dražanj - Izlaz",
+      "longitude": 20.7010283,
+      "latitude": 44.5789483,
+      "stop_code": "29407"
     },
     {
       "id": "_8",
-      "label": "Dražanj - Izlaz",
-      "longitude": 20.7010316877777,
-      "latitude": 44.5789938924109
+      "label": "Dražanj - Ulaz",
+      "longitude": 20.69474,
+      "latitude": 44.58158,
+      "stop_code": "29412"
     },
     {
       "id": "_9",
-      "label": "Dražanj - Ulaz",
-      "longitude": 20.6948573067404,
-      "latitude": 44.5815959256859
+      "label": "Dražanj - Centar",
+      "longitude": 20.689065,
+      "latitude": 44.5849483,
+      "stop_code": "29766"
     },
     {
       "id": "_10",
-      "label": "Dražanj - Centar",
-      "longitude": 20.6891227103579,
-      "latitude": 44.584954325111
+      "label": "Dražanj - Škola",
+      "longitude": 20.6821033,
+      "latitude": 44.5848833,
+      "stop_code": "29414"
     },
     {
       "id": "_11",
-      "label": "Dražanj - Škola",
-      "longitude": 20.6821006506021,
-      "latitude": 44.5849046573634
-    },
-    {
-      "id": "_12",
       "label": "Dražanj - Okretnica",
-      "longitude": 20.6719493865967,
-      "latitude": 44.5846176147461
+      "longitude": 20.6719492,
+      "latitude": 44.5846174,
+      "stop_code": "29409"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Umčari - Šefkać",
-      "longitude": 20.715435141481,
-      "latitude": 44.5786232555827
+      "label": "Dražanj - Okretnica",
+      "longitude": 20.6721191,
+      "latitude": 44.5846449,
+      "stop_code": "29408"
     },
     {
       "id": "_2",
-      "label": "Dražanj - Okretnica",
-      "longitude": 20.6720638392493,
-      "latitude": 44.584572264422
+      "label": "Dražanj - Škola",
+      "longitude": 20.6820831834,
+      "latitude": 44.5848279013,
+      "stop_code": "29415"
     },
     {
       "id": "_3",
-      "label": "Dražanj - Škola",
-      "longitude": 20.6821113855307,
-      "latitude": 44.5848206041555
+      "label": "Dražanj - Centar",
+      "longitude": 20.689005,
+      "latitude": 44.5848417,
+      "stop_code": "29767"
     },
     {
       "id": "_4",
-      "label": "Dražanj - Centar",
-      "longitude": 20.6889456175458,
-      "latitude": 44.584809142345
+      "label": "Dražanj - Ulaz",
+      "longitude": 20.69466,
+      "latitude": 44.5816,
+      "stop_code": "29413"
     },
     {
       "id": "_5",
-      "label": "Dražanj - Ulaz",
-      "longitude": 20.6946601867676,
-      "latitude": 44.581600189209
+      "label": "Dražanj - Izlaz",
+      "longitude": 20.7012833,
+      "latitude": 44.5788833,
+      "stop_code": "29406"
     },
     {
       "id": "_6",
-      "label": "Dražanj - Izlaz",
-      "longitude": 20.7012220883399,
-      "latitude": 44.57886397874
+      "label": "Umčari izlaz",
+      "longitude": 20.7229183,
+      "latitude": 44.5790867,
+      "stop_code": "29722"
     },
     {
       "id": "_7",
-      "label": "Umčari izlaz",
-      "longitude": 20.7229882856004,
-      "latitude": 44.5790817750236
+      "label": "Umčari - Crkva",
+      "longitude": 20.7289683,
+      "latitude": 44.5835683,
+      "stop_code": "29716"
     },
     {
       "id": "_8",
-      "label": "Umčari - Crkva",
-      "longitude": 20.7289910438317,
-      "latitude": 44.5835330466445
+      "label": "Umčari centar odlazna",
+      "longitude": 20.7360830652,
+      "latitude": 44.5830609857,
+      "stop_code": "29725"
     },
     {
       "id": "_9",
-      "label": "Umčari centar dolazna",
-      "longitude": 20.7360452224914,
-      "latitude": 44.5830382654761
+      "label": "Umčari - Ambulanta",
+      "longitude": 20.7389533,
+      "latitude": 44.5794217,
+      "stop_code": "29712"
     },
     {
       "id": "_10",
-      "label": "Umčari - Ambulanta",
-      "longitude": 20.7388896942139,
-      "latitude": 44.5793876647949
+      "label": "Umčari R AP",
+      "longitude": 20.7446841197,
+      "latitude": 44.5755696448,
+      "stop_code": "29723"
     },
     {
       "id": "_11",
-      "label": "Umčari R AP",
-      "longitude": 20.7445585655479,
-      "latitude": 44.5755931153783
-    },
-    {
-      "id": "_12",
       "label": "Šumice",
-      "longitude": 20.500804979919,
-      "latitude": 44.7839063581867
+      "longitude": 20.5004567,
+      "latitude": 44.7837483,
+      "stop_code": "29735"
     }
   ]
 }

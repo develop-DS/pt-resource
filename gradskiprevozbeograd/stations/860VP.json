@@ -1,0 +1,566 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Duboko",
+      "longitude": 20.288214,
+      "latitude": 44.6635,
+      "stop_code": "29016"
+    },
+    {
+      "id": "_2",
+      "label": "Naselje Samar",
+      "longitude": 20.2945687558,
+      "latitude": 44.6527261919,
+      "stop_code": "27042"
+    },
+    {
+      "id": "_3",
+      "label": "Mala Moštanica - brdo",
+      "longitude": 20.294458411,
+      "latitude": 44.6481536863,
+      "stop_code": "29037"
+    },
+    {
+      "id": "_4",
+      "label": "Mala Moštanica - pošta",
+      "longitude": 20.3031001313,
+      "latitude": 44.6464901556,
+      "stop_code": "29041"
+    },
+    {
+      "id": "_5",
+      "label": "Mala Moštanica - okretnica",
+      "longitude": 20.3085155049,
+      "latitude": 44.6378114115,
+      "stop_code": "29039"
+    },
+    {
+      "id": "_6",
+      "label": "Igralište",
+      "longitude": 20.3034480227,
+      "latitude": 44.6362757861,
+      "stop_code": "28943"
+    },
+    {
+      "id": "_7",
+      "label": "Put uz brdo",
+      "longitude": 20.2967317,
+      "latitude": 44.6347683,
+      "stop_code": "29128"
+    },
+    {
+      "id": "_8",
+      "label": "Dragiše Stojadinovića",
+      "longitude": 20.285762,
+      "latitude": 44.633606,
+      "stop_code": "29011"
+    },
+    {
+      "id": "_9",
+      "label": "Karaula",
+      "longitude": 20.2783324344,
+      "latitude": 44.6337557869,
+      "stop_code": "28981"
+    },
+    {
+      "id": "_10",
+      "label": "Put za groblje",
+      "longitude": 20.2709840233,
+      "latitude": 44.6381550795,
+      "stop_code": "29126"
+    },
+    {
+      "id": "_11",
+      "label": "Trafo",
+      "longitude": 20.2659867,
+      "latitude": 44.642115,
+      "stop_code": "29221"
+    },
+    {
+      "id": "_12",
+      "label": "Vojska",
+      "longitude": 20.2634631687,
+      "latitude": 44.6471297706,
+      "stop_code": "28827"
+    },
+    {
+      "id": "_13",
+      "label": "Barič (rampa)",
+      "longitude": 20.260879,
+      "latitude": 44.651614,
+      "stop_code": "28804"
+    },
+    {
+      "id": "_14",
+      "label": "Industrijska zona Barič",
+      "longitude": 20.2486636356,
+      "latitude": 44.655344276,
+      "stop_code": "28763"
+    },
+    {
+      "id": "_15",
+      "label": "Mislođinski kanal",
+      "longitude": 20.2436492331,
+      "latitude": 44.6522068162,
+      "stop_code": "28729"
+    },
+    {
+      "id": "_16",
+      "label": "Barič - Izlaz",
+      "longitude": 20.2348513411,
+      "latitude": 44.6499098632,
+      "stop_code": "28761"
+    },
+    {
+      "id": "_17",
+      "label": "Mislođin r",
+      "longitude": 20.2242826675,
+      "latitude": 44.651623127,
+      "stop_code": "29064"
+    },
+    {
+      "id": "_18",
+      "label": "Vašarište",
+      "longitude": 20.20746,
+      "latitude": 44.65311,
+      "stop_code": "28766"
+    },
+    {
+      "id": "_19",
+      "label": "Stara banja",
+      "longitude": 20.2024516,
+      "latitude": 44.6513596,
+      "stop_code": "28770"
+    },
+    {
+      "id": "_20",
+      "label": "Crkva",
+      "longitude": 20.19749,
+      "latitude": 44.64886,
+      "stop_code": "28772"
+    },
+    {
+      "id": "_21",
+      "label": "Vrtić",
+      "longitude": 20.18846,
+      "latitude": 44.64948,
+      "stop_code": "28635"
+    },
+    {
+      "id": "_22",
+      "label": "Vidovdanska",
+      "longitude": 20.18562,
+      "latitude": 44.64648,
+      "stop_code": "28637"
+    },
+    {
+      "id": "_23",
+      "label": "Momčila Kalajdžića Muje",
+      "longitude": 20.1833,
+      "latitude": 44.64415,
+      "stop_code": "28639"
+    },
+    {
+      "id": "_24",
+      "label": "Slobodana Tankosića",
+      "longitude": 20.18145,
+      "latitude": 44.64088,
+      "stop_code": "28641"
+    },
+    {
+      "id": "_25",
+      "label": "Solunskog fronta",
+      "longitude": 20.17995,
+      "latitude": 44.63744,
+      "stop_code": "28643"
+    },
+    {
+      "id": "_26",
+      "label": "Matije Gupca",
+      "longitude": 20.17807,
+      "latitude": 44.6331,
+      "stop_code": "28645"
+    },
+    {
+      "id": "_27",
+      "label": "Žive Borjanovića",
+      "longitude": 20.17626,
+      "latitude": 44.62889,
+      "stop_code": "29494"
+    },
+    {
+      "id": "_28",
+      "label": "Žive Borjanovića (izlaz)",
+      "longitude": 20.17475,
+      "latitude": 44.62524,
+      "stop_code": "28647"
+    },
+    {
+      "id": "_29",
+      "label": "Zvečka - rampa",
+      "longitude": 20.1732286534,
+      "latitude": 44.6223490272,
+      "stop_code": "28935"
+    },
+    {
+      "id": "_30",
+      "label": "Veliko polje - R (Gornji kraj)",
+      "longitude": 20.170595,
+      "latitude": 44.6193483,
+      "stop_code": "28805"
+    },
+    {
+      "id": "_31",
+      "label": "Veliko polje - Prodavnica",
+      "longitude": 20.1759882778,
+      "latitude": 44.6132336822,
+      "stop_code": "28858"
+    },
+    {
+      "id": "_32",
+      "label": "Veliko polje (Trafo-Novi put)",
+      "longitude": 20.1784267,
+      "latitude": 44.6116267,
+      "stop_code": "28821"
+    },
+    {
+      "id": "_33",
+      "label": "Veliko polje (Stepići - Novi put)",
+      "longitude": 20.1743283,
+      "latitude": 44.6069917,
+      "stop_code": "29187"
+    },
+    {
+      "id": "_34",
+      "label": "Veliko polje (Izlaz na srednji kraj-Novi put)",
+      "longitude": 20.1716950228,
+      "latitude": 44.6044942872,
+      "stop_code": "28820"
+    },
+    {
+      "id": "_35",
+      "label": "Veliko polje - Stepići srednji kraj",
+      "longitude": 20.1737433,
+      "latitude": 44.602035,
+      "stop_code": "28816"
+    },
+    {
+      "id": "_36",
+      "label": "Veliko polje - Igralište",
+      "longitude": 20.1757367,
+      "latitude": 44.5951683,
+      "stop_code": "28808"
+    },
+    {
+      "id": "_37",
+      "label": "Veliko polje - Stanobara",
+      "longitude": 20.178995,
+      "latitude": 44.5893117,
+      "stop_code": "28812"
+    },
+    {
+      "id": "_38",
+      "label": "Veliko polje - Živinarska farma",
+      "longitude": 20.1728433,
+      "latitude": 44.5833567,
+      "stop_code": "28818"
+    },
+    {
+      "id": "_39",
+      "label": "Veliko polje - Dalekovod",
+      "longitude": 20.1745260344,
+      "latitude": 44.5753191606,
+      "stop_code": "28806"
+    },
+    {
+      "id": "_40",
+      "label": "Veliko polje - Stamenića kraj - Okretnica",
+      "longitude": 20.1778445982,
+      "latitude": 44.5720889866,
+      "stop_code": "28810"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Veliko polje - Stamenića kraj - Okretnica",
+      "longitude": 20.1779733,
+      "latitude": 44.5719817,
+      "stop_code": "28811"
+    },
+    {
+      "id": "_2",
+      "label": "Veliko polje - Dalekovod",
+      "longitude": 20.1745257365,
+      "latitude": 44.5753826779,
+      "stop_code": "28807"
+    },
+    {
+      "id": "_3",
+      "label": "Veliko polje - Živinarska farma",
+      "longitude": 20.1729417,
+      "latitude": 44.582985,
+      "stop_code": "28819"
+    },
+    {
+      "id": "_4",
+      "label": "Veliko polje - Stanobara",
+      "longitude": 20.1788683,
+      "latitude": 44.5893617,
+      "stop_code": "28813"
+    },
+    {
+      "id": "_5",
+      "label": "Veliko polje - Igralište",
+      "longitude": 20.175765,
+      "latitude": 44.5948983,
+      "stop_code": "28809"
+    },
+    {
+      "id": "_6",
+      "label": "Veliko polje - Stepići srednji kraj",
+      "longitude": 20.1738883,
+      "latitude": 44.6020017,
+      "stop_code": "28817"
+    },
+    {
+      "id": "_7",
+      "label": "Veliko polje (Izlaz na srednji kraj-Novi put)",
+      "longitude": 20.1713454902,
+      "latitude": 44.6045436962,
+      "stop_code": "28866"
+    },
+    {
+      "id": "_8",
+      "label": "Veliko polje (Stepići - Novi put)",
+      "longitude": 20.1743983,
+      "latitude": 44.6069717,
+      "stop_code": "29243"
+    },
+    {
+      "id": "_9",
+      "label": "Veliko polje (Trafo-Novi put)",
+      "longitude": 20.1785117,
+      "latitude": 44.6115817,
+      "stop_code": "29183"
+    },
+    {
+      "id": "_10",
+      "label": "Veliko polje - prodavnica",
+      "longitude": 20.1760417,
+      "latitude": 44.6132667,
+      "stop_code": "29019"
+    },
+    {
+      "id": "_11",
+      "label": "Veliko polje - R (Gornji kraj)",
+      "longitude": 20.170467,
+      "latitude": 44.61947,
+      "stop_code": "29385"
+    },
+    {
+      "id": "_12",
+      "label": "Žive Borjanovića (izlaz)",
+      "longitude": 20.1748,
+      "latitude": 44.62544,
+      "stop_code": "28648"
+    },
+    {
+      "id": "_13",
+      "label": "Žive Borjanovića",
+      "longitude": 20.17634,
+      "latitude": 44.62898,
+      "stop_code": "29493"
+    },
+    {
+      "id": "_14",
+      "label": "Matije Gupca",
+      "longitude": 20.17816,
+      "latitude": 44.6332,
+      "stop_code": "28646"
+    },
+    {
+      "id": "_15",
+      "label": "Solunskog fronta",
+      "longitude": 20.18014,
+      "latitude": 44.63773,
+      "stop_code": "28644"
+    },
+    {
+      "id": "_16",
+      "label": "Slobodana Tankosića",
+      "longitude": 20.18159,
+      "latitude": 44.64107,
+      "stop_code": "28642"
+    },
+    {
+      "id": "_17",
+      "label": "Momčila Kalajdžića Muje",
+      "longitude": 20.18322,
+      "latitude": 44.64387,
+      "stop_code": "28640"
+    },
+    {
+      "id": "_18",
+      "label": "Vidovdanska",
+      "longitude": 20.18567,
+      "latitude": 44.64641,
+      "stop_code": "28638"
+    },
+    {
+      "id": "_19",
+      "label": "Vrtić",
+      "longitude": 20.18888,
+      "latitude": 44.64985,
+      "stop_code": "28636"
+    },
+    {
+      "id": "_20",
+      "label": "OŠ - J.J. Zmaj",
+      "longitude": 20.1936383,
+      "latitude": 44.6516883,
+      "stop_code": "28939"
+    },
+    {
+      "id": "_21",
+      "label": "Crkva",
+      "longitude": 20.19802,
+      "latitude": 44.64899,
+      "stop_code": "28775"
+    },
+    {
+      "id": "_22",
+      "label": "Stara banja",
+      "longitude": 20.2034626822,
+      "latitude": 44.652179046,
+      "stop_code": "28771"
+    },
+    {
+      "id": "_23",
+      "label": "Vašarište",
+      "longitude": 20.20846,
+      "latitude": 44.65271,
+      "stop_code": "28767"
+    },
+    {
+      "id": "_24",
+      "label": "Mislođin - r",
+      "longitude": 20.2250640625,
+      "latitude": 44.6513275923,
+      "stop_code": "29062"
+    },
+    {
+      "id": "_25",
+      "label": "Barič - Izlaz",
+      "longitude": 20.2355276822,
+      "latitude": 44.6499143112,
+      "stop_code": "28760"
+    },
+    {
+      "id": "_26",
+      "label": "Mislođinski kanal",
+      "longitude": 20.24398,
+      "latitude": 44.651441,
+      "stop_code": "28758"
+    },
+    {
+      "id": "_27",
+      "label": "Industrijska zona Barič",
+      "longitude": 20.2493736135,
+      "latitude": 44.6552768837,
+      "stop_code": "28762"
+    },
+    {
+      "id": "_28",
+      "label": "Barič - Rampa",
+      "longitude": 20.2600094,
+      "latitude": 44.6522668,
+      "stop_code": "28768"
+    },
+    {
+      "id": "_29",
+      "label": "Vojska",
+      "longitude": 20.2634996503,
+      "latitude": 44.6467496603,
+      "stop_code": "28826"
+    },
+    {
+      "id": "_30",
+      "label": "Trafo",
+      "longitude": 20.2658351552,
+      "latitude": 44.642115,
+      "stop_code": "29220"
+    },
+    {
+      "id": "_31",
+      "label": "Put za groblje",
+      "longitude": 20.2711364883,
+      "latitude": 44.6379271896,
+      "stop_code": "29125"
+    },
+    {
+      "id": "_32",
+      "label": "Karaula",
+      "longitude": 20.279060111,
+      "latitude": 44.6334867651,
+      "stop_code": "28980"
+    },
+    {
+      "id": "_33",
+      "label": "Dragiše Stojadinovića",
+      "longitude": 20.284451,
+      "latitude": 44.633463,
+      "stop_code": "29014"
+    },
+    {
+      "id": "_34",
+      "label": "Put uz brdo",
+      "longitude": 20.2976748338,
+      "latitude": 44.6348622836,
+      "stop_code": "29127"
+    },
+    {
+      "id": "_35",
+      "label": "Igralište",
+      "longitude": 20.3036627061,
+      "latitude": 44.63623629,
+      "stop_code": "28941"
+    },
+    {
+      "id": "_36",
+      "label": "Mala Moštanica - okretnica",
+      "longitude": 20.3087767,
+      "latitude": 44.637875,
+      "stop_code": "29038"
+    },
+    {
+      "id": "_37",
+      "label": "Mala Moštanica - pošta",
+      "longitude": 20.3029874399,
+      "latitude": 44.6467436819,
+      "stop_code": "29040"
+    },
+    {
+      "id": "_38",
+      "label": "Mala Moštanica - brdo",
+      "longitude": 20.2944892564,
+      "latitude": 44.6482367301,
+      "stop_code": "29036"
+    },
+    {
+      "id": "_39",
+      "label": "Naselje Samar",
+      "longitude": 20.2946342712,
+      "latitude": 44.6531867127,
+      "stop_code": "27041"
+    },
+    {
+      "id": "_40",
+      "label": "Duboko",
+      "longitude": 20.2885023221,
+      "latitude": 44.6636083152,
+      "stop_code": "29015"
+    }
+  ]
+}

@@ -2,263 +2,306 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Omladinski stadion (ulaz)",
-      "longitude": 20.4901007929794,
-      "latitude": 44.8154388682299
+      "label": "Omladinski stadion",
+      "longitude": 20.490133,
+      "latitude": 44.815425,
+      "stop_code": "21279"
     },
     {
       "id": "_2",
       "label": "MZ Krnjača",
-      "longitude": 20.4941835071208,
-      "latitude": 44.8376623052089
+      "longitude": 20.494057,
+      "latitude": 44.837731,
+      "stop_code": "20769"
     },
     {
       "id": "_3",
-      "label": "Blok Branka Momirova",
-      "longitude": 20.4908417975942,
-      "latitude": 44.8414147132766
+      "label": "Blok Branko Momirov",
+      "longitude": 20.490967,
+      "latitude": 44.841412,
+      "stop_code": "20768"
     },
     {
       "id": "_4",
       "label": "Partizanski blok",
-      "longitude": 20.4881921537112,
-      "latitude": 44.846397637296
+      "longitude": 20.48826,
+      "latitude": 44.84642,
+      "stop_code": "20766"
     },
     {
       "id": "_5",
       "label": "Blok Sutjeska",
-      "longitude": 20.4863259678953,
-      "latitude": 44.8494311207245
+      "longitude": 20.486353,
+      "latitude": 44.849473,
+      "stop_code": "20764"
     },
     {
       "id": "_6",
       "label": "Pirotsko naselje",
-      "longitude": 20.4836376503621,
-      "latitude": 44.8535552105582
+      "longitude": 20.483606,
+      "latitude": 44.853642,
+      "stop_code": "21260"
     },
     {
       "id": "_7",
       "label": "Pakračka",
-      "longitude": 20.4803037155818,
-      "latitude": 44.8585204610583
+      "longitude": 20.480354,
+      "latitude": 44.858503,
+      "stop_code": "21258"
     },
     {
       "id": "_8",
       "label": "Sebeš suvi",
-      "longitude": 20.4780975569801,
-      "latitude": 44.8618402458717
+      "longitude": 20.47812,
+      "latitude": 44.86185,
+      "stop_code": "21256"
     },
     {
       "id": "_9",
       "label": "Sebeška reka",
-      "longitude": 20.4737486457741,
-      "latitude": 44.8683809788243
+      "longitude": 20.473747,
+      "latitude": 44.868384,
+      "stop_code": "21254"
     },
     {
       "id": "_10",
       "label": "Sebeš mokri",
-      "longitude": 20.4703541554214,
-      "latitude": 44.8734140439099
+      "longitude": 20.4713382479,
+      "latitude": 44.8720167765,
+      "stop_code": "21252"
     },
     {
       "id": "_11",
       "label": "Borča raskršće",
-      "longitude": 20.4659366685636,
-      "latitude": 44.8781380666315
+      "longitude": 20.465847,
+      "latitude": 44.878048,
+      "stop_code": "21932"
     },
     {
       "id": "_12",
       "label": "Valjevskog odreda",
-      "longitude": 20.4620611860726,
-      "latitude": 44.8751159561571
+      "longitude": 20.461952,
+      "latitude": 44.875014,
+      "stop_code": "21319"
     },
     {
       "id": "_13",
       "label": "Sonje Marinković",
-      "longitude": 20.4591032030384,
-      "latitude": 44.8733651610695
+      "longitude": 20.459202,
+      "latitude": 44.873372,
+      "stop_code": "21317"
     },
     {
       "id": "_14",
       "label": "Trg oslobođenja",
-      "longitude": 20.4566741072872,
-      "latitude": 44.871917375484
+      "longitude": 20.456751,
+      "latitude": 44.871882,
+      "stop_code": "21320"
     },
     {
       "id": "_15",
       "label": "Branka Radičevića",
-      "longitude": 20.4534573385535,
-      "latitude": 44.8691914686574
+      "longitude": 20.4535852337,
+      "latitude": 44.8691634215,
+      "stop_code": "21322"
     },
     {
       "id": "_16",
       "label": "Vuka Karadžića",
-      "longitude": 20.4492778852037,
-      "latitude": 44.869261477995
+      "longitude": 20.449314889,
+      "latitude": 44.869257538,
+      "stop_code": "21324"
     },
     {
       "id": "_17",
       "label": "Šesti prilaz",
-      "longitude": 20.4430734627395,
-      "latitude": 44.8648596007496
+      "longitude": 20.443024,
+      "latitude": 44.864757,
+      "stop_code": "20697"
     },
     {
       "id": "_18",
       "label": "Veliki kanal",
-      "longitude": 20.4397616048386,
-      "latitude": 44.8626530111532
+      "longitude": 20.4396085509,
+      "latitude": 44.8624970275,
+      "stop_code": "21326"
     },
     {
       "id": "_19",
       "label": "Cvećara",
-      "longitude": 20.43634242714,
-      "latitude": 44.8603180052492
+      "longitude": 20.43636,
+      "latitude": 44.860271,
+      "stop_code": "22854"
     },
     {
       "id": "_20",
       "label": "Pumpa",
-      "longitude": 20.4344369834402,
-      "latitude": 44.8590037070528
+      "longitude": 20.434344,
+      "latitude": 44.858889,
+      "stop_code": "21328"
     },
     {
       "id": "_21",
       "label": "Put za Crvenku",
-      "longitude": 20.428283996649,
-      "latitude": 44.8593673830542
+      "longitude": 20.428215,
+      "latitude": 44.859368,
+      "stop_code": "22830"
     },
     {
       "id": "_22",
       "label": "Crvenka",
-      "longitude": 20.4178262739437,
-      "latitude": 44.8607420969045
+      "longitude": 20.417795,
+      "latitude": 44.860766,
+      "stop_code": "21330"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Crvenka",
-      "longitude": 20.4178262739437,
-      "latitude": 44.8607420969045
+      "longitude": 20.417795,
+      "latitude": 44.860766,
+      "stop_code": "21330"
     },
     {
       "id": "_2",
       "label": "Put za Crvenku",
-      "longitude": 20.4292863805591,
-      "latitude": 44.8590843919855
+      "longitude": 20.428638,
+      "latitude": 44.859231,
+      "stop_code": "22831"
     },
     {
       "id": "_3",
       "label": "Pumpa",
-      "longitude": 20.4329877684736,
-      "latitude": 44.85840078954
+      "longitude": 20.433161,
+      "latitude": 44.858401,
+      "stop_code": "21329"
     },
     {
       "id": "_4",
       "label": "Cvećara",
-      "longitude": 20.437905133715,
-      "latitude": 44.8612310171227
+      "longitude": 20.437885,
+      "latitude": 44.861217,
+      "stop_code": "22855"
     },
     {
       "id": "_5",
       "label": "Veliki kanal",
-      "longitude": 20.4407039082609,
-      "latitude": 44.8630895822433
+      "longitude": 20.440847,
+      "latitude": 44.863193,
+      "stop_code": "21327"
     },
     {
       "id": "_6",
       "label": "Šesti prilaz",
-      "longitude": 20.4435952930951,
-      "latitude": 44.8650745195393
+      "longitude": 20.443734,
+      "latitude": 44.865177,
+      "stop_code": "20763"
     },
     {
       "id": "_7",
       "label": "Vuka Karadžića",
-      "longitude": 20.450349586769,
-      "latitude": 44.8691496245061
+      "longitude": 20.450342,
+      "latitude": 44.869191,
+      "stop_code": "21325"
     },
     {
       "id": "_8",
       "label": "Branka Radičevića",
-      "longitude": 20.4544431481162,
-      "latitude": 44.8690611687052
+      "longitude": 20.454632,
+      "latitude": 44.869088,
+      "stop_code": "21323"
     },
     {
       "id": "_9",
       "label": "Petra Drapšina",
-      "longitude": 20.4564945468536,
-      "latitude": 44.8710903772446
+      "longitude": 20.456489,
+      "latitude": 44.871098,
+      "stop_code": "21100"
     },
     {
       "id": "_10",
       "label": "Sonje Marinković",
-      "longitude": 20.4591850886323,
-      "latitude": 44.8732701531015
+      "longitude": 20.459252,
+      "latitude": 44.87331,
+      "stop_code": "21318"
     },
     {
       "id": "_11",
       "label": "Valjevskog odreda",
-      "longitude": 20.4628655275921,
-      "latitude": 44.8754563026721
+      "longitude": 20.462956,
+      "latitude": 44.875499,
+      "stop_code": "21247"
     },
     {
       "id": "_12",
       "label": "Borča raskršće",
-      "longitude": 20.4675835368457,
-      "latitude": 44.8771557830855
+      "longitude": 20.467574,
+      "latitude": 44.877155,
+      "stop_code": "21249"
     },
     {
       "id": "_13",
       "label": "Sebeš mokri",
-      "longitude": 20.4705528288382,
-      "latitude": 44.8727238045324
+      "longitude": 20.470574,
+      "latitude": 44.872648,
+      "stop_code": "21251"
     },
     {
       "id": "_14",
       "label": "Sebeška reka",
-      "longitude": 20.4736906620926,
-      "latitude": 44.8680765319421
+      "longitude": 20.473657,
+      "latitude": 44.868053,
+      "stop_code": "21253"
     },
     {
       "id": "_15",
       "label": "Sebeš suvi",
-      "longitude": 20.4786295214143,
-      "latitude": 44.8606565365871
+      "longitude": 20.478654,
+      "latitude": 44.86059,
+      "stop_code": "21255"
     },
     {
       "id": "_16",
       "label": "Pakračka",
-      "longitude": 20.4807459919225,
-      "latitude": 44.8574533279554
+      "longitude": 20.4808235098,
+      "latitude": 44.8573815414,
+      "stop_code": "21257"
     },
     {
       "id": "_17",
       "label": "Pirotsko naselje",
-      "longitude": 20.4840466935259,
-      "latitude": 44.8525149126039
+      "longitude": 20.484113,
+      "latitude": 44.852394,
+      "stop_code": "21259"
     },
     {
       "id": "_18",
       "label": "Blok Sutjeska",
-      "longitude": 20.4867634268595,
-      "latitude": 44.8485100228802
+      "longitude": 20.486756,
+      "latitude": 44.848414,
+      "stop_code": "21906"
     },
     {
       "id": "_19",
       "label": "Partizanski blok",
-      "longitude": 20.4882681445937,
-      "latitude": 44.8459541940358
+      "longitude": 20.48823,
+      "latitude": 44.845902,
+      "stop_code": "20765"
     },
     {
       "id": "_20",
-      "label": "Blok Branka Momirova",
-      "longitude": 20.4908213801493,
-      "latitude": 44.8411464382178
+      "label": "Blok Branko Momirov",
+      "longitude": 20.490842,
+      "latitude": 44.841051,
+      "stop_code": "20767"
     },
     {
       "id": "_21",
       "label": "Omladinski stadion (izlaz)",
-      "longitude": 20.4895760577327,
-      "latitude": 44.8152979432564
+      "longitude": 20.489426,
+      "latitude": 44.815039,
+      "stop_code": "21093"
     }
   ]
 }

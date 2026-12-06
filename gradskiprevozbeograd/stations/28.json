@@ -3,154 +3,179 @@
     {
       "id": "_1",
       "label": "Studentski trg",
-      "longitude": 20.4586071294,
-      "latitude": 44.8179980685245
+      "longitude": 20.458595,
+      "latitude": 44.818002,
+      "stop_code": "20581"
     },
     {
       "id": "_2",
-      "label": "Trg republike",
-      "longitude": 20.4621133312437,
-      "latitude": 44.8156764835046
+      "label": "Trg Republike",
+      "longitude": 20.45983,
+      "latitude": 44.817026,
+      "stop_code": "20193"
     },
     {
       "id": "_3",
       "label": "Makedonska",
-      "longitude": 20.4652170878748,
-      "latitude": 44.8152914119183
+      "longitude": 20.465329,
+      "latitude": 44.815209,
+      "stop_code": "20238"
     },
     {
       "id": "_4",
-      "label": "27. marta",
-      "longitude": 20.4726994529203,
-      "latitude": 44.8136269283711
+      "label": "27. Marta",
+      "longitude": 20.472735,
+      "latitude": 44.813648,
+      "stop_code": "20239"
     },
     {
       "id": "_5",
       "label": "Jaše Prodanovića",
-      "longitude": 20.4773649490353,
-      "latitude": 44.8147336129992
+      "longitude": 20.477385,
+      "latitude": 44.814704,
+      "stop_code": "20241"
     },
     {
       "id": "_6",
       "label": "Zdravka Čelara",
-      "longitude": 20.4794167062188,
-      "latitude": 44.8109505390785
+      "longitude": 20.479529,
+      "latitude": 44.81084,
+      "stop_code": "20243"
     },
     {
       "id": "_7",
       "label": "Podvožnjak",
-      "longitude": 20.4834992321345,
-      "latitude": 44.8062262322839
+      "longitude": 20.483518,
+      "latitude": 44.80627,
+      "stop_code": "20245"
     },
     {
       "id": "_8",
       "label": "Marka Oreškovića",
-      "longitude": 20.4889363917629,
-      "latitude": 44.8029135437186
+      "longitude": 20.489071,
+      "latitude": 44.802892,
+      "stop_code": "20247"
     },
     {
       "id": "_9",
       "label": "Šabačka",
-      "longitude": 20.4936242086954,
-      "latitude": 44.8011020146014
+      "longitude": 20.493978,
+      "latitude": 44.801043,
+      "stop_code": "20249"
     },
     {
       "id": "_10",
       "label": "Gradska bolnica",
-      "longitude": 20.5004067330094,
-      "latitude": 44.7996684098012
+      "longitude": 20.500413,
+      "latitude": 44.799651,
+      "stop_code": "20252"
     },
     {
       "id": "_11",
       "label": "Miloša Jankovića",
-      "longitude": 20.5032111368496,
-      "latitude": 44.7992756014387
+      "longitude": 20.503327,
+      "latitude": 44.799284,
+      "stop_code": "20254"
     },
     {
       "id": "_12",
       "label": "Zvezdara",
-      "longitude": 20.5061988551618,
-      "latitude": 44.7981293508655
+      "longitude": 20.506045,
+      "latitude": 44.798258,
+      "stop_code": "20256"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Zvezdara",
-      "longitude": 20.506903488842,
-      "latitude": 44.7982079759221
+      "longitude": 20.50648,
+      "latitude": 44.798149,
+      "stop_code": "20257"
     },
     {
       "id": "_2",
       "label": "Miloša Jankovića",
-      "longitude": 20.5037972751075,
-      "latitude": 44.7993177345869
+      "longitude": 20.503775,
+      "latitude": 44.799334,
+      "stop_code": "20255"
     },
     {
       "id": "_3",
       "label": "Gradska bolnica",
-      "longitude": 20.4992784746649,
-      "latitude": 44.8000504741206
+      "longitude": 20.499341,
+      "latitude": 44.800042,
+      "stop_code": "20253"
     },
     {
       "id": "_4",
       "label": "Čegarska",
-      "longitude": 20.4956516716367,
-      "latitude": 44.8008175560529
+      "longitude": 20.495794,
+      "latitude": 44.800788,
+      "stop_code": "20251"
     },
     {
       "id": "_5",
       "label": "Živojina Žujovića",
-      "longitude": 20.4926263299021,
-      "latitude": 44.8015997823515
+      "longitude": 20.492755,
+      "latitude": 44.801581,
+      "stop_code": "20250"
     },
     {
       "id": "_6",
       "label": "Marka Oreškovića",
-      "longitude": 20.4869158958357,
-      "latitude": 44.8041158669852
+      "longitude": 20.486901,
+      "latitude": 44.804132,
+      "stop_code": "20248"
     },
     {
       "id": "_7",
       "label": "Podvožnjak",
-      "longitude": 20.4838486041489,
-      "latitude": 44.8061738068414
+      "longitude": 20.483852,
+      "latitude": 44.806164,
+      "stop_code": "20246"
     },
     {
       "id": "_8",
       "label": "Zdravka Čelara",
-      "longitude": 20.4790834469861,
-      "latitude": 44.8117409851969
+      "longitude": 20.479041,
+      "latitude": 44.811793,
+      "stop_code": "20244"
     },
     {
       "id": "_9",
       "label": "Jaše Prodanovića",
-      "longitude": 20.4765770716154,
-      "latitude": 44.8151763984472
+      "longitude": 20.476493,
+      "latitude": 44.815177,
+      "stop_code": "20242"
     },
     {
       "id": "_10",
-      "label": "27. marta",
-      "longitude": 20.4713609526436,
-      "latitude": 44.8128864091286
+      "label": "27. Marta",
+      "longitude": 20.471256,
+      "latitude": 44.812876,
+      "stop_code": "20240"
     },
     {
       "id": "_11",
       "label": "Makedonska",
-      "longitude": 20.4648436112707,
-      "latitude": 44.8154822604605
+      "longitude": 20.464888,
+      "latitude": 44.815451,
+      "stop_code": "20311"
     },
     {
       "id": "_12",
-      "label": "Trg republike",
-      "longitude": 20.4599736765335,
-      "latitude": 44.8170757580905
+      "label": "Trg Republike",
+      "longitude": 20.459935,
+      "latitude": 44.817117,
+      "stop_code": "20194"
     },
     {
       "id": "_13",
       "label": "Studentski trg",
-      "longitude": 20.457857285924,
-      "latitude": 44.8189520764281
+      "longitude": 20.457747,
+      "latitude": 44.819036,
+      "stop_code": "20650"
     }
   ]
 }

@@ -1,0 +1,202 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Sopot AS",
+      "longitude": 20.5771405162,
+      "latitude": 44.5224768498,
+      "stop_code": "27093"
+    },
+    {
+      "id": "_2",
+      "label": "Opština Sopot",
+      "longitude": 20.5752119626,
+      "latitude": 44.5197543269,
+      "stop_code": "27229"
+    },
+    {
+      "id": "_3",
+      "label": "Živanovići",
+      "longitude": 20.5783891491,
+      "latitude": 44.5113062313,
+      "stop_code": "27079"
+    },
+    {
+      "id": "_4",
+      "label": "Paunovići",
+      "longitude": 20.5804373395,
+      "latitude": 44.5044769583,
+      "stop_code": "27172"
+    },
+    {
+      "id": "_5",
+      "label": "Spomenik",
+      "longitude": 20.586151589,
+      "latitude": 44.4993843903,
+      "stop_code": "27881"
+    },
+    {
+      "id": "_6",
+      "label": "Nemenikuće - škola",
+      "longitude": 20.5888,
+      "latitude": 44.49682,
+      "stop_code": "27903"
+    },
+    {
+      "id": "_7",
+      "label": "Nemenikuće (Centar)",
+      "longitude": 20.5922450294,
+      "latitude": 44.4939847695,
+      "stop_code": "27122"
+    },
+    {
+      "id": "_8",
+      "label": "Donji kraj",
+      "longitude": 20.603009038,
+      "latitude": 44.4956659957,
+      "stop_code": "27050"
+    },
+    {
+      "id": "_9",
+      "label": "Bakčina - Ulaz",
+      "longitude": 20.6107703111,
+      "latitude": 44.4948459951,
+      "stop_code": "27017"
+    },
+    {
+      "id": "_10",
+      "label": "Bakčina - Prodavnica",
+      "longitude": 20.6154993638,
+      "latitude": 44.4967020903,
+      "stop_code": "27014"
+    },
+    {
+      "id": "_11",
+      "label": "Bakčina (vodenica)",
+      "longitude": 20.622588,
+      "latitude": 44.496944,
+      "stop_code": "27012"
+    },
+    {
+      "id": "_12",
+      "label": "Bakčine (okretnica)",
+      "longitude": 20.6271584165,
+      "latitude": 44.4989497326,
+      "stop_code": "27019"
+    },
+    {
+      "id": "_13",
+      "label": "Aćimovići",
+      "longitude": 20.6355192736,
+      "latitude": 44.4986266061,
+      "stop_code": "27027"
+    },
+    {
+      "id": "_14",
+      "label": "Karaula",
+      "longitude": 20.6434434867,
+      "latitude": 44.5001965911,
+      "stop_code": "27132"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Karaula",
+      "longitude": 20.6434608697,
+      "latitude": 44.500135155,
+      "stop_code": "27133"
+    },
+    {
+      "id": "_2",
+      "label": "Aćimovići",
+      "longitude": 20.634526,
+      "latitude": 44.498756,
+      "stop_code": "27028"
+    },
+    {
+      "id": "_3",
+      "label": "Bakčine (Okretnica)",
+      "longitude": 20.6269142509,
+      "latitude": 44.4990180032,
+      "stop_code": "27020"
+    },
+    {
+      "id": "_4",
+      "label": "Bakčina (vodenica)",
+      "longitude": 20.622374,
+      "latitude": 44.496952,
+      "stop_code": "27013"
+    },
+    {
+      "id": "_5",
+      "label": "Bakčina - Prodavnica",
+      "longitude": 20.6152640233,
+      "latitude": 44.4966993889,
+      "stop_code": "27015"
+    },
+    {
+      "id": "_6",
+      "label": "Bakčina - Ulaz",
+      "longitude": 20.6104746411,
+      "latitude": 44.4949097795,
+      "stop_code": "27018"
+    },
+    {
+      "id": "_7",
+      "label": "Donji kraj",
+      "longitude": 20.6030133,
+      "latitude": 44.4957333,
+      "stop_code": "27051"
+    },
+    {
+      "id": "_8",
+      "label": "Nemenikuće (Centar)",
+      "longitude": 20.5923317,
+      "latitude": 44.4940483,
+      "stop_code": "27123"
+    },
+    {
+      "id": "_9",
+      "label": "Nemenikuće - škola",
+      "longitude": 20.5886083092,
+      "latitude": 44.4971645178,
+      "stop_code": "27902"
+    },
+    {
+      "id": "_10",
+      "label": "Spomenik",
+      "longitude": 20.5862233,
+      "latitude": 44.49946,
+      "stop_code": "27882"
+    },
+    {
+      "id": "_11",
+      "label": "Paunovići",
+      "longitude": 20.5804767,
+      "latitude": 44.50452,
+      "stop_code": "27173"
+    },
+    {
+      "id": "_12",
+      "label": "Živanovići",
+      "longitude": 20.5785297577,
+      "latitude": 44.5113165653,
+      "stop_code": "27080"
+    },
+    {
+      "id": "_13",
+      "label": "Opština (Sopot)",
+      "longitude": 20.5765733909,
+      "latitude": 44.5189048382,
+      "stop_code": "27230"
+    },
+    {
+      "id": "_14",
+      "label": "Sopot AS",
+      "longitude": 20.5768761982,
+      "latitude": 44.5223363651,
+      "stop_code": "27094"
+    }
+  ]
+}

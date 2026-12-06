@@ -2,485 +2,572 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Voždovac (terminus)",
-      "longitude": 20.4835420968788,
-      "latitude": 44.7611749431476
+      "label": "Voždovac",
+      "longitude": 20.483878,
+      "latitude": 44.760845,
+      "stop_code": "21598"
     },
     {
       "id": "_2",
       "label": "Baštovanska",
-      "longitude": 20.4769166183889,
-      "latitude": 44.7563225830384
+      "longitude": 20.476894,
+      "latitude": 44.75628,
+      "stop_code": "20291"
     },
     {
       "id": "_3",
       "label": "Kragujevačkih đaka",
-      "longitude": 20.47754078793,
-      "latitude": 44.7540449240459
+      "longitude": 20.4775579994,
+      "latitude": 44.7540821242,
+      "stop_code": "20293"
     },
     {
       "id": "_4",
       "label": "Banjica 2",
-      "longitude": 20.4801848027573,
-      "latitude": 44.7518628235505
+      "longitude": 20.48031371,
+      "latitude": 44.75176114,
+      "stop_code": "21599"
     },
     {
       "id": "_5",
       "label": "Riste Stefanovića",
-      "longitude": 20.4793635447923,
-      "latitude": 44.7502031706088
+      "longitude": 20.479464,
+      "latitude": 44.750208,
+      "stop_code": "21601"
     },
     {
       "id": "_6",
       "label": "Voje Radića",
-      "longitude": 20.4769384854576,
-      "latitude": 44.7468514827878
+      "longitude": 20.47697,
+      "latitude": 44.746755,
+      "stop_code": "21603"
     },
     {
       "id": "_7",
       "label": "Save Jovanovića",
-      "longitude": 20.4834053629237,
-      "latitude": 44.7424601556871
+      "longitude": 20.483385,
+      "latitude": 44.742495,
+      "stop_code": "21952"
     },
     {
       "id": "_8",
       "label": "Jajinci (Dom zdravlja)",
-      "longitude": 20.4861169214133,
-      "latitude": 44.740265617896
+      "longitude": 20.486217,
+      "latitude": 44.740136,
+      "stop_code": "21605"
     },
     {
       "id": "_9",
       "label": "Milutina Miljkovića",
-      "longitude": 20.4837925403637,
-      "latitude": 44.7352423866594
+      "longitude": 20.483842,
+      "latitude": 44.735296,
+      "stop_code": "21607"
     },
     {
       "id": "_10",
       "label": "Kefalonijska",
-      "longitude": 20.4831979569665,
-      "latitude": 44.7305292944087
+      "longitude": 20.483233,
+      "latitude": 44.730462,
+      "stop_code": "21563"
     },
     {
       "id": "_11",
       "label": "Spomen park Jajinci",
-      "longitude": 20.4862998309397,
-      "latitude": 44.7272439461864
+      "longitude": 20.486418,
+      "latitude": 44.727217,
+      "stop_code": "21609"
     },
     {
       "id": "_12",
       "label": "Rakovica selo (spomen česma)",
-      "longitude": 20.4950647856393,
-      "latitude": 44.7265286685876
+      "longitude": 20.4950693067,
+      "latitude": 44.7265098329,
+      "stop_code": "21611"
     },
     {
       "id": "_13",
       "label": "Rakovica selo",
-      "longitude": 20.4982911274066,
-      "latitude": 44.7215840013829
+      "longitude": 20.498225,
+      "latitude": 44.72161,
+      "stop_code": "21613"
     },
     {
       "id": "_14",
       "label": "Kružni put",
-      "longitude": 20.5039882966384,
-      "latitude": 44.7187198665143
+      "longitude": 20.503986,
+      "latitude": 44.718743,
+      "stop_code": "21615"
     },
     {
       "id": "_15",
-      "label": "1000 ruža",
-      "longitude": 20.5039537379587,
-      "latitude": 44.7165715533773
+      "label": "Beli potok (Kumbara)",
+      "longitude": 20.506097,
+      "latitude": 44.710782,
+      "stop_code": "21617"
     },
     {
       "id": "_16",
-      "label": "Beli potok (Kumbara)",
-      "longitude": 20.5060446317841,
-      "latitude": 44.710800016954
+      "label": "Put za Beli potok",
+      "longitude": 20.508603,
+      "latitude": 44.706297,
+      "stop_code": "23037"
     },
     {
       "id": "_17",
-      "label": "Put za Beli potok",
-      "longitude": 20.5086364464305,
-      "latitude": 44.7063598943117
+      "label": "Pošta",
+      "longitude": 20.504215,
+      "latitude": 44.701192,
+      "stop_code": "21619"
     },
     {
       "id": "_18",
-      "label": "Pošta",
-      "longitude": 20.5043084320204,
-      "latitude": 44.7012384604296
+      "label": "Avala",
+      "longitude": 20.501839,
+      "latitude": 44.696209,
+      "stop_code": "21621"
     },
     {
       "id": "_19",
-      "label": "Avala",
-      "longitude": 20.5018191701087,
-      "latitude": 44.6963102467437
+      "label": "Sanatorijum",
+      "longitude": 20.50578,
+      "latitude": 44.679064,
+      "stop_code": "21997"
     },
     {
       "id": "_20",
-      "label": "Sanatorijum",
-      "longitude": 20.5056619985384,
-      "latitude": 44.6790743954915
+      "label": "Čaršija",
+      "longitude": 20.502956,
+      "latitude": 44.672676,
+      "stop_code": "21999"
     },
     {
       "id": "_21",
-      "label": "Čaršija",
-      "longitude": 20.5029538399508,
-      "latitude": 44.6726926862622
+      "label": "Kolonija",
+      "longitude": 20.504386,
+      "latitude": 44.666202,
+      "stop_code": "22001"
     },
     {
       "id": "_22",
-      "label": "Kolonija",
-      "longitude": 20.5041534272638,
-      "latitude": 44.6662828530317
+      "label": "Železnička stanica Ripanj",
+      "longitude": 20.508194,
+      "latitude": 44.661774,
+      "stop_code": "22003"
     },
     {
       "id": "_23",
-      "label": "Železnička stanica Ripanj",
-      "longitude": 20.5081710300084,
-      "latitude": 44.6618200567552
+      "label": "Put za Milovanoviće",
+      "longitude": 20.511509,
+      "latitude": 44.657785,
+      "stop_code": "22005"
     },
     {
       "id": "_24",
-      "label": "Put za Milovanoviće",
-      "longitude": 20.5115031903138,
-      "latitude": 44.6578275888553
+      "label": "Timočki put (ulaz)",
+      "longitude": 20.510703,
+      "latitude": 44.652459,
+      "stop_code": "22933"
     },
     {
       "id": "_25",
       "label": "Rašin majdan",
-      "longitude": 20.5102948378076,
-      "latitude": 44.6494400514266
+      "longitude": 20.510309,
+      "latitude": 44.649435,
+      "stop_code": "22007"
     },
     {
       "id": "_26",
       "label": "Ripanj (brdo)",
-      "longitude": 20.5144335511505,
-      "latitude": 44.6429453857201
+      "longitude": 20.5144331531,
+      "latitude": 44.6429653379,
+      "stop_code": "22009"
     },
     {
       "id": "_27",
       "label": "Ripanj (centar)",
-      "longitude": 20.5201901702418,
-      "latitude": 44.6388620815335
+      "longitude": 20.520183,
+      "latitude": 44.638879,
+      "stop_code": "22011"
     },
     {
       "id": "_28",
       "label": "Brđani (Simići)",
-      "longitude": 20.5209115598525,
-      "latitude": 44.6314240567066
+      "longitude": 20.52093,
+      "latitude": 44.631383,
+      "stop_code": "22013"
     },
     {
       "id": "_29",
       "label": "Put za Žuti breg",
-      "longitude": 20.5212071872404,
-      "latitude": 44.6245566315649
+      "longitude": 20.521244,
+      "latitude": 44.624519,
+      "stop_code": "22015"
     },
     {
       "id": "_30",
       "label": "Put za Brest",
-      "longitude": 20.5187648698477,
-      "latitude": 44.6211876871811
+      "longitude": 20.518875,
+      "latitude": 44.621259,
+      "stop_code": "22258"
     },
     {
       "id": "_31",
       "label": "Brđani (škola)",
-      "longitude": 20.5118555213569,
-      "latitude": 44.6198319438052
+      "longitude": 20.511803,
+      "latitude": 44.619817,
+      "stop_code": "22017"
     },
     {
       "id": "_32",
       "label": "Put za Lukiće",
-      "longitude": 20.5072499480784,
-      "latitude": 44.617573111004
+      "longitude": 20.507252,
+      "latitude": 44.617609,
+      "stop_code": "22260"
     },
     {
       "id": "_33",
       "label": "Ripanj (Brđani)",
-      "longitude": 20.5012122315057,
-      "latitude": 44.6166308531999
+      "longitude": 20.5011962858,
+      "latitude": 44.6166194938,
+      "stop_code": "22020"
     },
     {
       "id": "_34",
       "label": "Draženovac 1",
-      "longitude": 20.4942021887441,
-      "latitude": 44.6153726014024
+      "longitude": 20.494127,
+      "latitude": 44.615386,
+      "stop_code": "22022"
     },
     {
       "id": "_35",
       "label": "Draženovac 2",
-      "longitude": 20.4821022705732,
-      "latitude": 44.6169476117512
+      "longitude": 20.482086,
+      "latitude": 44.616983,
+      "stop_code": "22024"
     },
     {
       "id": "_36",
       "label": "Draženovac 3",
-      "longitude": 20.4761614958029,
-      "latitude": 44.6215591607483
+      "longitude": 20.4761729,
+      "latitude": 44.6215416,
+      "stop_code": "22026"
     },
     {
       "id": "_37",
       "label": "Draženovac",
-      "longitude": 20.4692833976111,
-      "latitude": 44.6229765300941
+      "longitude": 20.469254,
+      "latitude": 44.622995,
+      "stop_code": "22028"
     },
     {
       "id": "_38",
       "label": "Glumčevo brdo (Gorčinac)",
-      "longitude": 20.4659921318923,
-      "latitude": 44.6182471531954
+      "longitude": 20.466039,
+      "latitude": 44.61827,
+      "stop_code": "22030"
     },
     {
       "id": "_39",
       "label": "Glumčevo brdo 1",
-      "longitude": 20.4611070023387,
-      "latitude": 44.6178193233404
+      "longitude": 20.461126,
+      "latitude": 44.617845,
+      "stop_code": "22245"
     },
     {
       "id": "_40",
       "label": "Glumčevo brdo",
-      "longitude": 20.4550210329829,
-      "latitude": 44.6150996300795
+      "longitude": 20.455049,
+      "latitude": 44.615109,
+      "stop_code": "22032"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Glumčevo brdo",
-      "longitude": 20.4550210329829,
-      "latitude": 44.6150996300795
+      "longitude": 20.455049,
+      "latitude": 44.615109,
+      "stop_code": "22032"
     },
     {
       "id": "_2",
       "label": "Glumčevo brdo 1",
-      "longitude": 20.4611971079111,
-      "latitude": 44.6176127503912
+      "longitude": 20.4611836485,
+      "latitude": 44.6175764105,
+      "stop_code": "22246"
     },
     {
       "id": "_3",
       "label": "Glumčevo brdo (Gorčinac)",
-      "longitude": 20.4661314558633,
-      "latitude": 44.618168602965
+      "longitude": 20.4661217595,
+      "latitude": 44.6182115687,
+      "stop_code": "22031"
     },
     {
       "id": "_4",
       "label": "Draženovac",
-      "longitude": 20.4696565470883,
-      "latitude": 44.6226830610456
+      "longitude": 20.4697128,
+      "latitude": 44.6227301,
+      "stop_code": "22029"
     },
     {
       "id": "_5",
       "label": "Draženovac 3",
-      "longitude": 20.4760008327284,
-      "latitude": 44.6214882286669
+      "longitude": 20.476048,
+      "latitude": 44.621448,
+      "stop_code": "22027"
     },
     {
       "id": "_6",
       "label": "Draženovac 2",
-      "longitude": 20.4823654625358,
-      "latitude": 44.6168228014541
+      "longitude": 20.482367,
+      "latitude": 44.616871,
+      "stop_code": "22025"
     },
     {
       "id": "_7",
       "label": "Draženovac 1",
-      "longitude": 20.4936956385404,
-      "latitude": 44.6153757680658
+      "longitude": 20.493774,
+      "latitude": 44.61536,
+      "stop_code": "22023"
     },
     {
       "id": "_8",
       "label": "Ripanj (Brđani)",
-      "longitude": 20.5017259542593,
-      "latitude": 44.6166744834569
+      "longitude": 20.50175,
+      "latitude": 44.616696,
+      "stop_code": "22019"
     },
     {
       "id": "_9",
       "label": "Put za Lukiće",
-      "longitude": 20.5064389230947,
-      "latitude": 44.6169216391724
+      "longitude": 20.50643,
+      "latitude": 44.616929,
+      "stop_code": "22261"
     },
     {
       "id": "_10",
       "label": "Brđani (škola)",
-      "longitude": 20.5121887016535,
-      "latitude": 44.6197703611875
+      "longitude": 20.5121884,
+      "latitude": 44.6197891,
+      "stop_code": "22018"
     },
     {
       "id": "_11",
       "label": "Put za Brest",
-      "longitude": 20.5193756632846,
-      "latitude": 44.6213864418243
+      "longitude": 20.519364,
+      "latitude": 44.621447,
+      "stop_code": "22259"
     },
     {
       "id": "_12",
       "label": "Put za Žuti breg",
-      "longitude": 20.5213224557208,
-      "latitude": 44.6243303167196
+      "longitude": 20.521312,
+      "latitude": 44.624328,
+      "stop_code": "22016"
     },
     {
       "id": "_13",
       "label": "Brđani (Simići)",
-      "longitude": 20.5210627677657,
-      "latitude": 44.6314282874661
+      "longitude": 20.521092,
+      "latitude": 44.631328,
+      "stop_code": "22014"
     },
     {
       "id": "_14",
       "label": "Ripanj (centar)",
-      "longitude": 20.5201057098974,
-      "latitude": 44.6390165250564
+      "longitude": 20.520137,
+      "latitude": 44.639023,
+      "stop_code": "22012"
     },
     {
       "id": "_15",
       "label": "Ripanj (brdo)",
-      "longitude": 20.5143293636453,
-      "latitude": 44.6430439427221
+      "longitude": 20.51432,
+      "latitude": 44.643062,
+      "stop_code": "22010"
     },
     {
       "id": "_16",
       "label": "Rašin majdan",
-      "longitude": 20.5103655368023,
-      "latitude": 44.6491271606097
+      "longitude": 20.510346,
+      "latitude": 44.649192,
+      "stop_code": "22008"
     },
     {
       "id": "_17",
-      "label": "Put za Milovanoviće",
-      "longitude": 20.5117323428595,
-      "latitude": 44.6575657704677
+      "label": "Timočki put (ulaz)",
+      "longitude": 20.511181,
+      "latitude": 44.652948,
+      "stop_code": "22934"
     },
     {
       "id": "_18",
-      "label": "Železnička stanica Ripanj",
-      "longitude": 20.5076905201551,
-      "latitude": 44.6622769849241
+      "label": "Put za Milovanoviće",
+      "longitude": 20.511728,
+      "latitude": 44.657566,
+      "stop_code": "22006"
     },
     {
       "id": "_19",
-      "label": "Kolonija",
-      "longitude": 20.5040817389706,
-      "latitude": 44.6664085399121
+      "label": "Železnička stanica Ripanj",
+      "longitude": 20.507869,
+      "latitude": 44.662194,
+      "stop_code": "22004"
     },
     {
       "id": "_20",
-      "label": "Čaršija",
-      "longitude": 20.5031844936282,
-      "latitude": 44.672859280028
+      "label": "Kolonija",
+      "longitude": 20.5042883638,
+      "latitude": 44.666280857,
+      "stop_code": "22002"
     },
     {
       "id": "_21",
-      "label": "Sanatorijum",
-      "longitude": 20.5056482583943,
-      "latitude": 44.6792075323833
+      "label": "Čaršija",
+      "longitude": 20.503253,
+      "latitude": 44.673066,
+      "stop_code": "22000"
     },
     {
       "id": "_22",
-      "label": "Avala",
-      "longitude": 20.502043577643,
-      "latitude": 44.696628010097
+      "label": "Sanatorijum",
+      "longitude": 20.505639,
+      "latitude": 44.67922,
+      "stop_code": "21998"
     },
     {
       "id": "_23",
-      "label": "Pošta",
-      "longitude": 20.5048371509229,
-      "latitude": 44.7016853273796
+      "label": "Avala",
+      "longitude": 20.502038,
+      "latitude": 44.696667,
+      "stop_code": "21622"
     },
     {
       "id": "_24",
-      "label": "Put za Beli potok",
-      "longitude": 20.5085820784282,
-      "latitude": 44.7074216250521
+      "label": "Pošta",
+      "longitude": 20.504911,
+      "latitude": 44.7017,
+      "stop_code": "21620"
     },
     {
       "id": "_25",
-      "label": "Beli potok (Kumbara)",
-      "longitude": 20.5062572465612,
-      "latitude": 44.7107307340769
+      "label": "Put za Beli potok",
+      "longitude": 20.5083623178,
+      "latitude": 44.7076824687,
+      "stop_code": "23038"
     },
     {
       "id": "_26",
-      "label": "1000 ruža",
-      "longitude": 20.504123244111,
-      "latitude": 44.7164953146469
+      "label": "Beli potok (Kumbara)",
+      "longitude": 20.5062134,
+      "latitude": 44.7108029,
+      "stop_code": "21618"
     },
     {
       "id": "_27",
       "label": "Kružni put",
-      "longitude": 20.504162221515,
-      "latitude": 44.7190482059349
+      "longitude": 20.504165,
+      "latitude": 44.719265,
+      "stop_code": "21616"
     },
     {
       "id": "_28",
       "label": "Rakovica selo",
-      "longitude": 20.4975661062226,
-      "latitude": 44.7219300172401
+      "longitude": 20.497447,
+      "latitude": 44.721967,
+      "stop_code": "21614"
     },
     {
       "id": "_29",
       "label": "Rakovica selo (spomen česma)",
-      "longitude": 20.4944744021448,
-      "latitude": 44.7264792717087
+      "longitude": 20.4943901979,
+      "latitude": 44.7264296865,
+      "stop_code": "21612"
     },
     {
       "id": "_30",
       "label": "Spomen park Jajinci",
-      "longitude": 20.4842999484184,
-      "latitude": 44.7295496892026
+      "longitude": 20.484277,
+      "latitude": 44.729571,
+      "stop_code": "21610"
     },
     {
       "id": "_31",
       "label": "Milutina Miljkovića",
-      "longitude": 20.4839292788514,
-      "latitude": 44.7351998032955
+      "longitude": 20.483843,
+      "latitude": 44.73506,
+      "stop_code": "21608"
     },
     {
       "id": "_32",
       "label": "Jajinci (Dom zdravlja)",
-      "longitude": 20.4852827788957,
-      "latitude": 44.7412086418607
+      "longitude": 20.485251,
+      "latitude": 44.741255,
+      "stop_code": "21606"
     },
     {
       "id": "_33",
       "label": "Save Jovanovića",
-      "longitude": 20.4832321340049,
-      "latitude": 44.7426285689467
+      "longitude": 20.483178,
+      "latitude": 44.742635,
+      "stop_code": "22130"
     },
     {
       "id": "_34",
       "label": "Voje Radića",
-      "longitude": 20.477276790342,
-      "latitude": 44.7463040469182
+      "longitude": 20.477307,
+      "latitude": 44.746316,
+      "stop_code": "21604"
     },
     {
       "id": "_35",
       "label": "Riste Stefanovića",
-      "longitude": 20.4801659780458,
-      "latitude": 44.7500088163803
+      "longitude": 20.480635,
+      "latitude": 44.749943,
+      "stop_code": "21602"
     },
     {
       "id": "_36",
       "label": "Banjica 2",
-      "longitude": 20.480517163468,
-      "latitude": 44.7516987354478
+      "longitude": 20.480258,
+      "latitude": 44.752034,
+      "stop_code": "21600"
     },
     {
       "id": "_37",
       "label": "Kragujevačkih đaka",
-      "longitude": 20.4770363141633,
-      "latitude": 44.754807593616
+      "longitude": 20.477005,
+      "latitude": 44.754857,
+      "stop_code": "20294"
     },
     {
       "id": "_38",
       "label": "Baštovanska",
-      "longitude": 20.4772006355453,
-      "latitude": 44.7570456461003
+      "longitude": 20.477211,
+      "latitude": 44.757101,
+      "stop_code": "20292"
     },
     {
       "id": "_39",
       "label": "Paunova",
-      "longitude": 20.4769460779112,
-      "latitude": 44.7609197174914
+      "longitude": 20.476944,
+      "latitude": 44.760877,
+      "stop_code": "20856"
     },
     {
       "id": "_40",
-      "label": "Voždovac (terminus)",
-      "longitude": 20.4835420968788,
-      "latitude": 44.7611749431476
+      "label": "Trošarina",
+      "longitude": 20.483172,
+      "latitude": 44.761298,
+      "stop_code": "20910"
+    },
+    {
+      "id": "_41",
+      "label": "Voždovac",
+      "longitude": 20.483878,
+      "latitude": 44.760845,
+      "stop_code": "21598"
     }
   ]
 }

@@ -3,190 +3,221 @@
     {
       "id": "_1",
       "label": "Vidikovac",
-      "longitude": 20.4204195933122,
-      "latitude": 44.732211073104
+      "longitude": 20.420666,
+      "latitude": 44.731551,
+      "stop_code": "21690"
     },
     {
       "id": "_2",
       "label": "Naselje Petlovo brdo",
-      "longitude": 20.4175269197565,
-      "latitude": 44.7237165824988
+      "longitude": 20.417518,
+      "latitude": 44.723522,
+      "stop_code": "21692"
     },
     {
       "id": "_3",
       "label": "Kružni put",
-      "longitude": 20.4141428888961,
-      "latitude": 44.7191807633773
+      "longitude": 20.413806,
+      "latitude": 44.71922,
+      "stop_code": "22298"
     },
     {
       "id": "_4",
-      "label": "Naselje Vinogradi",
-      "longitude": 20.3997160935078,
-      "latitude": 44.7226837470572
+      "label": "Naselje vinogradi",
+      "longitude": 20.399801,
+      "latitude": 44.722631,
+      "stop_code": "22135"
     },
     {
       "id": "_5",
       "label": "Novo naselje",
-      "longitude": 20.3914090101616,
-      "latitude": 44.725915842423
+      "longitude": 20.391251,
+      "latitude": 44.725966,
+      "stop_code": "20953"
     },
     {
       "id": "_6",
       "label": "Avalska",
-      "longitude": 20.3824840427314,
-      "latitude": 44.7287534210231
+      "longitude": 20.382525,
+      "latitude": 44.728739,
+      "stop_code": "20955"
     },
     {
       "id": "_7",
       "label": "Železnik (centar)",
-      "longitude": 20.3755819153061,
-      "latitude": 44.7286566474289
+      "longitude": 20.375517,
+      "latitude": 44.728656,
+      "stop_code": "20957"
     },
     {
       "id": "_8",
       "label": "Pijaca",
-      "longitude": 20.3732785221698,
-      "latitude": 44.7270745414992
+      "longitude": 20.373165,
+      "latitude": 44.727066,
+      "stop_code": "20467"
     },
     {
       "id": "_9",
       "label": "Svete Milutinovića",
-      "longitude": 20.369762884564,
-      "latitude": 44.7262363037897
+      "longitude": 20.369872,
+      "latitude": 44.726093,
+      "stop_code": "22224"
     },
     {
       "id": "_10",
       "label": "Nićiforovićeva",
-      "longitude": 20.3687852793162,
-      "latitude": 44.723252038817
+      "longitude": 20.368816,
+      "latitude": 44.723258,
+      "stop_code": "21657"
     },
     {
       "id": "_11",
       "label": "Železnička rampa",
-      "longitude": 20.3674155515417,
-      "latitude": 44.7203519981372
+      "longitude": 20.367482,
+      "latitude": 44.72029,
+      "stop_code": "21659"
     },
     {
       "id": "_12",
       "label": "Stevana Filipovića",
-      "longitude": 20.3681417208355,
-      "latitude": 44.7167093356986
+      "longitude": 20.3681984196,
+      "latitude": 44.7166256456,
+      "stop_code": "21661"
     },
     {
       "id": "_13",
       "label": "Žikice Jovanovića",
-      "longitude": 20.3681386982941,
-      "latitude": 44.7146591931956
+      "longitude": 20.3682079153,
+      "latitude": 44.7146807403,
+      "stop_code": "21663"
     },
     {
       "id": "_14",
       "label": "Đure Jakšića",
-      "longitude": 20.3740917549206,
-      "latitude": 44.7145928459882
+      "longitude": 20.373749,
+      "latitude": 44.714679,
+      "stop_code": "22593"
     },
     {
       "id": "_15",
       "label": "Gradine",
-      "longitude": 20.3761670993109,
-      "latitude": 44.7138517821651
+      "longitude": 20.376225,
+      "latitude": 44.713783,
+      "stop_code": "22605"
     },
     {
       "id": "_16",
       "label": "Železnik (Tariš)",
-      "longitude": 20.3788693595418,
-      "latitude": 44.7132580728187
+      "longitude": 20.378735,
+      "latitude": 44.71301,
+      "stop_code": "22207"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Železnik (Tariš)",
-      "longitude": 20.3788155165039,
-      "latitude": 44.7130993868199
+      "longitude": 20.378516,
+      "latitude": 44.71318,
+      "stop_code": "22592"
     },
     {
       "id": "_2",
       "label": "Gradine",
-      "longitude": 20.3755609583704,
-      "latitude": 44.7141166734061
+      "longitude": 20.37536261,
+      "latitude": 44.71418311,
+      "stop_code": "22606"
     },
     {
       "id": "_3",
       "label": "Đure Jakšića",
-      "longitude": 20.3735741752104,
-      "latitude": 44.7148366107921
+      "longitude": 20.37340279,
+      "latitude": 44.71483765,
+      "stop_code": "22594"
     },
     {
       "id": "_4",
       "label": "Žikice Jovanovića",
-      "longitude": 20.3688231077357,
-      "latitude": 44.714396572174
+      "longitude": 20.36871139,
+      "latitude": 44.71435028,
+      "stop_code": "22619"
     },
     {
       "id": "_5",
       "label": "Stevana Filipovića",
-      "longitude": 20.3682337964369,
-      "latitude": 44.7175306131515
+      "longitude": 20.3682193877,
+      "latitude": 44.7176340716,
+      "stop_code": "21662"
     },
     {
       "id": "_6",
       "label": "Železnička rampa",
-      "longitude": 20.3673719962228,
-      "latitude": 44.72064334705
+      "longitude": 20.367315,
+      "latitude": 44.720711,
+      "stop_code": "21660"
     },
     {
       "id": "_7",
       "label": "Nićiforovićeva",
-      "longitude": 20.3687731925329,
-      "latitude": 44.7229693828654
+      "longitude": 20.368867,
+      "latitude": 44.723122,
+      "stop_code": "21658"
     },
     {
       "id": "_8",
       "label": "Svete Milutinovića",
-      "longitude": 20.3695014665523,
-      "latitude": 44.7268288440577
+      "longitude": 20.369468,
+      "latitude": 44.72688,
+      "stop_code": "22225"
     },
     {
       "id": "_9",
       "label": "Pijaca",
-      "longitude": 20.3741147738254,
-      "latitude": 44.7272609020472
+      "longitude": 20.374049,
+      "latitude": 44.727205,
+      "stop_code": "20959"
     },
     {
       "id": "_10",
       "label": "Železnik (centar)",
-      "longitude": 20.3763203456209,
-      "latitude": 44.7285490703343
+      "longitude": 20.376397,
+      "latitude": 44.72855,
+      "stop_code": "20958"
     },
     {
       "id": "_11",
       "label": "Avalska",
-      "longitude": 20.3833637165451,
-      "latitude": 44.7286591583947
+      "longitude": 20.3833752534,
+      "latitude": 44.7286689998,
+      "stop_code": "20956"
     },
     {
       "id": "_12",
       "label": "Novo naselje",
-      "longitude": 20.3919429272301,
-      "latitude": 44.7255604881017
+      "longitude": 20.392086,
+      "latitude": 44.725499,
+      "stop_code": "20954"
     },
     {
       "id": "_13",
-      "label": "Naselje Vinogradi",
-      "longitude": 20.3993827811111,
-      "latitude": 44.722689201746
+      "label": "Naselje vinogradi",
+      "longitude": 20.399563,
+      "latitude": 44.722616,
+      "stop_code": "22136"
     },
     {
       "id": "_14",
       "label": "Naselje Petlovo brdo",
-      "longitude": 20.4181229965482,
-      "latitude": 44.7240081587061
+      "longitude": 20.41827,
+      "latitude": 44.724228,
+      "stop_code": "21693"
     },
     {
       "id": "_15",
       "label": "Vidikovac",
-      "longitude": 20.4204195933122,
-      "latitude": 44.732211073104
+      "longitude": 20.4204629169,
+      "latitude": 44.7319388756,
+      "stop_code": "20822"
     }
   ]
 }

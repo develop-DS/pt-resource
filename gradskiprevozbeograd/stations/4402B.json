@@ -1,0 +1,398 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Sopot AS",
+      "longitude": 20.5771405162,
+      "latitude": 44.5224768498,
+      "stop_code": "27093"
+    },
+    {
+      "id": "_2",
+      "label": "Groblje",
+      "longitude": 20.5750858601,
+      "latitude": 44.5273549856,
+      "stop_code": "27062"
+    },
+    {
+      "id": "_3",
+      "label": "Most",
+      "longitude": 20.5711286185,
+      "latitude": 44.5332113855,
+      "stop_code": "27073"
+    },
+    {
+      "id": "_4",
+      "label": "Ropočevo venac",
+      "longitude": 20.572554411,
+      "latitude": 44.5349524716,
+      "stop_code": "27075"
+    },
+    {
+      "id": "_5",
+      "label": "Slavkovića put",
+      "longitude": 20.57114,
+      "latitude": 44.538618,
+      "stop_code": "27077"
+    },
+    {
+      "id": "_6",
+      "label": "Trifunovića kuća",
+      "longitude": 20.57094,
+      "latitude": 44.544896,
+      "stop_code": "27108"
+    },
+    {
+      "id": "_7",
+      "label": "Orovac trafo",
+      "longitude": 20.567681,
+      "latitude": 44.556781,
+      "stop_code": "27110"
+    },
+    {
+      "id": "_8",
+      "label": "Pavlovići",
+      "longitude": 20.563625,
+      "latitude": 44.562983,
+      "stop_code": "27112"
+    },
+    {
+      "id": "_9",
+      "label": "Ralja - Železnička stanica.",
+      "longitude": 20.5600343938,
+      "latitude": 44.5677809109,
+      "stop_code": "27182"
+    },
+    {
+      "id": "_10",
+      "label": "Ralja (centar)",
+      "longitude": 20.558486,
+      "latitude": 44.573905,
+      "stop_code": "22552"
+    },
+    {
+      "id": "_11",
+      "label": "Livnica",
+      "longitude": 20.564958,
+      "latitude": 44.576765,
+      "stop_code": "27038"
+    },
+    {
+      "id": "_12",
+      "label": "Ralja (centar)",
+      "longitude": 20.558103,
+      "latitude": 44.573805,
+      "stop_code": "22551"
+    },
+    {
+      "id": "_13",
+      "label": "Ralja - Železnička stanica.",
+      "longitude": 20.560107,
+      "latitude": 44.567489,
+      "stop_code": "27183"
+    },
+    {
+      "id": "_14",
+      "label": "Ralja (Vojvođanska)",
+      "longitude": 20.557539,
+      "latitude": 44.5644365,
+      "stop_code": "27174"
+    },
+    {
+      "id": "_15",
+      "label": "Babe - Duboko",
+      "longitude": 20.543887,
+      "latitude": 44.557692,
+      "stop_code": "27004"
+    },
+    {
+      "id": "_16",
+      "label": "Babe - Bazen",
+      "longitude": 20.5373340436,
+      "latitude": 44.5497388229,
+      "stop_code": "29673"
+    },
+    {
+      "id": "_17",
+      "label": "Babe - Raskrsnica",
+      "longitude": 20.5427283,
+      "latitude": 44.5366683,
+      "stop_code": "27008"
+    },
+    {
+      "id": "_18",
+      "label": "Babe (groblje)",
+      "longitude": 20.5376724516,
+      "latitude": 44.5357302694,
+      "stop_code": "27032"
+    },
+    {
+      "id": "_19",
+      "label": "Babe - Selo",
+      "longitude": 20.5268107447,
+      "latitude": 44.5296635224,
+      "stop_code": "27006"
+    },
+    {
+      "id": "_20",
+      "label": "Babe (groblje)",
+      "longitude": 20.537954,
+      "latitude": 44.535757,
+      "stop_code": "27033"
+    },
+    {
+      "id": "_21",
+      "label": "Babe - Raskrsnica",
+      "longitude": 20.54293,
+      "latitude": 44.536385,
+      "stop_code": "27011"
+    },
+    {
+      "id": "_22",
+      "label": "Babe - Novičići",
+      "longitude": 20.5380398926,
+      "latitude": 44.5234865345,
+      "stop_code": "27145"
+    },
+    {
+      "id": "_23",
+      "label": "Morak",
+      "longitude": 20.5283001221,
+      "latitude": 44.5211194017,
+      "stop_code": "27114"
+    },
+    {
+      "id": "_24",
+      "label": "Moračka kapija",
+      "longitude": 20.5141211135,
+      "latitude": 44.5208532481,
+      "stop_code": "27116"
+    },
+    {
+      "id": "_25",
+      "label": "Stojnik R - Staro selo",
+      "longitude": 20.5073086453,
+      "latitude": 44.520407234,
+      "stop_code": "29684"
+    },
+    {
+      "id": "_26",
+      "label": "Stojnik - Jaruga",
+      "longitude": 20.5008823619,
+      "latitude": 44.5213632122,
+      "stop_code": "28712"
+    },
+    {
+      "id": "_27",
+      "label": "Stojnik (Hajdukovački put)",
+      "longitude": 20.4967918368,
+      "latitude": 44.5172295626,
+      "stop_code": "28708"
+    },
+    {
+      "id": "_28",
+      "label": "Stojnik - Okretnica",
+      "longitude": 20.493032784,
+      "latitude": 44.5155612331,
+      "stop_code": "28714"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Stojnik - Okretnica",
+      "longitude": 20.4930768202,
+      "latitude": 44.5156251331,
+      "stop_code": "29676"
+    },
+    {
+      "id": "_2",
+      "label": "Stojnik (Hajdukovački put)",
+      "longitude": 20.4968589607,
+      "latitude": 44.5172336779,
+      "stop_code": "28709"
+    },
+    {
+      "id": "_3",
+      "label": "Stojnik - Jaruga",
+      "longitude": 20.5009379579,
+      "latitude": 44.5212780294,
+      "stop_code": "28713"
+    },
+    {
+      "id": "_4",
+      "label": "Stojnik vinogradi",
+      "longitude": 20.5073583,
+      "latitude": 44.5203583,
+      "stop_code": "29682"
+    },
+    {
+      "id": "_5",
+      "label": "Moračka kapija",
+      "longitude": 20.515825,
+      "latitude": 44.5200017,
+      "stop_code": "27117"
+    },
+    {
+      "id": "_6",
+      "label": "Morak",
+      "longitude": 20.5281556656,
+      "latitude": 44.5211955115,
+      "stop_code": "27115"
+    },
+    {
+      "id": "_7",
+      "label": "Babe - Novičići",
+      "longitude": 20.5408955251,
+      "latitude": 44.5286566925,
+      "stop_code": "29565"
+    },
+    {
+      "id": "_8",
+      "label": "Babe - Raskrsnica",
+      "longitude": 20.5427283,
+      "latitude": 44.5366683,
+      "stop_code": "27008"
+    },
+    {
+      "id": "_9",
+      "label": "Babe (groblje)",
+      "longitude": 20.5376724516,
+      "latitude": 44.5357302694,
+      "stop_code": "27032"
+    },
+    {
+      "id": "_10",
+      "label": "Babe - Selo",
+      "longitude": 20.5268107447,
+      "latitude": 44.5296635224,
+      "stop_code": "27006"
+    },
+    {
+      "id": "_11",
+      "label": "Babe (groblje)",
+      "longitude": 20.537954,
+      "latitude": 44.535757,
+      "stop_code": "27033"
+    },
+    {
+      "id": "_12",
+      "label": "Babe - Raskrsnica",
+      "longitude": 20.5431997943,
+      "latitude": 44.5380348777,
+      "stop_code": "27009"
+    },
+    {
+      "id": "_13",
+      "label": "Babe - Bazen",
+      "longitude": 20.53816,
+      "latitude": 44.55093,
+      "stop_code": "29674"
+    },
+    {
+      "id": "_14",
+      "label": "Babe - Duboko",
+      "longitude": 20.5455620938,
+      "latitude": 44.5585203675,
+      "stop_code": "27005"
+    },
+    {
+      "id": "_15",
+      "label": "Ralja (Vojvođanska)",
+      "longitude": 20.557940481,
+      "latitude": 44.5643132818,
+      "stop_code": "27175"
+    },
+    {
+      "id": "_16",
+      "label": "Ralja - Železnička stanica.",
+      "longitude": 20.5600343938,
+      "latitude": 44.5677809109,
+      "stop_code": "27182"
+    },
+    {
+      "id": "_17",
+      "label": "Ralja (centar)",
+      "longitude": 20.558486,
+      "latitude": 44.573905,
+      "stop_code": "22552"
+    },
+    {
+      "id": "_18",
+      "label": "Livnica",
+      "longitude": 20.564958,
+      "latitude": 44.576765,
+      "stop_code": "27038"
+    },
+    {
+      "id": "_19",
+      "label": "Ralja (centar)",
+      "longitude": 20.558103,
+      "latitude": 44.573805,
+      "stop_code": "22551"
+    },
+    {
+      "id": "_20",
+      "label": "Ralja - Železnička stanica.",
+      "longitude": 20.560107,
+      "latitude": 44.567489,
+      "stop_code": "27183"
+    },
+    {
+      "id": "_21",
+      "label": "Pavlovići",
+      "longitude": 20.563661,
+      "latitude": 44.562933,
+      "stop_code": "27113"
+    },
+    {
+      "id": "_22",
+      "label": "Orovac trafo",
+      "longitude": 20.567751,
+      "latitude": 44.556751,
+      "stop_code": "27111"
+    },
+    {
+      "id": "_23",
+      "label": "Trifunovića kuća",
+      "longitude": 20.571041,
+      "latitude": 44.544666,
+      "stop_code": "27109"
+    },
+    {
+      "id": "_24",
+      "label": "Slavkovića put",
+      "longitude": 20.57109,
+      "latitude": 44.538553,
+      "stop_code": "27078"
+    },
+    {
+      "id": "_25",
+      "label": "Ropočevo venac",
+      "longitude": 20.572525,
+      "latitude": 44.534865,
+      "stop_code": "27076"
+    },
+    {
+      "id": "_26",
+      "label": "Most",
+      "longitude": 20.570801,
+      "latitude": 44.533336,
+      "stop_code": "27074"
+    },
+    {
+      "id": "_27",
+      "label": "Groblje",
+      "longitude": 20.5749205176,
+      "latitude": 44.5273678985,
+      "stop_code": "27063"
+    },
+    {
+      "id": "_28",
+      "label": "Sopot AS",
+      "longitude": 20.5768761982,
+      "latitude": 44.5223363651,
+      "stop_code": "27094"
+    }
+  ]
+}

@@ -2,89 +2,285 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Бањица",
-      "longitude": 20.465972,
-      "latitude": 44.769418
+      "label": "Studentski trg",
+      "longitude": 20.458595,
+      "latitude": 44.818002,
+      "stop_code": "20581"
     },
     {
       "id": "_2",
-      "label": "Војномедицинска академија",
-      "longitude": 20.470091,
-      "latitude": 44.765664
+      "label": "Trg Republike",
+      "longitude": 20.45983,
+      "latitude": 44.817026,
+      "stop_code": "20193"
     },
     {
       "id": "_3",
-      "label": "Пливалиште Бањица",
-      "longitude": 20.472412,
-      "latitude": 44.763107
+      "label": "Makedonska",
+      "longitude": 20.465329,
+      "latitude": 44.815209,
+      "stop_code": "20238"
     },
     {
       "id": "_4",
-      "label": "Паунова",
-      "longitude": 20.476294,
-      "latitude": 44.759966
+      "label": "Glavna pošta",
+      "longitude": 20.467196,
+      "latitude": 44.811073,
+      "stop_code": "20266"
     },
     {
       "id": "_5",
-      "label": "Баштованска",
-      "longitude": 20.476919,
-      "latitude": 44.756344
+      "label": "Admirala Geprata",
+      "longitude": 20.461393,
+      "latitude": 44.806769,
+      "stop_code": "20268"
     },
     {
       "id": "_6",
-      "label": "Крагујевачких Ђака",
-      "longitude": 20.477445,
-      "latitude": 44.754155
+      "label": "Miloša Pocerca",
+      "longitude": 20.455919,
+      "latitude": 44.802275,
+      "stop_code": "20271"
     },
     {
       "id": "_7",
-      "label": "Бањица 2",
-      "longitude": 20.479971,
-      "latitude": 44.751885
+      "label": "Železnička stanica BGD centar",
+      "longitude": 20.450035,
+      "latitude": 44.793153,
+      "stop_code": "20273"
+    },
+    {
+      "id": "_8",
+      "label": "Muzej Jugoslavije",
+      "longitude": 20.454349,
+      "latitude": 44.789679,
+      "stop_code": "20275"
+    },
+    {
+      "id": "_9",
+      "label": "Stadion Partizan",
+      "longitude": 20.456972,
+      "latitude": 44.78722,
+      "stop_code": "20277"
+    },
+    {
+      "id": "_10",
+      "label": "Pedagoška akademija",
+      "longitude": 20.457972,
+      "latitude": 44.781708,
+      "stop_code": "21994"
+    },
+    {
+      "id": "_11",
+      "label": "Bolnica Dragiša Mišović",
+      "longitude": 20.458143,
+      "latitude": 44.777537,
+      "stop_code": "20279"
+    },
+    {
+      "id": "_12",
+      "label": "Paje Adamova",
+      "longitude": 20.4626621687,
+      "latitude": 44.7727202712,
+      "stop_code": "20281"
+    },
+    {
+      "id": "_13",
+      "label": "Vojna akademija",
+      "longitude": 20.466124,
+      "latitude": 44.769358,
+      "stop_code": "20283"
+    },
+    {
+      "id": "_14",
+      "label": "Vojnomedicinska akademija",
+      "longitude": 20.470142,
+      "latitude": 44.765598,
+      "stop_code": "20285"
+    },
+    {
+      "id": "_15",
+      "label": "Plivalište Banjica",
+      "longitude": 20.47246,
+      "latitude": 44.763028,
+      "stop_code": "20287"
+    },
+    {
+      "id": "_16",
+      "label": "Paunova",
+      "longitude": 20.476307,
+      "latitude": 44.759898,
+      "stop_code": "20289"
+    },
+    {
+      "id": "_17",
+      "label": "Baštovanska",
+      "longitude": 20.476894,
+      "latitude": 44.75628,
+      "stop_code": "20291"
+    },
+    {
+      "id": "_18",
+      "label": "Kragujevačkih đaka",
+      "longitude": 20.4775579994,
+      "latitude": 44.7540821242,
+      "stop_code": "20293"
+    },
+    {
+      "id": "_19",
+      "label": "Banjica 2",
+      "longitude": 20.479859,
+      "latitude": 44.752064,
+      "stop_code": "21691"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Бањица 2",
-      "longitude": 20.479971,
-      "latitude": 44.751885
+      "label": "Banjica 2",
+      "longitude": 20.480116,
+      "latitude": 44.751671,
+      "stop_code": "20295"
     },
     {
       "id": "_2",
-      "label": "Крагујевачких Ђака",
-      "longitude": 20.477068,
-      "latitude": 44.754789
+      "label": "Kragujevačkih đaka",
+      "longitude": 20.477005,
+      "latitude": 44.754857,
+      "stop_code": "20294"
     },
     {
       "id": "_3",
-      "label": "Баштованска",
-      "longitude": 20.47722,
-      "latitude": 44.756977
+      "label": "Baštovanska",
+      "longitude": 20.477211,
+      "latitude": 44.757101,
+      "stop_code": "20292"
     },
     {
       "id": "_4",
-      "label": "Паунова",
-      "longitude": 20.476387,
-      "latitude": 44.760463
+      "label": "Paunova",
+      "longitude": 20.475101,
+      "latitude": 44.761184,
+      "stop_code": "20855"
     },
     {
       "id": "_5",
-      "label": "Пливалиште Бањица",
-      "longitude": 20.471852,
-      "latitude": 44.763972
+      "label": "Plivalište Banjica",
+      "longitude": 20.471788,
+      "latitude": 44.763997,
+      "stop_code": "20288"
     },
     {
       "id": "_6",
-      "label": "Војномедицинска академија",
-      "longitude": 20.469515,
-      "latitude": 44.766554
+      "label": "Vojnomedicinska akademija",
+      "longitude": 20.469451,
+      "latitude": 44.766599,
+      "stop_code": "20286"
     },
     {
       "id": "_7",
-      "label": "Бањица",
-      "longitude": 20.465972,
-      "latitude": 44.769418
+      "label": "Vojna akademija",
+      "longitude": 20.46567,
+      "latitude": 44.769944,
+      "stop_code": "20284"
+    },
+    {
+      "id": "_8",
+      "label": "Paje Adamova",
+      "longitude": 20.461931,
+      "latitude": 44.773786,
+      "stop_code": "20282"
+    },
+    {
+      "id": "_9",
+      "label": "Bolnica Dragiša Mišović",
+      "longitude": 20.458509,
+      "latitude": 44.77768,
+      "stop_code": "20280"
+    },
+    {
+      "id": "_10",
+      "label": "Pedagoška akademija",
+      "longitude": 20.458037,
+      "latitude": 44.782607,
+      "stop_code": "21995"
+    },
+    {
+      "id": "_11",
+      "label": "Stadion Partizan",
+      "longitude": 20.457649,
+      "latitude": 44.786079,
+      "stop_code": "20278"
+    },
+    {
+      "id": "_12",
+      "label": "Muzej Jugoslavije",
+      "longitude": 20.453387,
+      "latitude": 44.791009,
+      "stop_code": "20276"
+    },
+    {
+      "id": "_13",
+      "label": "Železnička stanica BGD centar",
+      "longitude": 20.450068,
+      "latitude": 44.793403,
+      "stop_code": "20290"
+    },
+    {
+      "id": "_14",
+      "label": "Ortopedski zavod",
+      "longitude": 20.448795,
+      "latitude": 44.795163,
+      "stop_code": "20274"
+    },
+    {
+      "id": "_15",
+      "label": "Višegradska",
+      "longitude": 20.455691,
+      "latitude": 44.801737,
+      "stop_code": "20272"
+    },
+    {
+      "id": "_16",
+      "label": "Birčaninova",
+      "longitude": 20.459619,
+      "latitude": 44.805064,
+      "stop_code": "20270"
+    },
+    {
+      "id": "_17",
+      "label": "London",
+      "longitude": 20.462987,
+      "latitude": 44.807902,
+      "stop_code": "20269"
+    },
+    {
+      "id": "_18",
+      "label": "Pionirski park",
+      "longitude": 20.4640887736,
+      "latitude": 44.8121130172,
+      "stop_code": "20704"
+    },
+    {
+      "id": "_19",
+      "label": "Dom omladine",
+      "longitude": 20.462485,
+      "latitude": 44.815415,
+      "stop_code": "20358"
+    },
+    {
+      "id": "_20",
+      "label": "Trg Republike",
+      "longitude": 20.459935,
+      "latitude": 44.817117,
+      "stop_code": "20194"
+    },
+    {
+      "id": "_21",
+      "label": "Studentski trg",
+      "longitude": 20.457747,
+      "latitude": 44.819036,
+      "stop_code": "20650"
     }
   ]
 }

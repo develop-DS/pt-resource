@@ -3,250 +3,298 @@
     {
       "id": "_1",
       "label": "Mirijevo 4",
-      "longitude": 20.5457581865867,
-      "latitude": 44.7862242609182
+      "longitude": 20.545629,
+      "latitude": 44.786278,
+      "stop_code": "20637"
     },
     {
       "id": "_2",
       "label": "Pirandelova",
-      "longitude": 20.5392764238933,
-      "latitude": 44.7768172851161
+      "longitude": 20.53924,
+      "latitude": 44.776841,
+      "stop_code": "21580"
     },
     {
       "id": "_3",
-      "label": "20. oktobra",
-      "longitude": 20.535925812575,
-      "latitude": 44.7740764714401
+      "label": "20. Oktobra",
+      "longitude": 20.535903,
+      "latitude": 44.773955,
+      "stop_code": "23170"
     },
     {
       "id": "_4",
       "label": "Braće Milić",
-      "longitude": 20.536564379372,
-      "latitude": 44.7700244641791
+      "longitude": 20.53654,
+      "latitude": 44.77018,
+      "stop_code": "23172"
     },
     {
       "id": "_5",
       "label": "Beogradska",
-      "longitude": 20.5402556274981,
-      "latitude": 44.7630775046078
+      "longitude": 20.539646,
+      "latitude": 44.763547,
+      "stop_code": "23174"
     },
     {
       "id": "_6",
       "label": "Živka Davidovića",
-      "longitude": 20.54284,
-      "latitude": 44.76126
+      "longitude": 20.542907,
+      "latitude": 44.761262,
+      "stop_code": "23176"
     },
     {
       "id": "_7",
       "label": "Groblje Kaluđerica",
-      "longitude": 20.5467409179808,
-      "latitude": 44.7600760377639
+      "longitude": 20.546665,
+      "latitude": 44.760138,
+      "stop_code": "23178"
     },
     {
       "id": "_8",
       "label": "Željka Milivojevića",
-      "longitude": 20.5511759233513,
-      "latitude": 44.7591334032409
+      "longitude": 20.551163,
+      "latitude": 44.759116,
+      "stop_code": "21587"
     },
     {
       "id": "_9",
       "label": "Radisava Ignjatovića",
-      "longitude": 20.5518519675989,
-      "latitude": 44.7569617371373
+      "longitude": 20.552033,
+      "latitude": 44.756847,
+      "stop_code": "21589"
     },
     {
       "id": "_10",
       "label": "Kaluđerica (centar)",
-      "longitude": 20.5539437281283,
-      "latitude": 44.7533160358844
+      "longitude": 20.553885,
+      "latitude": 44.753191,
+      "stop_code": "21591"
     },
     {
       "id": "_11",
       "label": "Svetislava Ristića",
-      "longitude": 20.5595985415441,
-      "latitude": 44.7485086480754
+      "longitude": 20.5592,
+      "latitude": 44.748811,
+      "stop_code": "23180"
     },
     {
       "id": "_12",
-      "label": "Trafostanica",
-      "longitude": 20.5642523249735,
-      "latitude": 44.7445005684496
+      "label": "Živorada Jakovljevića",
+      "longitude": 20.5615765,
+      "latitude": 44.74667455,
+      "stop_code": "23195"
     },
     {
       "id": "_13",
-      "label": "Novo groblje Kaluđerica",
-      "longitude": 20.5698112876898,
-      "latitude": 44.7398730244406
+      "label": "Trafo stanica",
+      "longitude": 20.56435,
+      "latitude": 44.74456,
+      "stop_code": "23182"
     },
     {
       "id": "_14",
-      "label": "Bore Stankovića",
-      "longitude": 20.573437256545,
-      "latitude": 44.7361444291057
+      "label": "Novo groblje - Kaluđerica",
+      "longitude": 20.5704,
+      "latitude": 44.7394,
+      "stop_code": "23184"
     },
     {
       "id": "_15",
-      "label": "Oplenačka",
-      "longitude": 20.5739897824634,
-      "latitude": 44.7338122677018
+      "label": "Bore Stankovića",
+      "longitude": 20.57308,
+      "latitude": 44.73681,
+      "stop_code": "23186"
     },
     {
       "id": "_16",
-      "label": "Leštane",
-      "longitude": 20.57539749252,
-      "latitude": 44.7303474678706
+      "label": "Oplenačka",
+      "longitude": 20.573906,
+      "latitude": 44.734189,
+      "stop_code": "23188"
     },
     {
       "id": "_17",
-      "label": "Leštane (izlaz)",
-      "longitude": 20.5757805831376,
-      "latitude": 44.7280125722643
+      "label": "Leštane",
+      "longitude": 20.5754569519,
+      "latitude": 44.730416028,
+      "stop_code": "21544"
     },
     {
       "id": "_18",
-      "label": "Ravan (ulaz)",
-      "longitude": 20.5765487775687,
-      "latitude": 44.7258374884181
+      "label": "Leštane (izlaz)",
+      "longitude": 20.575828,
+      "latitude": 44.728046,
+      "stop_code": "21543"
     },
     {
       "id": "_19",
-      "label": "Kremenje",
-      "longitude": 20.5783385526832,
-      "latitude": 44.722733786845
+      "label": "Ravan (ulaz)",
+      "longitude": 20.576833,
+      "latitude": 44.72526,
+      "stop_code": "22778"
     },
     {
       "id": "_20",
+      "label": "Kremenje",
+      "longitude": 20.578677,
+      "latitude": 44.722025,
+      "stop_code": "22780"
+    },
+    {
+      "id": "_21",
       "label": "Leštane (Ravan)",
-      "longitude": 20.5830138620044,
-      "latitude": 44.7196045646347
+      "longitude": 20.58308,
+      "latitude": 44.71954,
+      "stop_code": "22782"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Leštane (Ravan)",
-      "longitude": 20.5830138620044,
-      "latitude": 44.7196045646347
+      "longitude": 20.58308,
+      "latitude": 44.71954,
+      "stop_code": "22782"
     },
     {
       "id": "_2",
       "label": "Kremenje",
-      "longitude": 20.5784362456918,
-      "latitude": 44.7228403413823
+      "longitude": 20.5788108457,
+      "latitude": 44.7221103361,
+      "stop_code": "22781"
     },
     {
       "id": "_3",
       "label": "Ravan (ulaz)",
-      "longitude": 20.5766537726605,
-      "latitude": 44.7259818699111
+      "longitude": 20.576637,
+      "latitude": 44.725955,
+      "stop_code": "22779"
     },
     {
       "id": "_4",
       "label": "Leštane (ulaz)",
-      "longitude": 20.5758661804926,
-      "latitude": 44.7283944737615
+      "longitude": 20.575839,
+      "latitude": 44.728346,
+      "stop_code": "21542"
     },
     {
       "id": "_5",
-      "label": "Leštane (centar)",
-      "longitude": 20.5753359498117,
-      "latitude": 44.7308950281886
+      "label": "Leštane centar",
+      "longitude": 20.575326,
+      "latitude": 44.730911,
+      "stop_code": "23190"
     },
     {
       "id": "_6",
       "label": "Oplenačka",
-      "longitude": 20.5741077326429,
-      "latitude": 44.7340923606831
+      "longitude": 20.57419,
+      "latitude": 44.73364,
+      "stop_code": "23189"
     },
     {
       "id": "_7",
       "label": "Bore Stankovića",
-      "longitude": 20.5735067670349,
-      "latitude": 44.7364530904788
+      "longitude": 20.5729,
+      "latitude": 44.73708,
+      "stop_code": "23187"
     },
     {
       "id": "_8",
-      "label": "Novo groblje Kaluđerica",
-      "longitude": 20.5697813401637,
-      "latitude": 44.7400730700257
+      "label": "Novo groblje - Kaluđerica",
+      "longitude": 20.570552,
+      "latitude": 44.739336,
+      "stop_code": "23185"
     },
     {
       "id": "_9",
-      "label": "Trafostanica",
-      "longitude": 20.5642128914747,
-      "latitude": 44.7448472859374
+      "label": "Trafo stanica",
+      "longitude": 20.56423,
+      "latitude": 44.74478,
+      "stop_code": "23183"
     },
     {
       "id": "_10",
       "label": "Živorada Jakovljevića",
       "longitude": 20.56204,
-      "latitude": 44.74642
+      "latitude": 44.74642,
+      "stop_code": "23196"
     },
     {
       "id": "_11",
       "label": "Svetislava Ristića",
-      "longitude": 20.5596263125361,
-      "latitude": 44.7487067588717
+      "longitude": 20.55901,
+      "latitude": 44.74898,
+      "stop_code": "23181"
     },
     {
       "id": "_12",
       "label": "Kaluđerica (centar)",
-      "longitude": 20.5540479517725,
-      "latitude": 44.7532300442541
+      "longitude": 20.5540316823,
+      "latitude": 44.7532306456,
+      "stop_code": "21592"
     },
     {
       "id": "_13",
       "label": "Radisava Ignjatovića",
-      "longitude": 20.5523748558401,
-      "latitude": 44.7566361902494
+      "longitude": 20.552268311,
+      "latitude": 44.7567161359,
+      "stop_code": "21590"
     },
     {
       "id": "_14",
       "label": "Željka Milivojevića",
-      "longitude": 20.5513027165933,
-      "latitude": 44.759192327458
+      "longitude": 20.5511941282,
+      "latitude": 44.7593123423,
+      "stop_code": "21588"
     },
     {
       "id": "_15",
       "label": "Groblje Kaluđerica",
-      "longitude": 20.5466711866389,
-      "latitude": 44.7602169730716
+      "longitude": 20.546296,
+      "latitude": 44.760343,
+      "stop_code": "23179"
     },
     {
       "id": "_16",
       "label": "Živka Davidovića",
-      "longitude": 20.54222,
-      "latitude": 44.7618
+      "longitude": 20.542276,
+      "latitude": 44.761815,
+      "stop_code": "23177"
     },
     {
       "id": "_17",
       "label": "Beogradska",
-      "longitude": 20.5402473280336,
-      "latitude": 44.7632317636018
+      "longitude": 20.539866,
+      "latitude": 44.76345,
+      "stop_code": "23175"
     },
     {
       "id": "_18",
       "label": "Braće Milić",
-      "longitude": 20.5367011705087,
-      "latitude": 44.7700815903173
+      "longitude": 20.53667,
+      "latitude": 44.770124,
+      "stop_code": "23173"
     },
     {
       "id": "_19",
-      "label": "20. oktobra",
-      "longitude": 20.5360631672649,
-      "latitude": 44.7739641310856
+      "label": "20. Oktobra",
+      "longitude": 20.536052,
+      "latitude": 44.774044,
+      "stop_code": "23171"
     },
     {
       "id": "_20",
       "label": "Pirandelova",
-      "longitude": 20.5404161759326,
-      "latitude": 44.7771296376794
+      "longitude": 20.540571,
+      "latitude": 44.777176,
+      "stop_code": "21579"
     },
     {
       "id": "_21",
       "label": "Mirijevo 4",
-      "longitude": 20.5460076774845,
-      "latitude": 44.7859930586112
+      "longitude": 20.5459931894,
+      "latitude": 44.7859569832,
+      "stop_code": "20636"
     }
   ]
 }

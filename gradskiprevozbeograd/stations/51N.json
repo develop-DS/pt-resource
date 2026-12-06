@@ -2,317 +2,369 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Bele vode",
-      "longitude": 20.4034448085318,
-      "latitude": 44.7486041772027
+      "label": "Trg Republike",
+      "longitude": 20.460349,
+      "latitude": 44.815173,
+      "stop_code": "20532"
     },
     {
       "id": "_2",
-      "label": "Belo vrelo",
-      "longitude": 20.4055309575376,
-      "latitude": 44.7508469151825
+      "label": "Terazije",
+      "longitude": 20.461043,
+      "latitude": 44.812661,
+      "stop_code": "20195"
     },
     {
       "id": "_3",
-      "label": "Crveno barjače",
-      "longitude": 20.4081182834516,
-      "latitude": 44.7500215315739
+      "label": "RK Beograđanka",
+      "longitude": 20.464024,
+      "latitude": 44.80719,
+      "stop_code": "20197"
     },
     {
       "id": "_4",
-      "label": "Zdravka Jovanovića",
-      "longitude": 20.4106484833635,
-      "latitude": 44.7490932000033
+      "label": "Trg Slavija",
+      "longitude": 20.466204,
+      "latitude": 44.803201,
+      "stop_code": "20199"
     },
     {
       "id": "_5",
-      "label": "Jablanička",
-      "longitude": 20.4121628799153,
-      "latitude": 44.7497021461355
+      "label": "Kneza Miloša",
+      "longitude": 20.461305,
+      "latitude": 44.805257,
+      "stop_code": "21216"
     },
     {
       "id": "_6",
-      "label": "Braće Vučković",
-      "longitude": 20.4146695050241,
-      "latitude": 44.754630556559
+      "label": "Palata pravde",
+      "longitude": 20.452884,
+      "latitude": 44.804391,
+      "stop_code": "20706"
     },
     {
       "id": "_7",
-      "label": "Žarkovo",
-      "longitude": 20.4154615894523,
-      "latitude": 44.7595213843687
+      "label": "Durmitorska",
+      "longitude": 20.451025,
+      "latitude": 44.8021285,
+      "stop_code": "21219"
     },
     {
       "id": "_8",
-      "label": "Julino brdo",
-      "longitude": 20.4139046683313,
-      "latitude": 44.7636100589606
+      "label": "Sajam",
+      "longitude": 20.44137,
+      "latitude": 44.796413,
+      "stop_code": "20495"
     },
     {
       "id": "_9",
-      "label": "Trebevićka",
-      "longitude": 20.4143679959541,
-      "latitude": 44.7715482675454
+      "label": "Ruska",
+      "longitude": 20.435928,
+      "latitude": 44.795092,
+      "stop_code": "20497"
     },
     {
       "id": "_10",
-      "label": "Kijevska",
-      "longitude": 20.4138574029671,
-      "latitude": 44.7758312615877
+      "label": "Šumarski fakultet",
+      "longitude": 20.421064,
+      "latitude": 44.783044,
+      "stop_code": "20179"
     },
     {
       "id": "_11",
-      "label": "Dom zdravlja",
-      "longitude": 20.4159577149361,
-      "latitude": 44.7790656243339
+      "label": "Škola Josif Pančić",
+      "longitude": 20.417185,
+      "latitude": 44.780991,
+      "stop_code": "20181"
     },
     {
       "id": "_12",
-      "label": "Škola Josif Pančić",
-      "longitude": 20.4177988662816,
-      "latitude": 44.7814508718708
+      "label": "Dom zdravlja",
+      "longitude": 20.4145009809,
+      "latitude": 44.7777267163,
+      "stop_code": "20183"
     },
     {
       "id": "_13",
-      "label": "Kirovljeva",
-      "longitude": 20.4179117112584,
-      "latitude": 44.7848226834066
+      "label": "Kijevska",
+      "longitude": 20.413588,
+      "latitude": 44.775349,
+      "stop_code": "20185"
     },
     {
       "id": "_14",
-      "label": "Ada Ciganlija",
-      "longitude": 20.4199404372204,
-      "latitude": 44.7884471855672
+      "label": "Trebevićka",
+      "longitude": 20.414137,
+      "latitude": 44.771236,
+      "stop_code": "20187"
     },
     {
       "id": "_15",
-      "label": "Petlja Radnička",
-      "longitude": 20.4269233361216,
-      "latitude": 44.7922118123979
+      "label": "Julino brdo",
+      "longitude": 20.414078,
+      "latitude": 44.762429,
+      "stop_code": "20722"
     },
     {
       "id": "_16",
-      "label": "Gospodarska mehana",
-      "longitude": 20.4336127623586,
-      "latitude": 44.7944711917042
+      "label": "Žarkovo",
+      "longitude": 20.416579,
+      "latitude": 44.758584,
+      "stop_code": "20724"
     },
     {
       "id": "_17",
-      "label": "Ruska",
-      "longitude": 20.4381751998929,
-      "latitude": 44.7952763240306
+      "label": "Ace Joksimovića",
+      "longitude": 20.420309,
+      "latitude": 44.756559,
+      "stop_code": "20726"
     },
     {
       "id": "_18",
-      "label": "Sajam",
-      "longitude": 20.4420563488721,
-      "latitude": 44.7963250729334
+      "label": "Ratka Mitrovića",
+      "longitude": 20.42519,
+      "latitude": 44.752806,
+      "stop_code": "20728"
     },
     {
       "id": "_19",
-      "label": "Drinska",
-      "longitude": 20.4518321880527,
-      "latitude": 44.8008577965623
+      "label": "Šavnička",
+      "longitude": 20.4230236669,
+      "latitude": 44.7498849037,
+      "stop_code": "20928"
     },
     {
       "id": "_20",
-      "label": "Miloša Pocerca",
-      "longitude": 20.4550125996738,
-      "latitude": 44.8035458106545
+      "label": "Ljubice Ivošević",
+      "longitude": 20.42046,
+      "latitude": 44.748973,
+      "stop_code": "20930"
     },
     {
       "id": "_21",
-      "label": "Nemanjina 1",
-      "longitude": 20.4575367973115,
-      "latitude": 44.8061424389964
+      "label": "Kosmajska",
+      "longitude": 20.416631,
+      "latitude": 44.748567,
+      "stop_code": "22115"
     },
     {
       "id": "_22",
-      "label": "Kneza Miloša",
-      "longitude": 20.4606080823449,
-      "latitude": 44.8053901574623
+      "label": "Bitoljska",
+      "longitude": 20.414348,
+      "latitude": 44.748659,
+      "stop_code": "22179"
     },
     {
       "id": "_23",
-      "label": "Trg Slavija",
-      "longitude": 20.4661770642646,
-      "latitude": 44.8035496964553
+      "label": "Zdravka Jovanovića",
+      "longitude": 20.411044,
+      "latitude": 44.749132,
+      "stop_code": "20917"
     },
     {
       "id": "_24",
-      "label": "RK Beograđanka",
-      "longitude": 20.4640038424677,
-      "latitude": 44.8075533585267
+      "label": "Crveno barjače",
+      "longitude": 20.40745,
+      "latitude": 44.750436,
+      "stop_code": "20919"
     },
     {
       "id": "_25",
-      "label": "Terazije",
-      "longitude": 20.4610734378326,
-      "latitude": 44.8132849311366
+      "label": "Belo vrelo",
+      "longitude": 20.405173,
+      "latitude": 44.750607,
+      "stop_code": "20921"
     },
     {
       "id": "_26",
-      "label": "Trg republike",
-      "longitude": 20.4607188559041,
-      "latitude": 44.8155277458009
+      "label": "Bele vode",
+      "longitude": 20.403672,
+      "latitude": 44.749004,
+      "stop_code": "20923"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Trg republike",
-      "longitude": 20.4604999027432,
-      "latitude": 44.8154151225036
+      "label": "Bele vode",
+      "longitude": 20.4034812084,
+      "latitude": 44.7487099397,
+      "stop_code": "20924"
     },
     {
       "id": "_2",
-      "label": "Terazije",
-      "longitude": 20.4610174422408,
-      "latitude": 44.8127788949127
+      "label": "Belo vrelo",
+      "longitude": 20.405435,
+      "latitude": 44.750756,
+      "stop_code": "20922"
     },
     {
       "id": "_3",
-      "label": "RK Beograđanka",
-      "longitude": 20.4640015397818,
-      "latitude": 44.8072545633009
+      "label": "Crveno barjače",
+      "longitude": 20.408177,
+      "latitude": 44.750002,
+      "stop_code": "20920"
     },
     {
       "id": "_4",
-      "label": "Trg Slavija",
-      "longitude": 20.4662567717776,
-      "latitude": 44.8031288888232
+      "label": "Zdravka Jovanovića",
+      "longitude": 20.410746,
+      "latitude": 44.749063,
+      "stop_code": "20918"
     },
     {
       "id": "_5",
-      "label": "Kneza Miloša",
-      "longitude": 20.461314907081,
-      "latitude": 44.8052350860987
+      "label": "Jablanička",
+      "longitude": 20.412295,
+      "latitude": 44.749764,
+      "stop_code": "21010"
     },
     {
       "id": "_6",
-      "label": "Savski most",
-      "longitude": 20.4522672077257,
-      "latitude": 44.8099970348462
+      "label": "Braće Vučković",
+      "longitude": 20.414722511,
+      "latitude": 44.7546649267,
+      "stop_code": "20916"
     },
     {
       "id": "_7",
-      "label": "Palata pravde 1",
-      "longitude": 20.4515238525443,
-      "latitude": 44.8029928139838
+      "label": "Žarkovo",
+      "longitude": 20.415476,
+      "latitude": 44.759554,
+      "stop_code": "20725"
     },
     {
       "id": "_8",
-      "label": "Sajam",
-      "longitude": 20.4415906546322,
-      "latitude": 44.7964130286058
+      "label": "Julino brdo",
+      "longitude": 20.413928,
+      "latitude": 44.763709,
+      "stop_code": "20723"
     },
     {
       "id": "_9",
-      "label": "Ruska",
-      "longitude": 20.4359385437038,
-      "latitude": 44.795085842923
+      "label": "Trebevićka",
+      "longitude": 20.414326,
+      "latitude": 44.771524,
+      "stop_code": "20188"
     },
     {
       "id": "_10",
-      "label": "Kneza Višeslava",
-      "longitude": 20.4211209252658,
-      "latitude": 44.7831002074612
+      "label": "Kijevska",
+      "longitude": 20.4138221332,
+      "latitude": 44.775816381,
+      "stop_code": "20186"
     },
     {
       "id": "_11",
-      "label": "Škola Josif Pančić",
-      "longitude": 20.4171984049806,
-      "latitude": 44.7810968392086
+      "label": "Dom zdravlja",
+      "longitude": 20.415941,
+      "latitude": 44.779039,
+      "stop_code": "20184"
     },
     {
       "id": "_12",
-      "label": "Dom zdravlja",
-      "longitude": 20.4144724285048,
-      "latitude": 44.77774411363
+      "label": "Škola Josif Pančić",
+      "longitude": 20.417828,
+      "latitude": 44.78154,
+      "stop_code": "20182"
     },
     {
       "id": "_13",
-      "label": "Kijevska",
-      "longitude": 20.4135459176844,
-      "latitude": 44.775395889586
+      "label": "Kirovljeva",
+      "longitude": 20.417992,
+      "latitude": 44.784818,
+      "stop_code": "20505"
     },
     {
       "id": "_14",
-      "label": "Trebevićka",
-      "longitude": 20.4140922912439,
-      "latitude": 44.7713254696764
+      "label": "Ada Ciganlija",
+      "longitude": 20.4200184945,
+      "latitude": 44.7884938958,
+      "stop_code": "20503"
     },
     {
       "id": "_15",
-      "label": "Julino brdo",
-      "longitude": 20.4140163733096,
-      "latitude": 44.7625522766069
+      "label": "Petlja Radnička",
+      "longitude": 20.4271121778,
+      "latitude": 44.7923345276,
+      "stop_code": "20501"
     },
     {
       "id": "_16",
-      "label": "Žarkovo",
-      "longitude": 20.4165212303255,
-      "latitude": 44.758652017694
+      "label": "Gospodarska mehana",
+      "longitude": 20.433663,
+      "latitude": 44.794482,
+      "stop_code": "20499"
     },
     {
       "id": "_17",
-      "label": "Ace Joksimovića",
-      "longitude": 20.4201565379576,
-      "latitude": 44.7566167412008
+      "label": "Ruska",
+      "longitude": 20.43821,
+      "latitude": 44.795291,
+      "stop_code": "20498"
     },
     {
       "id": "_18",
-      "label": "Ratka Mitrovića",
-      "longitude": 20.4251148012489,
-      "latitude": 44.7528348608567
+      "label": "Sajam",
+      "longitude": 20.4421144469,
+      "latitude": 44.7963526039,
+      "stop_code": "20496"
     },
     {
       "id": "_19",
-      "label": "Šavnička",
-      "longitude": 20.4231099925993,
-      "latitude": 44.7499467176435
+      "label": "Drinska",
+      "longitude": 20.451863,
+      "latitude": 44.800898,
+      "stop_code": "20913"
     },
     {
       "id": "_20",
-      "label": "Ljubice Ivošević",
-      "longitude": 20.4205202753437,
-      "latitude": 44.7490031032251
+      "label": "Miloša Pocerca",
+      "longitude": 20.455009,
+      "latitude": 44.803524,
+      "stop_code": "20936"
     },
     {
       "id": "_21",
-      "label": "Kosmajska",
-      "longitude": 20.4167079294946,
-      "latitude": 44.7485877968197
+      "label": "Kneza Miloša",
+      "longitude": 20.460656,
+      "latitude": 44.805373,
+      "stop_code": "21217"
     },
     {
       "id": "_22",
-      "label": "Bitoljska",
-      "longitude": 20.4143531579646,
-      "latitude": 44.7486603944784
+      "label": "Trg Slavija (Nemanjina)",
+      "longitude": 20.464485,
+      "latitude": 44.803013,
+      "stop_code": "20926"
     },
     {
       "id": "_23",
-      "label": "Zdravka Jovanovića",
-      "longitude": 20.4111181336842,
-      "latitude": 44.7491082117047
+      "label": "Trg Slavija",
+      "longitude": 20.466221,
+      "latitude": 44.803593,
+      "stop_code": "20200"
     },
     {
       "id": "_24",
-      "label": "Crveno barjače",
-      "longitude": 20.4074522768456,
-      "latitude": 44.7504374750889
+      "label": "RK Beograđanka",
+      "longitude": 20.463974,
+      "latitude": 44.807689,
+      "stop_code": "20198"
     },
     {
       "id": "_25",
-      "label": "Belo vrelo",
-      "longitude": 20.4051767003327,
-      "latitude": 44.7506614862311
+      "label": "Terazije",
+      "longitude": 20.4610353,
+      "latitude": 44.8133684,
+      "stop_code": "20196"
     },
     {
       "id": "_26",
-      "label": "Bele vode",
-      "longitude": 20.403860183251,
-      "latitude": 44.7492327107289
+      "label": "Trg Republike",
+      "longitude": 20.460703,
+      "latitude": 44.815517,
+      "stop_code": "20533"
     }
   ]
 }

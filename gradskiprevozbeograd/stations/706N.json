@@ -2,455 +2,642 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Trg republike",
-      "longitude": 20.4613578847858,
-      "latitude": 44.8166988848543
+      "label": "Studentski trg",
+      "longitude": 20.458164,
+      "latitude": 44.818341,
+      "stop_code": "20082"
     },
     {
       "id": "_2",
-      "label": "Zeleni venac",
-      "longitude": 20.4568371536344,
-      "latitude": 44.8144582924763
+      "label": "Trg Republike",
+      "longitude": 20.45983,
+      "latitude": 44.817026,
+      "stop_code": "20193"
     },
     {
       "id": "_3",
-      "label": "Brankov most",
-      "longitude": 20.4522002771838,
-      "latitude": 44.8151886080544
+      "label": "Zeleni venac",
+      "longitude": 20.4569,
+      "latitude": 44.814505,
+      "stop_code": "20359"
     },
     {
       "id": "_4",
-      "label": "Šest kaplara",
-      "longitude": 20.4334922138324,
-      "latitude": 44.8152633463044
+      "label": "Brankov most",
+      "longitude": 20.452052,
+      "latitude": 44.815175,
+      "stop_code": "20361"
     },
     {
       "id": "_5",
-      "label": "Palata Srbija",
-      "longitude": 20.4295837328162,
-      "latitude": 44.816975485622
+      "label": "Šest kaplara",
+      "longitude": 20.433457,
+      "latitude": 44.815298,
+      "stop_code": "20362"
     },
     {
       "id": "_6",
-      "label": "Španskih boraca",
-      "longitude": 20.4233603118083,
-      "latitude": 44.8197882167728
+      "label": "Palata Srbija",
+      "longitude": 20.429616,
+      "latitude": 44.81698,
+      "stop_code": "20364"
     },
     {
       "id": "_7",
-      "label": "Blok 30",
-      "longitude": 20.4165827290295,
-      "latitude": 44.8228227777265
+      "label": "Španskih boraca",
+      "longitude": 20.42338,
+      "latitude": 44.819782,
+      "stop_code": "20366"
     },
     {
       "id": "_8",
-      "label": "Arhiv",
-      "longitude": 20.4129568170485,
-      "latitude": 44.8255041291896
+      "label": "Blok 30",
+      "longitude": 20.416509,
+      "latitude": 44.822872,
+      "stop_code": "20368"
     },
     {
       "id": "_9",
-      "label": "Bulevar Maršala Tolbuhina",
-      "longitude": 20.4116238752931,
-      "latitude": 44.8292572905846
+      "label": "Arhiv",
+      "longitude": 20.412976,
+      "latitude": 44.825594,
+      "stop_code": "20371"
     },
     {
       "id": "_10",
-      "label": "Džona Kenedija",
-      "longitude": 20.4099547130209,
-      "latitude": 44.8342182363595
+      "label": "Bulevar maršala Tolbuhina",
+      "longitude": 20.411643,
+      "latitude": 44.829282,
+      "stop_code": "20373"
     },
     {
       "id": "_11",
-      "label": "Prve pruge (Retenzija)",
-      "longitude": 20.4106030093984,
-      "latitude": 44.836887217854
+      "label": "Džona Kenedija",
+      "longitude": 20.409942,
+      "latitude": 44.834283,
+      "stop_code": "20405"
     },
     {
       "id": "_12",
-      "label": "Poljoprivredni fakultet",
-      "longitude": 20.4129324986627,
-      "latitude": 44.8394208199693
+      "label": "Prve pruge - Retenzija",
+      "longitude": 20.410611,
+      "latitude": 44.83686,
+      "stop_code": "20407"
     },
     {
       "id": "_13",
-      "label": "Zemun (pošta)",
-      "longitude": 20.4133320184886,
-      "latitude": 44.8421929039194
+      "label": "Poljoprivredni fakultet",
+      "longitude": 20.412999,
+      "latitude": 44.839411,
+      "stop_code": "20408"
     },
     {
       "id": "_14",
-      "label": "Trg Branka Radičevića",
-      "longitude": 20.4095506729016,
-      "latitude": 44.8460435738925
+      "label": "Zemun (pošta)",
+      "longitude": 20.4133157419,
+      "latitude": 44.8421231954,
+      "stop_code": "20410"
     },
     {
       "id": "_15",
-      "label": "Nade Dimić",
-      "longitude": 20.4028827140265,
-      "latitude": 44.8491657672126
+      "label": "Trg Branka Radičevića",
+      "longitude": 20.409527,
+      "latitude": 44.846078,
+      "stop_code": "20413"
     },
     {
       "id": "_16",
-      "label": "Dunavska",
-      "longitude": 20.3978588906259,
-      "latitude": 44.8510077899931
+      "label": "Nade Dimić",
+      "longitude": 20.402854,
+      "latitude": 44.849146,
+      "stop_code": "20415"
     },
     {
       "id": "_17",
-      "label": "Tršćanska",
-      "longitude": 20.3905122701023,
-      "latitude": 44.8537768135237
+      "label": "Dunavska",
+      "longitude": 20.397777,
+      "latitude": 44.851027,
+      "stop_code": "20417"
     },
     {
       "id": "_18",
-      "label": "Filipa Višnjića",
-      "longitude": 20.3867265075406,
-      "latitude": 44.8552415413263
+      "label": "Tršćanska",
+      "longitude": 20.39045,
+      "latitude": 44.853823,
+      "stop_code": "20419"
     },
     {
       "id": "_19",
-      "label": "Ruska",
-      "longitude": 20.3808914653133,
-      "latitude": 44.8578326286961
+      "label": "Filipa Višnjića",
+      "longitude": 20.386646,
+      "latitude": 44.855274,
+      "stop_code": "20421"
     },
     {
       "id": "_20",
-      "label": "Zemun (Gornji grad)",
-      "longitude": 20.3780768215081,
-      "latitude": 44.8590737214802
+      "label": "Ruska",
+      "longitude": 20.380907338,
+      "latitude": 44.857851984,
+      "stop_code": "20423"
     },
     {
       "id": "_21",
-      "label": "Geomašina",
-      "longitude": 20.3639440423549,
-      "latitude": 44.8652364128365
+      "label": "Zemun (Gornji grad)",
+      "longitude": 20.378125,
+      "latitude": 44.859101,
+      "stop_code": "21152"
     },
     {
       "id": "_22",
-      "label": "Preduzeće Galenika Magmasil",
-      "longitude": 20.3587940672045,
-      "latitude": 44.8674899859596
+      "label": "Galenika",
+      "longitude": 20.367964,
+      "latitude": 44.862263,
+      "stop_code": "21230"
     },
     {
       "id": "_23",
-      "label": "Coca-Cola",
-      "longitude": 20.3537456511705,
-      "latitude": 44.8696791024904
+      "label": "Galenika (kapija)",
+      "longitude": 20.365671,
+      "latitude": 44.859531,
+      "stop_code": "21232"
     },
     {
       "id": "_24",
-      "label": "Elektronska industrija",
-      "longitude": 20.3437621054869,
-      "latitude": 44.8740105149142
+      "label": "Mihajla Vukše",
+      "longitude": 20.368498,
+      "latitude": 44.858066,
+      "stop_code": "21233"
     },
     {
       "id": "_25",
-      "label": "Put za 13. maj",
-      "longitude": 20.3338282734333,
-      "latitude": 44.8782909433028
+      "label": "Nova Galenika",
+      "longitude": 20.36998,
+      "latitude": 44.857092,
+      "stop_code": "21235"
     },
     {
       "id": "_26",
-      "label": "Ciglana",
-      "longitude": 20.3167671732028,
-      "latitude": 44.8857230358798
+      "label": "Mihajla Vukše",
+      "longitude": 20.367691,
+      "latitude": 44.858493,
+      "stop_code": "21234"
     },
     {
       "id": "_27",
-      "label": "Naselje ekonomija",
-      "longitude": 20.3085141093397,
-      "latitude": 44.8894928933937
+      "label": "Galenika",
+      "longitude": 20.3676946688,
+      "latitude": 44.8617267812,
+      "stop_code": "21231"
     },
     {
       "id": "_28",
-      "label": "Belarička",
-      "longitude": 20.3019250115022,
-      "latitude": 44.8925127491577
+      "label": "Geomašina",
+      "longitude": 20.363932,
+      "latitude": 44.865283,
+      "stop_code": "21154"
     },
     {
       "id": "_29",
-      "label": "Batajnica (ulaz)",
-      "longitude": 20.295393945171,
-      "latitude": 44.8954929825352
+      "label": "Preduzeće Galenika Magmasil",
+      "longitude": 20.358684,
+      "latitude": 44.867531,
+      "stop_code": "21156"
     },
     {
       "id": "_30",
-      "label": "Maksima Brankovića",
-      "longitude": 20.2916960421567,
-      "latitude": 44.8972196711163
+      "label": "Coca-Cola",
+      "longitude": 20.353751,
+      "latitude": 44.869679,
+      "stop_code": "21158"
     },
     {
       "id": "_31",
-      "label": "Braće Smiljanić",
-      "longitude": 20.2856849801639,
-      "latitude": 44.9000441699599
+      "label": "Elektronska industrija",
+      "longitude": 20.3437874534,
+      "latitude": 44.8740062372,
+      "stop_code": "21160"
     },
     {
       "id": "_32",
-      "label": "Majke Jugovića",
-      "longitude": 20.2809119106436,
-      "latitude": 44.9026511408495
+      "label": "Put za 13. maj",
+      "longitude": 20.334,
+      "latitude": 44.878283,
+      "stop_code": "21162"
     },
     {
       "id": "_33",
-      "label": "Batajnica (centar)",
-      "longitude": 20.2744451852882,
-      "latitude": 44.9063811224187
+      "label": "Bolnica",
+      "longitude": 20.329425,
+      "latitude": 44.880196,
+      "stop_code": "23113"
     },
     {
       "id": "_34",
-      "label": "Posavska",
-      "longitude": 20.2662095552029,
-      "latitude": 44.911119950862
+      "label": "Ciglana",
+      "longitude": 20.316884,
+      "latitude": 44.885704,
+      "stop_code": "21164"
     },
     {
       "id": "_35",
-      "label": "Drage Mihajlovića",
-      "longitude": 20.2647235527661,
-      "latitude": 44.9124513317983
+      "label": "Naselje ekonomija",
+      "longitude": 20.308572,
+      "latitude": 44.889477,
+      "stop_code": "21166"
     },
     {
       "id": "_36",
-      "label": "Dalmatinskih brigada",
-      "longitude": 20.2672918106163,
-      "latitude": 44.9136646970505
+      "label": "Belarička",
+      "longitude": 20.302008,
+      "latitude": 44.892502,
+      "stop_code": "21168"
     },
     {
       "id": "_37",
+      "label": "Batajnica (ulaz)",
+      "longitude": 20.295365,
+      "latitude": 44.895505,
+      "stop_code": "21170"
+    },
+    {
+      "id": "_38",
+      "label": "Maksima Brankovića",
+      "longitude": 20.291676,
+      "latitude": 44.89727,
+      "stop_code": "21171"
+    },
+    {
+      "id": "_39",
+      "label": "Braće Smiljanić",
+      "longitude": 20.285637,
+      "latitude": 44.9001,
+      "stop_code": "21173"
+    },
+    {
+      "id": "_40",
+      "label": "Majke Jugovića",
+      "longitude": 20.280963,
+      "latitude": 44.902652,
+      "stop_code": "21175"
+    },
+    {
+      "id": "_41",
+      "label": "Batajnica (centar)",
+      "longitude": 20.274423,
+      "latitude": 44.906413,
+      "stop_code": "21961"
+    },
+    {
+      "id": "_42",
+      "label": "Posavska",
+      "longitude": 20.266283,
+      "latitude": 44.911112,
+      "stop_code": "21724"
+    },
+    {
+      "id": "_43",
+      "label": "Drage Mihajlovića",
+      "longitude": 20.264704,
+      "latitude": 44.91245,
+      "stop_code": "21901"
+    },
+    {
+      "id": "_44",
+      "label": "Dalmatinskih brigada",
+      "longitude": 20.267275,
+      "latitude": 44.913661,
+      "stop_code": "21903"
+    },
+    {
+      "id": "_45",
       "label": "Batajnica",
-      "longitude": 20.2710291462093,
-      "latitude": 44.9153840114502
+      "longitude": 20.271196,
+      "latitude": 44.915417,
+      "stop_code": "22867"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Batajnica",
-      "longitude": 20.2709074016199,
-      "latitude": 44.9155974217827
+      "longitude": 20.270832,
+      "latitude": 44.915551,
+      "stop_code": "21905"
     },
     {
       "id": "_2",
       "label": "Dalmatinskih brigada",
-      "longitude": 20.267672902848,
-      "latitude": 44.9139749112794
+      "longitude": 20.267697,
+      "latitude": 44.913977,
+      "stop_code": "21904"
     },
     {
       "id": "_3",
       "label": "Drage Mihajlovića",
-      "longitude": 20.2647646429494,
-      "latitude": 44.9126063845382
+      "longitude": 20.2647841387,
+      "latitude": 44.9126124156,
+      "stop_code": "21902"
     },
     {
       "id": "_4",
       "label": "Posavska",
-      "longitude": 20.2671272734949,
-      "latitude": 44.9104562704415
+      "longitude": 20.267257,
+      "latitude": 44.910397,
+      "stop_code": "21890"
     },
     {
       "id": "_5",
       "label": "Batajnica (centar)",
-      "longitude": 20.2751255461711,
-      "latitude": 44.90584906497
+      "longitude": 20.275234,
+      "latitude": 44.905756,
+      "stop_code": "21178"
     },
     {
       "id": "_6",
       "label": "Majke Jugovića",
-      "longitude": 20.2824902787812,
-      "latitude": 44.9015811073952
+      "longitude": 20.282524,
+      "latitude": 44.901539,
+      "stop_code": "21176"
     },
     {
       "id": "_7",
       "label": "Braće Smiljanić",
-      "longitude": 20.287021307534,
-      "latitude": 44.8992857432581
+      "longitude": 20.287108,
+      "latitude": 44.899221,
+      "stop_code": "21174"
     },
     {
       "id": "_8",
       "label": "Maksima Brankovića",
-      "longitude": 20.2897212178661,
-      "latitude": 44.8980155948193
+      "longitude": 20.289789,
+      "latitude": 44.897982,
+      "stop_code": "21172"
     },
     {
       "id": "_9",
       "label": "Batajnica (ulaz)",
-      "longitude": 20.2964521939137,
-      "latitude": 44.894885724698
+      "longitude": 20.296477481,
+      "latitude": 44.8948569009,
+      "stop_code": "21169"
     },
     {
       "id": "_10",
       "label": "Belarička",
-      "longitude": 20.3010100079371,
-      "latitude": 44.8927987532117
+      "longitude": 20.300899,
+      "latitude": 44.892844,
+      "stop_code": "22630"
     },
     {
       "id": "_11",
       "label": "Naselje ekonomija",
-      "longitude": 20.3100609929302,
-      "latitude": 44.8886544710498
+      "longitude": 20.310106,
+      "latitude": 44.888636,
+      "stop_code": "21167"
     },
     {
       "id": "_12",
       "label": "Ciglana",
-      "longitude": 20.3181355247295,
-      "latitude": 44.8849770331854
+      "longitude": 20.318251,
+      "latitude": 44.884893,
+      "stop_code": "21165"
     },
     {
       "id": "_13",
-      "label": "Put za 13. maj",
-      "longitude": 20.3345166004831,
-      "latitude": 44.8778701684718
+      "label": "Bolnica",
+      "longitude": 20.331915,
+      "latitude": 44.878956,
+      "stop_code": "23114"
     },
     {
       "id": "_14",
-      "label": "Elektronska industrija",
-      "longitude": 20.3440687716763,
-      "latitude": 44.8737530863696
+      "label": "Put za 13. maj",
+      "longitude": 20.334453,
+      "latitude": 44.877884,
+      "stop_code": "21163"
     },
     {
       "id": "_15",
-      "label": "Coca-Cola",
-      "longitude": 20.3562573258036,
-      "latitude": 44.8684639094224
+      "label": "Elektronska industrija",
+      "longitude": 20.344094,
+      "latitude": 44.873711,
+      "stop_code": "21161"
     },
     {
       "id": "_16",
-      "label": "Preduzeće Galenika Magmasil",
-      "longitude": 20.3601357810916,
-      "latitude": 44.8667757265705
+      "label": "Coca-Cola",
+      "longitude": 20.35629,
+      "latitude": 44.86843,
+      "stop_code": "21159"
     },
     {
       "id": "_17",
-      "label": "Geomašina",
-      "longitude": 20.3649880697733,
-      "latitude": 44.8646554360307
+      "label": "Preduzeće Galenika Magmasil",
+      "longitude": 20.360328,
+      "latitude": 44.866651,
+      "stop_code": "21157"
     },
     {
       "id": "_18",
-      "label": "Zemun (Gornji grad)",
-      "longitude": 20.3783375530751,
-      "latitude": 44.8588303502097
+      "label": "Geomašina",
+      "longitude": 20.3649936,
+      "latitude": 44.864678315,
+      "stop_code": "21155"
     },
     {
       "id": "_19",
-      "label": "Ruska",
-      "longitude": 20.381744584832,
-      "latitude": 44.8573278623746
+      "label": "Galenika",
+      "longitude": 20.367964,
+      "latitude": 44.862263,
+      "stop_code": "21230"
     },
     {
       "id": "_20",
-      "label": "Filipa Višnjića",
-      "longitude": 20.3876555986787,
-      "latitude": 44.8547227377359
+      "label": "Galenika (kapija)",
+      "longitude": 20.365671,
+      "latitude": 44.859531,
+      "stop_code": "21232"
     },
     {
       "id": "_21",
-      "label": "Tršćanska",
-      "longitude": 20.3917837899724,
-      "latitude": 44.8531734007697
+      "label": "Mihajla Vukše",
+      "longitude": 20.368498,
+      "latitude": 44.858066,
+      "stop_code": "21233"
     },
     {
       "id": "_22",
-      "label": "Dunavska",
-      "longitude": 20.3969153254232,
-      "latitude": 44.8512296185574
+      "label": "Nova Galenika",
+      "longitude": 20.36998,
+      "latitude": 44.857092,
+      "stop_code": "21235"
     },
     {
       "id": "_23",
-      "label": "Nade Dimić",
-      "longitude": 20.4024598432292,
-      "latitude": 44.8491977628024
+      "label": "Mihajla Vukše",
+      "longitude": 20.367691,
+      "latitude": 44.858493,
+      "stop_code": "21234"
     },
     {
       "id": "_24",
-      "label": "Trg Branka Radičevića",
-      "longitude": 20.408636759713,
-      "latitude": 44.8463949450253
+      "label": "Galenika",
+      "longitude": 20.3676946688,
+      "latitude": 44.8617267812,
+      "stop_code": "21231"
     },
     {
       "id": "_25",
-      "label": "RK Beograd",
-      "longitude": 20.4120435355163,
-      "latitude": 44.8435182287916
+      "label": "Zemun (Gornji grad)",
+      "longitude": 20.378385,
+      "latitude": 44.858816,
+      "stop_code": "21153"
     },
     {
       "id": "_26",
-      "label": "Zemun (pošta)",
-      "longitude": 20.4142591498469,
-      "latitude": 44.8408207220637
+      "label": "Ruska",
+      "longitude": 20.3817923171,
+      "latitude": 44.8573121663,
+      "stop_code": "20424"
     },
     {
       "id": "_27",
-      "label": "22. oktobra",
-      "longitude": 20.4112100833161,
-      "latitude": 44.8378892786298
+      "label": "Filipa Višnjića",
+      "longitude": 20.38769,
+      "latitude": 44.854677,
+      "stop_code": "20422"
     },
     {
       "id": "_28",
-      "label": "Džona Kenedija",
-      "longitude": 20.4096906443783,
-      "latitude": 44.8340674860514
+      "label": "Tršćanska",
+      "longitude": 20.391847,
+      "latitude": 44.853129,
+      "stop_code": "20420"
     },
     {
       "id": "_29",
-      "label": "Bulevar Maršala Tolbuhina",
-      "longitude": 20.4111070310089,
-      "latitude": 44.8298414053327
+      "label": "Dunavska",
+      "longitude": 20.396858,
+      "latitude": 44.851247,
+      "stop_code": "20418"
     },
     {
       "id": "_30",
-      "label": "Arhiv",
-      "longitude": 20.4120381076528,
-      "latitude": 44.8270653368328
+      "label": "Nade Dimić",
+      "longitude": 20.402446,
+      "latitude": 44.849175,
+      "stop_code": "20416"
     },
     {
       "id": "_31",
-      "label": "GO Novi Beograd",
-      "longitude": 20.4143294950621,
-      "latitude": 44.8235618536657
+      "label": "Trg Branka Radičevića",
+      "longitude": 20.40858,
+      "latitude": 44.846395,
+      "stop_code": "20414"
     },
     {
       "id": "_32",
-      "label": "Blok 30",
-      "longitude": 20.4184323780619,
-      "latitude": 44.821719831442
+      "label": "RK Beograd",
+      "longitude": 20.4122351664,
+      "latitude": 44.8434431945,
+      "stop_code": "20412"
     },
     {
       "id": "_33",
-      "label": "Španskih boraca",
-      "longitude": 20.4232029819831,
-      "latitude": 44.8195876365891
+      "label": "Zemun (pošta)",
+      "longitude": 20.414336,
+      "latitude": 44.84075,
+      "stop_code": "20411"
     },
     {
       "id": "_34",
-      "label": "Palata Srbija",
-      "longitude": 20.4287330074861,
-      "latitude": 44.8170828462379
+      "label": "22. Oktobra",
+      "longitude": 20.411197,
+      "latitude": 44.837845,
+      "stop_code": "20409"
     },
     {
       "id": "_35",
-      "label": "Šest kaplara",
-      "longitude": 20.4353431924352,
-      "latitude": 44.814485913854
+      "label": "Džona Kenedija",
+      "longitude": 20.4097198784,
+      "latitude": 44.8339783387,
+      "stop_code": "20406"
     },
     {
       "id": "_36",
-      "label": "Brankov most",
-      "longitude": 20.4526067155746,
-      "latitude": 44.8149925584042
+      "label": "Bulevar maršala Tolbuhina",
+      "longitude": 20.411157,
+      "latitude": 44.829702,
+      "stop_code": "20374"
     },
     {
       "id": "_37",
-      "label": "Zeleni venac",
-      "longitude": 20.4568381962374,
-      "latitude": 44.8143467033491
+      "label": "Arhiv",
+      "longitude": 20.412074,
+      "latitude": 44.826964,
+      "stop_code": "20372"
     },
     {
       "id": "_38",
-      "label": "Trg republike",
-      "longitude": 20.4610306188357,
-      "latitude": 44.8162671711599
+      "label": "GO Novi Beograd",
+      "longitude": 20.414413,
+      "latitude": 44.823534,
+      "stop_code": "20370"
+    },
+    {
+      "id": "_39",
+      "label": "Blok 30",
+      "longitude": 20.418648,
+      "latitude": 44.821644,
+      "stop_code": "20369"
+    },
+    {
+      "id": "_40",
+      "label": "Španskih boraca",
+      "longitude": 20.423252,
+      "latitude": 44.81956,
+      "stop_code": "20367"
+    },
+    {
+      "id": "_41",
+      "label": "Palata Srbija",
+      "longitude": 20.428828,
+      "latitude": 44.817054,
+      "stop_code": "20365"
+    },
+    {
+      "id": "_42",
+      "label": "Šest kaplara",
+      "longitude": 20.435501,
+      "latitude": 44.814477,
+      "stop_code": "20363"
+    },
+    {
+      "id": "_43",
+      "label": "Brankov most",
+      "longitude": 20.452724,
+      "latitude": 44.815007,
+      "stop_code": "20298"
+    },
+    {
+      "id": "_44",
+      "label": "Zeleni venac",
+      "longitude": 20.456928,
+      "latitude": 44.814294,
+      "stop_code": "20360"
+    },
+    {
+      "id": "_45",
+      "label": "Trg Republike",
+      "longitude": 20.459935,
+      "latitude": 44.817117,
+      "stop_code": "20194"
+    },
+    {
+      "id": "_46",
+      "label": "Studentski trg",
+      "longitude": 20.457747,
+      "latitude": 44.819036,
+      "stop_code": "20650"
     }
   ]
 }

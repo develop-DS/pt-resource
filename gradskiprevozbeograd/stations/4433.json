@@ -1,0 +1,342 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Sopot AS",
+      "longitude": 20.5771405162,
+      "latitude": 44.5224768498,
+      "stop_code": "27093"
+    },
+    {
+      "id": "_2",
+      "label": "Ropočevo",
+      "longitude": 20.5632318019,
+      "latitude": 44.525345,
+      "stop_code": "27016"
+    },
+    {
+      "id": "_3",
+      "label": "Aminac",
+      "longitude": 20.5611696184,
+      "latitude": 44.5303412637,
+      "stop_code": "27025"
+    },
+    {
+      "id": "_4",
+      "label": "Žuto brdo",
+      "longitude": 20.558504889,
+      "latitude": 44.53608515,
+      "stop_code": "28586"
+    },
+    {
+      "id": "_5",
+      "label": "Babe - Raskrsnica",
+      "longitude": 20.54293,
+      "latitude": 44.536385,
+      "stop_code": "27011"
+    },
+    {
+      "id": "_6",
+      "label": "Babe - Novičići",
+      "longitude": 20.5380398926,
+      "latitude": 44.5234865345,
+      "stop_code": "27145"
+    },
+    {
+      "id": "_7",
+      "label": "Morak",
+      "longitude": 20.5283001221,
+      "latitude": 44.5211194017,
+      "stop_code": "27114"
+    },
+    {
+      "id": "_8",
+      "label": "Moračka kapija",
+      "longitude": 20.5141211135,
+      "latitude": 44.5208532481,
+      "stop_code": "27116"
+    },
+    {
+      "id": "_9",
+      "label": "Stojnik R - Staro selo",
+      "longitude": 20.507589,
+      "latitude": 44.520171,
+      "stop_code": "29683"
+    },
+    {
+      "id": "_10",
+      "label": "Staro selo (Uroševići)",
+      "longitude": 20.505279,
+      "latitude": 44.515249,
+      "stop_code": "28703"
+    },
+    {
+      "id": "_11",
+      "label": "Staro selo - Mlekara",
+      "longitude": 20.4966417,
+      "latitude": 44.5078883,
+      "stop_code": "27091"
+    },
+    {
+      "id": "_12",
+      "label": "Staro selo - trafo",
+      "longitude": 20.492795,
+      "latitude": 44.504734,
+      "stop_code": "28705"
+    },
+    {
+      "id": "_13",
+      "label": "Stojnik - Staro selo",
+      "longitude": 20.4919863492,
+      "latitude": 44.5001988887,
+      "stop_code": "28715"
+    },
+    {
+      "id": "_14",
+      "label": "Stevanovića kraj",
+      "longitude": 20.498060111,
+      "latitude": 44.4944688612,
+      "stop_code": "28710"
+    },
+    {
+      "id": "_15",
+      "label": "Dučina spomenik - Okretnica",
+      "longitude": 20.5084186239,
+      "latitude": 44.4927016101,
+      "stop_code": "27176"
+    },
+    {
+      "id": "_16",
+      "label": "Stevanovića kraj",
+      "longitude": 20.4981265742,
+      "latitude": 44.4945525796,
+      "stop_code": "28711"
+    },
+    {
+      "id": "_17",
+      "label": "Stojnik - Staro selo",
+      "longitude": 20.4919914561,
+      "latitude": 44.5002859798,
+      "stop_code": "28716"
+    },
+    {
+      "id": "_18",
+      "label": "Staro selo - trafo",
+      "longitude": 20.493001,
+      "latitude": 44.504909,
+      "stop_code": "28706"
+    },
+    {
+      "id": "_19",
+      "label": "Staro selo - Mlekara",
+      "longitude": 20.4966803589,
+      "latitude": 44.5078166587,
+      "stop_code": "27092"
+    },
+    {
+      "id": "_20",
+      "label": "Staro selo (Uroševići)",
+      "longitude": 20.5055102859,
+      "latitude": 44.5156255189,
+      "stop_code": "28704"
+    },
+    {
+      "id": "_21",
+      "label": "Stojnik R - Staro selo",
+      "longitude": 20.5073086453,
+      "latitude": 44.520407234,
+      "stop_code": "29684"
+    },
+    {
+      "id": "_22",
+      "label": "Stojnik - Jaruga",
+      "longitude": 20.5008823619,
+      "latitude": 44.5213632122,
+      "stop_code": "28712"
+    },
+    {
+      "id": "_23",
+      "label": "Stojnik (Hajdukovački put)",
+      "longitude": 20.4967918368,
+      "latitude": 44.5172295626,
+      "stop_code": "28708"
+    },
+    {
+      "id": "_24",
+      "label": "Stojnik - Okretnica",
+      "longitude": 20.493032784,
+      "latitude": 44.5155612331,
+      "stop_code": "28714"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Stojnik - Okretnica",
+      "longitude": 20.4930768202,
+      "latitude": 44.5156251331,
+      "stop_code": "29676"
+    },
+    {
+      "id": "_2",
+      "label": "Stojnik (Hajdukovački put)",
+      "longitude": 20.4968589607,
+      "latitude": 44.5172336779,
+      "stop_code": "28709"
+    },
+    {
+      "id": "_3",
+      "label": "Stojnik - Jaruga",
+      "longitude": 20.5009379579,
+      "latitude": 44.5212780294,
+      "stop_code": "28713"
+    },
+    {
+      "id": "_4",
+      "label": "Stojnik R - Staro selo",
+      "longitude": 20.507589,
+      "latitude": 44.520171,
+      "stop_code": "29683"
+    },
+    {
+      "id": "_5",
+      "label": "Staro selo (Uroševići)",
+      "longitude": 20.505279,
+      "latitude": 44.515249,
+      "stop_code": "28703"
+    },
+    {
+      "id": "_6",
+      "label": "Staro selo - Mlekara",
+      "longitude": 20.4966417,
+      "latitude": 44.5078883,
+      "stop_code": "27091"
+    },
+    {
+      "id": "_7",
+      "label": "Staro selo - trafo",
+      "longitude": 20.492795,
+      "latitude": 44.504734,
+      "stop_code": "28705"
+    },
+    {
+      "id": "_8",
+      "label": "Stojnik - Staro selo",
+      "longitude": 20.4919863492,
+      "latitude": 44.5001988887,
+      "stop_code": "28715"
+    },
+    {
+      "id": "_9",
+      "label": "Stevanovića kraj",
+      "longitude": 20.498060111,
+      "latitude": 44.4944688612,
+      "stop_code": "28710"
+    },
+    {
+      "id": "_10",
+      "label": "Dučina spomenik - Okretnica",
+      "longitude": 20.5083166,
+      "latitude": 44.4927216,
+      "stop_code": "27177"
+    },
+    {
+      "id": "_11",
+      "label": "Stevanovića kraj",
+      "longitude": 20.4981265742,
+      "latitude": 44.4945525796,
+      "stop_code": "28711"
+    },
+    {
+      "id": "_12",
+      "label": "Stojnik - Staro selo",
+      "longitude": 20.4919914561,
+      "latitude": 44.5002859798,
+      "stop_code": "28716"
+    },
+    {
+      "id": "_13",
+      "label": "Staro selo - trafo",
+      "longitude": 20.493001,
+      "latitude": 44.504909,
+      "stop_code": "28706"
+    },
+    {
+      "id": "_14",
+      "label": "Staro selo - Mlekara",
+      "longitude": 20.4966803589,
+      "latitude": 44.5078166587,
+      "stop_code": "27092"
+    },
+    {
+      "id": "_15",
+      "label": "Staro selo (Uroševići)",
+      "longitude": 20.5055102859,
+      "latitude": 44.5156255189,
+      "stop_code": "28704"
+    },
+    {
+      "id": "_16",
+      "label": "Stojnik R - Staro selo",
+      "longitude": 20.507693,
+      "latitude": 44.520322,
+      "stop_code": "29685"
+    },
+    {
+      "id": "_17",
+      "label": "Moračka kapija",
+      "longitude": 20.515825,
+      "latitude": 44.5200017,
+      "stop_code": "27117"
+    },
+    {
+      "id": "_18",
+      "label": "Morak",
+      "longitude": 20.5281556656,
+      "latitude": 44.5211955115,
+      "stop_code": "27115"
+    },
+    {
+      "id": "_19",
+      "label": "Babe - Novičići",
+      "longitude": 20.5408955251,
+      "latitude": 44.5286566925,
+      "stop_code": "29565"
+    },
+    {
+      "id": "_20",
+      "label": "Babe - Raskrsnica",
+      "longitude": 20.5431997943,
+      "latitude": 44.5380348777,
+      "stop_code": "27009"
+    },
+    {
+      "id": "_21",
+      "label": "Žuto brdo",
+      "longitude": 20.5584876035,
+      "latitude": 44.5360032025,
+      "stop_code": "28587"
+    },
+    {
+      "id": "_22",
+      "label": "Aminac",
+      "longitude": 20.5608056796,
+      "latitude": 44.5299320778,
+      "stop_code": "27026"
+    },
+    {
+      "id": "_23",
+      "label": "Ropočevo",
+      "longitude": 20.5631836687,
+      "latitude": 44.5252498341,
+      "stop_code": "27208"
+    },
+    {
+      "id": "_24",
+      "label": "Sopot AS",
+      "longitude": 20.5768761982,
+      "latitude": 44.5223363651,
+      "stop_code": "27094"
+    }
+  ]
+}

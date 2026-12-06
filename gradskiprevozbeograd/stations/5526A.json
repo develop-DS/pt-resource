@@ -1,0 +1,370 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Barajevo AS",
+      "longitude": 20.4132448879,
+      "latitude": 44.5798895322,
+      "stop_code": "27655"
+    },
+    {
+      "id": "_2",
+      "label": "Barajevo - Centar",
+      "longitude": 20.4156100056,
+      "latitude": 44.5780039369,
+      "stop_code": "27651"
+    },
+    {
+      "id": "_3",
+      "label": "Guberevac R",
+      "longitude": 20.4233175657,
+      "latitude": 44.57052226,
+      "stop_code": "27756"
+    },
+    {
+      "id": "_4",
+      "label": "Naselje Gaj R",
+      "longitude": 20.4297518368,
+      "latitude": 44.5674222282,
+      "stop_code": "27857"
+    },
+    {
+      "id": "_5",
+      "label": "Lisović - Pogled",
+      "longitude": 20.4341891693,
+      "latitude": 44.5643440561,
+      "stop_code": "27822"
+    },
+    {
+      "id": "_6",
+      "label": "Spasovina igralište",
+      "longitude": 20.4315284313,
+      "latitude": 44.5579893339,
+      "stop_code": "27953"
+    },
+    {
+      "id": "_7",
+      "label": "Spasovina - Prodavnica MZ",
+      "longitude": 20.426795,
+      "latitude": 44.5546183,
+      "stop_code": "27949"
+    },
+    {
+      "id": "_8",
+      "label": "Spasovina - Spomenik",
+      "longitude": 20.4230141948,
+      "latitude": 44.5513816097,
+      "stop_code": "27951"
+    },
+    {
+      "id": "_9",
+      "label": "Lisović - Barake",
+      "longitude": 20.4140869479,
+      "latitude": 44.5538474132,
+      "stop_code": "27817"
+    },
+    {
+      "id": "_10",
+      "label": "Lisović - Spomenik",
+      "longitude": 20.4095167405,
+      "latitude": 44.5477436018,
+      "stop_code": "27826"
+    },
+    {
+      "id": "_11",
+      "label": "Mioljica",
+      "longitude": 20.397616941,
+      "latitude": 44.5246307756,
+      "stop_code": "27848"
+    },
+    {
+      "id": "_12",
+      "label": "Beljina - Centar",
+      "longitude": 20.3954662209,
+      "latitude": 44.5201486776,
+      "stop_code": "27687"
+    },
+    {
+      "id": "_13",
+      "label": "Belo brdo",
+      "longitude": 20.3902933,
+      "latitude": 44.5129267,
+      "stop_code": "27678"
+    },
+    {
+      "id": "_14",
+      "label": "Beljina - Karaula",
+      "longitude": 20.3869996301,
+      "latitude": 44.5079592564,
+      "stop_code": "27682"
+    },
+    {
+      "id": "_15",
+      "label": "Arnajevo - Ulaz",
+      "longitude": 20.3759367,
+      "latitude": 44.5014387348,
+      "stop_code": "27638"
+    },
+    {
+      "id": "_16",
+      "label": "Arnajevo - Selo",
+      "longitude": 20.3713491601,
+      "latitude": 44.4963645698,
+      "stop_code": "27636"
+    },
+    {
+      "id": "_17",
+      "label": "Arnajevo - Škola",
+      "longitude": 20.3699780705,
+      "latitude": 44.4895188583,
+      "stop_code": "27640"
+    },
+    {
+      "id": "_18",
+      "label": "Arnajevo - Mlekara",
+      "longitude": 20.357552662,
+      "latitude": 44.4936214832,
+      "stop_code": "27626"
+    },
+    {
+      "id": "_19",
+      "label": "Arnajevo - okretnica",
+      "longitude": 20.3491745187,
+      "latitude": 44.4926846876,
+      "stop_code": "27284"
+    },
+    {
+      "id": "_20",
+      "label": "Arnajevo - N. kuća",
+      "longitude": 20.3450713503,
+      "latitude": 44.4915255267,
+      "stop_code": "27282"
+    },
+    {
+      "id": "_21",
+      "label": "Sokolovo",
+      "longitude": 20.3368687902,
+      "latitude": 44.4859631813,
+      "stop_code": "27575"
+    },
+    {
+      "id": "_22",
+      "label": "Sokolovo - Jag. kuća",
+      "longitude": 20.3313795245,
+      "latitude": 44.4849886173,
+      "stop_code": "27573"
+    },
+    {
+      "id": "_23",
+      "label": "Sokolovački put",
+      "longitude": 20.3094815606,
+      "latitude": 44.4727812599,
+      "stop_code": "27571"
+    },
+    {
+      "id": "_24",
+      "label": "Veliki Crljeni - Mar. kuća",
+      "longitude": 20.302722819,
+      "latitude": 44.47607,
+      "stop_code": "27513"
+    },
+    {
+      "id": "_25",
+      "label": "Veliki crljeni - Vaga",
+      "longitude": 20.2904374491,
+      "latitude": 44.4777276569,
+      "stop_code": "27352"
+    },
+    {
+      "id": "_26",
+      "label": "Termoelektrana",
+      "longitude": 20.2902723844,
+      "latitude": 44.4802310058,
+      "stop_code": "27349"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Termoelektrana",
+      "longitude": 20.2899180796,
+      "latitude": 44.4805064454,
+      "stop_code": "27350"
+    },
+    {
+      "id": "_2",
+      "label": "Veliki crljeni - Vaga",
+      "longitude": 20.2905770902,
+      "latitude": 44.4776719853,
+      "stop_code": "27351"
+    },
+    {
+      "id": "_3",
+      "label": "Veliki Crljeni - Mar. kuća",
+      "longitude": 20.3030710577,
+      "latitude": 44.4758318673,
+      "stop_code": "27512"
+    },
+    {
+      "id": "_4",
+      "label": "Sokolovački put",
+      "longitude": 20.3099738982,
+      "latitude": 44.4724417,
+      "stop_code": "27570"
+    },
+    {
+      "id": "_5",
+      "label": "Sokolovo - Jag. kuća",
+      "longitude": 20.3311017,
+      "latitude": 44.484845,
+      "stop_code": "27572"
+    },
+    {
+      "id": "_6",
+      "label": "Sokolovo",
+      "longitude": 20.3369954663,
+      "latitude": 44.4859333,
+      "stop_code": "27574"
+    },
+    {
+      "id": "_7",
+      "label": "Arnajevo - N. kuća",
+      "longitude": 20.3452906178,
+      "latitude": 44.4914763322,
+      "stop_code": "27281"
+    },
+    {
+      "id": "_8",
+      "label": "Arnajevo - okretnica",
+      "longitude": 20.3494231577,
+      "latitude": 44.4926980303,
+      "stop_code": "27283"
+    },
+    {
+      "id": "_9",
+      "label": "Arnajevo - Mlekara",
+      "longitude": 20.3576818073,
+      "latitude": 44.4935349069,
+      "stop_code": "29756"
+    },
+    {
+      "id": "_10",
+      "label": "Arnajevo - Škola",
+      "longitude": 20.3702662043,
+      "latitude": 44.4895706119,
+      "stop_code": "27641"
+    },
+    {
+      "id": "_11",
+      "label": "Arnajevo - Selo",
+      "longitude": 20.3715083,
+      "latitude": 44.496725,
+      "stop_code": "27637"
+    },
+    {
+      "id": "_12",
+      "label": "Arnajevo - Ulaz",
+      "longitude": 20.3759881871,
+      "latitude": 44.5013522652,
+      "stop_code": "27639"
+    },
+    {
+      "id": "_13",
+      "label": "Beljina - Karaula",
+      "longitude": 20.3871280411,
+      "latitude": 44.5079884693,
+      "stop_code": "27683"
+    },
+    {
+      "id": "_14",
+      "label": "Belo brdo",
+      "longitude": 20.3904502423,
+      "latitude": 44.5129141847,
+      "stop_code": "27679"
+    },
+    {
+      "id": "_15",
+      "label": "Beljina - Centar",
+      "longitude": 20.3955784779,
+      "latitude": 44.520179942,
+      "stop_code": "27688"
+    },
+    {
+      "id": "_16",
+      "label": "Mioljica",
+      "longitude": 20.3977057344,
+      "latitude": 44.5245662474,
+      "stop_code": "27849"
+    },
+    {
+      "id": "_17",
+      "label": "Lisović - Spomenik",
+      "longitude": 20.4096472828,
+      "latitude": 44.5477329382,
+      "stop_code": "27827"
+    },
+    {
+      "id": "_18",
+      "label": "Lisović - Baraka",
+      "longitude": 20.4144307289,
+      "latitude": 44.5540350258,
+      "stop_code": "27818"
+    },
+    {
+      "id": "_19",
+      "label": "Spasovina - Spomenik",
+      "longitude": 20.4229930411,
+      "latitude": 44.551309186,
+      "stop_code": "27952"
+    },
+    {
+      "id": "_20",
+      "label": "Spasovina - Prodavnica MZ",
+      "longitude": 20.4270520755,
+      "latitude": 44.5547283952,
+      "stop_code": "27950"
+    },
+    {
+      "id": "_21",
+      "label": "Spasovina igralište",
+      "longitude": 20.4319485423,
+      "latitude": 44.5581220767,
+      "stop_code": "27954"
+    },
+    {
+      "id": "_22",
+      "label": "Lisović - Pogled",
+      "longitude": 20.4342068276,
+      "latitude": 44.5644545549,
+      "stop_code": "27823"
+    },
+    {
+      "id": "_23",
+      "label": "Naselje gaj R",
+      "longitude": 20.4294290233,
+      "latitude": 44.5676824086,
+      "stop_code": "27859"
+    },
+    {
+      "id": "_24",
+      "label": "Guberevac R",
+      "longitude": 20.4232314521,
+      "latitude": 44.5703711784,
+      "stop_code": "27757"
+    },
+    {
+      "id": "_25",
+      "label": "Barajevo - Centar",
+      "longitude": 20.4151861282,
+      "latitude": 44.5780030448,
+      "stop_code": "27652"
+    },
+    {
+      "id": "_26",
+      "label": "Barajevo AS",
+      "longitude": 20.4133623218,
+      "latitude": 44.5799487351,
+      "stop_code": "27656"
+    }
+  ]
+}

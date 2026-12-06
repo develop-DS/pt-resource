@@ -3,76 +3,102 @@
     {
       "id": "_1",
       "label": "BAS",
-      "longitude": 20.413362884315,
-      "latitude": 44.8057246427
+      "longitude": 20.413308,
+      "latitude": 44.805762,
+      "stop_code": "29559"
     },
     {
       "id": "_2",
       "label": "Čukarica",
-      "longitude": 20.4145017152671,
-      "latitude": 44.7863856515716
+      "longitude": 20.414389,
+      "latitude": 44.786331,
+      "stop_code": "21652"
     },
     {
       "id": "_3",
       "label": "Žarkovo",
-      "longitude": 20.4151557283503,
-      "latitude": 44.7585334682741
+      "longitude": 20.415127,
+      "latitude": 44.7585,
+      "stop_code": "20914"
     },
     {
       "id": "_4",
       "label": "Stepojevac",
-      "longitude": 20.2946716148953,
-      "latitude": 44.5125854846983
+      "longitude": 20.2945661827,
+      "latitude": 44.5129989159,
+      "stop_code": "29268"
     },
     {
       "id": "_5",
-      "label": "Lazarevac (centar)",
-      "longitude": 20.259395234033,
-      "latitude": 44.3803848874534
+      "label": "O.Š. Dule Karaklajić",
+      "longitude": 20.254602,
+      "latitude": 44.383784,
+      "stop_code": "27487"
     },
     {
       "id": "_6",
+      "label": "Lazarevac (centar)",
+      "longitude": 20.2594535951,
+      "latitude": 44.3803917215,
+      "stop_code": "27452"
+    },
+    {
+      "id": "_7",
       "label": "Lazarevac AS",
-      "longitude": 20.2646310995547,
-      "latitude": 44.3789586165643
+      "longitude": 20.2645948393,
+      "latitude": 44.3790981385,
+      "stop_code": "27468"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Lazarevac AS",
-      "longitude": 20.2645237990092,
-      "latitude": 44.3790736396982
+      "longitude": 20.2644309822,
+      "latitude": 44.3791319545,
+      "stop_code": "27467"
     },
     {
       "id": "_2",
       "label": "Lazarevac (centar)",
-      "longitude": 20.2593684453285,
-      "latitude": 44.3805995918902
+      "longitude": 20.2594119184,
+      "latitude": 44.380584447,
+      "stop_code": "27451"
     },
     {
       "id": "_3",
-      "label": "Stepojevac",
-      "longitude": 20.2943391018734,
-      "latitude": 44.5143489432465
+      "label": "O.Š. Dule Karaklajić",
+      "longitude": 20.25464,
+      "latitude": 44.383836,
+      "stop_code": "27488"
     },
     {
       "id": "_4",
-      "label": "Žarkovo",
-      "longitude": 20.4154615894523,
-      "latitude": 44.7595213843687
+      "label": "Stepojevac",
+      "longitude": 20.2943103264,
+      "latitude": 44.5143020535,
+      "stop_code": "29271"
     },
     {
       "id": "_5",
-      "label": "Ada Ciganlija",
-      "longitude": 20.4199404372204,
-      "latitude": 44.7884471855672
+      "label": "Žarkovo",
+      "longitude": 20.415476,
+      "latitude": 44.759554,
+      "stop_code": "20725"
     },
     {
       "id": "_6",
+      "label": "Ada Ciganlija",
+      "longitude": 20.4200184945,
+      "latitude": 44.7884938958,
+      "stop_code": "20503"
+    },
+    {
+      "id": "_7",
       "label": "BAS",
-      "longitude": 20.413362884315,
-      "latitude": 44.8057246427
+      "longitude": 20.413308,
+      "latitude": 44.805762,
+      "stop_code": "29559"
     }
   ]
 }

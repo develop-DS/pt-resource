@@ -1,0 +1,202 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Trg Slavija",
+      "longitude": 20.4658870915,
+      "latitude": 44.8027340087,
+      "stop_code": "23054"
+    },
+    {
+      "id": "_2",
+      "label": "Savski trg (Savska)",
+      "longitude": 20.4552818515,
+      "latitude": 44.8072210644,
+      "stop_code": "21726"
+    },
+    {
+      "id": "_3",
+      "label": "Durmitorska",
+      "longitude": 20.451025,
+      "latitude": 44.8021285,
+      "stop_code": "21219"
+    },
+    {
+      "id": "_4",
+      "label": "Sajam",
+      "longitude": 20.44137,
+      "latitude": 44.796413,
+      "stop_code": "20495"
+    },
+    {
+      "id": "_5",
+      "label": "Čukarica",
+      "longitude": 20.414389,
+      "latitude": 44.786331,
+      "stop_code": "21652"
+    },
+    {
+      "id": "_6",
+      "label": "Železnik R",
+      "longitude": 20.3588764227,
+      "latitude": 44.7421904627,
+      "stop_code": "20911"
+    },
+    {
+      "id": "_7",
+      "label": "Ostružnica 1",
+      "longitude": 20.321022,
+      "latitude": 44.733631,
+      "stop_code": "20932"
+    },
+    {
+      "id": "_8",
+      "label": "Pećani",
+      "longitude": 20.316842,
+      "latitude": 44.696555,
+      "stop_code": "20964"
+    },
+    {
+      "id": "_9",
+      "label": "Umka - centar",
+      "longitude": 20.303297,
+      "latitude": 44.678461,
+      "stop_code": "22710"
+    },
+    {
+      "id": "_10",
+      "label": "Barič - Rampa",
+      "longitude": 20.2610983,
+      "latitude": 44.6527167,
+      "stop_code": "28769"
+    },
+    {
+      "id": "_11",
+      "label": "Barič - Kolonija",
+      "longitude": 20.2476767,
+      "latitude": 44.6511283,
+      "stop_code": "28765"
+    },
+    {
+      "id": "_12",
+      "label": "Mislođin r",
+      "longitude": 20.2242826675,
+      "latitude": 44.651623127,
+      "stop_code": "29064"
+    },
+    {
+      "id": "_13",
+      "label": "Naselje Dudovi",
+      "longitude": 20.2087930638,
+      "latitude": 44.6586813358,
+      "stop_code": "28876"
+    },
+    {
+      "id": "_14",
+      "label": "Obrenovac AS",
+      "longitude": 20.1957961137,
+      "latitude": 44.6552555931,
+      "stop_code": "29087"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Obrenovac AS",
+      "longitude": 20.1980820281,
+      "latitude": 44.656226339,
+      "stop_code": "29086"
+    },
+    {
+      "id": "_2",
+      "label": "Naselje Dudovi",
+      "longitude": 20.2077243325,
+      "latitude": 44.6587786123,
+      "stop_code": "28873"
+    },
+    {
+      "id": "_3",
+      "label": "Mislođin - r",
+      "longitude": 20.2250640625,
+      "latitude": 44.6513275923,
+      "stop_code": "29062"
+    },
+    {
+      "id": "_4",
+      "label": "Barič - Kolonija",
+      "longitude": 20.2476490288,
+      "latitude": 44.6510582647,
+      "stop_code": "28764"
+    },
+    {
+      "id": "_5",
+      "label": "Barič - Rampa",
+      "longitude": 20.2600094,
+      "latitude": 44.6522668,
+      "stop_code": "28768"
+    },
+    {
+      "id": "_6",
+      "label": "Umka-centar",
+      "longitude": 20.3053639767,
+      "latitude": 44.6811913,
+      "stop_code": "21960"
+    },
+    {
+      "id": "_7",
+      "label": "Pećani",
+      "longitude": 20.317679,
+      "latitude": 44.697749,
+      "stop_code": "21981"
+    },
+    {
+      "id": "_8",
+      "label": "Ostružnica 1",
+      "longitude": 20.32102,
+      "latitude": 44.733404,
+      "stop_code": "21967"
+    },
+    {
+      "id": "_9",
+      "label": "Železnik R",
+      "longitude": 20.361323,
+      "latitude": 44.742796,
+      "stop_code": "21980"
+    },
+    {
+      "id": "_10",
+      "label": "Čukarica",
+      "longitude": 20.415076,
+      "latitude": 44.786426,
+      "stop_code": "21653"
+    },
+    {
+      "id": "_11",
+      "label": "Sajam",
+      "longitude": 20.4421144469,
+      "latitude": 44.7963526039,
+      "stop_code": "20496"
+    },
+    {
+      "id": "_12",
+      "label": "Durmitorska",
+      "longitude": 20.451601,
+      "latitude": 44.802245,
+      "stop_code": "22498"
+    },
+    {
+      "id": "_13",
+      "label": "Savski trg",
+      "longitude": 20.457736,
+      "latitude": 44.807112,
+      "stop_code": "21218"
+    },
+    {
+      "id": "_14",
+      "label": "Trg Slavija (Nemanjina)",
+      "longitude": 20.464485,
+      "latitude": 44.803013,
+      "stop_code": "20926"
+    }
+  ]
+}

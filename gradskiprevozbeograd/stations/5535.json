@@ -1,0 +1,76 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Barajevo AS",
+      "longitude": 20.4132448879,
+      "latitude": 44.5798895322,
+      "stop_code": "27655"
+    },
+    {
+      "id": "_2",
+      "label": "Barajevo - Centar",
+      "longitude": 20.4156100056,
+      "latitude": 44.5780039369,
+      "stop_code": "27651"
+    },
+    {
+      "id": "_3",
+      "label": "JKP 10.oktobar",
+      "longitude": 20.4222067,
+      "latitude": 44.57527,
+      "stop_code": "27858"
+    },
+    {
+      "id": "_4",
+      "label": "Naselje gaj - Ulaz",
+      "longitude": 20.4285383,
+      "latitude": 44.5743717,
+      "stop_code": "27856"
+    },
+    {
+      "id": "_5",
+      "label": "Naselje gaj - Okretnica",
+      "longitude": 20.4284367,
+      "latitude": 44.5716804,
+      "stop_code": "27853"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Naselje gaj - Okretnica",
+      "longitude": 20.4284367,
+      "latitude": 44.5716804,
+      "stop_code": "27853"
+    },
+    {
+      "id": "_2",
+      "label": "Naselje izlaz",
+      "longitude": 20.4286283,
+      "latitude": 44.5744633,
+      "stop_code": "27862"
+    },
+    {
+      "id": "_3",
+      "label": "JKP 10.oktobar",
+      "longitude": 20.42202,
+      "latitude": 44.57547,
+      "stop_code": "27855"
+    },
+    {
+      "id": "_4",
+      "label": "Barajevo - Centar",
+      "longitude": 20.4151861282,
+      "latitude": 44.5780030448,
+      "stop_code": "27652"
+    },
+    {
+      "id": "_5",
+      "label": "Barajevo AS",
+      "longitude": 20.4133623218,
+      "latitude": 44.5799487351,
+      "stop_code": "27656"
+    }
+  ]
+}

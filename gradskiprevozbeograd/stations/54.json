@@ -2,233 +2,425 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Lazarevac",
-      "longitude": 20.245558,
-      "latitude": 44.384834
+      "label": "Miljakovac 1",
+      "longitude": 20.448287,
+      "latitude": 44.748228,
+      "stop_code": "22486"
     },
     {
       "id": "_2",
-      "label": "Vreoci",
-      "longitude": 20.2798011613416,
-      "latitude": 44.4488969394756
+      "label": "GO Rakovica",
+      "longitude": 20.446048,
+      "latitude": 44.743645,
+      "stop_code": "20875"
     },
     {
       "id": "_3",
-      "label": "Stepojevac",
-      "longitude": 20.310388,
-      "latitude": 44.496789
+      "label": "Miška Kranjca",
+      "longitude": 20.442072,
+      "latitude": 44.742984,
+      "stop_code": "20738"
     },
     {
       "id": "_4",
-      "label": "Leskovac Kolubarski",
-      "longitude": 20.3423398527187,
-      "latitude": 44.5083927529562
+      "label": "Ulica Oslobođenja",
+      "longitude": 20.438593,
+      "latitude": 44.739033,
+      "stop_code": "20941"
     },
     {
       "id": "_5",
-      "label": "Veliki Borak",
-      "longitude": 20.3780721794295,
-      "latitude": 44.5403623614041
+      "label": "Kneževac",
+      "longitude": 20.431475,
+      "latitude": 44.734617,
+      "stop_code": "20943"
     },
     {
       "id": "_6",
-      "label": "Barajevo Centar",
-      "longitude": 20.4122274349095,
-      "latitude": 44.5772362122615
+      "label": "Vijadukt",
+      "longitude": 20.434035,
+      "latitude": 44.725613,
+      "stop_code": "20945"
     },
     {
       "id": "_7",
-      "label": "Barajevo",
-      "longitude": 20.425155,
-      "latitude": 44.593855
+      "label": "Usek",
+      "longitude": 20.431969,
+      "latitude": 44.720065,
+      "stop_code": "20947"
     },
     {
       "id": "_8",
-      "label": "Bela Reka",
-      "longitude": 20.472666,
-      "latitude": 44.656214
+      "label": "Petlovo brdo",
+      "longitude": 20.423279,
+      "latitude": 44.717816,
+      "stop_code": "20949"
     },
     {
       "id": "_9",
-      "label": "Resnik",
-      "longitude": 20.4476594542444,
-      "latitude": 44.705361475793
+      "label": "Kružni put",
+      "longitude": 20.413806,
+      "latitude": 44.71922,
+      "stop_code": "22298"
     },
     {
       "id": "_10",
-      "label": "Kijevo",
-      "longitude": 20.4365997,
-      "latitude": 44.7236461
+      "label": "Naselje vinogradi",
+      "longitude": 20.399801,
+      "latitude": 44.722631,
+      "stop_code": "22135"
     },
     {
       "id": "_11",
-      "label": "Kneževac",
-      "longitude": 20.4309634,
-      "latitude": 44.7320465
+      "label": "Novo naselje",
+      "longitude": 20.391251,
+      "latitude": 44.725966,
+      "stop_code": "20953"
     },
     {
       "id": "_12",
-      "label": "Rakovica",
-      "longitude": 20.4436629775231,
-      "latitude": 44.7473999770486
+      "label": "Avalska",
+      "longitude": 20.382525,
+      "latitude": 44.728739,
+      "stop_code": "20955"
     },
     {
       "id": "_13",
-      "label": "Karađorđev park",
-      "longitude": 20.4657965677851,
-      "latitude": 44.7935347116048
+      "label": "Železnik (centar)",
+      "longitude": 20.375517,
+      "latitude": 44.728656,
+      "stop_code": "20957"
     },
     {
       "id": "_14",
-      "label": "Vukov spomenik",
-      "longitude": 20.4780650580181,
-      "latitude": 44.8053195483783
+      "label": "Pijaca",
+      "longitude": 20.373165,
+      "latitude": 44.727066,
+      "stop_code": "20467"
     },
     {
       "id": "_15",
-      "label": "Pančevački most",
-      "longitude": 20.4903467,
-      "latitude": 44.8198183
+      "label": "Ivo Lola Ribar",
+      "longitude": 20.368059,
+      "latitude": 44.72759,
+      "stop_code": "20960"
     },
     {
       "id": "_16",
-      "label": "Krnjača most",
-      "longitude": 20.497489514199,
-      "latitude": 44.8403286891358
+      "label": "Železnik (Savska)",
+      "longitude": 20.366196,
+      "latitude": 44.730895,
+      "stop_code": "21910"
     },
     {
       "id": "_17",
-      "label": "Krnjača",
-      "longitude": 20.5055037,
-      "latitude": 44.8480722
+      "label": "Kongrap",
+      "longitude": 20.362228,
+      "latitude": 44.733273,
+      "stop_code": "21655"
     },
     {
       "id": "_18",
-      "label": "Sebeš",
-      "longitude": 20.5190572083758,
-      "latitude": 44.8608768066229
+      "label": "Put za Železnik",
+      "longitude": 20.360451,
+      "latitude": 44.741962,
+      "stop_code": "21931"
     },
     {
       "id": "_19",
-      "label": "Ovča",
-      "longitude": 20.5437487,
-      "latitude": 44.8752154
+      "label": "Seme",
+      "longitude": 20.357977,
+      "latitude": 44.746199,
+      "stop_code": "21968"
+    },
+    {
+      "id": "_20",
+      "label": "Bore Stankovića",
+      "longitude": 20.356493,
+      "latitude": 44.748878,
+      "stop_code": "22137"
+    },
+    {
+      "id": "_21",
+      "label": "Beogradelektro",
+      "longitude": 20.354567,
+      "latitude": 44.752378,
+      "stop_code": "21970"
+    },
+    {
+      "id": "_22",
+      "label": "Jugolek",
+      "longitude": 20.3523924,
+      "latitude": 44.7562567,
+      "stop_code": "21972"
+    },
+    {
+      "id": "_23",
+      "label": "Brodotehnika",
+      "longitude": 20.3503695963,
+      "latitude": 44.7617780358,
+      "stop_code": "22094"
+    },
+    {
+      "id": "_24",
+      "label": "BBP Makiš",
+      "longitude": 20.3535938344,
+      "latitude": 44.7649550473,
+      "stop_code": "21974"
+    },
+    {
+      "id": "_25",
+      "label": "Neoplanta",
+      "longitude": 20.3580992853,
+      "latitude": 44.7686314926,
+      "stop_code": "22092"
+    },
+    {
+      "id": "_26",
+      "label": "MZ Makiš",
+      "longitude": 20.362168,
+      "latitude": 44.770464,
+      "stop_code": "21978"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Ovča",
-      "longitude": 20.5437487,
-      "latitude": 44.8752154
+      "label": "MZ Makiš",
+      "longitude": 20.362168,
+      "latitude": 44.770464,
+      "stop_code": "21978"
     },
     {
       "id": "_2",
-      "label": "Sebeš",
-      "longitude": 20.5190572083758,
-      "latitude": 44.8608768066229
+      "label": "Neoplanta",
+      "longitude": 20.357209,
+      "latitude": 44.768074,
+      "stop_code": "22093"
     },
     {
       "id": "_3",
-      "label": "Krnjača",
-      "longitude": 20.5055037,
-      "latitude": 44.8480722
+      "label": "BBP Makiš",
+      "longitude": 20.3532613335,
+      "latitude": 44.7647563398,
+      "stop_code": "21975"
     },
     {
       "id": "_4",
-      "label": "Krnjača most",
-      "longitude": 20.497489514199,
-      "latitude": 44.8403286891358
+      "label": "Brodotehnika",
+      "longitude": 20.350897,
+      "latitude": 44.762445,
+      "stop_code": "22095"
     },
     {
       "id": "_5",
-      "label": "Pančevački most",
-      "longitude": 20.4903467,
-      "latitude": 44.8198183
+      "label": "Jugolek",
+      "longitude": 20.352271,
+      "latitude": 44.756306,
+      "stop_code": "21973"
     },
     {
       "id": "_6",
-      "label": "Vukov spomenik",
-      "longitude": 20.4780650580181,
-      "latitude": 44.8053195483783
+      "label": "Beogradelektro",
+      "longitude": 20.3543009042,
+      "latitude": 44.7526285228,
+      "stop_code": "21971"
     },
     {
       "id": "_7",
-      "label": "Karađorđev park",
-      "longitude": 20.4657965677851,
-      "latitude": 44.7935347116048
+      "label": "Bore Stankovića",
+      "longitude": 20.356255,
+      "latitude": 44.749074,
+      "stop_code": "22138"
     },
     {
       "id": "_8",
-      "label": "Rakovica",
-      "longitude": 20.4436629775231,
-      "latitude": 44.7473999770486
+      "label": "Seme",
+      "longitude": 20.3577957564,
+      "latitude": 44.7463292402,
+      "stop_code": "21969"
     },
     {
       "id": "_9",
-      "label": "Kneževac",
-      "longitude": 20.4309634,
-      "latitude": 44.7320465
+      "label": "Put za Železnik",
+      "longitude": 20.360229,
+      "latitude": 44.741787,
+      "stop_code": "21351"
     },
     {
       "id": "_10",
-      "label": "Kijevo",
-      "longitude": 20.4365997,
-      "latitude": 44.7236461
+      "label": "Kongrap",
+      "longitude": 20.36202,
+      "latitude": 44.7332,
+      "stop_code": "21654"
     },
     {
       "id": "_11",
-      "label": "Resnik",
-      "longitude": 20.4476594542444,
-      "latitude": 44.705361475793
+      "label": "Železnik (Savska)",
+      "longitude": 20.366413,
+      "latitude": 44.730525,
+      "stop_code": "21979"
     },
     {
       "id": "_12",
-      "label": "Bela Reka",
-      "longitude": 20.472666,
-      "latitude": 44.656214
+      "label": "Ivo Lola Ribar",
+      "longitude": 20.368073,
+      "latitude": 44.72738,
+      "stop_code": "20961"
     },
     {
       "id": "_13",
-      "label": "Barajevo",
-      "longitude": 20.425155,
-      "latitude": 44.593855
+      "label": "Pijaca",
+      "longitude": 20.374049,
+      "latitude": 44.727205,
+      "stop_code": "20959"
     },
     {
       "id": "_14",
-      "label": "Barajevo Centar",
-      "longitude": 20.4122274349095,
-      "latitude": 44.5772362122615
+      "label": "Železnik (centar)",
+      "longitude": 20.376397,
+      "latitude": 44.72855,
+      "stop_code": "20958"
     },
     {
       "id": "_15",
-      "label": "Veliki Borak",
-      "longitude": 20.3780721794295,
-      "latitude": 44.5403623614041
+      "label": "Avalska",
+      "longitude": 20.3833752534,
+      "latitude": 44.7286689998,
+      "stop_code": "20956"
     },
     {
       "id": "_16",
-      "label": "Leskovac Kolubarski",
-      "longitude": 20.3423398527187,
-      "latitude": 44.5083927529562
+      "label": "Novo naselje",
+      "longitude": 20.392086,
+      "latitude": 44.725499,
+      "stop_code": "20954"
     },
     {
       "id": "_17",
-      "label": "Stepojevac",
-      "longitude": 20.310388,
-      "latitude": 44.496789
+      "label": "Naselje vinogradi",
+      "longitude": 20.399563,
+      "latitude": 44.722616,
+      "stop_code": "22136"
     },
     {
       "id": "_18",
-      "label": "Vreoci",
-      "longitude": 20.2798011613416,
-      "latitude": 44.4488969394756
+      "label": "Kružni put",
+      "longitude": 20.415531,
+      "latitude": 44.718824,
+      "stop_code": "22299"
     },
     {
       "id": "_19",
-      "label": "Lazarevac",
-      "longitude": 20.245558,
-      "latitude": 44.384834
+      "label": "Petlovo brdo",
+      "longitude": 20.424511,
+      "latitude": 44.717283,
+      "stop_code": "20950"
+    },
+    {
+      "id": "_20",
+      "label": "Usek",
+      "longitude": 20.4323476294,
+      "latitude": 44.7203003261,
+      "stop_code": "20948"
+    },
+    {
+      "id": "_21",
+      "label": "Vijadukt",
+      "longitude": 20.4342025693,
+      "latitude": 44.7254075931,
+      "stop_code": "20946"
+    },
+    {
+      "id": "_22",
+      "label": "Kneževac",
+      "longitude": 20.4315833527,
+      "latitude": 44.7344257129,
+      "stop_code": "20944"
+    },
+    {
+      "id": "_23",
+      "label": "Ulica Oslobođenja",
+      "longitude": 20.437559,
+      "latitude": 44.738577,
+      "stop_code": "20942"
+    },
+    {
+      "id": "_24",
+      "label": "Miška Kranjca",
+      "longitude": 20.4427984981,
+      "latitude": 44.7428775901,
+      "stop_code": "20739"
+    },
+    {
+      "id": "_25",
+      "label": "GO Rakovica",
+      "longitude": 20.445207,
+      "latitude": 44.743221,
+      "stop_code": "20876"
+    },
+    {
+      "id": "_26",
+      "label": "Miljakovac 1",
+      "longitude": 20.450137,
+      "latitude": 44.748131,
+      "stop_code": "20874"
+    },
+    {
+      "id": "_27",
+      "label": "Božidara Stojanovića",
+      "longitude": 20.452744,
+      "latitude": 44.750161,
+      "stop_code": "20940"
+    },
+    {
+      "id": "_28",
+      "label": "OŠ Đura Jakšić",
+      "longitude": 20.450921,
+      "latitude": 44.753231,
+      "stop_code": "20939"
+    },
+    {
+      "id": "_29",
+      "label": "Kanarevo brdo (Dom zdravlja)",
+      "longitude": 20.453935,
+      "latitude": 44.754691,
+      "stop_code": "20938"
+    },
+    {
+      "id": "_30",
+      "label": "Srpskih udarnih brigada",
+      "longitude": 20.456385,
+      "latitude": 44.754279,
+      "stop_code": "20865"
+    },
+    {
+      "id": "_31",
+      "label": "Kanarevo brdo",
+      "longitude": 20.4551373386,
+      "latitude": 44.7520176522,
+      "stop_code": "20867"
+    },
+    {
+      "id": "_32",
+      "label": "Vareška",
+      "longitude": 20.455775,
+      "latitude": 44.749782,
+      "stop_code": "20869"
+    },
+    {
+      "id": "_33",
+      "label": "Stanka Paunovića",
+      "longitude": 20.452168,
+      "latitude": 44.748439,
+      "stop_code": "20871"
+    },
+    {
+      "id": "_34",
+      "label": "Miljakovac 1",
+      "longitude": 20.449724,
+      "latitude": 44.748247,
+      "stop_code": "20873"
     }
   ]
 }

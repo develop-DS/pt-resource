@@ -2,185 +2,271 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Zemun",
-      "longitude": 20.3719943291078,
-      "latitude": 44.8367340119744
+      "label": "Topčidersko brdo (Senjak)",
+      "longitude": 20.443086,
+      "latitude": 44.795738,
+      "stop_code": "20780"
     },
     {
       "id": "_2",
-      "label": "Novi Beograd",
-      "longitude": 20.417932662659,
-      "latitude": 44.8068305435762
+      "label": "Vojislava Vučkovića",
+      "longitude": 20.4418739676,
+      "latitude": 44.7926483804,
+      "stop_code": "20778"
     },
     {
       "id": "_3",
-      "label": "Beograd centar",
-      "longitude": 20.4530933,
-      "latitude": 44.7932933
+      "label": "Vase Pelagića",
+      "longitude": 20.440855,
+      "latitude": 44.788729,
+      "stop_code": "20776"
     },
     {
       "id": "_4",
-      "label": "Karađorđev park",
-      "longitude": 20.4657965677851,
-      "latitude": 44.7935347116048
+      "label": "Topčiderska zvezda",
+      "longitude": 20.444243,
+      "latitude": 44.788756,
+      "stop_code": "20774"
     },
     {
       "id": "_5",
-      "label": "Vukov spomenik",
-      "longitude": 20.4780650580181,
-      "latitude": 44.8053195483783
+      "label": "Ortopedski zavod",
+      "longitude": 20.448795,
+      "latitude": 44.795163,
+      "stop_code": "20274"
     },
     {
       "id": "_6",
-      "label": "Pančevački most",
-      "longitude": 20.4903467,
-      "latitude": 44.8198183
+      "label": "Višegradska",
+      "longitude": 20.455691,
+      "latitude": 44.801737,
+      "stop_code": "20272"
     },
     {
       "id": "_7",
-      "label": "Pančevo Glavna",
-      "longitude": 20.6374526150237,
-      "latitude": 44.887593982325
+      "label": "Birčaninova",
+      "longitude": 20.459619,
+      "latitude": 44.805064,
+      "stop_code": "20270"
     },
     {
       "id": "_8",
-      "label": "Pančevo Varoš",
-      "longitude": 20.6607181230988,
-      "latitude": 44.879038081145
+      "label": "London",
+      "longitude": 20.462987,
+      "latitude": 44.807902,
+      "stop_code": "20269"
     },
     {
       "id": "_9",
-      "label": "Banatsko Novo Selo",
-      "longitude": 20.7868009406334,
-      "latitude": 44.9774120778443
+      "label": "Terazije",
+      "longitude": 20.4610353,
+      "latitude": 44.8133684,
+      "stop_code": "20196"
     },
     {
       "id": "_10",
-      "label": "Vladimirovac",
-      "longitude": 20.8924841204591,
-      "latitude": 45.0314544477021
+      "label": "Trg Republike",
+      "longitude": 20.461068,
+      "latitude": 44.816289,
+      "stop_code": "20702"
     },
     {
       "id": "_11",
-      "label": "Alibunar",
-      "longitude": 20.9566838890276,
-      "latitude": 45.0730984593557
+      "label": "Dušanova",
+      "longitude": 20.464787,
+      "latitude": 44.818965,
+      "stop_code": "20531"
     },
     {
       "id": "_12",
-      "label": "Banatski Karlovac",
-      "longitude": 21.0161788647999,
-      "latitude": 45.055672883736
+      "label": "Dunavska",
+      "longitude": 20.468393,
+      "latitude": 44.821218,
+      "stop_code": "20710"
     },
     {
       "id": "_13",
-      "label": "Nikolinci",
-      "longitude": 21.0661828606103,
-      "latitude": 45.060351281963
+      "label": "Železnička rampa",
+      "longitude": 20.470737,
+      "latitude": 44.822741,
+      "stop_code": "21299"
     },
     {
       "id": "_14",
-      "label": "Uljma",
-      "longitude": 21.1555722968616,
-      "latitude": 45.0509753804278
+      "label": "Knežopoljska",
+      "longitude": 20.477157,
+      "latitude": 44.82126,
+      "stop_code": "20714"
     },
     {
       "id": "_15",
-      "label": "Vlajkovac",
-      "longitude": 21.2112611747164,
-      "latitude": 45.0664981955497
+      "label": "Tempo",
+      "longitude": 20.4850437571,
+      "latitude": 44.8234394228,
+      "stop_code": "20713"
     },
     {
       "id": "_16",
-      "label": "Vršac",
-      "longitude": 21.2837760599408,
-      "latitude": 45.105602449387
+      "label": "Viline vode",
+      "longitude": 20.485418,
+      "latitude": 44.821311,
+      "stop_code": "20716"
+    },
+    {
+      "id": "_17",
+      "label": "Klanički kej",
+      "longitude": 20.488431416,
+      "latitude": 44.8213332462,
+      "stop_code": "20718"
+    },
+    {
+      "id": "_18",
+      "label": "Železnička stanica Dunav",
+      "longitude": 20.4799407264,
+      "latitude": 44.8188624962,
+      "stop_code": "20709"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Beograd centar",
-      "longitude": 20.4530933,
-      "latitude": 44.7932933
+      "label": "Železnička stanica Dunav",
+      "longitude": 20.4799407264,
+      "latitude": 44.8188624962,
+      "stop_code": "20709"
     },
     {
       "id": "_2",
-      "label": "Karađorđev park",
-      "longitude": 20.4657965677851,
-      "latitude": 44.7935347116048
+      "label": "Železnička stanica Dunav",
+      "longitude": 20.481566,
+      "latitude": 44.819018,
+      "stop_code": "20720"
     },
     {
       "id": "_3",
-      "label": "Vukov spomenik",
-      "longitude": 20.4780650580181,
-      "latitude": 44.8053195483783
+      "label": "Klanički kej",
+      "longitude": 20.489023,
+      "latitude": 44.821429,
+      "stop_code": "20719"
     },
     {
       "id": "_4",
-      "label": "Pančevački most",
-      "longitude": 20.4903467,
-      "latitude": 44.8198183
+      "label": "Viline vode",
+      "longitude": 20.484375,
+      "latitude": 44.821429,
+      "stop_code": "20717"
     },
     {
       "id": "_5",
-      "label": "Pančevo Glavna",
-      "longitude": 20.6374526150237,
-      "latitude": 44.887593982325
+      "label": "Tempo",
+      "longitude": 20.4850437571,
+      "latitude": 44.8234394228,
+      "stop_code": "20713"
     },
     {
       "id": "_6",
-      "label": "Pančevo Varoš",
-      "longitude": 20.6607181230988,
-      "latitude": 44.879038081145
+      "label": "Centroprom",
+      "longitude": 20.479879,
+      "latitude": 44.821427,
+      "stop_code": "21941"
     },
     {
       "id": "_7",
-      "label": "Banatsko Novo Selo",
-      "longitude": 20.7868009406334,
-      "latitude": 44.9774120778443
+      "label": "Knežopoljska",
+      "longitude": 20.477549,
+      "latitude": 44.821446,
+      "stop_code": "20715"
     },
     {
       "id": "_8",
-      "label": "Vladimirovac",
-      "longitude": 20.8924841204591,
-      "latitude": 45.0314544477021
+      "label": "Železnička rampa",
+      "longitude": 20.47046,
+      "latitude": 44.822686,
+      "stop_code": "21300"
     },
     {
       "id": "_9",
-      "label": "Alibunar",
-      "longitude": 20.9566838890276,
-      "latitude": 45.0730984593557
+      "label": "Dunavska",
+      "longitude": 20.469045,
+      "latitude": 44.821802,
+      "stop_code": "20711"
     },
     {
       "id": "_10",
-      "label": "Banatski Karlovac",
-      "longitude": 21.0161788647999,
-      "latitude": 45.055672883736
+      "label": "Dušanova",
+      "longitude": 20.465293,
+      "latitude": 44.819445,
+      "stop_code": "20530"
     },
     {
       "id": "_11",
-      "label": "Nikolinci",
-      "longitude": 21.0661828606103,
-      "latitude": 45.060351281963
+      "label": "Trg Republike",
+      "longitude": 20.460349,
+      "latitude": 44.815173,
+      "stop_code": "20532"
     },
     {
       "id": "_12",
-      "label": "Uljma",
-      "longitude": 21.1555722968616,
-      "latitude": 45.0509753804278
+      "label": "Pionirski park",
+      "longitude": 20.465131,
+      "latitude": 44.810936,
+      "stop_code": "20703"
     },
     {
       "id": "_13",
-      "label": "Vlajkovac",
-      "longitude": 21.2112611747164,
-      "latitude": 45.0664981955497
+      "label": "Admirala Geprata",
+      "longitude": 20.461393,
+      "latitude": 44.806769,
+      "stop_code": "20268"
     },
     {
       "id": "_14",
-      "label": "Vršac",
-      "longitude": 21.2837760599408,
-      "latitude": 45.105602449387
+      "label": "Miloša Pocerca",
+      "longitude": 20.455919,
+      "latitude": 44.802275,
+      "stop_code": "20271"
+    },
+    {
+      "id": "_15",
+      "label": "Kozjačka",
+      "longitude": 20.447831,
+      "latitude": 44.79372,
+      "stop_code": "20770"
+    },
+    {
+      "id": "_16",
+      "label": "Topčiderska zvezda",
+      "longitude": 20.443873,
+      "latitude": 44.789342,
+      "stop_code": "20773"
+    },
+    {
+      "id": "_17",
+      "label": "Vase Pelagića",
+      "longitude": 20.440898,
+      "latitude": 44.789016,
+      "stop_code": "20775"
+    },
+    {
+      "id": "_18",
+      "label": "Vojislava Vučkovića",
+      "longitude": 20.441502,
+      "latitude": 44.791759,
+      "stop_code": "20777"
+    },
+    {
+      "id": "_19",
+      "label": "Senjačka",
+      "longitude": 20.442596,
+      "latitude": 44.794346,
+      "stop_code": "20779"
+    },
+    {
+      "id": "_20",
+      "label": "Topčidersko brdo (Senjak)",
+      "longitude": 20.443086,
+      "latitude": 44.795738,
+      "stop_code": "20780"
     }
   ]
 }

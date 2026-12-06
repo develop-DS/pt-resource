@@ -3,154 +3,228 @@
     {
       "id": "_1",
       "label": "Kej oslobođenja",
-      "longitude": 20.4159911940337,
-      "latitude": 44.8436751886467
+      "longitude": 20.415135,
+      "latitude": 44.843034,
+      "stop_code": "21836"
     },
     {
       "id": "_2",
       "label": "Zemun (pošta)",
-      "longitude": 20.4133320184886,
-      "latitude": 44.8421929039194
+      "longitude": 20.4133157419,
+      "latitude": 44.8421231954,
+      "stop_code": "20410"
     },
     {
       "id": "_3",
       "label": "Zemun (Gornji grad)",
-      "longitude": 20.3780768215081,
-      "latitude": 44.8590737214802
+      "longitude": 20.378125,
+      "latitude": 44.859101,
+      "stop_code": "21152"
     },
     {
       "id": "_4",
       "label": "Coca-Cola",
-      "longitude": 20.3537456511705,
-      "latitude": 44.8696791024904
+      "longitude": 20.353751,
+      "latitude": 44.869679,
+      "stop_code": "21158"
     },
     {
       "id": "_5",
-      "label": "Batajnica (ulaz)",
-      "longitude": 20.295393945171,
-      "latitude": 44.8954929825352
+      "label": "Bolnica",
+      "longitude": 20.329425,
+      "latitude": 44.880196,
+      "stop_code": "23113"
     },
     {
       "id": "_6",
-      "label": "Maksima Brankovića",
-      "longitude": 20.2916960421567,
-      "latitude": 44.8972196711163
+      "label": "Naselje ekonomija",
+      "longitude": 20.308572,
+      "latitude": 44.889477,
+      "stop_code": "21166"
     },
     {
       "id": "_7",
-      "label": "Braće Smiljanić",
-      "longitude": 20.2856849801639,
-      "latitude": 44.9000441699599
+      "label": "Belarička",
+      "longitude": 20.302008,
+      "latitude": 44.892502,
+      "stop_code": "21168"
     },
     {
       "id": "_8",
-      "label": "Majke Jugovića",
-      "longitude": 20.2809119106436,
-      "latitude": 44.9026511408495
+      "label": "Batajnica (ulaz)",
+      "longitude": 20.295365,
+      "latitude": 44.895505,
+      "stop_code": "21170"
     },
     {
       "id": "_9",
-      "label": "Batajnica (centar)",
-      "longitude": 20.2744451852882,
-      "latitude": 44.9063811224187
+      "label": "Maksima Brankovića",
+      "longitude": 20.291676,
+      "latitude": 44.89727,
+      "stop_code": "21171"
     },
     {
       "id": "_10",
-      "label": "Posavska",
-      "longitude": 20.2662095552029,
-      "latitude": 44.911119950862
+      "label": "Braće Smiljanić",
+      "longitude": 20.285637,
+      "latitude": 44.9001,
+      "stop_code": "21173"
     },
     {
       "id": "_11",
-      "label": "Oficirska kolonija",
-      "longitude": 20.2584178393944,
-      "latitude": 44.9147163361376
+      "label": "Majke Jugovića",
+      "longitude": 20.280963,
+      "latitude": 44.902652,
+      "stop_code": "21175"
     },
     {
       "id": "_12",
-      "label": "Moma Stanojlović",
-      "longitude": 20.2523798455392,
-      "latitude": 44.919160582939
+      "label": "Batajnica (centar)",
+      "longitude": 20.274423,
+      "latitude": 44.906413,
+      "stop_code": "21961"
     },
     {
       "id": "_13",
-      "label": "Aerodrom Batajnica",
-      "longitude": 20.2448957186008,
-      "latitude": 44.9271839257007
+      "label": "Posavska",
+      "longitude": 20.266283,
+      "latitude": 44.911112,
+      "stop_code": "21724"
+    },
+    {
+      "id": "_14",
+      "label": "Oficirska kolonija",
+      "longitude": 20.258341,
+      "latitude": 44.914766,
+      "stop_code": "22502"
+    },
+    {
+      "id": "_15",
+      "label": "Moma Stanojlović",
+      "longitude": 20.2523799716,
+      "latitude": 44.9192011733,
+      "stop_code": "22504"
+    },
+    {
+      "id": "_16",
+      "label": "Aerodrom Pukovnik-pilot Milenko Pavlović",
+      "longitude": 20.244941,
+      "latitude": 44.927205,
+      "stop_code": "22497"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Aerodrom Batajnica",
-      "longitude": 20.2448957186008,
-      "latitude": 44.9271839257007
+      "label": "Aerodrom Pukovnik-pilot Milenko Pavlović",
+      "longitude": 20.244941,
+      "latitude": 44.927205,
+      "stop_code": "22497"
     },
     {
       "id": "_2",
       "label": "Moma Stanojlović",
-      "longitude": 20.2525213043679,
-      "latitude": 44.9187997316463
+      "longitude": 20.252612,
+      "latitude": 44.918733,
+      "stop_code": "22505"
     },
     {
       "id": "_3",
       "label": "Oficirska kolonija",
-      "longitude": 20.2598583640302,
-      "latitude": 44.9139859016283
+      "longitude": 20.259895,
+      "latitude": 44.914008,
+      "stop_code": "22503"
     },
     {
       "id": "_4",
       "label": "Posavska",
-      "longitude": 20.2671272734949,
-      "latitude": 44.9104562704415
+      "longitude": 20.267257,
+      "latitude": 44.910397,
+      "stop_code": "21890"
     },
     {
       "id": "_5",
       "label": "Batajnica (centar)",
-      "longitude": 20.2751255461711,
-      "latitude": 44.90584906497
+      "longitude": 20.275234,
+      "latitude": 44.905756,
+      "stop_code": "21178"
     },
     {
       "id": "_6",
       "label": "Majke Jugovića",
-      "longitude": 20.2824902787812,
-      "latitude": 44.9015811073952
+      "longitude": 20.282524,
+      "latitude": 44.901539,
+      "stop_code": "21176"
     },
     {
       "id": "_7",
       "label": "Braće Smiljanić",
-      "longitude": 20.287021307534,
-      "latitude": 44.8992857432581
+      "longitude": 20.287108,
+      "latitude": 44.899221,
+      "stop_code": "21174"
     },
     {
       "id": "_8",
       "label": "Maksima Brankovića",
-      "longitude": 20.2897212178661,
-      "latitude": 44.8980155948193
+      "longitude": 20.289789,
+      "latitude": 44.897982,
+      "stop_code": "21172"
     },
     {
       "id": "_9",
       "label": "Batajnica (ulaz)",
-      "longitude": 20.2964521939137,
-      "latitude": 44.894885724698
+      "longitude": 20.296477481,
+      "latitude": 44.8948569009,
+      "stop_code": "21169"
     },
     {
       "id": "_10",
-      "label": "Coca-Cola",
-      "longitude": 20.3562573258036,
-      "latitude": 44.8684639094224
+      "label": "Belarička",
+      "longitude": 20.300899,
+      "latitude": 44.892844,
+      "stop_code": "22630"
     },
     {
       "id": "_11",
-      "label": "Zemun (Gornji grad)",
-      "longitude": 20.3783375530751,
-      "latitude": 44.8588303502097
+      "label": "Naselje ekonomija",
+      "longitude": 20.310106,
+      "latitude": 44.888636,
+      "stop_code": "21167"
     },
     {
       "id": "_12",
+      "label": "Bolnica",
+      "longitude": 20.331915,
+      "latitude": 44.878956,
+      "stop_code": "23114"
+    },
+    {
+      "id": "_13",
+      "label": "Coca-Cola",
+      "longitude": 20.35629,
+      "latitude": 44.86843,
+      "stop_code": "21159"
+    },
+    {
+      "id": "_14",
+      "label": "Zemun (Gornji grad)",
+      "longitude": 20.378385,
+      "latitude": 44.858816,
+      "stop_code": "21153"
+    },
+    {
+      "id": "_15",
+      "label": "RK Beograd",
+      "longitude": 20.4122351664,
+      "latitude": 44.8434431945,
+      "stop_code": "20412"
+    },
+    {
+      "id": "_16",
       "label": "Kej oslobođenja",
-      "longitude": 20.4159911940337,
-      "latitude": 44.8436751886467
+      "longitude": 20.416038,
+      "latitude": 44.843615,
+      "stop_code": "21897"
     }
   ]
 }

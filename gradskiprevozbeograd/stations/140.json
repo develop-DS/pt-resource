@@ -1,0 +1,503 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Lazarevac AS",
+      "longitude": 20.2644309822,
+      "latitude": 44.3791319545,
+      "stop_code": "27467"
+    },
+    {
+      "id": "_2",
+      "label": "Lazarevac (centar)",
+      "longitude": 20.2594119184,
+      "latitude": 44.380584447,
+      "stop_code": "27451"
+    },
+    {
+      "id": "_3",
+      "label": "Lazarevac - Rampa",
+      "longitude": 20.254381565,
+      "latitude": 44.386220208,
+      "stop_code": "27465"
+    },
+    {
+      "id": "_4",
+      "label": "Šopić - Dom",
+      "longitude": 20.2523124196,
+      "latitude": 44.391760709,
+      "stop_code": "27622"
+    },
+    {
+      "id": "_5",
+      "label": "Šopić - Krivaja",
+      "longitude": 20.2580818507,
+      "latitude": 44.4031772219,
+      "stop_code": "27624"
+    },
+    {
+      "id": "_6",
+      "label": "Šopić (Milana Topalovića)",
+      "longitude": 20.264606,
+      "latitude": 44.407214,
+      "stop_code": "27569"
+    },
+    {
+      "id": "_7",
+      "label": "Staklenik",
+      "longitude": 20.2718580521,
+      "latitude": 44.4134959338,
+      "stop_code": "27578"
+    },
+    {
+      "id": "_8",
+      "label": "Peštan",
+      "longitude": 20.2772172843,
+      "latitude": 44.4202790936,
+      "stop_code": "27544"
+    },
+    {
+      "id": "_9",
+      "label": "Vreoci - Zavod",
+      "longitude": 20.2792848541,
+      "latitude": 44.4287325129,
+      "stop_code": "27422"
+    },
+    {
+      "id": "_10",
+      "label": "Vreoci - Sušara",
+      "longitude": 20.2798073142,
+      "latitude": 44.4333262134,
+      "stop_code": "27379"
+    },
+    {
+      "id": "_11",
+      "label": "Vreoci - Dom",
+      "longitude": 20.2825566949,
+      "latitude": 44.4428187551,
+      "stop_code": "27373"
+    },
+    {
+      "id": "_12",
+      "label": "Vreoci - Stara toplana",
+      "longitude": 20.2816602332,
+      "latitude": 44.4485882995,
+      "stop_code": "27375"
+    },
+    {
+      "id": "_13",
+      "label": "Vreoci - Vaga",
+      "longitude": 20.2827408157,
+      "latitude": 44.4536148889,
+      "stop_code": "29754"
+    },
+    {
+      "id": "_14",
+      "label": "Veliki crljeni - Dom",
+      "longitude": 20.2841670497,
+      "latitude": 44.4673020134,
+      "stop_code": "27353"
+    },
+    {
+      "id": "_15",
+      "label": "Veliki Crljeni - Vaga",
+      "longitude": 20.2901601313,
+      "latitude": 44.4772366968,
+      "stop_code": "27723"
+    },
+    {
+      "id": "_16",
+      "label": "Termoelektrana",
+      "longitude": 20.2902723844,
+      "latitude": 44.4802310058,
+      "stop_code": "27349"
+    },
+    {
+      "id": "_17",
+      "label": "Veliki Crljeni - Matića kuća",
+      "longitude": 20.2913442509,
+      "latitude": 44.4884088912,
+      "stop_code": "27347"
+    },
+    {
+      "id": "_18",
+      "label": "Put za Žel. st. Stepojevac",
+      "longitude": 20.2929083,
+      "latitude": 44.4967533,
+      "stop_code": "27587"
+    },
+    {
+      "id": "_19",
+      "label": "Stepojevac",
+      "longitude": 20.2943103264,
+      "latitude": 44.5143020535,
+      "stop_code": "29271"
+    },
+    {
+      "id": "_20",
+      "label": "Vrbovno (4.vojvođanske)",
+      "longitude": 20.2986373178,
+      "latitude": 44.5352686037,
+      "stop_code": "27359"
+    },
+    {
+      "id": "_21",
+      "label": "Vrbovno - Kamenička",
+      "longitude": 20.288743,
+      "latitude": 44.541238,
+      "stop_code": "27364"
+    },
+    {
+      "id": "_22",
+      "label": "Vrbovno - Selo",
+      "longitude": 20.2840683,
+      "latitude": 44.5411017,
+      "stop_code": "27362"
+    },
+    {
+      "id": "_23",
+      "label": "Vrbovno Lil. kuća",
+      "longitude": 20.277071,
+      "latitude": 44.540936,
+      "stop_code": "27368"
+    },
+    {
+      "id": "_24",
+      "label": "Vrbovno - Selo",
+      "longitude": 20.2841068,
+      "latitude": 44.5410624,
+      "stop_code": "27363"
+    },
+    {
+      "id": "_25",
+      "label": "Vrbovno - Kamenička",
+      "longitude": 20.288701,
+      "latitude": 44.541205,
+      "stop_code": "27361"
+    },
+    {
+      "id": "_26",
+      "label": "Vrbovno (4.vojvođanske)",
+      "longitude": 20.2984907288,
+      "latitude": 44.5352470682,
+      "stop_code": "27360"
+    },
+    {
+      "id": "_27",
+      "label": "Stepojevac - pijaca",
+      "longitude": 20.2947768203,
+      "latitude": 44.5135652787,
+      "stop_code": "27581"
+    },
+    {
+      "id": "_28",
+      "label": "Stepojevac - Dubrava",
+      "longitude": 20.308471589,
+      "latitude": 44.5157104098,
+      "stop_code": "27583"
+    },
+    {
+      "id": "_29",
+      "label": "Leskovac - Lipovica",
+      "longitude": 20.3154544964,
+      "latitude": 44.5164382423,
+      "stop_code": "27477"
+    },
+    {
+      "id": "_30",
+      "label": "Leskovac - Trafostanica",
+      "longitude": 20.3243032724,
+      "latitude": 44.5199653561,
+      "stop_code": "27483"
+    },
+    {
+      "id": "_31",
+      "label": "Leskovac - Prodavnica",
+      "longitude": 20.3254326546,
+      "latitude": 44.522857951,
+      "stop_code": "27481"
+    },
+    {
+      "id": "_32",
+      "label": "Leskovac - F. kuća",
+      "longitude": 20.3266052184,
+      "latitude": 44.5282618286,
+      "stop_code": "27489"
+    },
+    {
+      "id": "_33",
+      "label": "Leskovac - Dom",
+      "longitude": 20.3316633,
+      "latitude": 44.52368,
+      "stop_code": "27471"
+    },
+    {
+      "id": "_34",
+      "label": "Leskovac - Prljuša",
+      "longitude": 20.3371980558,
+      "latitude": 44.5205059628,
+      "stop_code": "27495"
+    },
+    {
+      "id": "_35",
+      "label": "Leskovac - Crkva",
+      "longitude": 20.343474262,
+      "latitude": 44.5104470699,
+      "stop_code": "27491"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Leskovac - Crkva",
+      "longitude": 20.3433697889,
+      "latitude": 44.5105225517,
+      "stop_code": "27492"
+    },
+    {
+      "id": "_2",
+      "label": "Leskovac - Prljuša",
+      "longitude": 20.3372366963,
+      "latitude": 44.5206138183,
+      "stop_code": "27496"
+    },
+    {
+      "id": "_3",
+      "label": "Leskovac - Dom",
+      "longitude": 20.3313428631,
+      "latitude": 44.5237900254,
+      "stop_code": "27472"
+    },
+    {
+      "id": "_4",
+      "label": "Leskovac - F. kuća",
+      "longitude": 20.3266937699,
+      "latitude": 44.5282952871,
+      "stop_code": "27490"
+    },
+    {
+      "id": "_5",
+      "label": "Leskovac - Prodavnica",
+      "longitude": 20.325383927,
+      "latitude": 44.5227492698,
+      "stop_code": "27482"
+    },
+    {
+      "id": "_6",
+      "label": "Leskovac - Trafostanica",
+      "longitude": 20.3244797136,
+      "latitude": 44.5200347231,
+      "stop_code": "27484"
+    },
+    {
+      "id": "_7",
+      "label": "Leskovac - Lipovica",
+      "longitude": 20.3152117,
+      "latitude": 44.5164,
+      "stop_code": "27478"
+    },
+    {
+      "id": "_8",
+      "label": "Stepojevac - Dubrava",
+      "longitude": 20.3086798687,
+      "latitude": 44.5158230874,
+      "stop_code": "27584"
+    },
+    {
+      "id": "_9",
+      "label": "Stepojevac - pijaca",
+      "longitude": 20.2947691399,
+      "latitude": 44.5136607322,
+      "stop_code": "27582"
+    },
+    {
+      "id": "_10",
+      "label": "Stepojevac",
+      "longitude": 20.2943103264,
+      "latitude": 44.5143020535,
+      "stop_code": "29271"
+    },
+    {
+      "id": "_11",
+      "label": "Vrbovno (4.vojvođanske)",
+      "longitude": 20.2986373178,
+      "latitude": 44.5352686037,
+      "stop_code": "27359"
+    },
+    {
+      "id": "_12",
+      "label": "Vrbovno - Kamenička",
+      "longitude": 20.288743,
+      "latitude": 44.541238,
+      "stop_code": "27364"
+    },
+    {
+      "id": "_13",
+      "label": "Vrbovno - Selo",
+      "longitude": 20.2840683,
+      "latitude": 44.5411017,
+      "stop_code": "27362"
+    },
+    {
+      "id": "_14",
+      "label": "Vrbovno Lil. kuća",
+      "longitude": 20.277071,
+      "latitude": 44.540936,
+      "stop_code": "27368"
+    },
+    {
+      "id": "_15",
+      "label": "Vrbovno - Selo",
+      "longitude": 20.2841068,
+      "latitude": 44.5410624,
+      "stop_code": "27363"
+    },
+    {
+      "id": "_16",
+      "label": "Vrbovno - Kamenička",
+      "longitude": 20.288701,
+      "latitude": 44.541205,
+      "stop_code": "27361"
+    },
+    {
+      "id": "_17",
+      "label": "Vrbovno (4.vojvođanske)",
+      "longitude": 20.2984907288,
+      "latitude": 44.5352470682,
+      "stop_code": "27360"
+    },
+    {
+      "id": "_18",
+      "label": "Stepojevac",
+      "longitude": 20.2945661827,
+      "latitude": 44.5129989159,
+      "stop_code": "29268"
+    },
+    {
+      "id": "_19",
+      "label": "Put za Žel. st. Stepojevac",
+      "longitude": 20.2928143002,
+      "latitude": 44.4968047545,
+      "stop_code": "27588"
+    },
+    {
+      "id": "_20",
+      "label": "Veliki Crljeni - Matića kuća",
+      "longitude": 20.2912999073,
+      "latitude": 44.4887183942,
+      "stop_code": "27348"
+    },
+    {
+      "id": "_21",
+      "label": "Termoelektrana",
+      "longitude": 20.2899180796,
+      "latitude": 44.4805064454,
+      "stop_code": "27350"
+    },
+    {
+      "id": "_22",
+      "label": "Veliki Crljeni - Vaga",
+      "longitude": 20.290012954,
+      "latitude": 44.4770752138,
+      "stop_code": "27724"
+    },
+    {
+      "id": "_23",
+      "label": "Veliki crljeni - Dom",
+      "longitude": 20.2840488104,
+      "latitude": 44.4673963694,
+      "stop_code": "27354"
+    },
+    {
+      "id": "_24",
+      "label": "Vreoci - Vaga",
+      "longitude": 20.2824132276,
+      "latitude": 44.4528881768,
+      "stop_code": "29755"
+    },
+    {
+      "id": "_25",
+      "label": "Vreoci - Stara toplana",
+      "longitude": 20.2815353699,
+      "latitude": 44.4483640443,
+      "stop_code": "27376"
+    },
+    {
+      "id": "_26",
+      "label": "Vreoci - Dom",
+      "longitude": 20.2823367258,
+      "latitude": 44.4434397851,
+      "stop_code": "27374"
+    },
+    {
+      "id": "_27",
+      "label": "Vreoci - Sušara",
+      "longitude": 20.2796255601,
+      "latitude": 44.4341790673,
+      "stop_code": "27380"
+    },
+    {
+      "id": "_28",
+      "label": "Vreoci - Zavod",
+      "longitude": 20.2790811748,
+      "latitude": 44.4286475662,
+      "stop_code": "27423"
+    },
+    {
+      "id": "_29",
+      "label": "Peštan",
+      "longitude": 20.2771203938,
+      "latitude": 44.4204614892,
+      "stop_code": "27545"
+    },
+    {
+      "id": "_30",
+      "label": "Staklenik",
+      "longitude": 20.2715513503,
+      "latitude": 44.4133868287,
+      "stop_code": "27579"
+    },
+    {
+      "id": "_31",
+      "label": "Šopić (Milana Topalovića)",
+      "longitude": 20.264438,
+      "latitude": 44.40709,
+      "stop_code": "27580"
+    },
+    {
+      "id": "_32",
+      "label": "Šopić - Krivaja",
+      "longitude": 20.2565871435,
+      "latitude": 44.4020199963,
+      "stop_code": "27625"
+    },
+    {
+      "id": "_33",
+      "label": "Šopić - Dom",
+      "longitude": 20.252092538,
+      "latitude": 44.3923601276,
+      "stop_code": "27623"
+    },
+    {
+      "id": "_34",
+      "label": "Lazarevac - Rampa",
+      "longitude": 20.253844408,
+      "latitude": 44.3866537072,
+      "stop_code": "27466"
+    },
+    {
+      "id": "_35",
+      "label": "Lazarevac (centar)",
+      "longitude": 20.2594535951,
+      "latitude": 44.3803917215,
+      "stop_code": "27452"
+    },
+    {
+      "id": "_36",
+      "label": "Lazarevac AS",
+      "longitude": 20.2645948393,
+      "latitude": 44.3790981385,
+      "stop_code": "27468"
+    }
+  ]
+}

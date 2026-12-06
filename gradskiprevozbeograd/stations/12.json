@@ -2,77 +2,313 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Beograd centar",
-      "longitude": 20.4530933,
-      "latitude": 44.7932933
+      "label": "Omladinski stadion",
+      "longitude": 20.490265,
+      "latitude": 44.814082,
+      "stop_code": "20550"
     },
     {
       "id": "_2",
-      "label": "Novi Beograd",
-      "longitude": 20.417932662659,
-      "latitude": 44.8068305435762
+      "label": "Vatrogasna komanda",
+      "longitude": 20.487876,
+      "latitude": 44.811979,
+      "stop_code": "20077"
     },
     {
       "id": "_3",
-      "label": "Ruma",
-      "longitude": 19.8268830854998,
-      "latitude": 44.9896325260769
+      "label": "Novo groblje",
+      "longitude": 20.484683,
+      "latitude": 44.809761,
+      "stop_code": "20079"
     },
     {
       "id": "_4",
-      "label": "Šabac",
-      "longitude": 19.7037756834075,
-      "latitude": 44.7577210148603
+      "label": "Dalmatinska",
+      "longitude": 20.480414,
+      "latitude": 44.807063,
+      "stop_code": "20551"
     },
     {
       "id": "_5",
-      "label": "Loznica",
-      "longitude": 19.2162443983758,
-      "latitude": 44.5354235341763
+      "label": "Vukov spomenik",
+      "longitude": 20.477927,
+      "latitude": 44.805481,
+      "stop_code": "20063"
     },
     {
       "id": "_6",
-      "label": "Zvornik",
-      "longitude": 19.12135845,
-      "latitude": 44.4005443
+      "label": "Pravni fakultet",
+      "longitude": 20.470905,
+      "latitude": 44.807548,
+      "stop_code": "20109"
+    },
+    {
+      "id": "_7",
+      "label": "Tašmajdan",
+      "longitude": 20.466771,
+      "latitude": 44.808696,
+      "stop_code": "20111"
+    },
+    {
+      "id": "_8",
+      "label": "RK Beograđanka",
+      "longitude": 20.463736,
+      "latitude": 44.806186,
+      "stop_code": "20113"
+    },
+    {
+      "id": "_9",
+      "label": "Savski trg",
+      "longitude": 20.457282,
+      "latitude": 44.807624,
+      "stop_code": "20069"
+    },
+    {
+      "id": "_10",
+      "label": "Savski trg",
+      "longitude": 20.45513,
+      "latitude": 44.806882,
+      "stop_code": "20012"
+    },
+    {
+      "id": "_11",
+      "label": "Palata pravde",
+      "longitude": 20.452994,
+      "latitude": 44.804311,
+      "stop_code": "20014"
+    },
+    {
+      "id": "_12",
+      "label": "Mostar",
+      "longitude": 20.448546,
+      "latitude": 44.798616,
+      "stop_code": "20016"
+    },
+    {
+      "id": "_13",
+      "label": "Sajam",
+      "longitude": 20.442649,
+      "latitude": 44.796509,
+      "stop_code": "20018"
+    },
+    {
+      "id": "_14",
+      "label": "Ruska",
+      "longitude": 20.4382570088,
+      "latitude": 44.7952963094,
+      "stop_code": "20020"
+    },
+    {
+      "id": "_15",
+      "label": "Gospodarska mehana",
+      "longitude": 20.431189,
+      "latitude": 44.79373,
+      "stop_code": "20022"
+    },
+    {
+      "id": "_16",
+      "label": "Hipodrom",
+      "longitude": 20.423957,
+      "latitude": 44.78766,
+      "stop_code": "20177"
+    },
+    {
+      "id": "_17",
+      "label": "Šumarski fakultet",
+      "longitude": 20.421064,
+      "latitude": 44.783044,
+      "stop_code": "20179"
+    },
+    {
+      "id": "_18",
+      "label": "Škola Josif Pančić",
+      "longitude": 20.417185,
+      "latitude": 44.780991,
+      "stop_code": "20181"
+    },
+    {
+      "id": "_19",
+      "label": "Dom zdravlja",
+      "longitude": 20.4145009809,
+      "latitude": 44.7777267163,
+      "stop_code": "20183"
+    },
+    {
+      "id": "_20",
+      "label": "Kijevska",
+      "longitude": 20.413588,
+      "latitude": 44.775349,
+      "stop_code": "20185"
+    },
+    {
+      "id": "_21",
+      "label": "Trebevićka",
+      "longitude": 20.414137,
+      "latitude": 44.771236,
+      "stop_code": "20187"
+    },
+    {
+      "id": "_22",
+      "label": "Banovo brdo",
+      "longitude": 20.413747,
+      "latitude": 44.768022,
+      "stop_code": "20110"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Zvornik",
-      "longitude": 19.12135845,
-      "latitude": 44.4005443
+      "label": "Banovo brdo",
+      "longitude": 20.413467,
+      "latitude": 44.768601,
+      "stop_code": "20189"
     },
     {
       "id": "_2",
-      "label": "Loznica",
-      "longitude": 19.2162443983758,
-      "latitude": 44.5354235341763
+      "label": "Trebevićka",
+      "longitude": 20.414326,
+      "latitude": 44.771524,
+      "stop_code": "20188"
     },
     {
       "id": "_3",
-      "label": "Šabac",
-      "longitude": 19.7037756834075,
-      "latitude": 44.7577210148603
+      "label": "Kijevska",
+      "longitude": 20.4138221332,
+      "latitude": 44.775816381,
+      "stop_code": "20186"
     },
     {
       "id": "_4",
-      "label": "Ruma",
-      "longitude": 19.8268830854998,
-      "latitude": 44.9896325260769
+      "label": "Dom zdravlja",
+      "longitude": 20.415941,
+      "latitude": 44.779039,
+      "stop_code": "20184"
     },
     {
       "id": "_5",
-      "label": "Novi Beograd",
-      "longitude": 20.417932662659,
-      "latitude": 44.8068305435762
+      "label": "Škola Josif Pančić",
+      "longitude": 20.417828,
+      "latitude": 44.78154,
+      "stop_code": "20182"
     },
     {
       "id": "_6",
-      "label": "Beograd centar",
-      "longitude": 20.4530933,
-      "latitude": 44.7932933
+      "label": "Šumarski fakultet",
+      "longitude": 20.4226938871,
+      "latitude": 44.7834294073,
+      "stop_code": "20180"
+    },
+    {
+      "id": "_7",
+      "label": "Hipodrom",
+      "longitude": 20.424427,
+      "latitude": 44.787812,
+      "stop_code": "20178"
+    },
+    {
+      "id": "_8",
+      "label": "Gospodarska mehana",
+      "longitude": 20.431399,
+      "latitude": 44.793754,
+      "stop_code": "20023"
+    },
+    {
+      "id": "_9",
+      "label": "Ruska",
+      "longitude": 20.437785,
+      "latitude": 44.795119,
+      "stop_code": "20021"
+    },
+    {
+      "id": "_10",
+      "label": "Sajam",
+      "longitude": 20.442836,
+      "latitude": 44.79645,
+      "stop_code": "20019"
+    },
+    {
+      "id": "_11",
+      "label": "Mostar",
+      "longitude": 20.4488534,
+      "latitude": 44.7987781,
+      "stop_code": "20017"
+    },
+    {
+      "id": "_12",
+      "label": "Palata pravde",
+      "longitude": 20.453356,
+      "latitude": 44.804614,
+      "stop_code": "20015"
+    },
+    {
+      "id": "_13",
+      "label": "Savski trg",
+      "longitude": 20.4555010368,
+      "latitude": 44.807265449,
+      "stop_code": "20013"
+    },
+    {
+      "id": "_14",
+      "label": "Savski trg",
+      "longitude": 20.457834,
+      "latitude": 44.807172,
+      "stop_code": "20070"
+    },
+    {
+      "id": "_15",
+      "label": "RK Beograđanka",
+      "longitude": 20.464229,
+      "latitude": 44.806473,
+      "stop_code": "20114"
+    },
+    {
+      "id": "_16",
+      "label": "Tašmajdan",
+      "longitude": 20.4674696914,
+      "latitude": 44.8092728563,
+      "stop_code": "20112"
+    },
+    {
+      "id": "_17",
+      "label": "Pravni fakultet",
+      "longitude": 20.473268,
+      "latitude": 44.806329,
+      "stop_code": "20066"
+    },
+    {
+      "id": "_18",
+      "label": "Vukov spomenik",
+      "longitude": 20.478398,
+      "latitude": 44.805572,
+      "stop_code": "20064"
+    },
+    {
+      "id": "_19",
+      "label": "Dalmatinska",
+      "longitude": 20.480231,
+      "latitude": 44.806754,
+      "stop_code": "20553"
+    },
+    {
+      "id": "_20",
+      "label": "Novo groblje",
+      "longitude": 20.486763,
+      "latitude": 44.810889,
+      "stop_code": "20080"
+    },
+    {
+      "id": "_21",
+      "label": "Vatrogasna komanda",
+      "longitude": 20.489438,
+      "latitude": 44.813133,
+      "stop_code": "20078"
+    },
+    {
+      "id": "_22",
+      "label": "Omladinski stadion",
+      "longitude": 20.490999,
+      "latitude": 44.814525,
+      "stop_code": "20076"
     }
   ]
 }

@@ -2,137 +2,159 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Beograd centar",
-      "longitude": 20.4530933,
-      "latitude": 44.7932933
+      "label": "Birčaninova",
+      "longitude": 20.46552314,
+      "latitude": 44.8006854,
+      "stop_code": "20638"
     },
     {
       "id": "_2",
-      "label": "Novi Beograd",
-      "longitude": 20.417932662659,
-      "latitude": 44.8068305435762
+      "label": "Karađorđev park",
+      "longitude": 20.465223,
+      "latitude": 44.79692,
+      "stop_code": "20148"
     },
     {
       "id": "_3",
-      "label": "Tošin bunar",
-      "longitude": 20.3945583,
-      "latitude": 44.8178583
+      "label": "Južni bulevar",
+      "longitude": 20.4685989896,
+      "latitude": 44.7913664184,
+      "stop_code": "20390"
     },
     {
       "id": "_4",
-      "label": "Zemun",
-      "longitude": 20.3719943291078,
-      "latitude": 44.8367340119744
+      "label": "Stratimirovićeva",
+      "longitude": 20.475628,
+      "latitude": 44.787884,
+      "stop_code": "20389"
     },
     {
       "id": "_5",
-      "label": "Zemunsko polje",
-      "longitude": 20.33475,
-      "latitude": 44.857585
+      "label": "Dušanovac (pošta)",
+      "longitude": 20.479963,
+      "latitude": 44.786401,
+      "stop_code": "20386"
     },
     {
       "id": "_6",
-      "label": "Batajnica",
-      "longitude": 20.2718085874391,
-      "latitude": 44.898998604568
+      "label": "Miška Jovanovića",
+      "longitude": 20.481833,
+      "latitude": 44.782719,
+      "stop_code": "20587"
     },
     {
       "id": "_7",
-      "label": "Nova Pazova",
-      "longitude": 20.2102416406834,
-      "latitude": 44.9377081072789
+      "label": "Peke Pavlovića",
+      "longitude": 20.4863204644,
+      "latitude": 44.7808992251,
+      "stop_code": "20589"
     },
     {
       "id": "_8",
-      "label": "Stara Pazova",
-      "longitude": 20.1385478089977,
-      "latitude": 44.9856075698587
+      "label": "Katarine Ivanović",
+      "longitude": 20.489803,
+      "latitude": 44.77832,
+      "stop_code": "20644"
     },
     {
       "id": "_9",
-      "label": "Inđija",
-      "longitude": 20.0920541579055,
-      "latitude": 45.0487468008111
+      "label": "Umljenovićeva",
+      "longitude": 20.493847,
+      "latitude": 44.776993,
+      "stop_code": "20646"
     },
     {
       "id": "_10",
-      "label": "Beška",
-      "longitude": 20.0410790027072,
-      "latitude": 45.1404593131875
-    },
-    {
-      "id": "_11",
-      "label": "Sremski Karlovci",
-      "longitude": 19.9297017713355,
-      "latitude": 45.2076445560713
-    },
-    {
-      "id": "_12",
-      "label": "Petrovaradin",
-      "longitude": 19.887838647445,
-      "latitude": 45.2404328295022
-    },
-    {
-      "id": "_13",
-      "label": "Novi Sad",
-      "longitude": 19.829457922725,
-      "latitude": 45.265524364363
+      "label": "Medaković 2",
+      "longitude": 20.497456,
+      "latitude": 44.775364,
+      "stop_code": "20648"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Beograd centar",
-      "longitude": 20.4530933,
-      "latitude": 44.7932933
+      "label": "Medaković 2",
+      "longitude": 20.4980086621,
+      "latitude": 44.775149695,
+      "stop_code": "20649"
     },
     {
       "id": "_2",
-      "label": "Novi Beograd",
-      "longitude": 20.417932662659,
-      "latitude": 44.8068305435762
+      "label": "Umljenovićeva",
+      "longitude": 20.493807,
+      "latitude": 44.777562,
+      "stop_code": "20647"
     },
     {
       "id": "_3",
-      "label": "Batajnica",
-      "longitude": 20.2718085874391,
-      "latitude": 44.898998604568
+      "label": "Katarine Ivanović",
+      "longitude": 20.489218,
+      "latitude": 44.778606,
+      "stop_code": "20645"
     },
     {
       "id": "_4",
-      "label": "Nova Pazova",
-      "longitude": 20.2102416406834,
-      "latitude": 44.9377081072789
+      "label": "Peke Pavlovića",
+      "longitude": 20.4859098706,
+      "latitude": 44.7810975941,
+      "stop_code": "20590"
     },
     {
       "id": "_5",
-      "label": "Stara Pazova",
-      "longitude": 20.1385478089977,
-      "latitude": 44.9856075698587
+      "label": "Miška Jovanovića",
+      "longitude": 20.482361,
+      "latitude": 44.78246,
+      "stop_code": "20588"
     },
     {
       "id": "_6",
-      "label": "Inđija",
-      "longitude": 20.0920541579055,
-      "latitude": 45.0487468008111
+      "label": "Dušanovac (pošta)",
+      "longitude": 20.481396,
+      "latitude": 44.785993,
+      "stop_code": "20643"
     },
     {
       "id": "_7",
-      "label": "Beška",
-      "longitude": 20.0410790027072,
-      "latitude": 45.1404593131875
+      "label": "GO Voždovac",
+      "longitude": 20.478204,
+      "latitude": 44.787232,
+      "stop_code": "20642"
     },
     {
       "id": "_8",
-      "label": "Sremski Karlovci",
-      "longitude": 19.9297017713355,
-      "latitude": 45.2076445560713
+      "label": "Stratimirovićeva",
+      "longitude": 20.472073,
+      "latitude": 44.789464,
+      "stop_code": "20641"
     },
     {
       "id": "_9",
-      "label": "Novi Sad",
-      "longitude": 19.829457922725,
-      "latitude": 45.265524364363
+      "label": "Južni bulevar",
+      "longitude": 20.469907,
+      "latitude": 44.790657,
+      "stop_code": "20640"
+    },
+    {
+      "id": "_10",
+      "label": "Franše DEperea",
+      "longitude": 20.4667019669,
+      "latitude": 44.7928012933,
+      "stop_code": "20639"
+    },
+    {
+      "id": "_11",
+      "label": "Karađorđev park",
+      "longitude": 20.465748,
+      "latitude": 44.798342,
+      "stop_code": "20149"
+    },
+    {
+      "id": "_12",
+      "label": "Trg Slavija (Bulevar oslobođenja)",
+      "longitude": 20.466265,
+      "latitude": 44.801366,
+      "stop_code": "20147"
     }
   ]
 }

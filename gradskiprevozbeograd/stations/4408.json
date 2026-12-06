@@ -1,0 +1,258 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Sopot AS",
+      "longitude": 20.5771405162,
+      "latitude": 44.5224768498,
+      "stop_code": "27093"
+    },
+    {
+      "id": "_2",
+      "label": "Sopot (spomenik)",
+      "longitude": 20.574495,
+      "latitude": 44.520173,
+      "stop_code": "28540"
+    },
+    {
+      "id": "_3",
+      "label": "Sopot - Izlaz",
+      "longitude": 20.5698183295,
+      "latitude": 44.514789611,
+      "stop_code": "27227"
+    },
+    {
+      "id": "_4",
+      "label": "Nemenikuće - Naselje",
+      "longitude": 20.5680280263,
+      "latitude": 44.5073342184,
+      "stop_code": "27118"
+    },
+    {
+      "id": "_5",
+      "label": "Nemenikuće - Jekića kuće",
+      "longitude": 20.5598370846,
+      "latitude": 44.5020841245,
+      "stop_code": "27085"
+    },
+    {
+      "id": "_6",
+      "label": "Nemenikuće - Škola",
+      "longitude": 20.564145,
+      "latitude": 44.4962633,
+      "stop_code": "27120"
+    },
+    {
+      "id": "_7",
+      "label": "Nemenikuće - prodavnica",
+      "longitude": 20.5639253645,
+      "latitude": 44.4911920943,
+      "stop_code": "27137"
+    },
+    {
+      "id": "_8",
+      "label": "Tresije - Raskrsnica",
+      "longitude": 20.5602233,
+      "latitude": 44.4847267,
+      "stop_code": "27999"
+    },
+    {
+      "id": "_9",
+      "label": "Sarići",
+      "longitude": 20.554381108,
+      "latitude": 44.4780382762,
+      "stop_code": "27210"
+    },
+    {
+      "id": "_10",
+      "label": "Jaranovići",
+      "longitude": 20.5449383375,
+      "latitude": 44.4763924683,
+      "stop_code": "27209"
+    },
+    {
+      "id": "_11",
+      "label": "Mišići",
+      "longitude": 20.5330593981,
+      "latitude": 44.4718926215,
+      "stop_code": "27106"
+    },
+    {
+      "id": "_12",
+      "label": "Rogača - Most",
+      "longitude": 20.5277314767,
+      "latitude": 44.4675906014,
+      "stop_code": "27197"
+    },
+    {
+      "id": "_13",
+      "label": "Rogača - Okretnica",
+      "longitude": 20.5204143356,
+      "latitude": 44.4611936409,
+      "stop_code": "27201"
+    },
+    {
+      "id": "_14",
+      "label": "Kandića kuće",
+      "longitude": 20.5182085798,
+      "latitude": 44.4554810039,
+      "stop_code": "27205"
+    },
+    {
+      "id": "_15",
+      "label": "Kandića ćuprija",
+      "longitude": 20.5162015742,
+      "latitude": 44.4485075596,
+      "stop_code": "27195"
+    },
+    {
+      "id": "_16",
+      "label": "Reonski put",
+      "longitude": 20.5206008895,
+      "latitude": 44.441759895,
+      "stop_code": "27193"
+    },
+    {
+      "id": "_17",
+      "label": "Jaranovića ćuprija",
+      "longitude": 20.5189140822,
+      "latitude": 44.4292098402,
+      "stop_code": "27083"
+    },
+    {
+      "id": "_18",
+      "label": "Rogača (Mala ćuprija)",
+      "longitude": 20.517572316,
+      "latitude": 44.4244513228,
+      "stop_code": "27203"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Rogača (Mala ćuprija)",
+      "longitude": 20.5176283386,
+      "latitude": 44.4244860398,
+      "stop_code": "27204"
+    },
+    {
+      "id": "_2",
+      "label": "Jaranovića ćuprija",
+      "longitude": 20.5191491399,
+      "latitude": 44.4294565804,
+      "stop_code": "27084"
+    },
+    {
+      "id": "_3",
+      "label": "Reonski put",
+      "longitude": 20.5207817,
+      "latitude": 44.4417183,
+      "stop_code": "27194"
+    },
+    {
+      "id": "_4",
+      "label": "Kandića ćuprija",
+      "longitude": 20.5162301546,
+      "latitude": 44.4485783989,
+      "stop_code": "27196"
+    },
+    {
+      "id": "_5",
+      "label": "Kandića kuće",
+      "longitude": 20.5180942418,
+      "latitude": 44.4553037104,
+      "stop_code": "27206"
+    },
+    {
+      "id": "_6",
+      "label": "Rogača - Okretnica",
+      "longitude": 20.5203685595,
+      "latitude": 44.4612277995,
+      "stop_code": "27202"
+    },
+    {
+      "id": "_7",
+      "label": "Rogača - Most",
+      "longitude": 20.5278399865,
+      "latitude": 44.4676128137,
+      "stop_code": "27198"
+    },
+    {
+      "id": "_8",
+      "label": "Mišići",
+      "longitude": 20.5336963466,
+      "latitude": 44.472023732,
+      "stop_code": "27107"
+    },
+    {
+      "id": "_9",
+      "label": "Jaranovići",
+      "longitude": 20.5457424429,
+      "latitude": 44.4765699756,
+      "stop_code": "27212"
+    },
+    {
+      "id": "_10",
+      "label": "Sarići",
+      "longitude": 20.5545542509,
+      "latitude": 44.4779754293,
+      "stop_code": "27211"
+    },
+    {
+      "id": "_11",
+      "label": "Tresije - Raskrsnica",
+      "longitude": 20.5608041644,
+      "latitude": 44.4849762271,
+      "stop_code": "27257"
+    },
+    {
+      "id": "_12",
+      "label": "Nemenikuće - prodavnica",
+      "longitude": 20.5637404957,
+      "latitude": 44.4907417322,
+      "stop_code": "27142"
+    },
+    {
+      "id": "_13",
+      "label": "Nemenikuće - Škola",
+      "longitude": 20.5640667,
+      "latitude": 44.49643,
+      "stop_code": "27121"
+    },
+    {
+      "id": "_14",
+      "label": "Nemenikuće - Jekića kuće",
+      "longitude": 20.5599688307,
+      "latitude": 44.5020723479,
+      "stop_code": "27086"
+    },
+    {
+      "id": "_15",
+      "label": "Nemenikuće - Naselje",
+      "longitude": 20.5680447374,
+      "latitude": 44.5072219559,
+      "stop_code": "27119"
+    },
+    {
+      "id": "_16",
+      "label": "Sopot - Izlaz",
+      "longitude": 20.570059251,
+      "latitude": 44.5147053605,
+      "stop_code": "27228"
+    },
+    {
+      "id": "_17",
+      "label": "Sopot (spomenik)",
+      "longitude": 20.574714,
+      "latitude": 44.519499,
+      "stop_code": "28541"
+    },
+    {
+      "id": "_18",
+      "label": "Sopot AS",
+      "longitude": 20.5768761982,
+      "latitude": 44.5223363651,
+      "stop_code": "27094"
+    }
+  ]
+}

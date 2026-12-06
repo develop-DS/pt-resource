@@ -1,0 +1,433 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Trg Republike",
+      "longitude": 20.45983,
+      "latitude": 44.817026,
+      "stop_code": "20193"
+    },
+    {
+      "id": "_2",
+      "label": "Zeleni venac",
+      "longitude": 20.4569,
+      "latitude": 44.814505,
+      "stop_code": "20359"
+    },
+    {
+      "id": "_3",
+      "label": "Brankov most",
+      "longitude": 20.452052,
+      "latitude": 44.815175,
+      "stop_code": "20361"
+    },
+    {
+      "id": "_4",
+      "label": "Blok 21",
+      "longitude": 20.433532,
+      "latitude": 44.813701,
+      "stop_code": "20118"
+    },
+    {
+      "id": "_5",
+      "label": "Milentija Popovića",
+      "longitude": 20.429028,
+      "latitude": 44.812863,
+      "stop_code": "20301"
+    },
+    {
+      "id": "_6",
+      "label": "Antifašističke borbe",
+      "longitude": 20.424588,
+      "latitude": 44.814901,
+      "stop_code": "20332"
+    },
+    {
+      "id": "_7",
+      "label": "Beogradska arena",
+      "longitude": 20.420391,
+      "latitude": 44.816824,
+      "stop_code": "20376"
+    },
+    {
+      "id": "_8",
+      "label": "Bulevar umetnosti",
+      "longitude": 20.413514,
+      "latitude": 44.819962,
+      "stop_code": "20707"
+    },
+    {
+      "id": "_9",
+      "label": "Narodnih heroja",
+      "longitude": 20.4054341693,
+      "latitude": 44.8236612503,
+      "stop_code": "21987"
+    },
+    {
+      "id": "_10",
+      "label": "Studentski grad",
+      "longitude": 20.395702,
+      "latitude": 44.827019,
+      "stop_code": "21182"
+    },
+    {
+      "id": "_11",
+      "label": "Stojana Aralice",
+      "longitude": 20.388504,
+      "latitude": 44.822745,
+      "stop_code": "21185"
+    },
+    {
+      "id": "_12",
+      "label": "Nikole Dobrovića",
+      "longitude": 20.384607,
+      "latitude": 44.818881,
+      "stop_code": "21202"
+    },
+    {
+      "id": "_13",
+      "label": "Dr Huga Klajna",
+      "longitude": 20.381133,
+      "latitude": 44.819918,
+      "stop_code": "21189"
+    },
+    {
+      "id": "_14",
+      "label": "Peđe Milosavljevića",
+      "longitude": 20.377224,
+      "latitude": 44.818248,
+      "stop_code": "22096"
+    },
+    {
+      "id": "_15",
+      "label": "Ljubinke Bobić",
+      "longitude": 20.373452,
+      "latitude": 44.814388,
+      "stop_code": "22098"
+    },
+    {
+      "id": "_16",
+      "label": "Marka Ristića",
+      "longitude": 20.370303,
+      "latitude": 44.811981,
+      "stop_code": "22100"
+    },
+    {
+      "id": "_17",
+      "label": "Milana Vujaklije",
+      "longitude": 20.367528,
+      "latitude": 44.81009,
+      "stop_code": "22101"
+    },
+    {
+      "id": "_18",
+      "label": "Magelanova",
+      "longitude": 20.364565,
+      "latitude": 44.808414,
+      "stop_code": "22107"
+    },
+    {
+      "id": "_19",
+      "label": "Nedeljka Gvozdenovića",
+      "longitude": 20.359679,
+      "latitude": 44.807725,
+      "stop_code": "21141"
+    },
+    {
+      "id": "_20",
+      "label": "Biodekor",
+      "longitude": 20.352059,
+      "latitude": 44.80634,
+      "stop_code": "21042"
+    },
+    {
+      "id": "_21",
+      "label": "Ledine",
+      "longitude": 20.348406,
+      "latitude": 44.805198,
+      "stop_code": "21756"
+    },
+    {
+      "id": "_22",
+      "label": "SC Mladost",
+      "longitude": 20.340308,
+      "latitude": 44.802767,
+      "stop_code": "22538"
+    },
+    {
+      "id": "_23",
+      "label": "Vila Mara",
+      "longitude": 20.335385,
+      "latitude": 44.801251,
+      "stop_code": "21758"
+    },
+    {
+      "id": "_24",
+      "label": "Novo naselje",
+      "longitude": 20.329634,
+      "latitude": 44.799986,
+      "stop_code": "21953"
+    },
+    {
+      "id": "_25",
+      "label": "Vikend naselje",
+      "longitude": 20.3247244025,
+      "latitude": 44.7992455125,
+      "stop_code": "21760"
+    },
+    {
+      "id": "_26",
+      "label": "JAT Tehnika",
+      "longitude": 20.291399,
+      "latitude": 44.813743,
+      "stop_code": "22735"
+    },
+    {
+      "id": "_27",
+      "label": "Robni terminal",
+      "longitude": 20.288568,
+      "latitude": 44.816948,
+      "stop_code": "21032"
+    },
+    {
+      "id": "_28",
+      "label": "Aerodrom Nikola Tesla (polasci)",
+      "longitude": 20.2910514405,
+      "latitude": 44.8199455015,
+      "stop_code": "21045"
+    },
+    {
+      "id": "_29",
+      "label": "Aerodrom Nikola Tesla (dolasci)",
+      "longitude": 20.2903080225,
+      "latitude": 44.8203982299,
+      "stop_code": "22303"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Aerodrom Nikola Tesla (dolasci)",
+      "longitude": 20.2903080225,
+      "latitude": 44.8203982299,
+      "stop_code": "22303"
+    },
+    {
+      "id": "_2",
+      "label": "Robni terminal",
+      "longitude": 20.288063,
+      "latitude": 44.816606,
+      "stop_code": "21082"
+    },
+    {
+      "id": "_3",
+      "label": "JAT Tehnika",
+      "longitude": 20.293902,
+      "latitude": 44.811732,
+      "stop_code": "22736"
+    },
+    {
+      "id": "_4",
+      "label": "Vikend naselje",
+      "longitude": 20.325353,
+      "latitude": 44.799261,
+      "stop_code": "21761"
+    },
+    {
+      "id": "_5",
+      "label": "Novo naselje",
+      "longitude": 20.330592311,
+      "latitude": 44.7999960937,
+      "stop_code": "21954"
+    },
+    {
+      "id": "_6",
+      "label": "Vila Mara",
+      "longitude": 20.334236,
+      "latitude": 44.800747,
+      "stop_code": "21759"
+    },
+    {
+      "id": "_7",
+      "label": "SC Mladost",
+      "longitude": 20.342069,
+      "latitude": 44.803125,
+      "stop_code": "22539"
+    },
+    {
+      "id": "_8",
+      "label": "Ledine",
+      "longitude": 20.348774,
+      "latitude": 44.805166,
+      "stop_code": "21757"
+    },
+    {
+      "id": "_9",
+      "label": "Biodekor",
+      "longitude": 20.353628,
+      "latitude": 44.806684,
+      "stop_code": "22290"
+    },
+    {
+      "id": "_10",
+      "label": "Nedeljka Gvozdenovića",
+      "longitude": 20.362218,
+      "latitude": 44.80747,
+      "stop_code": "20605"
+    },
+    {
+      "id": "_11",
+      "label": "Magelanova",
+      "longitude": 20.365622,
+      "latitude": 44.808772,
+      "stop_code": "22193"
+    },
+    {
+      "id": "_12",
+      "label": "Milana Vujaklije",
+      "longitude": 20.368521,
+      "latitude": 44.810548,
+      "stop_code": "22281"
+    },
+    {
+      "id": "_13",
+      "label": "Marka Ristića",
+      "longitude": 20.371397,
+      "latitude": 44.812574,
+      "stop_code": "22099"
+    },
+    {
+      "id": "_14",
+      "label": "Ljubinke Bobić",
+      "longitude": 20.374706,
+      "latitude": 44.815365,
+      "stop_code": "22097"
+    },
+    {
+      "id": "_15",
+      "label": "Peđe Milosavljevića",
+      "longitude": 20.377032,
+      "latitude": 44.817855,
+      "stop_code": "20225"
+    },
+    {
+      "id": "_16",
+      "label": "Dr Huga Klajna",
+      "longitude": 20.379705,
+      "latitude": 44.820003,
+      "stop_code": "21190"
+    },
+    {
+      "id": "_17",
+      "label": "Marka Čelebonovića",
+      "longitude": 20.382968,
+      "latitude": 44.819167,
+      "stop_code": "21996"
+    },
+    {
+      "id": "_18",
+      "label": "Nikole Dobrovića",
+      "longitude": 20.386004,
+      "latitude": 44.819126,
+      "stop_code": "21188"
+    },
+    {
+      "id": "_19",
+      "label": "Stojana Aralice",
+      "longitude": 20.388241,
+      "latitude": 44.822095,
+      "stop_code": "21186"
+    },
+    {
+      "id": "_20",
+      "label": "SC 11. april",
+      "longitude": 20.395776,
+      "latitude": 44.826874,
+      "stop_code": "21184"
+    },
+    {
+      "id": "_21",
+      "label": "Studentski grad",
+      "longitude": 20.399217,
+      "latitude": 44.826233,
+      "stop_code": "21119"
+    },
+    {
+      "id": "_22",
+      "label": "Uprava carina",
+      "longitude": 20.4049094,
+      "latitude": 44.8237559,
+      "stop_code": "23219"
+    },
+    {
+      "id": "_23",
+      "label": "Narodnih heroja",
+      "longitude": 20.40699,
+      "latitude": 44.822514,
+      "stop_code": "21985"
+    },
+    {
+      "id": "_24",
+      "label": "Crkva Svetog Dimitrija",
+      "longitude": 20.411688,
+      "latitude": 44.820361,
+      "stop_code": "21993"
+    },
+    {
+      "id": "_25",
+      "label": "Bulevar umetnosti",
+      "longitude": 20.415483,
+      "latitude": 44.818606,
+      "stop_code": "20435"
+    },
+    {
+      "id": "_26",
+      "label": "Beogradska arena",
+      "longitude": 20.421683,
+      "latitude": 44.815752,
+      "stop_code": "20434"
+    },
+    {
+      "id": "_27",
+      "label": "Antifašističke borbe",
+      "longitude": 20.425891,
+      "latitude": 44.813818,
+      "stop_code": "20375"
+    },
+    {
+      "id": "_28",
+      "label": "Milentija Popovića",
+      "longitude": 20.430604,
+      "latitude": 44.811638,
+      "stop_code": "20302"
+    },
+    {
+      "id": "_29",
+      "label": "Blok 21",
+      "longitude": 20.434056549,
+      "latitude": 44.8138395517,
+      "stop_code": "20119"
+    },
+    {
+      "id": "_30",
+      "label": "Brankov most",
+      "longitude": 20.452724,
+      "latitude": 44.815007,
+      "stop_code": "20298"
+    },
+    {
+      "id": "_31",
+      "label": "Zeleni venac",
+      "longitude": 20.456928,
+      "latitude": 44.814294,
+      "stop_code": "20360"
+    },
+    {
+      "id": "_32",
+      "label": "Trg Republike",
+      "longitude": 20.461068,
+      "latitude": 44.816289,
+      "stop_code": "20702"
+    }
+  ]
+}

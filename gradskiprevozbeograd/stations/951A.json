@@ -1,0 +1,209 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Obrenovac AS",
+      "longitude": 20.1980820281,
+      "latitude": 44.656226339,
+      "stop_code": "29086"
+    },
+    {
+      "id": "_2",
+      "label": "Cara Lazara",
+      "longitude": 20.1890833,
+      "latitude": 44.6481917,
+      "stop_code": "29081"
+    },
+    {
+      "id": "_3",
+      "label": "Filipovića kraj",
+      "longitude": 20.184765,
+      "latitude": 44.644315,
+      "stop_code": "29246"
+    },
+    {
+      "id": "_4",
+      "label": "Cveja puškara",
+      "longitude": 20.1823533,
+      "latitude": 44.6361667,
+      "stop_code": "29250"
+    },
+    {
+      "id": "_5",
+      "label": "Zvečka - Čivija",
+      "longitude": 20.1785383,
+      "latitude": 44.6280066,
+      "stop_code": "29255"
+    },
+    {
+      "id": "_6",
+      "label": "Zvečka - rampa",
+      "longitude": 20.1732286534,
+      "latitude": 44.6223490272,
+      "stop_code": "28935"
+    },
+    {
+      "id": "_7",
+      "label": "Pavići srednji kraj",
+      "longitude": 20.163225,
+      "latitude": 44.61443,
+      "stop_code": "29110"
+    },
+    {
+      "id": "_8",
+      "label": "Veliko polje - Stara pruga",
+      "longitude": 20.16766,
+      "latitude": 44.6090867,
+      "stop_code": "28814"
+    },
+    {
+      "id": "_9",
+      "label": "Veliko polje - Stepići srednji kraj",
+      "longitude": 20.1737433,
+      "latitude": 44.602035,
+      "stop_code": "28816"
+    },
+    {
+      "id": "_10",
+      "label": "Veliko polje - Igralište",
+      "longitude": 20.1757367,
+      "latitude": 44.5951683,
+      "stop_code": "28808"
+    },
+    {
+      "id": "_11",
+      "label": "Veliko polje - Stanobara",
+      "longitude": 20.178995,
+      "latitude": 44.5893117,
+      "stop_code": "28812"
+    },
+    {
+      "id": "_12",
+      "label": "Veliko polje - Živinarska farma",
+      "longitude": 20.1728433,
+      "latitude": 44.5833567,
+      "stop_code": "28818"
+    },
+    {
+      "id": "_13",
+      "label": "Veliko polje - Dalekovod",
+      "longitude": 20.1745260344,
+      "latitude": 44.5753191606,
+      "stop_code": "28806"
+    },
+    {
+      "id": "_14",
+      "label": "Veliko polje - Stamenića kraj - Okretnica",
+      "longitude": 20.1778445982,
+      "latitude": 44.5720889866,
+      "stop_code": "28810"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Veliko polje - Stamenića kraj - Okretnica",
+      "longitude": 20.1779733,
+      "latitude": 44.5719817,
+      "stop_code": "28811"
+    },
+    {
+      "id": "_2",
+      "label": "Veliko polje - Dalekovod",
+      "longitude": 20.1745257365,
+      "latitude": 44.5753826779,
+      "stop_code": "28807"
+    },
+    {
+      "id": "_3",
+      "label": "Veliko polje - Živinarska farma",
+      "longitude": 20.1729417,
+      "latitude": 44.582985,
+      "stop_code": "28819"
+    },
+    {
+      "id": "_4",
+      "label": "Veliko polje - Stanobara",
+      "longitude": 20.1788683,
+      "latitude": 44.5893617,
+      "stop_code": "28813"
+    },
+    {
+      "id": "_5",
+      "label": "Veliko polje - Igralište",
+      "longitude": 20.175765,
+      "latitude": 44.5948983,
+      "stop_code": "28809"
+    },
+    {
+      "id": "_6",
+      "label": "Veliko polje - Stepići srednji kraj",
+      "longitude": 20.1738883,
+      "latitude": 44.6020017,
+      "stop_code": "28817"
+    },
+    {
+      "id": "_7",
+      "label": "Veliko polje - Stara pruga",
+      "longitude": 20.1676483,
+      "latitude": 44.6092567,
+      "stop_code": "28815"
+    },
+    {
+      "id": "_8",
+      "label": "Pavići srednji kraj",
+      "longitude": 20.163225,
+      "latitude": 44.614475,
+      "stop_code": "29111"
+    },
+    {
+      "id": "_9",
+      "label": "Zvečka - rampa",
+      "longitude": 20.1743476822,
+      "latitude": 44.6232008912,
+      "stop_code": "28936"
+    },
+    {
+      "id": "_10",
+      "label": "Zvečka - Čivija",
+      "longitude": 20.1791574288,
+      "latitude": 44.6286744823,
+      "stop_code": "29256"
+    },
+    {
+      "id": "_11",
+      "label": "Cveja puškara",
+      "longitude": 20.182227587,
+      "latitude": 44.635314001,
+      "stop_code": "29251"
+    },
+    {
+      "id": "_12",
+      "label": "Filipovića kraj",
+      "longitude": 20.1860181632,
+      "latitude": 44.6451497335,
+      "stop_code": "29247"
+    },
+    {
+      "id": "_13",
+      "label": "Cara Lazara",
+      "longitude": 20.1891742509,
+      "latitude": 44.6480795527,
+      "stop_code": "29082"
+    },
+    {
+      "id": "_14",
+      "label": "Stočna pijaca",
+      "longitude": 20.1913741875,
+      "latitude": 44.649685718,
+      "stop_code": "29193"
+    },
+    {
+      "id": "_15",
+      "label": "Obrenovac AS",
+      "longitude": 20.1957961137,
+      "latitude": 44.6552555931,
+      "stop_code": "29087"
+    }
+  ]
+}

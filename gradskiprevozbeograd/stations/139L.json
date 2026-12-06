@@ -1,0 +1,104 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Lazarevac AS",
+      "longitude": 20.2644309822,
+      "latitude": 44.3791319545,
+      "stop_code": "27467"
+    },
+    {
+      "id": "_2",
+      "label": "Lazarevac (centar)",
+      "longitude": 20.2594119184,
+      "latitude": 44.380584447,
+      "stop_code": "27451"
+    },
+    {
+      "id": "_3",
+      "label": "Lazarevac - Ineks",
+      "longitude": 20.2493901914,
+      "latitude": 44.3848161824,
+      "stop_code": "27459"
+    },
+    {
+      "id": "_4",
+      "label": "Petka I",
+      "longitude": 20.2418147669,
+      "latitude": 44.3793915527,
+      "stop_code": "27542"
+    },
+    {
+      "id": "_5",
+      "label": "Petka - Dom",
+      "longitude": 20.2318513558,
+      "latitude": 44.3737762306,
+      "stop_code": "27536"
+    },
+    {
+      "id": "_6",
+      "label": "Petka II",
+      "longitude": 20.2191732165,
+      "latitude": 44.3702610162,
+      "stop_code": "27540"
+    },
+    {
+      "id": "_7",
+      "label": "Petka - Magistrala",
+      "longitude": 20.2131136644,
+      "latitude": 44.3693237497,
+      "stop_code": "27538"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Petka - Magistrala",
+      "longitude": 20.2114757288,
+      "latitude": 44.3691308262,
+      "stop_code": "27539"
+    },
+    {
+      "id": "_2",
+      "label": "Petka II",
+      "longitude": 20.2197127344,
+      "latitude": 44.3702706774,
+      "stop_code": "27541"
+    },
+    {
+      "id": "_3",
+      "label": "Petka - Dom",
+      "longitude": 20.2321132209,
+      "latitude": 44.3737758928,
+      "stop_code": "27537"
+    },
+    {
+      "id": "_4",
+      "label": "Petka I",
+      "longitude": 20.2414608307,
+      "latitude": 44.3789223221,
+      "stop_code": "27543"
+    },
+    {
+      "id": "_5",
+      "label": "Lazarevac - Ineks",
+      "longitude": 20.249183727,
+      "latitude": 44.384583959,
+      "stop_code": "27460"
+    },
+    {
+      "id": "_6",
+      "label": "Lazarevac (centar)",
+      "longitude": 20.2594535951,
+      "latitude": 44.3803917215,
+      "stop_code": "27452"
+    },
+    {
+      "id": "_7",
+      "label": "Lazarevac AS",
+      "longitude": 20.2645948393,
+      "latitude": 44.3790981385,
+      "stop_code": "27468"
+    }
+  ]
+}

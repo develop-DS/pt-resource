@@ -3,136 +3,165 @@
     {
       "id": "_1",
       "label": "Put za Institut",
-      "longitude": 20.5643554081088,
-      "latitude": 44.7645425089661
+      "longitude": 20.564354,
+      "latitude": 44.764518,
+      "stop_code": "21440"
     },
     {
       "id": "_2",
       "label": "Filipa Kljajića",
-      "longitude": 20.5660517531518,
-      "latitude": 44.7623620261194
+      "longitude": 20.566197,
+      "latitude": 44.762216,
+      "stop_code": "21442"
     },
     {
       "id": "_3",
       "label": "Stara Kaluđerica",
-      "longitude": 20.5696466787473,
-      "latitude": 44.7592994837846
+      "longitude": 20.569673,
+      "latitude": 44.759269,
+      "stop_code": "21444"
     },
     {
       "id": "_4",
       "label": "Vojina Jugovića",
-      "longitude": 20.5720828537665,
-      "latitude": 44.7562559155684
+      "longitude": 20.571,
+      "latitude": 44.756127,
+      "stop_code": "23128"
     },
     {
       "id": "_5",
       "label": "Cerska",
-      "longitude": 20.5690480273616,
-      "latitude": 44.7550161242273
+      "longitude": 20.569194,
+      "latitude": 44.754706,
+      "stop_code": "23129"
     },
     {
       "id": "_6",
-      "label": "Rifata Burdževića",
-      "longitude": 20.5632106043754,
-      "latitude": 44.753621636117
+      "label": "Meše Selimovića",
+      "longitude": 20.568774,
+      "latitude": 44.753171,
+      "stop_code": "23130"
     },
     {
       "id": "_7",
-      "label": "Dragoljuba Stojanovića",
-      "longitude": 20.5612913614846,
-      "latitude": 44.7535513250591
+      "label": "Rifata Burdževića",
+      "longitude": 20.564137,
+      "latitude": 44.753508,
+      "stop_code": "23131"
     },
     {
       "id": "_8",
-      "label": "Isidora Blagojevića",
-      "longitude": 20.5559715548546,
-      "latitude": 44.7523933323259
+      "label": "Dragoljuba Stojanovića",
+      "longitude": 20.561165,
+      "latitude": 44.753198,
+      "stop_code": "23132"
     },
     {
       "id": "_9",
-      "label": "Kaluđerica (centar)",
-      "longitude": 20.5540479517725,
-      "latitude": 44.7532300442541
+      "label": "Isidora Blagojevića",
+      "longitude": 20.555943,
+      "latitude": 44.752363,
+      "stop_code": "21594"
     },
     {
       "id": "_10",
-      "label": "Radisava Ignjatovića",
-      "longitude": 20.5523748558401,
-      "latitude": 44.7566361902494
+      "label": "Kaluđerica (centar)",
+      "longitude": 20.5540316823,
+      "latitude": 44.7532306456,
+      "stop_code": "21592"
     },
     {
       "id": "_11",
+      "label": "Radisava Ignjatovića",
+      "longitude": 20.552268311,
+      "latitude": 44.7567161359,
+      "stop_code": "21590"
+    },
+    {
+      "id": "_12",
       "label": "Kaluđerica (Višnjićeva)",
-      "longitude": 20.5532699373546,
-      "latitude": 44.7553743293723
+      "longitude": 20.552934,
+      "latitude": 44.755226,
+      "stop_code": "23133"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Kaluđerica (Višnjićeva)",
-      "longitude": 20.5532699373546,
-      "latitude": 44.7553743293723
+      "longitude": 20.552934,
+      "latitude": 44.755226,
+      "stop_code": "23133"
     },
     {
       "id": "_2",
       "label": "Kaluđerica (centar)",
-      "longitude": 20.5539437281283,
-      "latitude": 44.7533160358844
+      "longitude": 20.553885,
+      "latitude": 44.753191,
+      "stop_code": "21591"
     },
     {
       "id": "_3",
       "label": "Isidora Blagojevića",
-      "longitude": 20.5564068359211,
-      "latitude": 44.7526182047271
+      "longitude": 20.5563961632,
+      "latitude": 44.7526195998,
+      "stop_code": "21593"
     },
     {
       "id": "_4",
       "label": "Dragoljuba Stojanovića",
-      "longitude": 20.5613928389806,
-      "latitude": 44.7534932150555
+      "longitude": 20.561073,
+      "latitude": 44.752887,
+      "stop_code": "23134"
     },
     {
       "id": "_5",
       "label": "Rifata Burdževića",
-      "longitude": 20.5634767377215,
-      "latitude": 44.7535011528956
+      "longitude": 20.5641062042,
+      "latitude": 44.7534367956,
+      "stop_code": "23135"
     },
     {
       "id": "_6",
       "label": "Meše Selimovića",
-      "longitude": 20.5692578155055,
-      "latitude": 44.7531179918429
+      "longitude": 20.568595,
+      "latitude": 44.753152,
+      "stop_code": "23136"
     },
     {
       "id": "_7",
       "label": "Cerska",
-      "longitude": 20.5691287929663,
-      "latitude": 44.7551964194695
+      "longitude": 20.56919,
+      "latitude": 44.754924,
+      "stop_code": "23137"
     },
     {
       "id": "_8",
       "label": "Vojina Jugovića",
-      "longitude": 20.5723672995845,
-      "latitude": 44.7562209762192
+      "longitude": 20.573071,
+      "latitude": 44.756373,
+      "stop_code": "23138"
     },
     {
       "id": "_9",
       "label": "Stara Kaluđerica",
-      "longitude": 20.5690651482041,
-      "latitude": 44.7597076860465
+      "longitude": 20.5685736936,
+      "latitude": 44.7600414207,
+      "stop_code": "21445"
     },
     {
       "id": "_10",
       "label": "Filipa Kljajića",
-      "longitude": 20.5658614548905,
-      "latitude": 44.7628112872914
+      "longitude": 20.565469,
+      "latitude": 44.763214,
+      "stop_code": "21443"
     },
     {
       "id": "_11",
-      "label": "Kaluđerica (Put za institut)",
-      "longitude": 20.564012967488,
-      "latitude": 44.7654006715727
+      "label": "Put za Institut",
+      "longitude": 20.564354,
+      "latitude": 44.764518,
+      "stop_code": "21440"
     }
   ]
 }

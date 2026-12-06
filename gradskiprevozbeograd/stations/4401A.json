@@ -1,0 +1,61 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Sopot AS",
+      "longitude": 20.5771405162,
+      "latitude": 44.5224768498,
+      "stop_code": "27093"
+    },
+    {
+      "id": "_2",
+      "label": "Ropočevo",
+      "longitude": 20.5632318019,
+      "latitude": 44.525345,
+      "stop_code": "27016"
+    },
+    {
+      "id": "_3",
+      "label": "Aminac",
+      "longitude": 20.5611696184,
+      "latitude": 44.5303412637,
+      "stop_code": "27025"
+    },
+    {
+      "id": "_4",
+      "label": "Žuto brdo",
+      "longitude": 20.558504889,
+      "latitude": 44.53608515,
+      "stop_code": "28586"
+    },
+    {
+      "id": "_5",
+      "label": "Babe - raskrsnica",
+      "longitude": 20.543249,
+      "latitude": 44.538196,
+      "stop_code": "27001"
+    },
+    {
+      "id": "_6",
+      "label": "Babe - Bazen",
+      "longitude": 20.537009,
+      "latitude": 44.5487,
+      "stop_code": "29670"
+    },
+    {
+      "id": "_7",
+      "label": "Groblje (Parcani)",
+      "longitude": 20.5183734203,
+      "latitude": 44.5631406366,
+      "stop_code": "27039"
+    },
+    {
+      "id": "_8",
+      "label": "Parcani - Brđani - Okretnica",
+      "longitude": 20.5132852,
+      "latitude": 44.5651552,
+      "stop_code": "28074"
+    }
+  ],
+  "direction_b": []
+}

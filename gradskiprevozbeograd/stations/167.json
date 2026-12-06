@@ -1,0 +1,104 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Lazarevac AS",
+      "longitude": 20.2644309822,
+      "latitude": 44.3791319545,
+      "stop_code": "27467"
+    },
+    {
+      "id": "_2",
+      "label": "Lazarevac - Bolnica",
+      "longitude": 20.2727409686,
+      "latitude": 44.3817201281,
+      "stop_code": "27453"
+    },
+    {
+      "id": "_3",
+      "label": "Lazarevac - L. put",
+      "longitude": 20.280831215,
+      "latitude": 44.3791221266,
+      "stop_code": "27461"
+    },
+    {
+      "id": "_4",
+      "label": "Lukavica - Igralište",
+      "longitude": 20.28351,
+      "latitude": 44.3717467,
+      "stop_code": "27501"
+    },
+    {
+      "id": "_5",
+      "label": "Lukavica - Dom",
+      "longitude": 20.2874717,
+      "latitude": 44.36865,
+      "stop_code": "27499"
+    },
+    {
+      "id": "_6",
+      "label": "Lukavica - Lj. kuća",
+      "longitude": 20.293376,
+      "latitude": 44.364817,
+      "stop_code": "27503"
+    },
+    {
+      "id": "_7",
+      "label": "Lukavica - Okretnica",
+      "longitude": 20.298144,
+      "latitude": 44.3638683,
+      "stop_code": "27505"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Lukavica - Okretnica",
+      "longitude": 20.298144,
+      "latitude": 44.3638683,
+      "stop_code": "27505"
+    },
+    {
+      "id": "_2",
+      "label": "Lukavica - Lj. kuća",
+      "longitude": 20.293195,
+      "latitude": 44.3647833,
+      "stop_code": "27504"
+    },
+    {
+      "id": "_3",
+      "label": "Lukavica - Dom",
+      "longitude": 20.2872217,
+      "latitude": 44.3686183,
+      "stop_code": "27500"
+    },
+    {
+      "id": "_4",
+      "label": "Lukavica - Igralište",
+      "longitude": 20.283295,
+      "latitude": 44.3719667,
+      "stop_code": "27502"
+    },
+    {
+      "id": "_5",
+      "label": "Lazarevac - L. put",
+      "longitude": 20.2806822976,
+      "latitude": 44.3792849306,
+      "stop_code": "27462"
+    },
+    {
+      "id": "_6",
+      "label": "Lazarevac - Bolnica",
+      "longitude": 20.2739217442,
+      "latitude": 44.381719458,
+      "stop_code": "27454"
+    },
+    {
+      "id": "_7",
+      "label": "Lazarevac AS",
+      "longitude": 20.2645948393,
+      "latitude": 44.3790981385,
+      "stop_code": "27468"
+    }
+  ]
+}

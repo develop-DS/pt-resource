@@ -2,335 +2,390 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Voždovac (terminus)",
-      "longitude": 20.4835420968788,
-      "latitude": 44.7611749431476
+      "label": "Voždovac",
+      "longitude": 20.4838843,
+      "latitude": 44.7608941,
+      "stop_code": "21597"
     },
     {
       "id": "_2",
-      "label": "Milića Marinovića",
-      "longitude": 20.4900257164779,
-      "latitude": 44.7553430262604
+      "label": "Stepa Stepanović",
+      "longitude": 20.486261,
+      "latitude": 44.75814,
+      "stop_code": "22449"
     },
     {
       "id": "_3",
-      "label": "Beranska",
-      "longitude": 20.4923045236412,
-      "latitude": 44.7524120540454
+      "label": "Milića Marinovića",
+      "longitude": 20.490075,
+      "latitude": 44.755334,
+      "stop_code": "20676"
     },
     {
       "id": "_4",
-      "label": "Farmaceutski fakultet",
-      "longitude": 20.4960733596229,
-      "latitude": 44.7474338717119
+      "label": "Beranska",
+      "longitude": 20.492349,
+      "latitude": 44.752387,
+      "stop_code": "20678"
     },
     {
       "id": "_5",
-      "label": "Institut Torlak",
-      "longitude": 20.4974525720484,
-      "latitude": 44.7456579920976
+      "label": "Farmaceutski fakultet",
+      "longitude": 20.496061,
+      "latitude": 44.747441,
+      "stop_code": "22128"
     },
     {
       "id": "_6",
-      "label": "Kalemarska",
-      "longitude": 20.4996399282736,
-      "latitude": 44.7424060811015
+      "label": "Institut Torlak",
+      "longitude": 20.497531,
+      "latitude": 44.74563,
+      "stop_code": "20682"
     },
     {
       "id": "_7",
-      "label": "Oktobarska",
-      "longitude": 20.5026043976707,
-      "latitude": 44.7398000704797
+      "label": "Kalemarska",
+      "longitude": 20.4997056926,
+      "latitude": 44.7423730128,
+      "stop_code": "22249"
     },
     {
       "id": "_8",
-      "label": "MZ Kumodraž",
-      "longitude": 20.5075259387185,
-      "latitude": 44.7389609240994
+      "label": "Oktobarska",
+      "longitude": 20.502777,
+      "latitude": 44.739755,
+      "stop_code": "20684"
     },
     {
       "id": "_9",
-      "label": "Zemljoradnička (ulaz)",
-      "longitude": 20.5104776077007,
-      "latitude": 44.7393209345122
+      "label": "MZ Kumodraž",
+      "longitude": 20.507585,
+      "latitude": 44.738986,
+      "stop_code": "20688"
     },
     {
       "id": "_10",
-      "label": "Petrovdanska",
-      "longitude": 20.513317889799,
-      "latitude": 44.7382044555008
+      "label": "Zemljoradnička (ulaz)",
+      "longitude": 20.511266,
+      "latitude": 44.73916,
+      "stop_code": "22873"
     },
     {
       "id": "_11",
-      "label": "Đurđevdanska",
-      "longitude": 20.5129122714088,
-      "latitude": 44.7362750117988
+      "label": "Petrovdanska",
+      "longitude": 20.513365,
+      "latitude": 44.738168,
+      "stop_code": "22891"
     },
     {
       "id": "_12",
-      "label": "Zabran Torlak",
-      "longitude": 20.5112165264284,
-      "latitude": 44.734320281211
+      "label": "Đurđevdanska",
+      "longitude": 20.513054,
+      "latitude": 44.736836,
+      "stop_code": "22875"
     },
     {
       "id": "_13",
-      "label": "Zemljoradnička (put za deponiju)",
-      "longitude": 20.5110839887301,
-      "latitude": 44.7314542284188
+      "label": "Zabran Torlak",
+      "longitude": 20.510893,
+      "latitude": 44.733679,
+      "stop_code": "22877"
     },
     {
       "id": "_14",
-      "label": "Rakovica selo (Gornji kraj)",
-      "longitude": 20.5073370857208,
-      "latitude": 44.7257414273253
+      "label": "Put za razbojište",
+      "longitude": 20.511312,
+      "latitude": 44.730903,
+      "stop_code": "22879"
     },
     {
       "id": "_15",
-      "label": "Zemljoradnička (izlaz) - Osečinska",
-      "longitude": 20.5049562411985,
-      "latitude": 44.7230582850645
+      "label": "Rakovica selo (Gornji kraj)",
+      "longitude": 20.507787,
+      "latitude": 44.724937,
+      "stop_code": "22881"
     },
     {
       "id": "_16",
-      "label": "Kružni put",
-      "longitude": 20.5039882966384,
-      "latitude": 44.7187198665143
+      "label": "Zemljoradnička (izlaz) - Osečinska",
+      "longitude": 20.505114731,
+      "latitude": 44.7228443318,
+      "stop_code": "22883"
     },
     {
       "id": "_17",
-      "label": "1000 ruža",
-      "longitude": 20.5039537379587,
-      "latitude": 44.7165715533773
+      "label": "Kružni put",
+      "longitude": 20.503986,
+      "latitude": 44.718743,
+      "stop_code": "21615"
     },
     {
       "id": "_18",
       "label": "Beli potok (Kumbara)",
-      "longitude": 20.5060446317841,
-      "latitude": 44.710800016954
+      "longitude": 20.506097,
+      "latitude": 44.710782,
+      "stop_code": "21617"
     },
     {
       "id": "_19",
       "label": "Put za Beli potok",
-      "longitude": 20.5092652072924,
-      "latitude": 44.7063247850939
+      "longitude": 20.509221,
+      "latitude": 44.70638,
+      "stop_code": "21630"
     },
     {
       "id": "_20",
       "label": "OŠ Vasa Čarapić",
-      "longitude": 20.5111349654419,
-      "latitude": 44.7048766121865
+      "longitude": 20.511203,
+      "latitude": 44.704794,
+      "stop_code": "22170"
     },
     {
       "id": "_21",
       "label": "Beli potok (ulaz)",
-      "longitude": 20.5133554341914,
-      "latitude": 44.7037322852179
+      "longitude": 20.5133849387,
+      "latitude": 44.7037437382,
+      "stop_code": "21632"
     },
     {
       "id": "_22",
       "label": "Beli potok (centar)",
-      "longitude": 20.5186369825064,
-      "latitude": 44.7053672960471
+      "longitude": 20.51867,
+      "latitude": 44.705361,
+      "stop_code": "21634"
     },
     {
       "id": "_23",
       "label": "Saveza boraca 1",
-      "longitude": 20.5186334134732,
-      "latitude": 44.7073310137262
+      "longitude": 20.518485,
+      "latitude": 44.707458,
+      "stop_code": "22858"
     },
     {
       "id": "_24",
       "label": "Pošta",
-      "longitude": 20.5184444189024,
-      "latitude": 44.7094361481991
+      "longitude": 20.518526,
+      "latitude": 44.709486,
+      "stop_code": "22784"
     },
     {
       "id": "_25",
       "label": "Saveza boraca",
-      "longitude": 20.5186024876468,
-      "latitude": 44.7113879427707
+      "longitude": 20.518565,
+      "latitude": 44.711378,
+      "stop_code": "22786"
     },
     {
       "id": "_26",
-      "label": "Beli potok (Naselje Kolonija)",
-      "longitude": 20.5183396390555,
-      "latitude": 44.7126521957094
+      "label": "Beli potok (naselje Kolonija)",
+      "longitude": 20.518295,
+      "latitude": 44.712684,
+      "stop_code": "22788"
     },
     {
       "id": "_27",
-      "label": "Beli potok (Železnička stanica)",
-      "longitude": 20.519835028559,
-      "latitude": 44.7119114858111
+      "label": "Beli potok (Igralište)",
+      "longitude": 20.519756,
+      "latitude": 44.711887,
+      "stop_code": "22856"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Beli potok (Železnička stanica)",
-      "longitude": 20.519835028559,
-      "latitude": 44.7119114858111
+      "label": "Beli potok (Igralište)",
+      "longitude": 20.519756,
+      "latitude": 44.711887,
+      "stop_code": "22856"
     },
     {
       "id": "_2",
-      "label": "Beli potok (Naselje Kolonija)",
-      "longitude": 20.5182020885919,
-      "latitude": 44.7124968240488
+      "label": "Beli potok (naselje Kolonija)",
+      "longitude": 20.518271,
+      "latitude": 44.712532,
+      "stop_code": "22789"
     },
     {
       "id": "_3",
       "label": "Saveza boraca",
-      "longitude": 20.5184519330223,
-      "latitude": 44.7112793152055
+      "longitude": 20.518437,
+      "latitude": 44.711313,
+      "stop_code": "22787"
     },
     {
       "id": "_4",
       "label": "Pošta",
-      "longitude": 20.5181945720931,
-      "latitude": 44.7094315001169
+      "longitude": 20.5181833,
+      "latitude": 44.7094156,
+      "stop_code": "22785"
     },
     {
       "id": "_5",
       "label": "Saveza boraca 1",
-      "longitude": 20.5181492070143,
-      "latitude": 44.7075881736501
+      "longitude": 20.518145,
+      "latitude": 44.707622,
+      "stop_code": "22857"
     },
     {
       "id": "_6",
       "label": "Beli potok (centar)",
-      "longitude": 20.5194284482361,
-      "latitude": 44.7058007969207
+      "longitude": 20.51902,
+      "latitude": 44.70557,
+      "stop_code": "22172"
     },
     {
       "id": "_7",
       "label": "Beli potok (ulaz)",
-      "longitude": 20.5149020714895,
-      "latitude": 44.7043976083952
+      "longitude": 20.514956,
+      "latitude": 44.704387,
+      "stop_code": "21633"
     },
     {
       "id": "_8",
       "label": "OŠ Vasa Čarapić",
-      "longitude": 20.5112983046915,
-      "latitude": 44.7049619047375
+      "longitude": 20.51128,
+      "latitude": 44.705029,
+      "stop_code": "22171"
     },
     {
       "id": "_9",
       "label": "Put za Beli potok",
-      "longitude": 20.5090404280527,
-      "latitude": 44.7066424130728
+      "longitude": 20.5090318356,
+      "latitude": 44.7066461902,
+      "stop_code": "21631"
     },
     {
       "id": "_10",
       "label": "Beli potok (Kumbara)",
-      "longitude": 20.5062572465612,
-      "latitude": 44.7107307340769
+      "longitude": 20.5062134,
+      "latitude": 44.7108029,
+      "stop_code": "21618"
     },
     {
       "id": "_11",
-      "label": "1000 ruža",
-      "longitude": 20.504123244111,
-      "latitude": 44.7164953146469
+      "label": "Kružni put",
+      "longitude": 20.504441,
+      "latitude": 44.719265,
+      "stop_code": "22885"
     },
     {
       "id": "_12",
-      "label": "Kružni put",
-      "longitude": 20.5044383942832,
-      "latitude": 44.7192275919824
+      "label": "Zemljoradnička (izlaz) - Osečinska",
+      "longitude": 20.50498,
+      "latitude": 44.723309,
+      "stop_code": "22884"
     },
     {
       "id": "_13",
-      "label": "Zemljoradnička (izlaz) - Osečinska",
-      "longitude": 20.5052334364042,
-      "latitude": 44.7228218889536
+      "label": "Rakovica selo (Gornji kraj)",
+      "longitude": 20.507603,
+      "latitude": 44.725526,
+      "stop_code": "22882"
     },
     {
       "id": "_14",
-      "label": "Rakovica selo (Gornji kraj)",
-      "longitude": 20.5076089613691,
-      "latitude": 44.7255374015095
+      "label": "Put za razbojište",
+      "longitude": 20.511242,
+      "latitude": 44.731424,
+      "stop_code": "22880"
     },
     {
       "id": "_15",
-      "label": "Zemljoradnička (put za deponiju)",
-      "longitude": 20.5112793908036,
-      "latitude": 44.7313380649499
+      "label": "Zabran Torlak",
+      "longitude": 20.511239,
+      "latitude": 44.734096,
+      "stop_code": "22878"
     },
     {
       "id": "_16",
-      "label": "Zabran Torlak",
-      "longitude": 20.5113485998453,
-      "latitude": 44.7342290470489
+      "label": "Đurđevdanska",
+      "longitude": 20.513137,
+      "latitude": 44.736641,
+      "stop_code": "22876"
     },
     {
       "id": "_17",
-      "label": "Đurđevdanska",
-      "longitude": 20.5131544335805,
-      "latitude": 44.7366090258078
+      "label": "Petrovdanska",
+      "longitude": 20.513503,
+      "latitude": 44.738089,
+      "stop_code": "22890"
     },
     {
       "id": "_18",
-      "label": "Petrovdanska",
-      "longitude": 20.5132949690928,
-      "latitude": 44.7385301453364
+      "label": "Zemljoradnička (ulaz)",
+      "longitude": 20.510471,
+      "latitude": 44.739415,
+      "stop_code": "22874"
     },
     {
       "id": "_19",
-      "label": "Zemljoradnička (ulaz)",
-      "longitude": 20.5103351782355,
-      "latitude": 44.7394409222592
+      "label": "MZ Kumodraž",
+      "longitude": 20.506951,
+      "latitude": 44.738958,
+      "stop_code": "20689"
     },
     {
       "id": "_20",
-      "label": "MZ Kumodraž",
-      "longitude": 20.5069954462318,
-      "latitude": 44.7389802462255
+      "label": "Oktobarska",
+      "longitude": 20.501648,
+      "latitude": 44.740498,
+      "stop_code": "20685"
     },
     {
       "id": "_21",
-      "label": "Oktobarska",
-      "longitude": 20.5016156949038,
-      "latitude": 44.7405391522215
+      "label": "Kalemarska",
+      "longitude": 20.500185,
+      "latitude": 44.741874,
+      "stop_code": "20680"
     },
     {
       "id": "_22",
-      "label": "Kalemarska",
-      "longitude": 20.5002154278956,
-      "latitude": 44.7418542107372
+      "label": "Institut Torlak",
+      "longitude": 20.497381,
+      "latitude": 44.746007,
+      "stop_code": "20683"
     },
     {
       "id": "_23",
-      "label": "Institut Torlak",
-      "longitude": 20.4973204000097,
-      "latitude": 44.7460479972539
+      "label": "Kumodraž 2",
+      "longitude": 20.495362,
+      "latitude": 44.74871,
+      "stop_code": "20681"
     },
     {
       "id": "_24",
-      "label": "Kumodraž 2",
-      "longitude": 20.4953661522802,
-      "latitude": 44.7486007160569
+      "label": "Beranska",
+      "longitude": 20.4917976546,
+      "latitude": 44.7535574604,
+      "stop_code": "20679"
     },
     {
       "id": "_25",
-      "label": "Beranska",
-      "longitude": 20.4917440118288,
-      "latitude": 44.7535417253199
+      "label": "Milića Marinovića",
+      "longitude": 20.489132,
+      "latitude": 44.756055,
+      "stop_code": "20677"
     },
     {
       "id": "_26",
-      "label": "Milića Marinovića",
-      "longitude": 20.4891102525866,
-      "latitude": 44.7560355251027
+      "label": "Stepa Stepanović",
+      "longitude": 20.486798,
+      "latitude": 44.757725,
+      "stop_code": "22450"
     },
     {
       "id": "_27",
       "label": "Voždovac",
-      "longitude": 20.4847999904828,
-      "latitude": 44.7609714426756
+      "longitude": 20.484898,
+      "latitude": 44.760915,
+      "stop_code": "20705"
     },
     {
       "id": "_28",
-      "label": "Voždovac (terminus)",
-      "longitude": 20.4835420968788,
-      "latitude": 44.7611749431476
+      "label": "Voždovac",
+      "longitude": 20.4838843,
+      "latitude": 44.7608941,
+      "stop_code": "21597"
     }
   ]
 }

@@ -3,118 +3,137 @@
     {
       "id": "_1",
       "label": "Beograd na vodi",
-      "longitude": 20.4444301246075,
-      "latitude": 44.8010946414438
+      "longitude": 20.443949,
+      "latitude": 44.801368,
+      "stop_code": "23110"
     },
     {
       "id": "_2",
       "label": "Sajam",
-      "longitude": 20.4415906546322,
-      "latitude": 44.7964130286058
+      "longitude": 20.44137,
+      "latitude": 44.796413,
+      "stop_code": "20495"
     },
     {
       "id": "_3",
       "label": "Čukarica",
-      "longitude": 20.4145017152671,
-      "latitude": 44.7863856515716
+      "longitude": 20.414389,
+      "latitude": 44.786331,
+      "stop_code": "21652"
     },
     {
       "id": "_4",
-      "label": "Umka (centar)",
-      "longitude": 20.3034499389404,
-      "latitude": 44.6785807791686
+      "label": "Umka - centar",
+      "longitude": 20.303297,
+      "latitude": 44.678461,
+      "stop_code": "22710"
     },
     {
       "id": "_5",
       "label": "Barič - Rampa",
-      "longitude": 20.2611440638441,
-      "latitude": 44.6527093292308
+      "longitude": 20.2610983,
+      "latitude": 44.6527167,
+      "stop_code": "28769"
     },
     {
       "id": "_6",
       "label": "Barič - Kolonija",
-      "longitude": 20.2476900867326,
-      "latitude": 44.6511313344459
+      "longitude": 20.2476767,
+      "latitude": 44.6511283,
+      "stop_code": "28765"
     },
     {
       "id": "_7",
       "label": "Mislođin r",
-      "longitude": 20.2242240905762,
-      "latitude": 44.6516036987305
+      "longitude": 20.2242826675,
+      "latitude": 44.651623127,
+      "stop_code": "29064"
     },
     {
       "id": "_8",
       "label": "Naselje Dudovi",
-      "longitude": 20.2087068750349,
-      "latitude": 44.6586412133102
+      "longitude": 20.2087930638,
+      "latitude": 44.6586813358,
+      "stop_code": "28876"
     },
     {
       "id": "_9",
       "label": "Obrenovac AS",
-      "longitude": 20.1960387941531,
-      "latitude": 44.6553824727213
+      "longitude": 20.1957961137,
+      "latitude": 44.6552555931,
+      "stop_code": "29087"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Obrenovac AS",
-      "longitude": 20.1980316767353,
-      "latitude": 44.6561914511737
+      "longitude": 20.1980820281,
+      "latitude": 44.656226339,
+      "stop_code": "29086"
     },
     {
       "id": "_2",
       "label": "Naselje Dudovi",
-      "longitude": 20.2077466069697,
-      "latitude": 44.6587518699044
+      "longitude": 20.2077243325,
+      "latitude": 44.6587786123,
+      "stop_code": "28873"
     },
     {
       "id": "_3",
       "label": "Mislođin - r",
-      "longitude": 20.2246337820869,
-      "latitude": 44.6513946545771
+      "longitude": 20.2250640625,
+      "latitude": 44.6513275923,
+      "stop_code": "29062"
     },
     {
       "id": "_4",
       "label": "Barič - Kolonija",
-      "longitude": 20.2475935015268,
-      "latitude": 44.6510282958083
+      "longitude": 20.2476490288,
+      "latitude": 44.6510582647,
+      "stop_code": "28764"
     },
     {
       "id": "_5",
       "label": "Barič - Rampa",
-      "longitude": 20.2600175167969,
-      "latitude": 44.6522494827046
+      "longitude": 20.2600094,
+      "latitude": 44.6522668,
+      "stop_code": "28768"
     },
     {
       "id": "_6",
-      "label": "Umka (centar)",
-      "longitude": 20.3051606406909,
-      "latitude": 44.6808878931564
+      "label": "Umka-centar",
+      "longitude": 20.3053639767,
+      "latitude": 44.6811913,
+      "stop_code": "21960"
     },
     {
       "id": "_7",
       "label": "Čukarica",
-      "longitude": 20.4151354377319,
-      "latitude": 44.786451881637
+      "longitude": 20.415076,
+      "latitude": 44.786426,
+      "stop_code": "21653"
     },
     {
       "id": "_8",
       "label": "Sajam",
-      "longitude": 20.4420563488721,
-      "latitude": 44.7963250729334
+      "longitude": 20.4421144469,
+      "latitude": 44.7963526039,
+      "stop_code": "20496"
     },
     {
       "id": "_9",
       "label": "Kula Beograd",
-      "longitude": 20.4486263639051,
-      "latitude": 44.8032813106928
+      "longitude": 20.448056,
+      "latitude": 44.80299,
+      "stop_code": "23106"
     },
     {
       "id": "_10",
       "label": "TC Galerija",
-      "longitude": 20.4456286208991,
-      "latitude": 44.8013535627872
+      "longitude": 20.445412,
+      "latitude": 44.801245,
+      "stop_code": "23108"
     }
   ]
 }

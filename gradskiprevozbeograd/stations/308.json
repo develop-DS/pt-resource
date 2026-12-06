@@ -2,197 +2,215 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Šumice (Terminus)",
-      "longitude": 20.5008437908852,
-      "latitude": 44.7837860928328
+      "label": "Šumice",
+      "longitude": 20.50065,
+      "latitude": 44.784036,
+      "stop_code": "20744"
     },
     {
       "id": "_2",
       "label": "Šumice",
-      "longitude": 20.5022492654904,
-      "latitude": 44.7831622259354
+      "longitude": 20.502294,
+      "latitude": 44.783154,
+      "stop_code": "20217"
     },
     {
       "id": "_3",
       "label": "Petrinjska",
-      "longitude": 20.5071650444596,
-      "latitude": 44.7825444661776
+      "longitude": 20.507253,
+      "latitude": 44.782565,
+      "stop_code": "20219"
     },
     {
       "id": "_4",
       "label": "Konjarnik",
-      "longitude": 20.5113646280986,
-      "latitude": 44.7820314434885
+      "longitude": 20.511325,
+      "latitude": 44.782079,
+      "stop_code": "20221"
     },
     {
       "id": "_5",
       "label": "Bulevar kralja Aleksandra",
-      "longitude": 20.5173778213138,
-      "latitude": 44.7837577982881
+      "longitude": 20.517485,
+      "latitude": 44.783777,
+      "stop_code": "20481"
     },
     {
       "id": "_6",
       "label": "Prvomajska",
-      "longitude": 20.5211262691793,
-      "latitude": 44.7837068972296
+      "longitude": 20.521222,
+      "latitude": 44.783682,
+      "stop_code": "21564"
     },
     {
       "id": "_7",
       "label": "Bajdina",
-      "longitude": 20.525773951973,
-      "latitude": 44.7793703939793
+      "longitude": 20.52586,
+      "latitude": 44.779368,
+      "stop_code": "21428"
     },
     {
       "id": "_8",
       "label": "Mirijevska",
-      "longitude": 20.5298996603957,
-      "latitude": 44.7776288417081
+      "longitude": 20.529992,
+      "latitude": 44.777609,
+      "stop_code": "21430"
     },
     {
       "id": "_9",
       "label": "OŠ Dragojlo Dudić",
-      "longitude": 20.534610090852,
-      "latitude": 44.7754161330401
+      "longitude": 20.534817,
+      "latitude": 44.775277,
+      "stop_code": "21432"
     },
     {
       "id": "_10",
-      "label": "20. oktobra",
-      "longitude": 20.535925812575,
-      "latitude": 44.7740764714401
+      "label": "Narodnog fronta",
+      "longitude": 20.535548,
+      "latitude": 44.771085,
+      "stop_code": "21566"
     },
     {
       "id": "_11",
-      "label": "Narodnog fronta",
-      "longitude": 20.5355520354592,
-      "latitude": 44.7710551472137
+      "label": "Žikina (prilaz)",
+      "longitude": 20.533644,
+      "latitude": 44.767191,
+      "stop_code": "22647"
     },
     {
       "id": "_12",
-      "label": "Žikina (prilaz)",
-      "longitude": 20.5336174420926,
-      "latitude": 44.7671522824769
+      "label": "Naselje Klenak",
+      "longitude": 20.532775,
+      "latitude": 44.763813,
+      "stop_code": "21568"
     },
     {
       "id": "_13",
-      "label": "Naselje Klenak",
-      "longitude": 20.5327593216355,
-      "latitude": 44.7638855395823
+      "label": "Lipovačka",
+      "longitude": 20.5306891411,
+      "latitude": 44.7614283063,
+      "stop_code": "21570"
     },
     {
       "id": "_14",
-      "label": "Lipovačka",
-      "longitude": 20.530704555237,
-      "latitude": 44.7614688665202
+      "label": "M.Z. VML",
+      "longitude": 20.5252260315,
+      "latitude": 44.760257811,
+      "stop_code": "21572"
     },
     {
       "id": "_15",
-      "label": "MZ VML",
-      "longitude": 20.5252044903782,
-      "latitude": 44.7602511077882
+      "label": "Vizantijska ulica",
+      "longitude": 20.52545,
+      "latitude": 44.757857,
+      "stop_code": "21574"
     },
     {
       "id": "_16",
-      "label": "Vizantijska",
-      "longitude": 20.5254063681446,
-      "latitude": 44.7577968491516
-    },
-    {
-      "id": "_17",
       "label": "VML",
-      "longitude": 20.5292411104202,
-      "latitude": 44.7562359031719
+      "longitude": 20.529162,
+      "latitude": 44.75627,
+      "stop_code": "21576"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "VML",
-      "longitude": 20.5292411104202,
-      "latitude": 44.7562359031719
+      "longitude": 20.529162,
+      "latitude": 44.75627,
+      "stop_code": "21576"
     },
     {
       "id": "_2",
-      "label": "Vizantijska",
-      "longitude": 20.5255945667829,
-      "latitude": 44.7579524201915
+      "label": "Vizantijska ulica",
+      "longitude": 20.525593,
+      "latitude": 44.757948,
+      "stop_code": "21575"
     },
     {
       "id": "_3",
-      "label": "MZ VML",
-      "longitude": 20.5254135895288,
-      "latitude": 44.7600125827056
+      "label": "M.Z. VML",
+      "longitude": 20.525396,
+      "latitude": 44.760081,
+      "stop_code": "21573"
     },
     {
       "id": "_4",
       "label": "Lipovačka",
-      "longitude": 20.5306681394065,
-      "latitude": 44.7612851257408
+      "longitude": 20.5306963521,
+      "latitude": 44.7613064997,
+      "stop_code": "21571"
     },
     {
       "id": "_5",
       "label": "Naselje Klenak",
-      "longitude": 20.5331223450496,
-      "latitude": 44.7642991978584
+      "longitude": 20.533235,
+      "latitude": 44.764562,
+      "stop_code": "21569"
     },
     {
       "id": "_6",
       "label": "Žikina (prilaz)",
-      "longitude": 20.5341924856853,
-      "latitude": 44.7679123824852
+      "longitude": 20.534243,
+      "latitude": 44.76806,
+      "stop_code": "22648"
     },
     {
       "id": "_7",
       "label": "Narodnog fronta",
-      "longitude": 20.5357570590433,
-      "latitude": 44.7713277638622
+      "longitude": 20.5357227166,
+      "latitude": 44.7713992837,
+      "stop_code": "21567"
     },
     {
       "id": "_8",
-      "label": "20. oktobra",
-      "longitude": 20.5360631672649,
-      "latitude": 44.7739641310856
+      "label": "OŠ Dragojlo Dudić",
+      "longitude": 20.533443,
+      "latitude": 44.776263,
+      "stop_code": "21433"
     },
     {
       "id": "_9",
-      "label": "OŠ Dragojlo Dudić",
-      "longitude": 20.5335783691153,
-      "latitude": 44.7761373133847
+      "label": "Mirijevska",
+      "longitude": 20.528981,
+      "latitude": 44.778206,
+      "stop_code": "21431"
     },
     {
       "id": "_10",
-      "label": "Mirijevska",
-      "longitude": 20.5289299736302,
-      "latitude": 44.7781666423269
+      "label": "Bajdina",
+      "longitude": 20.5234715337,
+      "latitude": 44.7811524631,
+      "stop_code": "21429"
     },
     {
       "id": "_11",
-      "label": "Bajdina",
-      "longitude": 20.5234526159313,
-      "latitude": 44.7810887013782
+      "label": "Bulevar kralja Aleksandra",
+      "longitude": 20.517534,
+      "latitude": 44.78396,
+      "stop_code": "20480"
     },
     {
       "id": "_12",
-      "label": "Bulevar kralja Aleksandra",
-      "longitude": 20.5176944350182,
-      "latitude": 44.7839787182907
+      "label": "Konjarnik",
+      "longitude": 20.51051,
+      "latitude": 44.782361,
+      "stop_code": "20222"
     },
     {
       "id": "_13",
-      "label": "Konjarnik",
-      "longitude": 20.5108922777747,
-      "latitude": 44.7823030190255
+      "label": "Petrinjska",
+      "longitude": 20.505603,
+      "latitude": 44.782976,
+      "stop_code": "20220"
     },
     {
       "id": "_14",
-      "label": "Petrinjska",
-      "longitude": 20.5055970497212,
-      "latitude": 44.7829697032573
-    },
-    {
-      "id": "_15",
-      "label": "Šumice (Terminus)",
-      "longitude": 20.5008437908852,
-      "latitude": 44.7837860928328
+      "label": "Šumice",
+      "longitude": 20.50065,
+      "latitude": 44.784036,
+      "stop_code": "20744"
     }
   ]
 }

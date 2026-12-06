@@ -3,256 +3,298 @@
     {
       "id": "_1",
       "label": "Novi Beograd (Paviljoni)",
-      "longitude": 20.4042673503249,
-      "latitude": 44.8301210659387
+      "longitude": 20.404332,
+      "latitude": 44.830035,
+      "stop_code": "20378"
     },
     {
       "id": "_2",
       "label": "Džona Kenedija",
-      "longitude": 20.4099547130209,
-      "latitude": 44.8342182363595
+      "longitude": 20.409942,
+      "latitude": 44.834283,
+      "stop_code": "20405"
     },
     {
       "id": "_3",
-      "label": "Prve pruge (Retenzija)",
-      "longitude": 20.4106030093984,
-      "latitude": 44.836887217854
+      "label": "Prve pruge - Retenzija",
+      "longitude": 20.410611,
+      "latitude": 44.83686,
+      "stop_code": "20407"
     },
     {
       "id": "_4",
       "label": "Aleksandra Dubčeka",
-      "longitude": 20.4106325818005,
-      "latitude": 44.8392074367307
+      "longitude": 20.4105862153,
+      "latitude": 44.8392335577,
+      "stop_code": "21741"
     },
     {
       "id": "_5",
       "label": "KBC Zemun",
-      "longitude": 20.4063517433083,
-      "latitude": 44.8412354412422
+      "longitude": 20.406453,
+      "latitude": 44.841191,
+      "stop_code": "20313"
     },
     {
       "id": "_6",
       "label": "Novogradska",
-      "longitude": 20.4019712562394,
-      "latitude": 44.8455396318512
+      "longitude": 20.401863,
+      "latitude": 44.845558,
+      "stop_code": "22506"
     },
     {
       "id": "_7",
       "label": "Ugrinovačka",
-      "longitude": 20.3991774761517,
-      "latitude": 44.8465779681986
+      "longitude": 20.3993,
+      "latitude": 44.84652,
+      "stop_code": "20804"
     },
     {
       "id": "_8",
       "label": "Stadion Zemun",
-      "longitude": 20.3959444670565,
-      "latitude": 44.8477525152105
+      "longitude": 20.39594,
+      "latitude": 44.847761,
+      "stop_code": "20806"
     },
     {
       "id": "_9",
       "label": "Branka Pešića",
-      "longitude": 20.3912080891097,
-      "latitude": 44.8494391687723
+      "longitude": 20.391203,
+      "latitude": 44.849414,
+      "stop_code": "20808"
     },
     {
       "id": "_10",
       "label": "Filipa Višnjića",
-      "longitude": 20.3874227684031,
-      "latitude": 44.8499319809851
+      "longitude": 20.38734,
+      "latitude": 44.849931,
+      "stop_code": "20810"
     },
     {
       "id": "_11",
       "label": "Zadrugarska",
-      "longitude": 20.3819749760604,
-      "latitude": 44.8501907334264
+      "longitude": 20.381908,
+      "latitude": 44.850146,
+      "stop_code": "21222"
     },
     {
       "id": "_12",
       "label": "Glavni poštanski centar",
-      "longitude": 20.3732426570165,
-      "latitude": 44.8481274570928
+      "longitude": 20.374422,
+      "latitude": 44.848425,
+      "stop_code": "22304"
     },
     {
       "id": "_13",
       "label": "Ratarski put",
-      "longitude": 20.3701676228709,
-      "latitude": 44.8482114019594
+      "longitude": 20.370156,
+      "latitude": 44.848212,
+      "stop_code": "22305"
     },
     {
       "id": "_14",
       "label": "Ugrinovački put",
-      "longitude": 20.3674022709742,
-      "latitude": 44.8500590684051
+      "longitude": 20.3674490626,
+      "latitude": 44.8500489063,
+      "stop_code": "22306"
     },
     {
       "id": "_15",
       "label": "Juga Grizelja",
-      "longitude": 20.3650189246986,
-      "latitude": 44.8516657979556
+      "longitude": 20.365093,
+      "latitude": 44.851665,
+      "stop_code": "22308"
     },
     {
       "id": "_16",
       "label": "Ljiljane Krstić",
-      "longitude": 20.3607023864,
-      "latitude": 44.8537188873032
+      "longitude": 20.360744,
+      "latitude": 44.853697,
+      "stop_code": "22309"
     },
     {
       "id": "_17",
       "label": "Altina",
-      "longitude": 20.3549649288793,
-      "latitude": 44.8531323861415
+      "longitude": 20.354892,
+      "latitude": 44.853114,
+      "stop_code": "22317"
     },
     {
       "id": "_18",
       "label": "Kortesarova",
-      "longitude": 20.3486583986147,
-      "latitude": 44.8523083790887
+      "longitude": 20.348625,
+      "latitude": 44.852315,
+      "stop_code": "22475"
     },
     {
       "id": "_19",
       "label": "Konstantina Kavafija",
-      "longitude": 20.3466654192542,
-      "latitude": 44.8535749625535
+      "longitude": 20.3466573564,
+      "latitude": 44.8535569415,
+      "stop_code": "22476"
     },
     {
       "id": "_20",
       "label": "Emila Zatopeka",
-      "longitude": 20.3440144129871,
-      "latitude": 44.8552913203357
+      "longitude": 20.34396,
+      "latitude": 44.855277,
+      "stop_code": "22731"
     },
     {
       "id": "_21",
       "label": "Dijega Rivere",
-      "longitude": 20.3410067282132,
-      "latitude": 44.8572053542237
+      "longitude": 20.340956,
+      "latitude": 44.857173,
+      "stop_code": "22478"
     },
     {
       "id": "_22",
       "label": "Altina 1",
-      "longitude": 20.3396187567071,
-      "latitude": 44.8593140384936
+      "longitude": 20.3395,
+      "latitude": 44.859301,
+      "stop_code": "22480"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Altina 1",
-      "longitude": 20.3396187567071,
-      "latitude": 44.8593140384936
+      "longitude": 20.3395,
+      "latitude": 44.859301,
+      "stop_code": "22480"
     },
     {
       "id": "_2",
       "label": "Dijega Rivere",
-      "longitude": 20.3414365927657,
-      "latitude": 44.8567884498168
+      "longitude": 20.3414875387,
+      "latitude": 44.8567428609,
+      "stop_code": "22479"
     },
     {
       "id": "_3",
       "label": "Emila Zatopeka",
-      "longitude": 20.3444697883891,
-      "latitude": 44.8548529516396
+      "longitude": 20.3445096325,
+      "latitude": 44.8548312775,
+      "stop_code": "22732"
     },
     {
       "id": "_4",
       "label": "Konstantina Kavafija",
-      "longitude": 20.3470569995472,
-      "latitude": 44.8531812171434
+      "longitude": 20.347144,
+      "latitude": 44.853144,
+      "stop_code": "22477"
     },
     {
       "id": "_5",
       "label": "Episkopa Nikolaja",
-      "longitude": 20.3499750147441,
-      "latitude": 44.8513295104154
+      "longitude": 20.350044,
+      "latitude": 44.851285,
+      "stop_code": "22537"
     },
     {
       "id": "_6",
       "label": "Altina",
-      "longitude": 20.3554185752031,
-      "latitude": 44.8530683414264
+      "longitude": 20.355543,
+      "latitude": 44.853081,
+      "stop_code": "22513"
     },
     {
       "id": "_7",
       "label": "Ljiljane Krstić",
-      "longitude": 20.362070809647,
-      "latitude": 44.853535720488
+      "longitude": 20.3622451,
+      "latitude": 44.8534399,
+      "stop_code": "22514"
     },
     {
       "id": "_8",
       "label": "Juga Grizelja",
-      "longitude": 20.3644087721254,
-      "latitude": 44.8519288014352
+      "longitude": 20.36458,
+      "latitude": 44.851895,
+      "stop_code": "22515"
     },
     {
       "id": "_9",
       "label": "Ugrinovački put",
-      "longitude": 20.3676665365169,
-      "latitude": 44.8497239460722
+      "longitude": 20.367824,
+      "latitude": 44.849697,
+      "stop_code": "22516"
     },
     {
       "id": "_10",
       "label": "Ratarski put",
-      "longitude": 20.3695220708732,
-      "latitude": 44.8484778382608
+      "longitude": 20.3696,
+      "latitude": 44.84846,
+      "stop_code": "22517"
     },
     {
       "id": "_11",
       "label": "Glavni poštanski centar",
-      "longitude": 20.3735921263533,
-      "latitude": 44.8480987685252
+      "longitude": 20.373646,
+      "latitude": 44.848103,
+      "stop_code": "22310"
     },
     {
       "id": "_12",
       "label": "Zadrugarska",
-      "longitude": 20.3831869838483,
-      "latitude": 44.8501882595356
+      "longitude": 20.383308,
+      "latitude": 44.85015,
+      "stop_code": "21223"
     },
     {
       "id": "_13",
       "label": "Filipa Višnjića",
-      "longitude": 20.3869021806923,
-      "latitude": 44.849871602398
+      "longitude": 20.386997,
+      "latitude": 44.849847,
+      "stop_code": "20811"
     },
     {
       "id": "_14",
       "label": "Branka Pešića",
-      "longitude": 20.3920623745898,
-      "latitude": 44.8490441243012
+      "longitude": 20.3921425123,
+      "latitude": 44.8490004859,
+      "stop_code": "20809"
     },
     {
       "id": "_15",
       "label": "Stadion Zemun",
-      "longitude": 20.3970201865796,
-      "latitude": 44.8472254074816
+      "longitude": 20.397039,
+      "latitude": 44.847218,
+      "stop_code": "20807"
     },
     {
       "id": "_16",
       "label": "Novogradska",
-      "longitude": 20.4016246423256,
-      "latitude": 44.8455396238713
+      "longitude": 20.401618,
+      "latitude": 44.845536,
+      "stop_code": "22507"
     },
     {
       "id": "_17",
       "label": "KBC Zemun",
-      "longitude": 20.4070744215334,
-      "latitude": 44.8403284321712
+      "longitude": 20.407089,
+      "latitude": 44.84029,
+      "stop_code": "20314"
     },
     {
       "id": "_18",
       "label": "Aleksandra Dubčeka",
-      "longitude": 20.4109439891515,
-      "latitude": 44.8389336523026
+      "longitude": 20.410979,
+      "latitude": 44.83892,
+      "stop_code": "20312"
     },
     {
       "id": "_19",
       "label": "Džona Kenedija",
-      "longitude": 20.4096906443783,
-      "latitude": 44.8340674860514
+      "longitude": 20.4097198784,
+      "latitude": 44.8339783387,
+      "stop_code": "20406"
     },
     {
       "id": "_20",
       "label": "Novi Beograd (Paviljoni)",
-      "longitude": 20.404901375786,
-      "latitude": 44.8304501391773
+      "longitude": 20.404667,
+      "latitude": 44.830377,
+      "stop_code": "20377"
     }
   ]
 }

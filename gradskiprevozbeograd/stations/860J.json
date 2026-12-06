@@ -3,466 +3,557 @@
     {
       "id": "_1",
       "label": "BAS",
-      "longitude": 20.413362884315,
-      "latitude": 44.8057246427
+      "longitude": 20.413308,
+      "latitude": 44.805762,
+      "stop_code": "29559"
     },
     {
       "id": "_2",
       "label": "Čukarica",
-      "longitude": 20.4145017152671,
-      "latitude": 44.7863856515716
+      "longitude": 20.414389,
+      "latitude": 44.786331,
+      "stop_code": "21652"
     },
     {
       "id": "_3",
       "label": "Železnik R",
-      "longitude": 20.3589500715381,
-      "latitude": 44.7422083297655
+      "longitude": 20.3588764227,
+      "latitude": 44.7421904627,
+      "stop_code": "20911"
     },
     {
       "id": "_4",
       "label": "Ostružnica 1",
-      "longitude": 20.3210717392176,
-      "latitude": 44.7335972061237
+      "longitude": 20.321022,
+      "latitude": 44.733631,
+      "stop_code": "20932"
     },
     {
       "id": "_5",
       "label": "Ostružnica 2",
-      "longitude": 20.3145425020959,
-      "latitude": 44.7236605299118
+      "longitude": 20.31451,
+      "latitude": 44.723669,
+      "stop_code": "20963"
     },
     {
       "id": "_6",
       "label": "Pećani",
-      "longitude": 20.3168674129367,
-      "latitude": 44.6965529664518
+      "longitude": 20.316842,
+      "latitude": 44.696555,
+      "stop_code": "20964"
     },
     {
       "id": "_7",
       "label": "Zelengora",
-      "longitude": 20.3116150901158,
-      "latitude": 44.6895701694761
+      "longitude": 20.31158,
+      "latitude": 44.689559,
+      "stop_code": "22361"
     },
     {
       "id": "_8",
-      "label": "Umka (centar)",
-      "longitude": 20.3034499389404,
-      "latitude": 44.6785807791686
+      "label": "Umka - centar",
+      "longitude": 20.303297,
+      "latitude": 44.678461,
+      "stop_code": "22710"
     },
     {
       "id": "_9",
       "label": "Rucka 1",
-      "longitude": 20.3024140390074,
-      "latitude": 44.6755469690061
+      "longitude": 20.3025,
+      "latitude": 44.675485,
+      "stop_code": "22712"
     },
     {
       "id": "_10",
       "label": "Rucka 2",
-      "longitude": 20.3046500159533,
-      "latitude": 44.6714458746415
+      "longitude": 20.3046678285,
+      "latitude": 44.6714315407,
+      "stop_code": "22714"
     },
     {
       "id": "_11",
       "label": "Rucka 3",
-      "longitude": 20.3060549003861,
-      "latitude": 44.664241990688
+      "longitude": 20.3061,
+      "latitude": 44.664236,
+      "stop_code": "22716"
     },
     {
       "id": "_12",
       "label": "Rucka 4",
-      "longitude": 20.3098542961162,
-      "latitude": 44.6609512193089
+      "longitude": 20.309763,
+      "latitude": 44.661026,
+      "stop_code": "22718"
     },
     {
       "id": "_13",
       "label": "Rucka (okretnica)",
-      "longitude": 20.3147869110107,
-      "latitude": 44.6561393737793
+      "longitude": 20.3151644068,
+      "latitude": 44.6558676613,
+      "stop_code": "22790"
     },
     {
       "id": "_14",
       "label": "Moštanička (izlaz)",
-      "longitude": 20.3135204315186,
-      "latitude": 44.650520324707
+      "longitude": 20.3135374344,
+      "latitude": 44.6505047349,
+      "stop_code": "29121"
     },
     {
       "id": "_15",
       "label": "Drenjanski kraj",
-      "longitude": 20.3108453724929,
-      "latitude": 44.6491354053028
+      "longitude": 20.3108567055,
+      "latitude": 44.6490966427,
+      "stop_code": "29177"
     },
     {
       "id": "_16",
       "label": "Ustanička",
-      "longitude": 20.3048613770213,
-      "latitude": 44.6482442751802
+      "longitude": 20.3053321853,
+      "latitude": 44.648347307,
+      "stop_code": "29155"
     },
     {
       "id": "_17",
-      "label": "Durmitorska",
-      "longitude": 20.2991992414952,
-      "latitude": 44.6492231818333
+      "label": "Dumitorska",
+      "longitude": 20.299146589,
+      "latitude": 44.6492028263,
+      "stop_code": "29153"
     },
     {
       "id": "_18",
       "label": "Mala Moštanica (brdo)",
-      "longitude": 20.2940708347456,
-      "latitude": 44.6482232847982
+      "longitude": 20.29408,
+      "latitude": 44.64817,
+      "stop_code": "29149"
     },
     {
       "id": "_19",
       "label": "Moštanička",
-      "longitude": 20.2900009155273,
-      "latitude": 44.6469688415527
+      "longitude": 20.2899919534,
+      "latitude": 44.646948055,
+      "stop_code": "29140"
     },
     {
       "id": "_20",
       "label": "Predajnik",
-      "longitude": 20.2840822935104,
-      "latitude": 44.6476622663176
+      "longitude": 20.28408,
+      "latitude": 44.64763,
+      "stop_code": "29088"
     },
     {
       "id": "_21",
       "label": "Vinogradska (ulaz)",
-      "longitude": 20.2790508270264,
-      "latitude": 44.6476058959961
+      "longitude": 20.2790929153,
+      "latitude": 44.6475849176,
+      "stop_code": "29078"
     },
     {
       "id": "_22",
       "label": "Grobljanska",
-      "longitude": 20.2802252615383,
-      "latitude": 44.6446509927713
+      "longitude": 20.2803136675,
+      "latitude": 44.6446130625,
+      "stop_code": "29249"
     },
     {
       "id": "_23",
       "label": "Grobljanska 1",
-      "longitude": 20.2783691446506,
-      "latitude": 44.6427120926053
+      "longitude": 20.27846,
+      "latitude": 44.64268,
+      "stop_code": "29293"
     },
     {
       "id": "_24",
       "label": "Groblje",
-      "longitude": 20.2738523483276,
-      "latitude": 44.6408761844929
+      "longitude": 20.2738188135,
+      "latitude": 44.640897595,
+      "stop_code": "29295"
     },
     {
       "id": "_25",
       "label": "Put za groblje",
-      "longitude": 20.2709808349609,
-      "latitude": 44.6381149291992
+      "longitude": 20.2709840233,
+      "latitude": 44.6381550795,
+      "stop_code": "29126"
     },
     {
       "id": "_26",
       "label": "Trafo",
-      "longitude": 20.266111418635,
-      "latitude": 44.6413532971779
+      "longitude": 20.26619,
+      "latitude": 44.64138,
+      "stop_code": "29297"
     },
     {
       "id": "_27",
       "label": "Kolubarska - prilaz",
-      "longitude": 20.2669858855452,
-      "latitude": 44.6382920740215
+      "longitude": 20.267013411,
+      "latitude": 44.6383424452,
+      "stop_code": "29299"
     },
     {
       "id": "_28",
       "label": "Janka Tešića (brdo)",
-      "longitude": 20.265308380127,
-      "latitude": 44.6347846984863
+      "longitude": 20.265309,
+      "latitude": 44.634785,
+      "stop_code": "29466"
     },
     {
       "id": "_29",
       "label": "Omladinskih brigada",
-      "longitude": 20.2627754211426,
-      "latitude": 44.63232421875
+      "longitude": 20.262776,
+      "latitude": 44.632326,
+      "stop_code": "28725"
     },
     {
       "id": "_30",
-      "label": "Jezero vis",
-      "longitude": 20.2484249863214,
-      "latitude": 44.6242244028766
+      "label": "Šib",
+      "longitude": 20.252687,
+      "latitude": 44.630091,
+      "stop_code": "28680"
     },
     {
       "id": "_31",
-      "label": "Jasenak - Škola",
-      "longitude": 20.2502488524978,
-      "latitude": 44.6192149543609
+      "label": "Jezero vis",
+      "longitude": 20.2484901166,
+      "latitude": 44.6242033185,
+      "stop_code": "28723"
     },
     {
       "id": "_32",
-      "label": "Jasenak - Škola",
-      "longitude": 20.250854,
-      "latitude": 44.615677
+      "label": "Jasenak (Topolska)",
+      "longitude": 20.250365,
+      "latitude": 44.6192133,
+      "stop_code": "28966"
     },
     {
       "id": "_33",
-      "label": "Jasenak - Dom",
-      "longitude": 20.2512787925102,
-      "latitude": 44.6111767882385
+      "label": "Jasenak - Škola",
+      "longitude": 20.250854,
+      "latitude": 44.615677,
+      "stop_code": "29007"
     },
     {
       "id": "_34",
-      "label": "Jasenak (groblje)",
-      "longitude": 20.2522144317627,
-      "latitude": 44.6079521179199
+      "label": "Jasenak - Dom",
+      "longitude": 20.2514033,
+      "latitude": 44.611165,
+      "stop_code": "28958"
     },
     {
       "id": "_35",
-      "label": "Jasenak - reka",
-      "longitude": 20.2540951556339,
-      "latitude": 44.6024500135663
+      "label": "Jasenak (groblje)",
+      "longitude": 20.252215,
+      "latitude": 44.607952,
+      "stop_code": "29467"
     },
     {
       "id": "_36",
-      "label": "Veverički kraj",
-      "longitude": 20.2603017949988,
-      "latitude": 44.6000207962125
+      "label": "Jasenak - reka",
+      "longitude": 20.25418,
+      "latitude": 44.602452,
+      "stop_code": "28963"
     },
     {
       "id": "_37",
-      "label": "Senića kraj - Stevanovići",
-      "longitude": 20.242191555684,
-      "latitude": 44.6071401018259
+      "label": "Veverički kraj",
+      "longitude": 20.260375,
+      "latitude": 44.600033,
+      "stop_code": "28684"
     },
     {
       "id": "_38",
-      "label": "Senića kraj - Nikolići",
-      "longitude": 20.2374923460349,
-      "latitude": 44.6106039548356
+      "label": "Senića kraj - Stevanovići",
+      "longitude": 20.242193318,
+      "latitude": 44.6070932837,
+      "stop_code": "29163"
     },
     {
       "id": "_39",
+      "label": "Senića kraj - Nikolići",
+      "longitude": 20.2374606981,
+      "latitude": 44.6106091878,
+      "stop_code": "29161"
+    },
+    {
+      "id": "_40",
       "label": "Jasenak (raskrsnica)",
-      "longitude": 20.2349013269902,
-      "latitude": 44.6172484749587
+      "longitude": 20.234866,
+      "latitude": 44.617244,
+      "stop_code": "28961"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Jasenak (raskrsnica)",
-      "longitude": 20.2346115112305,
-      "latitude": 44.6171340942383
+      "longitude": 20.2347434282,
+      "latitude": 44.6172295526,
+      "stop_code": "28962"
     },
     {
       "id": "_2",
       "label": "Senića kraj - Nikolići",
-      "longitude": 20.2373420961038,
-      "latitude": 44.6105352144475
+      "longitude": 20.2373917,
+      "latitude": 44.6106033,
+      "stop_code": "29160"
     },
     {
       "id": "_3",
       "label": "Senića kraj - Stevanovići",
-      "longitude": 20.2420627865381,
-      "latitude": 44.6070637190569
+      "longitude": 20.2421033,
+      "latitude": 44.6070917,
+      "stop_code": "29162"
     },
     {
       "id": "_4",
       "label": "Jasenak - reka",
-      "longitude": 20.2539405822754,
-      "latitude": 44.6027336120605
+      "longitude": 20.2539074724,
+      "latitude": 44.6027167223,
+      "stop_code": "28940"
     },
     {
       "id": "_5",
       "label": "Jasenak (groblje)",
-      "longitude": 20.2523040771484,
-      "latitude": 44.6081733703613
+      "longitude": 20.252253038,
+      "latitude": 44.6081624523,
+      "stop_code": "29469"
     },
     {
       "id": "_6",
       "label": "Jasenak - Dom",
-      "longitude": 20.2514505643165,
-      "latitude": 44.6111538750109
+      "longitude": 20.2514103699,
+      "latitude": 44.6112289491,
+      "stop_code": "28957"
     },
     {
       "id": "_7",
       "label": "Jasenak - Škola",
       "longitude": 20.251018,
-      "latitude": 44.616086
+      "latitude": 44.616086,
+      "stop_code": "29008"
     },
     {
       "id": "_8",
-      "label": "Jasenak - Škola",
-      "longitude": 20.2504956902028,
-      "latitude": 44.6191844076173
+      "label": "Jasenak (Topolska)",
+      "longitude": 20.2504473123,
+      "latitude": 44.6192537301,
+      "stop_code": "28965"
     },
     {
       "id": "_9",
       "label": "Jezero vis",
-      "longitude": 20.2485644894396,
-      "latitude": 44.6240678641531
+      "longitude": 20.24855,
+      "latitude": 44.62408,
+      "stop_code": "28724"
     },
     {
       "id": "_10",
-      "label": "Omladinskih brigada",
-      "longitude": 20.2628928499971,
-      "latitude": 44.6322454929196
+      "label": "Šib",
+      "longitude": 20.253376,
+      "latitude": 44.630089,
+      "stop_code": "28681"
     },
     {
       "id": "_11",
-      "label": "Janka Tešića (brdo)",
-      "longitude": 20.2654190063477,
-      "latitude": 44.6346321105957
+      "label": "Omladinskih brigada",
+      "longitude": 20.262878,
+      "latitude": 44.632259,
+      "stop_code": "28726"
     },
     {
       "id": "_12",
-      "label": "Kolubarska - prilaz",
-      "longitude": 20.2665901184082,
-      "latitude": 44.6384811401367
+      "label": "Janka Tešića (brdo)",
+      "longitude": 20.2653787669,
+      "latitude": 44.634644452,
+      "stop_code": "29470"
     },
     {
       "id": "_13",
-      "label": "Trafo",
-      "longitude": 20.2662509833882,
-      "latitude": 44.6415288736583
+      "label": "Kolubarska - prilaz",
+      "longitude": 20.26659,
+      "latitude": 44.63848,
+      "stop_code": "29300"
     },
     {
       "id": "_14",
-      "label": "Put za groblje",
-      "longitude": 20.2716903686523,
-      "latitude": 44.6380195617676
+      "label": "Trafo",
+      "longitude": 20.26622,
+      "latitude": 44.64156,
+      "stop_code": "29298"
     },
     {
       "id": "_15",
-      "label": "Groblje",
-      "longitude": 20.2740561910765,
-      "latitude": 44.6406853383203
+      "label": "Put za groblje",
+      "longitude": 20.2716444024,
+      "latitude": 44.6379846918,
+      "stop_code": "29194"
     },
     {
       "id": "_16",
-      "label": "Grobljanska 1",
-      "longitude": 20.2781653532642,
-      "latitude": 44.6424449162427
+      "label": "Groblje",
+      "longitude": 20.274106892,
+      "latitude": 44.6407642677,
+      "stop_code": "29296"
     },
     {
       "id": "_17",
-      "label": "Grobljanska",
-      "longitude": 20.2802628150326,
-      "latitude": 44.6449296089268
+      "label": "Grobljanska 1",
+      "longitude": 20.27814,
+      "latitude": 44.64253,
+      "stop_code": "29294"
     },
     {
       "id": "_18",
-      "label": "Vinogradska (ulaz)",
-      "longitude": 20.2791690826416,
-      "latitude": 44.6472282409668
+      "label": "Grobljanska",
+      "longitude": 20.280262519,
+      "latitude": 44.6449399457,
+      "stop_code": "29252"
     },
     {
       "id": "_19",
-      "label": "Predajnik",
-      "longitude": 20.2843719772203,
-      "latitude": 44.6475859368533
+      "label": "Vinogradska (ulaz)",
+      "longitude": 20.279169,
+      "latitude": 44.647229,
+      "stop_code": "29080"
     },
     {
       "id": "_20",
-      "label": "Moštanička",
-      "longitude": 20.2901816291059,
-      "latitude": 44.6468035540528
+      "label": "Predajnik",
+      "longitude": 20.2844806994,
+      "latitude": 44.6476361471,
+      "stop_code": "29096"
     },
     {
       "id": "_21",
-      "label": "Mala Moštanica (brdo)",
-      "longitude": 20.2940998077393,
-      "latitude": 44.6480598449707
+      "label": "Moštanička",
+      "longitude": 20.2901919534,
+      "latitude": 44.6468290091,
+      "stop_code": "29144"
     },
     {
       "id": "_22",
-      "label": "Dumitorska",
-      "longitude": 20.2992636042391,
-      "latitude": 44.6490667105341
+      "label": "Mala Moštanica (brdo)",
+      "longitude": 20.294049038,
+      "latitude": 44.6479893957,
+      "stop_code": "29150"
     },
     {
       "id": "_23",
-      "label": "Ustanička",
-      "longitude": 20.3052181467741,
-      "latitude": 44.6482347340984
+      "label": "Dumitorska",
+      "longitude": 20.299263411,
+      "latitude": 44.6490899281,
+      "stop_code": "29154"
     },
     {
       "id": "_24",
-      "label": "Drenjanski kraj",
-      "longitude": 20.3113067406929,
-      "latitude": 44.6492269982012
+      "label": "Ustanička",
+      "longitude": 20.3053345767,
+      "latitude": 44.6482738527,
+      "stop_code": "29157"
     },
     {
       "id": "_25",
-      "label": "Moštanička (izlaz)",
-      "longitude": 20.3135973394872,
-      "latitude": 44.6504176927176
+      "label": "Drenjanski kraj",
+      "longitude": 20.311263411,
+      "latitude": 44.6492323673,
+      "stop_code": "29178"
     },
     {
       "id": "_26",
-      "label": "Rucka (okretnica)",
-      "longitude": 20.3150135869371,
-      "latitude": 44.6560578941882
+      "label": "Moštanička (izlaz)",
+      "longitude": 20.31356,
+      "latitude": 44.65044,
+      "stop_code": "29173"
     },
     {
       "id": "_27",
-      "label": "Rucka 4",
-      "longitude": 20.3098449223652,
-      "latitude": 44.6611041587668
+      "label": "Rucka (Okretnica)",
+      "longitude": 20.3151335093,
+      "latitude": 44.6559145375,
+      "stop_code": "22719"
     },
     {
       "id": "_28",
-      "label": "Rucka 3",
-      "longitude": 20.3060548978213,
-      "latitude": 44.6644543848514
+      "label": "Rucka 4",
+      "longitude": 20.30978,
+      "latitude": 44.66111,
+      "stop_code": "22717"
     },
     {
       "id": "_29",
-      "label": "Rucka 2",
-      "longitude": 20.3047749069066,
-      "latitude": 44.6715492292781
+      "label": "Rucka 3",
+      "longitude": 20.3060279436,
+      "latitude": 44.6644589295,
+      "stop_code": "22715"
     },
     {
       "id": "_30",
-      "label": "Rucka 1",
-      "longitude": 20.3024089777482,
-      "latitude": 44.6757593319646
+      "label": "Rucka 2",
+      "longitude": 20.304747,
+      "latitude": 44.671648,
+      "stop_code": "22713"
     },
     {
       "id": "_31",
-      "label": "Umka (centar)",
-      "longitude": 20.3051606406909,
-      "latitude": 44.6808878931564
+      "label": "Rucka 1",
+      "longitude": 20.302437,
+      "latitude": 44.67575,
+      "stop_code": "22711"
     },
     {
       "id": "_32",
-      "label": "Zelengora",
-      "longitude": 20.3120479690909,
-      "latitude": 44.6898787585724
+      "label": "Umka-centar",
+      "longitude": 20.3053639767,
+      "latitude": 44.6811913,
+      "stop_code": "21960"
     },
     {
       "id": "_33",
-      "label": "Pećani",
-      "longitude": 20.3175732163403,
-      "latitude": 44.6976983327742
+      "label": "Zelengora",
+      "longitude": 20.312035,
+      "latitude": 44.689759,
+      "stop_code": "22367"
     },
     {
       "id": "_34",
-      "label": "Ostružnica 2",
-      "longitude": 20.3146318941812,
-      "latitude": 44.7225001080304
+      "label": "Pećani",
+      "longitude": 20.317679,
+      "latitude": 44.697749,
+      "stop_code": "21981"
     },
     {
       "id": "_35",
-      "label": "Ostružnica 1",
-      "longitude": 20.3209580667347,
-      "latitude": 44.7333841411753
+      "label": "Ostružnica 2",
+      "longitude": 20.314713,
+      "latitude": 44.722565,
+      "stop_code": "21982"
     },
     {
       "id": "_36",
-      "label": "Železnik R",
-      "longitude": 20.3612220070836,
-      "latitude": 44.7427627874396
+      "label": "Ostružnica 1",
+      "longitude": 20.32102,
+      "latitude": 44.733404,
+      "stop_code": "21967"
     },
     {
       "id": "_37",
-      "label": "Ada Ciganlija",
-      "longitude": 20.4199404372204,
-      "latitude": 44.7884471855672
+      "label": "Železnik R",
+      "longitude": 20.361323,
+      "latitude": 44.742796,
+      "stop_code": "21980"
     },
     {
       "id": "_38",
+      "label": "Ada Ciganlija",
+      "longitude": 20.4200184945,
+      "latitude": 44.7884938958,
+      "stop_code": "20503"
+    },
+    {
+      "id": "_39",
       "label": "BAS",
-      "longitude": 20.413362884315,
-      "latitude": 44.8057246427
+      "longitude": 20.413308,
+      "latitude": 44.805762,
+      "stop_code": "29559"
     }
   ]
 }

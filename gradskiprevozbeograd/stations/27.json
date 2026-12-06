@@ -2,329 +2,376 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Trg republike",
-      "longitude": 20.4617425740777,
-      "latitude": 44.8166646919616
+      "label": "Trg Republike",
+      "longitude": 20.4620694,
+      "latitude": 44.8166485,
+      "stop_code": "20603"
     },
     {
       "id": "_2",
       "label": "Pionirski park",
-      "longitude": 20.4651200189327,
-      "latitude": 44.8109999868147
+      "longitude": 20.465131,
+      "latitude": 44.810936,
+      "stop_code": "20703"
     },
     {
       "id": "_3",
       "label": "Resavska",
-      "longitude": 20.4681162674703,
-      "latitude": 44.8090700158441
+      "longitude": 20.468167,
+      "latitude": 44.809038,
+      "stop_code": "20534"
     },
     {
       "id": "_4",
       "label": "Pravni fakultet",
-      "longitude": 20.4719754000281,
-      "latitude": 44.8067605591121
+      "longitude": 20.472104,
+      "latitude": 44.806724,
+      "stop_code": "20582"
     },
     {
       "id": "_5",
       "label": "Tehnički fakulteti",
-      "longitude": 20.475579409314,
-      "latitude": 44.805232765126
+      "longitude": 20.475601,
+      "latitude": 44.805251,
+      "stop_code": "20584"
     },
     {
       "id": "_6",
       "label": "Vukov spomenik",
-      "longitude": 20.4783354886266,
-      "latitude": 44.8054847139866
+      "longitude": 20.478398,
+      "latitude": 44.805572,
+      "stop_code": "20064"
     },
     {
       "id": "_7",
       "label": "Dalmatinska",
-      "longitude": 20.4802461581991,
-      "latitude": 44.8066957208867
+      "longitude": 20.480231,
+      "latitude": 44.806754,
+      "stop_code": "20553"
     },
     {
       "id": "_8",
       "label": "Novo groblje",
-      "longitude": 20.4866497871415,
-      "latitude": 44.8107779308082
+      "longitude": 20.486763,
+      "latitude": 44.810889,
+      "stop_code": "20080"
     },
     {
       "id": "_9",
       "label": "Vatrogasna komanda",
-      "longitude": 20.4889041974732,
-      "latitude": 44.8126202954361
+      "longitude": 20.489438,
+      "latitude": 44.813133,
+      "stop_code": "20078"
     },
     {
       "id": "_10",
       "label": "Omladinski stadion",
-      "longitude": 20.4912152864622,
-      "latitude": 44.8146482563707
+      "longitude": 20.490999,
+      "latitude": 44.814525,
+      "stop_code": "20076"
     },
     {
       "id": "_11",
       "label": "Generala Aračića",
-      "longitude": 20.4971830122624,
-      "latitude": 44.8137656023914
+      "longitude": 20.497278,
+      "latitude": 44.81379,
+      "stop_code": "20606"
     },
     {
       "id": "_12",
       "label": "Marijane Gregoran",
-      "longitude": 20.5001752632761,
-      "latitude": 44.8133700924916
+      "longitude": 20.500284,
+      "latitude": 44.813343,
+      "stop_code": "20608"
     },
     {
       "id": "_13",
       "label": "Triglavska",
-      "longitude": 20.5068702109895,
-      "latitude": 44.8116801390382
+      "longitude": 20.506948,
+      "latitude": 44.81166,
+      "stop_code": "20610"
     },
     {
       "id": "_14",
       "label": "Oštreljska",
-      "longitude": 20.5094035776371,
-      "latitude": 44.8108090399142
+      "longitude": 20.509463,
+      "latitude": 44.810787,
+      "stop_code": "22358"
     },
     {
       "id": "_15",
       "label": "Astronomska",
-      "longitude": 20.5138944420675,
-      "latitude": 44.8080580882236
+      "longitude": 20.513957,
+      "latitude": 44.80803,
+      "stop_code": "20612"
     },
     {
       "id": "_16",
       "label": "Ćalije",
-      "longitude": 20.5173095515758,
-      "latitude": 44.8054050355837
+      "longitude": 20.517249,
+      "latitude": 44.805488,
+      "stop_code": "20614"
     },
     {
       "id": "_17",
       "label": "Sime Trojanovića",
-      "longitude": 20.5194421805089,
-      "latitude": 44.8018807629976
+      "longitude": 20.519478,
+      "latitude": 44.801892,
+      "stop_code": "20616"
     },
     {
       "id": "_18",
       "label": "Nikole Doksata",
-      "longitude": 20.5209404735679,
-      "latitude": 44.7995309440232
+      "longitude": 20.521024,
+      "latitude": 44.799469,
+      "stop_code": "21081"
     },
     {
       "id": "_19",
       "label": "Bosutska",
-      "longitude": 20.5219804416519,
-      "latitude": 44.796644623939
+      "longitude": 20.522022,
+      "latitude": 44.796596,
+      "stop_code": "22266"
     },
     {
       "id": "_20",
       "label": "Ladne vode",
-      "longitude": 20.523503344497,
-      "latitude": 44.7943470690466
+      "longitude": 20.523527,
+      "latitude": 44.794337,
+      "stop_code": "20618"
     },
     {
       "id": "_21",
       "label": "Vitezova Karađorđeve zvezde",
-      "longitude": 20.5245289280059,
-      "latitude": 44.7926001197697
+      "longitude": 20.524576,
+      "latitude": 44.792579,
+      "stop_code": "20620"
     },
     {
       "id": "_22",
       "label": "Selište",
-      "longitude": 20.5275184582277,
-      "latitude": 44.7901770676703
+      "longitude": 20.52751,
+      "latitude": 44.790227,
+      "stop_code": "20622"
     },
     {
       "id": "_23",
       "label": "Stojčino brdo",
-      "longitude": 20.5308598491488,
-      "latitude": 44.7892494141877
+      "longitude": 20.530973,
+      "latitude": 44.789224,
+      "stop_code": "20624"
     },
     {
       "id": "_24",
-      "label": "Mirijevski venac",
-      "longitude": 20.5336635718338,
-      "latitude": 44.7894840238412
+      "label": "Matice srpske",
+      "longitude": 20.535655,
+      "latitude": 44.786493,
+      "stop_code": "21917"
     },
     {
       "id": "_25",
-      "label": "Branka Ćopića",
-      "longitude": 20.536710565888,
-      "latitude": 44.7874192582128
+      "label": "Mihaila Bulgakova",
+      "longitude": 20.540676,
+      "latitude": 44.787251,
+      "stop_code": "21316"
     },
     {
       "id": "_26",
-      "label": "Mihaila Bulgakova",
-      "longitude": 20.5406732444428,
-      "latitude": 44.7871525901286
+      "label": "Semjuela Beketa",
+      "longitude": 20.540554,
+      "latitude": 44.791014,
+      "stop_code": "20469"
     },
     {
       "id": "_27",
-      "label": "Semjuela Beketa",
-      "longitude": 20.5406720438741,
-      "latitude": 44.7905094219603
-    },
-    {
-      "id": "_28",
       "label": "Mirijevo 3",
-      "longitude": 20.536889059854,
-      "latitude": 44.7938960609304
+      "longitude": 20.536869,
+      "latitude": 44.793912,
+      "stop_code": "20465"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Mirijevo 3",
-      "longitude": 20.5368446846388,
-      "latitude": 44.79343690469
+      "longitude": 20.536946,
+      "latitude": 44.793439,
+      "stop_code": "20464"
     },
     {
       "id": "_2",
       "label": "Semjuela Beketa",
-      "longitude": 20.540520519036,
-      "latitude": 44.7904926165988
+      "longitude": 20.540544,
+      "latitude": 44.790558,
+      "stop_code": "20468"
     },
     {
       "id": "_3",
       "label": "Mihaila Bulgakova",
-      "longitude": 20.5405165031867,
-      "latitude": 44.7871573628434
+      "longitude": 20.540531,
+      "latitude": 44.787301,
+      "stop_code": "21321"
     },
     {
       "id": "_4",
       "label": "Matice srpske",
-      "longitude": 20.5352369305837,
-      "latitude": 44.7867995331735
+      "longitude": 20.535167,
+      "latitude": 44.786822,
+      "stop_code": "21918"
     },
     {
       "id": "_5",
       "label": "Stojčino brdo",
-      "longitude": 20.5301761936522,
-      "latitude": 44.789399611522
+      "longitude": 20.530082,
+      "latitude": 44.789385,
+      "stop_code": "20625"
     },
     {
       "id": "_6",
       "label": "Selište",
-      "longitude": 20.527653675794,
-      "latitude": 44.7906456010852
+      "longitude": 20.527703,
+      "latitude": 44.790574,
+      "stop_code": "20623"
     },
     {
       "id": "_7",
       "label": "Vitezova Karađorđeve zvezde",
-      "longitude": 20.5251434432951,
-      "latitude": 44.7925413534455
+      "longitude": 20.525165,
+      "latitude": 44.792542,
+      "stop_code": "20621"
     },
     {
       "id": "_8",
       "label": "Ladne vode",
-      "longitude": 20.5230707419731,
-      "latitude": 44.7953154246626
+      "longitude": 20.523197,
+      "latitude": 44.795164,
+      "stop_code": "20619"
     },
     {
       "id": "_9",
       "label": "Bosutska",
-      "longitude": 20.5219635603711,
-      "latitude": 44.7971611277782
+      "longitude": 20.5219934859,
+      "latitude": 44.7971187245,
+      "stop_code": "22267"
     },
     {
       "id": "_10",
       "label": "Nikole Doksata",
-      "longitude": 20.5205280201776,
-      "latitude": 44.8001915887999
+      "longitude": 20.520491,
+      "latitude": 44.800224,
+      "stop_code": "22282"
     },
     {
       "id": "_11",
       "label": "Sime Trojanovića",
-      "longitude": 20.5194053029073,
-      "latitude": 44.8023665838492
+      "longitude": 20.51943,
+      "latitude": 44.802302,
+      "stop_code": "20617"
     },
     {
       "id": "_12",
       "label": "Ćalije",
-      "longitude": 20.5179358394237,
-      "latitude": 44.8048820940423
+      "longitude": 20.517943,
+      "latitude": 44.804883,
+      "stop_code": "20615"
     },
     {
       "id": "_13",
       "label": "Astronomska",
-      "longitude": 20.5142620374571,
-      "latitude": 44.8079408502817
+      "longitude": 20.514259,
+      "latitude": 44.807967,
+      "stop_code": "20613"
     },
     {
       "id": "_14",
       "label": "Oštreljska",
-      "longitude": 20.5101538691377,
-      "latitude": 44.8105890555507
+      "longitude": 20.510139,
+      "latitude": 44.810596,
+      "stop_code": "22359"
     },
     {
       "id": "_15",
       "label": "Triglavska",
-      "longitude": 20.5069173514973,
-      "latitude": 44.8117865359343
+      "longitude": 20.506888,
+      "latitude": 44.811792,
+      "stop_code": "20611"
     },
     {
       "id": "_16",
       "label": "Marijane Gregoran",
-      "longitude": 20.5006534022813,
-      "latitude": 44.8133433749893
+      "longitude": 20.500591,
+      "latitude": 44.813334,
+      "stop_code": "20609"
     },
     {
       "id": "_17",
       "label": "Generala Aračića",
-      "longitude": 20.4965036485415,
-      "latitude": 44.8139606138908
+      "longitude": 20.496487,
+      "latitude": 44.813975,
+      "stop_code": "20607"
     },
     {
       "id": "_18",
       "label": "Omladinski stadion",
-      "longitude": 20.4902263510143,
-      "latitude": 44.8140966974399
+      "longitude": 20.490265,
+      "latitude": 44.814082,
+      "stop_code": "20550"
     },
     {
       "id": "_19",
       "label": "Vatrogasna komanda",
-      "longitude": 20.4879102459397,
-      "latitude": 44.8120704938242
+      "longitude": 20.487876,
+      "latitude": 44.811979,
+      "stop_code": "20077"
     },
     {
       "id": "_20",
       "label": "Novo groblje",
-      "longitude": 20.4848471309767,
-      "latitude": 44.8099022992411
+      "longitude": 20.484683,
+      "latitude": 44.809761,
+      "stop_code": "20079"
     },
     {
       "id": "_21",
       "label": "Dalmatinska",
-      "longitude": 20.480615642886,
-      "latitude": 44.8072229663571
+      "longitude": 20.480414,
+      "latitude": 44.807063,
+      "stop_code": "20551"
     },
     {
       "id": "_22",
       "label": "Tehnički fakulteti",
-      "longitude": 20.4763383280773,
-      "latitude": 44.8051840333328
+      "longitude": 20.476285,
+      "latitude": 44.805207,
+      "stop_code": "20585"
     },
     {
       "id": "_23",
       "label": "Pravni fakultet",
-      "longitude": 20.4723282741585,
-      "latitude": 44.8068809760732
+      "longitude": 20.472248,
+      "latitude": 44.806965,
+      "stop_code": "20583"
     },
     {
       "id": "_24",
       "label": "Glavna pošta",
-      "longitude": 20.4672209588748,
-      "latitude": 44.8099244175882
+      "longitude": 20.467128,
+      "latitude": 44.809988,
+      "stop_code": "20535"
     },
     {
       "id": "_25",
       "label": "Terazije",
-      "longitude": 20.4610734378326,
-      "latitude": 44.8132849311366
+      "longitude": 20.4610353,
+      "latitude": 44.8133684,
+      "stop_code": "20196"
     },
     {
       "id": "_26",
-      "label": "Trg republike",
-      "longitude": 20.4617425740777,
-      "latitude": 44.8166646919616
+      "label": "Trg Republike",
+      "longitude": 20.4620694,
+      "latitude": 44.8166485,
+      "stop_code": "20603"
     }
   ]
 }

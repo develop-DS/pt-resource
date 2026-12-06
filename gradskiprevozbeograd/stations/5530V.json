@@ -1,0 +1,670 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Barajevo AS",
+      "longitude": 20.4132448879,
+      "latitude": 44.5798895322,
+      "stop_code": "27655"
+    },
+    {
+      "id": "_2",
+      "label": "Barajevo (Prokića kraj)",
+      "longitude": 20.4056809368,
+      "latitude": 44.5820654527,
+      "stop_code": "27649"
+    },
+    {
+      "id": "_3",
+      "label": "Baćevac R",
+      "longitude": 20.3827662518,
+      "latitude": 44.5849605026,
+      "stop_code": "27673"
+    },
+    {
+      "id": "_4",
+      "label": "Baćevac - Dom",
+      "longitude": 20.3756489978,
+      "latitude": 44.5853880272,
+      "stop_code": "27659"
+    },
+    {
+      "id": "_5",
+      "label": "Baćevac - Ekonomija",
+      "longitude": 20.3752995947,
+      "latitude": 44.5903345726,
+      "stop_code": "27661"
+    },
+    {
+      "id": "_6",
+      "label": "Baćevac - Skojevska",
+      "longitude": 20.3736644461,
+      "latitude": 44.5941894238,
+      "stop_code": "27665"
+    },
+    {
+      "id": "_7",
+      "label": "Baćevac - Igralište",
+      "longitude": 20.3704523664,
+      "latitude": 44.5979899853,
+      "stop_code": "27663"
+    },
+    {
+      "id": "_8",
+      "label": "Baćevac - Izlaz",
+      "longitude": 20.3677594356,
+      "latitude": 44.6070075851,
+      "stop_code": "27669"
+    },
+    {
+      "id": "_9",
+      "label": "Baćevac R Ibarska",
+      "longitude": 20.3604909533,
+      "latitude": 44.6107110902,
+      "stop_code": "27671"
+    },
+    {
+      "id": "_10",
+      "label": "Šumadinka",
+      "longitude": 20.3493140441,
+      "latitude": 44.5936757065,
+      "stop_code": "28018"
+    },
+    {
+      "id": "_11",
+      "label": "Šiljakovac R",
+      "longitude": 20.3304380319,
+      "latitude": 44.5814950565,
+      "stop_code": "28008"
+    },
+    {
+      "id": "_12",
+      "label": "Šiljakovac - Selo",
+      "longitude": 20.3275331313,
+      "latitude": 44.574047568,
+      "stop_code": "28006"
+    },
+    {
+      "id": "_13",
+      "label": "Žuberak",
+      "longitude": 20.329513,
+      "latitude": 44.569157,
+      "stop_code": "28014"
+    },
+    {
+      "id": "_14",
+      "label": "Šiljakovac-Centar",
+      "longitude": 20.3329462971,
+      "latitude": 44.5654049304,
+      "stop_code": "28016"
+    },
+    {
+      "id": "_15",
+      "label": "Žuberak",
+      "longitude": 20.3294339369,
+      "latitude": 44.5693012314,
+      "stop_code": "28015"
+    },
+    {
+      "id": "_16",
+      "label": "Šiljakovac - Selo",
+      "longitude": 20.327668736,
+      "latitude": 44.5740220248,
+      "stop_code": "28007"
+    },
+    {
+      "id": "_17",
+      "label": "Šiljakovac R",
+      "longitude": 20.3298921399,
+      "latitude": 44.5817571909,
+      "stop_code": "28012"
+    },
+    {
+      "id": "_18",
+      "label": "Dubrave",
+      "longitude": 20.3015683,
+      "latitude": 44.5653833,
+      "stop_code": "27782"
+    },
+    {
+      "id": "_19",
+      "label": "Šiljakovac R",
+      "longitude": 20.330688915,
+      "latitude": 44.581781147,
+      "stop_code": "28013"
+    },
+    {
+      "id": "_20",
+      "label": "Šumadinka",
+      "longitude": 20.3500572756,
+      "latitude": 44.5941519788,
+      "stop_code": "28019"
+    },
+    {
+      "id": "_21",
+      "label": "Vranić R",
+      "longitude": 20.3553495,
+      "latitude": 44.6070179,
+      "stop_code": "27732"
+    },
+    {
+      "id": "_22",
+      "label": "Jozića kraj",
+      "longitude": 20.3482192914,
+      "latitude": 44.6047209035,
+      "stop_code": "27798"
+    },
+    {
+      "id": "_23",
+      "label": "Male Gunjice",
+      "longitude": 20.3429117,
+      "latitude": 44.6012633,
+      "stop_code": "27835"
+    },
+    {
+      "id": "_24",
+      "label": "Velike Gunjice",
+      "longitude": 20.332588289,
+      "latitude": 44.5998431724,
+      "stop_code": "27711"
+    },
+    {
+      "id": "_25",
+      "label": "Dom Zdravlja",
+      "longitude": 20.3246031724,
+      "latitude": 44.6004910592,
+      "stop_code": "27769"
+    },
+    {
+      "id": "_26",
+      "label": "Đoinčevića kuće",
+      "longitude": 20.3182233,
+      "latitude": 44.5980817,
+      "stop_code": "27788"
+    },
+    {
+      "id": "_27",
+      "label": "Vranić centar",
+      "longitude": 20.3095993,
+      "latitude": 44.5944597,
+      "stop_code": "27734"
+    },
+    {
+      "id": "_28",
+      "label": "Rašića kraj",
+      "longitude": 20.2973460841,
+      "latitude": 44.5915556319,
+      "stop_code": "27905"
+    },
+    {
+      "id": "_29",
+      "label": "Klupice",
+      "longitude": 20.2967333,
+      "latitude": 44.5962433,
+      "stop_code": "27806"
+    },
+    {
+      "id": "_30",
+      "label": "Stara škola",
+      "longitude": 20.3010243969,
+      "latitude": 44.6006819782,
+      "stop_code": "27971"
+    },
+    {
+      "id": "_31",
+      "label": "Taraiš - Ulaz",
+      "longitude": 20.2956900724,
+      "latitude": 44.6054227799,
+      "stop_code": "27994"
+    },
+    {
+      "id": "_32",
+      "label": "Taraiš - Obrenovačka",
+      "longitude": 20.3019699215,
+      "latitude": 44.6084511857,
+      "stop_code": "27984"
+    },
+    {
+      "id": "_33",
+      "label": "Taraiš - Prodavnica",
+      "longitude": 20.306266711,
+      "latitude": 44.6103733338,
+      "stop_code": "27992"
+    },
+    {
+      "id": "_34",
+      "label": "Taraiš - Brdo",
+      "longitude": 20.3101721865,
+      "latitude": 44.6136229295,
+      "stop_code": "27989"
+    },
+    {
+      "id": "_35",
+      "label": "Taraiš - Okretnica",
+      "longitude": 20.3139625564,
+      "latitude": 44.618242381,
+      "stop_code": "27991"
+    },
+    {
+      "id": "_36",
+      "label": "Taraiš - Brdo",
+      "longitude": 20.31002,
+      "latitude": 44.6134967,
+      "stop_code": "27990"
+    },
+    {
+      "id": "_37",
+      "label": "Taraiš - Prodavnica",
+      "longitude": 20.3059083,
+      "latitude": 44.610395,
+      "stop_code": "27993"
+    },
+    {
+      "id": "_38",
+      "label": "Taraiš - Obrenovačka",
+      "longitude": 20.3022311338,
+      "latitude": 44.6085626739,
+      "stop_code": "27985"
+    },
+    {
+      "id": "_39",
+      "label": "Taraiš - Ulaz",
+      "longitude": 20.295296,
+      "latitude": 44.60502,
+      "stop_code": "27995"
+    },
+    {
+      "id": "_40",
+      "label": "Stara škola",
+      "longitude": 20.3010517,
+      "latitude": 44.6006083,
+      "stop_code": "27972"
+    },
+    {
+      "id": "_41",
+      "label": "Klupice",
+      "longitude": 20.2966483,
+      "latitude": 44.5960833,
+      "stop_code": "27807"
+    },
+    {
+      "id": "_42",
+      "label": "Rašića kraj",
+      "longitude": 20.29746,
+      "latitude": 44.5915433,
+      "stop_code": "27906"
+    },
+    {
+      "id": "_43",
+      "label": "Vranić centar",
+      "longitude": 20.3097881871,
+      "latitude": 44.5944256255,
+      "stop_code": "27735"
+    },
+    {
+      "id": "_44",
+      "label": "Đoinčevića kuće",
+      "longitude": 20.3185031632,
+      "latitude": 44.5981030211,
+      "stop_code": "27789"
+    },
+    {
+      "id": "_45",
+      "label": "Dom Zdravlja",
+      "longitude": 20.3251153497,
+      "latitude": 44.6004812847,
+      "stop_code": "27770"
+    },
+    {
+      "id": "_46",
+      "label": "Velike Gunjice",
+      "longitude": 20.3327526877,
+      "latitude": 44.5997692019,
+      "stop_code": "27712"
+    },
+    {
+      "id": "_47",
+      "label": "Male Gunjice",
+      "longitude": 20.3432048834,
+      "latitude": 44.601339444,
+      "stop_code": "27836"
+    },
+    {
+      "id": "_48",
+      "label": "Jozića kraj",
+      "longitude": 20.3485940031,
+      "latitude": 44.604740333,
+      "stop_code": "27799"
+    },
+    {
+      "id": "_49",
+      "label": "Vranić R",
+      "longitude": 20.3554180147,
+      "latitude": 44.6069527356,
+      "stop_code": "27733"
+    },
+    {
+      "id": "_50",
+      "label": "Šumadinka",
+      "longitude": 20.3493140441,
+      "latitude": 44.5936757065,
+      "stop_code": "28018"
+    },
+    {
+      "id": "_51",
+      "label": "Šiljakovac R",
+      "longitude": 20.3304380319,
+      "latitude": 44.5814950565,
+      "stop_code": "28008"
+    },
+    {
+      "id": "_52",
+      "label": "Šiljakovac - Selo",
+      "longitude": 20.3275331313,
+      "latitude": 44.574047568,
+      "stop_code": "28006"
+    },
+    {
+      "id": "_53",
+      "label": "Žuberak",
+      "longitude": 20.329513,
+      "latitude": 44.569157,
+      "stop_code": "28014"
+    },
+    {
+      "id": "_54",
+      "label": "Šiljakovac-Centar",
+      "longitude": 20.3329462971,
+      "latitude": 44.5654049304,
+      "stop_code": "28016"
+    },
+    {
+      "id": "_55",
+      "label": "Žuberak",
+      "longitude": 20.3294339369,
+      "latitude": 44.5693012314,
+      "stop_code": "28015"
+    },
+    {
+      "id": "_56",
+      "label": "Šiljakovac - Selo",
+      "longitude": 20.327668736,
+      "latitude": 44.5740220248,
+      "stop_code": "28007"
+    },
+    {
+      "id": "_57",
+      "label": "Šiljakovac R",
+      "longitude": 20.3298921399,
+      "latitude": 44.5817571909,
+      "stop_code": "28012"
+    },
+    {
+      "id": "_58",
+      "label": "Dubrave",
+      "longitude": 20.3015683,
+      "latitude": 44.5653833,
+      "stop_code": "27782"
+    },
+    {
+      "id": "_59",
+      "label": "Šiljakovac R",
+      "longitude": 20.330688915,
+      "latitude": 44.581781147,
+      "stop_code": "28013"
+    },
+    {
+      "id": "_60",
+      "label": "Šumadinka",
+      "longitude": 20.3500572756,
+      "latitude": 44.5941519788,
+      "stop_code": "28019"
+    },
+    {
+      "id": "_61",
+      "label": "Vranić R",
+      "longitude": 20.3553495,
+      "latitude": 44.6070179,
+      "stop_code": "27732"
+    },
+    {
+      "id": "_62",
+      "label": "Jozića kraj",
+      "longitude": 20.3482192914,
+      "latitude": 44.6047209035,
+      "stop_code": "27798"
+    },
+    {
+      "id": "_63",
+      "label": "Male Gunjice",
+      "longitude": 20.3429117,
+      "latitude": 44.6012633,
+      "stop_code": "27835"
+    },
+    {
+      "id": "_64",
+      "label": "Velike Gunjice",
+      "longitude": 20.332588289,
+      "latitude": 44.5998431724,
+      "stop_code": "27711"
+    },
+    {
+      "id": "_65",
+      "label": "Dom Zdravlja",
+      "longitude": 20.3246031724,
+      "latitude": 44.6004910592,
+      "stop_code": "27769"
+    },
+    {
+      "id": "_66",
+      "label": "Đoinčevića kuće",
+      "longitude": 20.3182233,
+      "latitude": 44.5980817,
+      "stop_code": "27788"
+    },
+    {
+      "id": "_67",
+      "label": "Vranić centar",
+      "longitude": 20.3095993,
+      "latitude": 44.5944597,
+      "stop_code": "27734"
+    },
+    {
+      "id": "_68",
+      "label": "Rašića kraj",
+      "longitude": 20.2973460841,
+      "latitude": 44.5915556319,
+      "stop_code": "27905"
+    },
+    {
+      "id": "_69",
+      "label": "Vranić centar",
+      "longitude": 20.3097881871,
+      "latitude": 44.5944256255,
+      "stop_code": "27735"
+    },
+    {
+      "id": "_70",
+      "label": "Đoinčevića kuće",
+      "longitude": 20.3185031632,
+      "latitude": 44.5981030211,
+      "stop_code": "27789"
+    },
+    {
+      "id": "_71",
+      "label": "Dom Zdravlja",
+      "longitude": 20.3251153497,
+      "latitude": 44.6004812847,
+      "stop_code": "27770"
+    },
+    {
+      "id": "_72",
+      "label": "Velike Gunjice",
+      "longitude": 20.3327526877,
+      "latitude": 44.5997692019,
+      "stop_code": "27712"
+    },
+    {
+      "id": "_73",
+      "label": "Male Gunjice",
+      "longitude": 20.3432048834,
+      "latitude": 44.601339444,
+      "stop_code": "27836"
+    },
+    {
+      "id": "_74",
+      "label": "Jozića kraj",
+      "longitude": 20.3485940031,
+      "latitude": 44.604740333,
+      "stop_code": "27799"
+    },
+    {
+      "id": "_75",
+      "label": "Vranić R",
+      "longitude": 20.3554180147,
+      "latitude": 44.6069527356,
+      "stop_code": "27733"
+    },
+    {
+      "id": "_76",
+      "label": "Baćevac R Ibarska",
+      "longitude": 20.3599032244,
+      "latitude": 44.6105684697,
+      "stop_code": "27672"
+    },
+    {
+      "id": "_77",
+      "label": "Baćevac - Izlaz",
+      "longitude": 20.3676668994,
+      "latitude": 44.6069226091,
+      "stop_code": "27670"
+    },
+    {
+      "id": "_78",
+      "label": "Baćevac - Igralište",
+      "longitude": 20.3706148109,
+      "latitude": 44.5978558414,
+      "stop_code": "27664"
+    },
+    {
+      "id": "_79",
+      "label": "Baćevac - Skojevska",
+      "longitude": 20.3736049149,
+      "latitude": 44.5941214499,
+      "stop_code": "27666"
+    },
+    {
+      "id": "_80",
+      "label": "Baćevac - Ekonomija",
+      "longitude": 20.3750324435,
+      "latitude": 44.5901488348,
+      "stop_code": "27662"
+    },
+    {
+      "id": "_81",
+      "label": "Baćevac - Dom",
+      "longitude": 20.3753674626,
+      "latitude": 44.5853556149,
+      "stop_code": "27660"
+    },
+    {
+      "id": "_82",
+      "label": "Baćevac R",
+      "longitude": 20.3827143838,
+      "latitude": 44.5848765095,
+      "stop_code": "27674"
+    },
+    {
+      "id": "_83",
+      "label": "Baćevac - Crkva",
+      "longitude": 20.3862189159,
+      "latitude": 44.586913081,
+      "stop_code": "27668"
+    },
+    {
+      "id": "_84",
+      "label": "Guncati - Reka",
+      "longitude": 20.3967829245,
+      "latitude": 44.592744886,
+      "stop_code": "27761"
+    },
+    {
+      "id": "_85",
+      "label": "Guncati - Okretnica",
+      "longitude": 20.4021969681,
+      "latitude": 44.5965559293,
+      "stop_code": "27759"
+    },
+    {
+      "id": "_86",
+      "label": "Guncati dom",
+      "longitude": 20.4001990233,
+      "latitude": 44.6000608863,
+      "stop_code": "27765"
+    },
+    {
+      "id": "_87",
+      "label": "Guncati - Lecina bara",
+      "longitude": 20.4020577988,
+      "latitude": 44.6077852764,
+      "stop_code": "27813"
+    },
+    {
+      "id": "_88",
+      "label": "Guncati - Ulaz",
+      "longitude": 20.4045132945,
+      "latitude": 44.6123842237,
+      "stop_code": "27763"
+    },
+    {
+      "id": "_89",
+      "label": "Guncati R",
+      "longitude": 20.4099975606,
+      "latitude": 44.6180525409,
+      "stop_code": "27768"
+    },
+    {
+      "id": "_90",
+      "label": "Preduzeće Kolektor Etra",
+      "longitude": 20.4110874724,
+      "latitude": 44.6145078187,
+      "stop_code": "27748"
+    },
+    {
+      "id": "_91",
+      "label": "Vrelinska",
+      "longitude": 20.4130924491,
+      "latitude": 44.6073759044,
+      "stop_code": "27648"
+    },
+    {
+      "id": "_92",
+      "label": "Svetosavska (Beli Labud)",
+      "longitude": 20.4137346503,
+      "latitude": 44.601475939,
+      "stop_code": "27811"
+    },
+    {
+      "id": "_93",
+      "label": "Barajevo IKL",
+      "longitude": 20.4133643613,
+      "latitude": 44.5934470246,
+      "stop_code": "27658"
+    },
+    {
+      "id": "_94",
+      "label": "Dom Zdravlja - Barajevo",
+      "longitude": 20.4166986043,
+      "latitude": 44.581930604,
+      "stop_code": "29541"
+    },
+    {
+      "id": "_95",
+      "label": "Barajevo AS",
+      "longitude": 20.4133623218,
+      "latitude": 44.5799487351,
+      "stop_code": "27656"
+    }
+  ],
+  "direction_b": []
+}

@@ -3,220 +3,270 @@
     {
       "id": "_1",
       "label": "Zvezdara (pijaca)",
-      "longitude": 20.5044894009958,
-      "latitude": 44.7940379887817
+      "longitude": 20.504543,
+      "latitude": 44.79405,
+      "stop_code": "21577"
     },
     {
       "id": "_2",
       "label": "Koste Trifkovića",
-      "longitude": 20.5162784323904,
-      "latitude": 44.7886255365273
+      "longitude": 20.516323,
+      "latitude": 44.788606,
+      "stop_code": "20104"
     },
     {
       "id": "_3",
       "label": "Prvomajska",
-      "longitude": 20.5211262691793,
-      "latitude": 44.7837068972296
+      "longitude": 20.521222,
+      "latitude": 44.783682,
+      "stop_code": "21564"
     },
     {
       "id": "_4",
       "label": "Bajdina",
-      "longitude": 20.525773951973,
-      "latitude": 44.7793703939793
+      "longitude": 20.52586,
+      "latitude": 44.779368,
+      "stop_code": "21428"
     },
     {
       "id": "_5",
       "label": "Mirijevska",
-      "longitude": 20.5298996603957,
-      "latitude": 44.7776288417081
+      "longitude": 20.529992,
+      "latitude": 44.777609,
+      "stop_code": "21430"
     },
     {
       "id": "_6",
       "label": "OŠ Dragojlo Dudić",
-      "longitude": 20.534610090852,
-      "latitude": 44.7754161330401
+      "longitude": 20.534817,
+      "latitude": 44.775277,
+      "stop_code": "21432"
     },
     {
       "id": "_7",
       "label": "Pirandelova",
-      "longitude": 20.5404161759326,
-      "latitude": 44.7771296376794
+      "longitude": 20.540571,
+      "latitude": 44.777176,
+      "stop_code": "21579"
     },
     {
       "id": "_8",
       "label": "Nine Kirsanove",
-      "longitude": 20.5480874884963,
-      "latitude": 44.7762529223648
+      "longitude": 20.547963,
+      "latitude": 44.776312,
+      "stop_code": "21434"
     },
     {
       "id": "_9",
       "label": "Novo naselje",
-      "longitude": 20.5540902297077,
-      "latitude": 44.7724749593316
+      "longitude": 20.554146,
+      "latitude": 44.772392,
+      "stop_code": "21436"
     },
     {
       "id": "_10",
-      "label": "Put za Kaluđericu",
-      "longitude": 20.5604030358932,
-      "latitude": 44.7676827109783
+      "label": "Ilije Guteše",
+      "longitude": 20.558266,
+      "latitude": 44.77031,
+      "stop_code": "23193"
     },
     {
       "id": "_11",
-      "label": "Dom zdravlja",
-      "longitude": 20.5581799641879,
-      "latitude": 44.7656348731446
+      "label": "Put za Kaluđericu",
+      "longitude": 20.560413,
+      "latitude": 44.767649,
+      "stop_code": "21438"
     },
     {
       "id": "_12",
-      "label": "Kopaonička",
-      "longitude": 20.5543278654,
-      "latitude": 44.7645292400694
+      "label": "Dom zdravlja",
+      "longitude": 20.558278727,
+      "latitude": 44.7656201863,
+      "stop_code": "21581"
     },
     {
       "id": "_13",
-      "label": "Stepe Stepanovića",
-      "longitude": 20.549597044686,
-      "latitude": 44.7623994793297
+      "label": "Kopaonička",
+      "longitude": 20.554292,
+      "latitude": 44.764485,
+      "stop_code": "21583"
     },
     {
       "id": "_14",
-      "label": "Željka Milivojevića",
-      "longitude": 20.5511759233513,
-      "latitude": 44.7591334032409
+      "label": "Stepe Stepanovića",
+      "longitude": 20.549522,
+      "latitude": 44.762753,
+      "stop_code": "21585"
     },
     {
       "id": "_15",
-      "label": "Radisava Ignjatovića",
-      "longitude": 20.5518519675989,
-      "latitude": 44.7569617371373
+      "label": "Željka Milivojevića",
+      "longitude": 20.551163,
+      "latitude": 44.759116,
+      "stop_code": "21587"
     },
     {
       "id": "_16",
-      "label": "Kaluđerica (centar)",
-      "longitude": 20.5539437281283,
-      "latitude": 44.7533160358844
+      "label": "Radisava Ignjatovića",
+      "longitude": 20.552033,
+      "latitude": 44.756847,
+      "stop_code": "21589"
     },
     {
       "id": "_17",
-      "label": "Isidora Blagojevića",
-      "longitude": 20.5564068359211,
-      "latitude": 44.7526182047271
+      "label": "Kaluđerica (centar)",
+      "longitude": 20.553885,
+      "latitude": 44.753191,
+      "stop_code": "21591"
     },
     {
       "id": "_18",
+      "label": "Isidora Blagojevića",
+      "longitude": 20.5563961632,
+      "latitude": 44.7526195998,
+      "stop_code": "21593"
+    },
+    {
+      "id": "_19",
       "label": "Kaluđerica",
-      "longitude": 20.5608895768381,
-      "latitude": 44.7520612529481
+      "longitude": 20.560634,
+      "latitude": 44.752225,
+      "stop_code": "21595"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Kaluđerica",
-      "longitude": 20.5608895768381,
-      "latitude": 44.7520612529481
+      "longitude": 20.560634,
+      "latitude": 44.752225,
+      "stop_code": "21595"
     },
     {
       "id": "_2",
       "label": "Isidora Blagojevića",
-      "longitude": 20.5559715548546,
-      "latitude": 44.7523933323259
+      "longitude": 20.555943,
+      "latitude": 44.752363,
+      "stop_code": "21594"
     },
     {
       "id": "_3",
       "label": "Kaluđerica (centar)",
-      "longitude": 20.5540479517725,
-      "latitude": 44.7532300442541
+      "longitude": 20.5540316823,
+      "latitude": 44.7532306456,
+      "stop_code": "21592"
     },
     {
       "id": "_4",
       "label": "Radisava Ignjatovića",
-      "longitude": 20.5523748558401,
-      "latitude": 44.7566361902494
+      "longitude": 20.552268311,
+      "latitude": 44.7567161359,
+      "stop_code": "21590"
     },
     {
       "id": "_5",
       "label": "Željka Milivojevića",
-      "longitude": 20.5513027165933,
-      "latitude": 44.759192327458
+      "longitude": 20.5511941282,
+      "latitude": 44.7593123423,
+      "stop_code": "21588"
     },
     {
       "id": "_6",
       "label": "Stepe Stepanovića",
-      "longitude": 20.5498126715445,
-      "latitude": 44.7622851297882
+      "longitude": 20.549645,
+      "latitude": 44.762667,
+      "stop_code": "21586"
     },
     {
       "id": "_7",
       "label": "Kopaonička",
-      "longitude": 20.5543389755068,
-      "latitude": 44.7643978890113
+      "longitude": 20.554416,
+      "latitude": 44.76446,
+      "stop_code": "21584"
     },
     {
       "id": "_8",
       "label": "Dom zdravlja",
-      "longitude": 20.5594444857297,
-      "latitude": 44.765803522672
+      "longitude": 20.5594897184,
+      "latitude": 44.7658457158,
+      "stop_code": "21582"
     },
     {
       "id": "_9",
       "label": "Put za Kaluđericu",
-      "longitude": 20.5604624247003,
-      "latitude": 44.7678485307922
+      "longitude": 20.560477,
+      "latitude": 44.767904,
+      "stop_code": "21439"
     },
     {
       "id": "_10",
-      "label": "Novo naselje",
-      "longitude": 20.5534572735197,
-      "latitude": 44.7729674776248
+      "label": "Ilije Guteše",
+      "longitude": 20.5574634693,
+      "latitude": 44.7707890315,
+      "stop_code": "23194"
     },
     {
       "id": "_11",
-      "label": "Nine Kirsanove",
-      "longitude": 20.5482842677119,
-      "latitude": 44.7762950945512
+      "label": "Novo naselje",
+      "longitude": 20.553302,
+      "latitude": 44.773062,
+      "stop_code": "21437"
     },
     {
       "id": "_12",
-      "label": "Pirandelova",
-      "longitude": 20.5392764238933,
-      "latitude": 44.7768172851161
+      "label": "Nine Kirsanove",
+      "longitude": 20.548135,
+      "latitude": 44.776373,
+      "stop_code": "21435"
     },
     {
       "id": "_13",
-      "label": "OŠ Dragojlo Dudić",
-      "longitude": 20.5335783691153,
-      "latitude": 44.7761373133847
+      "label": "Pirandelova",
+      "longitude": 20.53924,
+      "latitude": 44.776841,
+      "stop_code": "21580"
     },
     {
       "id": "_14",
-      "label": "Mirijevska",
-      "longitude": 20.5289299736302,
-      "latitude": 44.7781666423269
+      "label": "OŠ Dragojlo Dudić",
+      "longitude": 20.533443,
+      "latitude": 44.776263,
+      "stop_code": "21433"
     },
     {
       "id": "_15",
-      "label": "Bajdina",
-      "longitude": 20.5234526159313,
-      "latitude": 44.7810887013782
+      "label": "Mirijevska",
+      "longitude": 20.528981,
+      "latitude": 44.778206,
+      "stop_code": "21431"
     },
     {
       "id": "_16",
-      "label": "Prvomajska",
-      "longitude": 20.5207501046355,
-      "latitude": 44.783964515289
+      "label": "Bajdina",
+      "longitude": 20.5234715337,
+      "latitude": 44.7811524631,
+      "stop_code": "21429"
     },
     {
       "id": "_17",
-      "label": "Koste Trifkovića",
-      "longitude": 20.5159594017901,
-      "latitude": 44.7893009589398
+      "label": "Prvomajska",
+      "longitude": 20.520689,
+      "latitude": 44.78401,
+      "stop_code": "21565"
     },
     {
       "id": "_18",
+      "label": "Koste Trifkovića",
+      "longitude": 20.515827,
+      "latitude": 44.789333,
+      "stop_code": "20105"
+    },
+    {
+      "id": "_19",
       "label": "Zvezdara (pijaca)",
-      "longitude": 20.5043645341171,
-      "latitude": 44.7938592585572
+      "longitude": 20.504438,
+      "latitude": 44.793897,
+      "stop_code": "21578"
     }
   ]
 }

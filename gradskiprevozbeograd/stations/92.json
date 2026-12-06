@@ -2,281 +2,320 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "TC Galerija",
-      "longitude": 20.4456286208991,
-      "latitude": 44.8013535627872
+      "label": "Beograd na vodi",
+      "longitude": 20.444206,
+      "latitude": 44.800753,
+      "stop_code": "23117"
     },
     {
       "id": "_2",
       "label": "Sajam",
-      "longitude": 20.4415906546322,
-      "latitude": 44.7964130286058
+      "longitude": 20.44137,
+      "latitude": 44.796413,
+      "stop_code": "20495"
     },
     {
       "id": "_3",
       "label": "Čukarica",
-      "longitude": 20.4145017152671,
-      "latitude": 44.7863856515716
+      "longitude": 20.414389,
+      "latitude": 44.786331,
+      "stop_code": "21652"
     },
     {
       "id": "_4",
       "label": "SRC Makiš",
-      "longitude": 20.4056899721295,
-      "latitude": 44.7850065959287
+      "longitude": 20.405694,
+      "latitude": 44.785013,
+      "stop_code": "20687"
     },
     {
       "id": "_5",
       "label": "Makiška",
-      "longitude": 20.394280565743,
-      "latitude": 44.7831415922493
+      "longitude": 20.394208,
+      "latitude": 44.783141,
+      "stop_code": "21976"
     },
     {
       "id": "_6",
       "label": "Reni bunar",
-      "longitude": 20.3816645764824,
-      "latitude": 44.7785960748417
+      "longitude": 20.381604,
+      "latitude": 44.778563,
+      "stop_code": "22218"
     },
     {
       "id": "_7",
       "label": "Taložnik",
-      "longitude": 20.374392272692,
-      "latitude": 44.775241185318
+      "longitude": 20.3743759,
+      "latitude": 44.7752718,
+      "stop_code": "22220"
     },
     {
       "id": "_8",
       "label": "Vodovod",
-      "longitude": 20.369454515776,
-      "latitude": 44.7733836240053
+      "longitude": 20.369427,
+      "latitude": 44.7733995,
+      "stop_code": "22222"
     },
     {
       "id": "_9",
       "label": "MZ Makiš",
-      "longitude": 20.3619773478308,
-      "latitude": 44.7708619760293
+      "longitude": 20.361948,
+      "latitude": 44.770843,
+      "stop_code": "20651"
     },
     {
       "id": "_10",
       "label": "Neoplanta",
-      "longitude": 20.3572273041581,
-      "latitude": 44.7680923704282
+      "longitude": 20.357209,
+      "latitude": 44.768074,
+      "stop_code": "22093"
     },
     {
       "id": "_11",
       "label": "BBP Makiš",
-      "longitude": 20.3532839941,
-      "latitude": 44.7648393411258
+      "longitude": 20.3532613335,
+      "latitude": 44.7647563398,
+      "stop_code": "21975"
     },
     {
       "id": "_12",
       "label": "Brodotehnika",
-      "longitude": 20.3508772245552,
-      "latitude": 44.7624858442257
+      "longitude": 20.350897,
+      "latitude": 44.762445,
+      "stop_code": "22095"
     },
     {
       "id": "_13",
       "label": "Privredna zona Makiš",
-      "longitude": 20.3464142369268,
-      "latitude": 44.7578832899133
+      "longitude": 20.3463934606,
+      "latitude": 44.7578328202,
+      "stop_code": "20962"
     },
     {
       "id": "_14",
       "label": "Mike Alasa",
-      "longitude": 20.3425986714038,
-      "latitude": 44.7532752722366
+      "longitude": 20.342612,
+      "latitude": 44.753257,
+      "stop_code": "21929"
     },
     {
       "id": "_15",
       "label": "Mostogradnja",
-      "longitude": 20.3386682103208,
-      "latitude": 44.7470501282825
+      "longitude": 20.338686,
+      "latitude": 44.747038,
+      "stop_code": "22109"
     },
     {
       "id": "_16",
       "label": "Nadvožnjak",
-      "longitude": 20.3261044309748,
-      "latitude": 44.7383913128746
+      "longitude": 20.326112,
+      "latitude": 44.738452,
+      "stop_code": "22158"
     },
     {
       "id": "_17",
       "label": "Železnički nadvožnjak",
-      "longitude": 20.3212902181307,
-      "latitude": 44.7354344273393
+      "longitude": 20.321395,
+      "latitude": 44.735478,
+      "stop_code": "22370"
     },
     {
       "id": "_18",
       "label": "MZ Ostružnica",
-      "longitude": 20.3148088183418,
-      "latitude": 44.7314990217166
+      "longitude": 20.3148311031,
+      "latitude": 44.7315406507,
+      "stop_code": "22164"
     },
     {
       "id": "_19",
       "label": "Savska",
-      "longitude": 20.3115768907888,
-      "latitude": 44.726787238148
+      "longitude": 20.311592,
+      "latitude": 44.72674,
+      "stop_code": "22292"
     },
     {
       "id": "_20",
       "label": "Lole Ribara",
-      "longitude": 20.3112927925932,
-      "latitude": 44.7230542728865
+      "longitude": 20.311232,
+      "latitude": 44.722933,
+      "stop_code": "22293"
     },
     {
       "id": "_21",
-      "label": "Ostružnica (karaula)",
-      "longitude": 20.3097855729407,
-      "latitude": 44.7181511888054
+      "label": "Ostružnica (Karaula)",
+      "longitude": 20.30977,
+      "latitude": 44.718175,
+      "stop_code": "22294"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Ostružnica (karaula)",
-      "longitude": 20.3097855729407,
-      "latitude": 44.7181511888054
+      "label": "Ostružnica (Karaula)",
+      "longitude": 20.30977,
+      "latitude": 44.718175,
+      "stop_code": "22294"
     },
     {
       "id": "_2",
       "label": "Lole Ribara",
-      "longitude": 20.3115227074893,
-      "latitude": 44.7232536466205
+      "longitude": 20.311563,
+      "latitude": 44.723277,
+      "stop_code": "22295"
     },
     {
       "id": "_3",
       "label": "Savska",
-      "longitude": 20.3117684522317,
-      "latitude": 44.7266011956244
+      "longitude": 20.3116386344,
+      "latitude": 44.7271520307,
+      "stop_code": "22296"
     },
     {
       "id": "_4",
       "label": "MZ Ostružnica",
-      "longitude": 20.3150084950393,
-      "latitude": 44.7314822158213
+      "longitude": 20.314969,
+      "latitude": 44.731455,
+      "stop_code": "22165"
     },
     {
       "id": "_5",
       "label": "Železnički nadvožnjak",
-      "longitude": 20.3218290499162,
-      "latitude": 44.7356357058396
+      "longitude": 20.321743,
+      "latitude": 44.735592,
+      "stop_code": "22371"
     },
     {
       "id": "_6",
       "label": "Nadvožnjak",
-      "longitude": 20.3266853544178,
-      "latitude": 44.7386017181126
+      "longitude": 20.3266589,
+      "latitude": 44.7386173,
+      "stop_code": "22159"
     },
     {
       "id": "_7",
       "label": "Mostogradnja",
-      "longitude": 20.3382899909432,
-      "latitude": 44.7465493666038
+      "longitude": 20.338349,
+      "latitude": 44.746576,
+      "stop_code": "22153"
     },
     {
       "id": "_8",
       "label": "Mike Alasa",
-      "longitude": 20.3429112315317,
-      "latitude": 44.7535578520857
+      "longitude": 20.342879,
+      "latitude": 44.753509,
+      "stop_code": "22108"
     },
     {
       "id": "_9",
       "label": "Privredna zona Makiš",
-      "longitude": 20.3466860389846,
-      "latitude": 44.7579748351589
+      "longitude": 20.34725,
+      "latitude": 44.758532,
+      "stop_code": "21919"
     },
     {
       "id": "_10",
       "label": "Brodotehnika",
-      "longitude": 20.3503321352868,
-      "latitude": 44.761751989127
+      "longitude": 20.3503695963,
+      "latitude": 44.7617780358,
+      "stop_code": "22094"
     },
     {
       "id": "_11",
       "label": "BBP Makiš",
-      "longitude": 20.3535434278804,
-      "latitude": 44.764911001063
+      "longitude": 20.3535938344,
+      "latitude": 44.7649550473,
+      "stop_code": "21974"
     },
     {
       "id": "_12",
       "label": "Neoplanta",
-      "longitude": 20.3579878855353,
-      "latitude": 44.768544811484
+      "longitude": 20.3580992853,
+      "latitude": 44.7686314926,
+      "stop_code": "22092"
     },
     {
       "id": "_13",
       "label": "MZ Makiš",
-      "longitude": 20.3622731390043,
-      "latitude": 44.7708474223205
+      "longitude": 20.36235,
+      "latitude": 44.770897,
+      "stop_code": "20652"
     },
     {
       "id": "_14",
       "label": "Vodovod",
-      "longitude": 20.3699819583076,
-      "latitude": 44.7734459204679
+      "longitude": 20.369997,
+      "latitude": 44.77343,
+      "stop_code": "22223"
     },
     {
       "id": "_15",
       "label": "Taložnik",
-      "longitude": 20.374657761764,
-      "latitude": 44.7752264342161
+      "longitude": 20.374685,
+      "latitude": 44.775219,
+      "stop_code": "22221"
     },
     {
       "id": "_16",
       "label": "Reni bunar",
-      "longitude": 20.3822895040937,
-      "latitude": 44.7787650350141
+      "longitude": 20.382361,
+      "latitude": 44.778844,
+      "stop_code": "22219"
     },
     {
       "id": "_17",
       "label": "Makiška",
-      "longitude": 20.3947959572298,
-      "latitude": 44.7831587125059
+      "longitude": 20.394892,
+      "latitude": 44.783226,
+      "stop_code": "21977"
     },
     {
       "id": "_18",
       "label": "SRC Makiš",
-      "longitude": 20.4061661056327,
-      "latitude": 44.7849100668924
+      "longitude": 20.40626,
+      "latitude": 44.784926,
+      "stop_code": "20548"
     },
     {
       "id": "_19",
       "label": "Čukarica",
-      "longitude": 20.4151354377319,
-      "latitude": 44.786451881637
+      "longitude": 20.415076,
+      "latitude": 44.786426,
+      "stop_code": "21653"
     },
     {
       "id": "_20",
       "label": "Ada Ciganlija",
-      "longitude": 20.4199404372204,
-      "latitude": 44.7884471855672
+      "longitude": 20.4200184945,
+      "latitude": 44.7884938958,
+      "stop_code": "20503"
     },
     {
       "id": "_21",
       "label": "Ruska",
-      "longitude": 20.4381751998929,
-      "latitude": 44.7952763240306
+      "longitude": 20.43821,
+      "latitude": 44.795291,
+      "stop_code": "20498"
     },
     {
       "id": "_22",
       "label": "Sajam",
-      "longitude": 20.4420563488721,
-      "latitude": 44.7963250729334
+      "longitude": 20.4421144469,
+      "latitude": 44.7963526039,
+      "stop_code": "20496"
     },
     {
       "id": "_23",
-      "label": "Palata pravde 1",
-      "longitude": 20.451327814778,
-      "latitude": 44.8034058554644
+      "label": "Kula Beograd",
+      "longitude": 20.448056,
+      "latitude": 44.80299,
+      "stop_code": "23106"
     },
     {
       "id": "_24",
-      "label": "Kula Beograd",
-      "longitude": 20.4486263639051,
-      "latitude": 44.8032813106928
-    },
-    {
-      "id": "_25",
       "label": "TC Galerija",
-      "longitude": 20.4456286208991,
-      "latitude": 44.8013535627872
+      "longitude": 20.445412,
+      "latitude": 44.801245,
+      "stop_code": "23108"
     }
   ]
 }

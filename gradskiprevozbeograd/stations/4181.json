@@ -1,0 +1,230 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Mladenovac AS",
+      "longitude": 20.6928965449,
+      "latitude": 44.4393496306,
+      "stop_code": "29208"
+    },
+    {
+      "id": "_2",
+      "label": "Šumadijska",
+      "longitude": 20.6892833,
+      "latitude": 44.4482033,
+      "stop_code": "28056"
+    },
+    {
+      "id": "_3",
+      "label": "Strugara",
+      "longitude": 20.6972683,
+      "latitude": 44.453995,
+      "stop_code": "28467"
+    },
+    {
+      "id": "_4",
+      "label": "Zvonara",
+      "longitude": 20.700456,
+      "latitude": 44.458308,
+      "stop_code": "28187"
+    },
+    {
+      "id": "_5",
+      "label": "Radojevići",
+      "longitude": 20.7036820938,
+      "latitude": 44.4595977585,
+      "stop_code": "28416"
+    },
+    {
+      "id": "_6",
+      "label": "Radojevići I",
+      "longitude": 20.7055452012,
+      "latitude": 44.4622184284,
+      "stop_code": "28553"
+    },
+    {
+      "id": "_7",
+      "label": "Đeram",
+      "longitude": 20.7165455104,
+      "latitude": 44.4772833,
+      "stop_code": "28260"
+    },
+    {
+      "id": "_8",
+      "label": "Tabla",
+      "longitude": 20.7085078767,
+      "latitude": 44.5029259118,
+      "stop_code": "28470"
+    },
+    {
+      "id": "_9",
+      "label": "Brestovi",
+      "longitude": 20.7262814258,
+      "latitude": 44.5092559617,
+      "stop_code": "28079"
+    },
+    {
+      "id": "_10",
+      "label": "Glišići",
+      "longitude": 20.7331414668,
+      "latitude": 44.5128853616,
+      "stop_code": "28126"
+    },
+    {
+      "id": "_11",
+      "label": "Kovač",
+      "longitude": 20.7413765374,
+      "latitude": 44.51807205,
+      "stop_code": "29780"
+    },
+    {
+      "id": "_12",
+      "label": "Dubona - Dom",
+      "longitude": 20.7415097865,
+      "latitude": 44.5251571707,
+      "stop_code": "28155"
+    },
+    {
+      "id": "_13",
+      "label": "Dubona - Izlaz",
+      "longitude": 20.7466628049,
+      "latitude": 44.5320183685,
+      "stop_code": "28158"
+    },
+    {
+      "id": "_14",
+      "label": "Dubona - Dom",
+      "longitude": 20.7413571425,
+      "latitude": 44.5250539798,
+      "stop_code": "28159"
+    },
+    {
+      "id": "_15",
+      "label": "Donja dubona - Prodavnica",
+      "longitude": 20.7287933,
+      "latitude": 44.5222683,
+      "stop_code": "28151"
+    },
+    {
+      "id": "_16",
+      "label": "Donja dubona - Okretnica",
+      "longitude": 20.7246858733,
+      "latitude": 44.5178652084,
+      "stop_code": "28149"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Donja dubona - Okretnica",
+      "longitude": 20.7247192801,
+      "latitude": 44.5179257536,
+      "stop_code": "28150"
+    },
+    {
+      "id": "_2",
+      "label": "Donja dubona - Prodavnica",
+      "longitude": 20.7287056,
+      "latitude": 44.522193,
+      "stop_code": "28152"
+    },
+    {
+      "id": "_3",
+      "label": "Dubona - Dom",
+      "longitude": 20.7415097865,
+      "latitude": 44.5251571707,
+      "stop_code": "28155"
+    },
+    {
+      "id": "_4",
+      "label": "Dubona - Izlaz",
+      "longitude": 20.7466628049,
+      "latitude": 44.5320183685,
+      "stop_code": "28158"
+    },
+    {
+      "id": "_5",
+      "label": "Dubona - Dom",
+      "longitude": 20.7417730258,
+      "latitude": 44.5247094384,
+      "stop_code": "28156"
+    },
+    {
+      "id": "_6",
+      "label": "Kovač",
+      "longitude": 20.741291,
+      "latitude": 44.5180954,
+      "stop_code": "29781"
+    },
+    {
+      "id": "_7",
+      "label": "Glišići",
+      "longitude": 20.7328900441,
+      "latitude": 44.5128401481,
+      "stop_code": "28127"
+    },
+    {
+      "id": "_8",
+      "label": "Brestovi",
+      "longitude": 20.7262936442,
+      "latitude": 44.5093604962,
+      "stop_code": "28080"
+    },
+    {
+      "id": "_9",
+      "label": "Tabla",
+      "longitude": 20.7080842073,
+      "latitude": 44.5028081763,
+      "stop_code": "28471"
+    },
+    {
+      "id": "_10",
+      "label": "Đeram",
+      "longitude": 20.7166846411,
+      "latitude": 44.4770217464,
+      "stop_code": "28261"
+    },
+    {
+      "id": "_11",
+      "label": "Radojevići I",
+      "longitude": 20.705399,
+      "latitude": 44.462158,
+      "stop_code": "28552"
+    },
+    {
+      "id": "_12",
+      "label": "Radojevići",
+      "longitude": 20.7037675454,
+      "latitude": 44.4597696501,
+      "stop_code": "28417"
+    },
+    {
+      "id": "_13",
+      "label": "Zvonara",
+      "longitude": 20.6998490933,
+      "latitude": 44.4581600265,
+      "stop_code": "28189"
+    },
+    {
+      "id": "_14",
+      "label": "Strugara",
+      "longitude": 20.6972015073,
+      "latitude": 44.4540998756,
+      "stop_code": "28466"
+    },
+    {
+      "id": "_15",
+      "label": "Šumadijska",
+      "longitude": 20.6892667,
+      "latitude": 44.4481267,
+      "stop_code": "28057"
+    },
+    {
+      "id": "_16",
+      "label": "Mladenovac AS",
+      "longitude": 20.6927721715,
+      "latitude": 44.4389660336,
+      "stop_code": "29209"
+    }
+  ]
+}

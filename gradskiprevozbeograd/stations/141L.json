@@ -1,0 +1,300 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Lazarevac AS",
+      "longitude": 20.2644309822,
+      "latitude": 44.3791319545,
+      "stop_code": "27467"
+    },
+    {
+      "id": "_2",
+      "label": "Lazarevac (centar)",
+      "longitude": 20.2594119184,
+      "latitude": 44.380584447,
+      "stop_code": "27451"
+    },
+    {
+      "id": "_3",
+      "label": "Lazarevac - Rampa",
+      "longitude": 20.254381565,
+      "latitude": 44.386220208,
+      "stop_code": "27465"
+    },
+    {
+      "id": "_4",
+      "label": "Šopić - Dom",
+      "longitude": 20.2523124196,
+      "latitude": 44.391760709,
+      "stop_code": "27622"
+    },
+    {
+      "id": "_5",
+      "label": "Šopić - Krivaja",
+      "longitude": 20.2580818507,
+      "latitude": 44.4031772219,
+      "stop_code": "27624"
+    },
+    {
+      "id": "_6",
+      "label": "Šopić (Milana Topalovića)",
+      "longitude": 20.264606,
+      "latitude": 44.407214,
+      "stop_code": "27569"
+    },
+    {
+      "id": "_7",
+      "label": "Staklenik",
+      "longitude": 20.2718580521,
+      "latitude": 44.4134959338,
+      "stop_code": "27578"
+    },
+    {
+      "id": "_8",
+      "label": "Peštan",
+      "longitude": 20.2772172843,
+      "latitude": 44.4202790936,
+      "stop_code": "27544"
+    },
+    {
+      "id": "_9",
+      "label": "Vreoci - Zavod",
+      "longitude": 20.279908,
+      "latitude": 44.429262,
+      "stop_code": "27485"
+    },
+    {
+      "id": "_10",
+      "label": "Vreoci - Branina prodavnica",
+      "longitude": 20.2853286938,
+      "latitude": 44.4290850836,
+      "stop_code": "27370"
+    },
+    {
+      "id": "_11",
+      "label": "Vreoci - Feo",
+      "longitude": 20.2861827024,
+      "latitude": 44.426437652,
+      "stop_code": "27378"
+    },
+    {
+      "id": "_12",
+      "label": "Medoševac - Groblje",
+      "longitude": 20.2980398981,
+      "latitude": 44.4209032631,
+      "stop_code": "27518"
+    },
+    {
+      "id": "_13",
+      "label": "Medoševac - Vodovod",
+      "longitude": 20.3103617,
+      "latitude": 44.4159383,
+      "stop_code": "27516"
+    },
+    {
+      "id": "_14",
+      "label": "Zeoke",
+      "longitude": 20.329992,
+      "latitude": 44.404393,
+      "stop_code": "27440"
+    },
+    {
+      "id": "_15",
+      "label": "Put za Bistricu",
+      "longitude": 20.3535375437,
+      "latitude": 44.3976670219,
+      "stop_code": "28001"
+    },
+    {
+      "id": "_16",
+      "label": "Baroševac",
+      "longitude": 20.3690543822,
+      "latitude": 44.3992403378,
+      "stop_code": "27295"
+    },
+    {
+      "id": "_17",
+      "label": "Ceroviti potok",
+      "longitude": 20.3844091748,
+      "latitude": 44.3940122866,
+      "stop_code": "27618"
+    },
+    {
+      "id": "_18",
+      "label": "Mali Crljeni",
+      "longitude": 20.3938260288,
+      "latitude": 44.3889698495,
+      "stop_code": "27511"
+    },
+    {
+      "id": "_19",
+      "label": "Mali Crljeni - Kupatilo",
+      "longitude": 20.3973877123,
+      "latitude": 44.3864554328,
+      "stop_code": "27508"
+    },
+    {
+      "id": "_20",
+      "label": "Rudovci - Dikovan",
+      "longitude": 20.4025052276,
+      "latitude": 44.3820386116,
+      "stop_code": "27391"
+    },
+    {
+      "id": "_21",
+      "label": "Rudovci - Selo",
+      "longitude": 20.4075650761,
+      "latitude": 44.3744374618,
+      "stop_code": "27568"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Rudovci - Selo",
+      "longitude": 20.4075445975,
+      "latitude": 44.3738636164,
+      "stop_code": "27567"
+    },
+    {
+      "id": "_2",
+      "label": "Rudovci - Dikovan",
+      "longitude": 20.4027983,
+      "latitude": 44.3817733,
+      "stop_code": "27392"
+    },
+    {
+      "id": "_3",
+      "label": "Mali Crljeni - Kupatilo",
+      "longitude": 20.3975888411,
+      "latitude": 44.3864009584,
+      "stop_code": "27509"
+    },
+    {
+      "id": "_4",
+      "label": "Mali Crljeni",
+      "longitude": 20.3939208399,
+      "latitude": 44.3890198434,
+      "stop_code": "27510"
+    },
+    {
+      "id": "_5",
+      "label": "Ceroviti potok",
+      "longitude": 20.3843683,
+      "latitude": 44.3941483,
+      "stop_code": "27619"
+    },
+    {
+      "id": "_6",
+      "label": "Baroševac",
+      "longitude": 20.36912567,
+      "latitude": 44.3993564983,
+      "stop_code": "27296"
+    },
+    {
+      "id": "_7",
+      "label": "Put za Bistricu",
+      "longitude": 20.3535584211,
+      "latitude": 44.3977795402,
+      "stop_code": "28024"
+    },
+    {
+      "id": "_8",
+      "label": "Zeoke",
+      "longitude": 20.330482,
+      "latitude": 44.40446,
+      "stop_code": "27441"
+    },
+    {
+      "id": "_9",
+      "label": "Medoševac - Vodovod",
+      "longitude": 20.3100620994,
+      "latitude": 44.4160053045,
+      "stop_code": "27517"
+    },
+    {
+      "id": "_10",
+      "label": "Medoševac - Groblje",
+      "longitude": 20.297995,
+      "latitude": 44.4209867,
+      "stop_code": "27519"
+    },
+    {
+      "id": "_11",
+      "label": "Vreoci - Feo",
+      "longitude": 20.28636,
+      "latitude": 44.426505,
+      "stop_code": "27377"
+    },
+    {
+      "id": "_12",
+      "label": "Vreoci - Branina prodavnica",
+      "longitude": 20.2852107288,
+      "latitude": 44.4292756465,
+      "stop_code": "27371"
+    },
+    {
+      "id": "_13",
+      "label": "Vreoci - Zavod",
+      "longitude": 20.2790811748,
+      "latitude": 44.4286475662,
+      "stop_code": "27423"
+    },
+    {
+      "id": "_14",
+      "label": "Peštan",
+      "longitude": 20.2771203938,
+      "latitude": 44.4204614892,
+      "stop_code": "27545"
+    },
+    {
+      "id": "_15",
+      "label": "Staklenik",
+      "longitude": 20.2715513503,
+      "latitude": 44.4133868287,
+      "stop_code": "27579"
+    },
+    {
+      "id": "_16",
+      "label": "Šopić (Milana Topalovića)",
+      "longitude": 20.264438,
+      "latitude": 44.40709,
+      "stop_code": "27580"
+    },
+    {
+      "id": "_17",
+      "label": "Šopić - Krivaja",
+      "longitude": 20.2565871435,
+      "latitude": 44.4020199963,
+      "stop_code": "27625"
+    },
+    {
+      "id": "_18",
+      "label": "Šopić - Dom",
+      "longitude": 20.252092538,
+      "latitude": 44.3923601276,
+      "stop_code": "27623"
+    },
+    {
+      "id": "_19",
+      "label": "Lazarevac - Rampa",
+      "longitude": 20.253844408,
+      "latitude": 44.3866537072,
+      "stop_code": "27466"
+    },
+    {
+      "id": "_20",
+      "label": "Lazarevac (centar)",
+      "longitude": 20.2594535951,
+      "latitude": 44.3803917215,
+      "stop_code": "27452"
+    },
+    {
+      "id": "_21",
+      "label": "Lazarevac AS",
+      "longitude": 20.2645948393,
+      "latitude": 44.3790981385,
+      "stop_code": "27468"
+    }
+  ]
+}

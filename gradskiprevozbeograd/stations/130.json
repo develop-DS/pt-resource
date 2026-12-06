@@ -1,0 +1,552 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Lazarevac AS",
+      "longitude": 20.2644309822,
+      "latitude": 44.3791319545,
+      "stop_code": "27467"
+    },
+    {
+      "id": "_2",
+      "label": "Lazarevac (centar)",
+      "longitude": 20.2594119184,
+      "latitude": 44.380584447,
+      "stop_code": "27451"
+    },
+    {
+      "id": "_3",
+      "label": "Lazarevac - Rampa",
+      "longitude": 20.254381565,
+      "latitude": 44.386220208,
+      "stop_code": "27465"
+    },
+    {
+      "id": "_4",
+      "label": "Šopić - Dom",
+      "longitude": 20.2523124196,
+      "latitude": 44.391760709,
+      "stop_code": "27622"
+    },
+    {
+      "id": "_5",
+      "label": "Šopić - Krivaja",
+      "longitude": 20.2580818507,
+      "latitude": 44.4031772219,
+      "stop_code": "27624"
+    },
+    {
+      "id": "_6",
+      "label": "Šopić (Milana Topalovića)",
+      "longitude": 20.264606,
+      "latitude": 44.407214,
+      "stop_code": "27569"
+    },
+    {
+      "id": "_7",
+      "label": "Staklenik",
+      "longitude": 20.2718580521,
+      "latitude": 44.4134959338,
+      "stop_code": "27578"
+    },
+    {
+      "id": "_8",
+      "label": "Peštan",
+      "longitude": 20.2772172843,
+      "latitude": 44.4202790936,
+      "stop_code": "27544"
+    },
+    {
+      "id": "_9",
+      "label": "Vreoci - Zavod",
+      "longitude": 20.2792848541,
+      "latitude": 44.4287325129,
+      "stop_code": "27422"
+    },
+    {
+      "id": "_10",
+      "label": "Vreoci - Sušara",
+      "longitude": 20.2798073142,
+      "latitude": 44.4333262134,
+      "stop_code": "27379"
+    },
+    {
+      "id": "_11",
+      "label": "Vreoci - Dom",
+      "longitude": 20.2825566949,
+      "latitude": 44.4428187551,
+      "stop_code": "27373"
+    },
+    {
+      "id": "_12",
+      "label": "Vreoci - Stara toplana",
+      "longitude": 20.2816602332,
+      "latitude": 44.4485882995,
+      "stop_code": "27375"
+    },
+    {
+      "id": "_13",
+      "label": "Vreoci - Vaga",
+      "longitude": 20.2827408157,
+      "latitude": 44.4536148889,
+      "stop_code": "29754"
+    },
+    {
+      "id": "_14",
+      "label": "Veliki crljeni - Dom",
+      "longitude": 20.2841670497,
+      "latitude": 44.4673020134,
+      "stop_code": "27353"
+    },
+    {
+      "id": "_15",
+      "label": "Veliki crljeni - Vaga",
+      "longitude": 20.2905770902,
+      "latitude": 44.4776719853,
+      "stop_code": "27351"
+    },
+    {
+      "id": "_16",
+      "label": "Veliki Crljeni - Mar. kuća",
+      "longitude": 20.3030710577,
+      "latitude": 44.4758318673,
+      "stop_code": "27512"
+    },
+    {
+      "id": "_17",
+      "label": "Sokolovački put",
+      "longitude": 20.3099738982,
+      "latitude": 44.4724417,
+      "stop_code": "27570"
+    },
+    {
+      "id": "_18",
+      "label": "Kosmaj",
+      "longitude": 20.315459373,
+      "latitude": 44.4689923442,
+      "stop_code": "27447"
+    },
+    {
+      "id": "_19",
+      "label": "Volujak - Raskrsnica",
+      "longitude": 20.3226752626,
+      "latitude": 44.465772756,
+      "stop_code": "27355"
+    },
+    {
+      "id": "_20",
+      "label": "Junkovac - Groblje",
+      "longitude": 20.3353732945,
+      "latitude": 44.4595010807,
+      "stop_code": "27383"
+    },
+    {
+      "id": "_21",
+      "label": "Junkovac - Prodavnica",
+      "longitude": 20.3424276914,
+      "latitude": 44.455719889,
+      "stop_code": "27445"
+    },
+    {
+      "id": "_22",
+      "label": "Junkovac - Dom",
+      "longitude": 20.3504163705,
+      "latitude": 44.4504696881,
+      "stop_code": "27443"
+    },
+    {
+      "id": "_23",
+      "label": "Arapovac - Rož. put",
+      "longitude": 20.3601357288,
+      "latitude": 44.4532819199,
+      "stop_code": "27275"
+    },
+    {
+      "id": "_24",
+      "label": "Arapovac - Prodavnica",
+      "longitude": 20.3725471196,
+      "latitude": 44.4551293661,
+      "stop_code": "27271"
+    },
+    {
+      "id": "_25",
+      "label": "Arapovac - Bunar",
+      "longitude": 20.3758771049,
+      "latitude": 44.4496651032,
+      "stop_code": "27263"
+    },
+    {
+      "id": "_26",
+      "label": "Arapovac - Panj",
+      "longitude": 20.3817254663,
+      "latitude": 44.4442820202,
+      "stop_code": "27269"
+    },
+    {
+      "id": "_27",
+      "label": "Mirosaljci - R. kuće",
+      "longitude": 20.3882581926,
+      "latitude": 44.4385430829,
+      "stop_code": "27528"
+    },
+    {
+      "id": "_28",
+      "label": "Mirosaljci - Stev. kuće",
+      "longitude": 20.3941101901,
+      "latitude": 44.4348737328,
+      "stop_code": "27530"
+    },
+    {
+      "id": "_29",
+      "label": "Mirosaljci - Mejanište",
+      "longitude": 20.398056,
+      "latitude": 44.431403,
+      "stop_code": "27522"
+    },
+    {
+      "id": "_30",
+      "label": "Mirosaljci - Perilo",
+      "longitude": 20.4034291454,
+      "latitude": 44.4298529615,
+      "stop_code": "27526"
+    },
+    {
+      "id": "_31",
+      "label": "Mirosaljci (Jelina bara)",
+      "longitude": 20.406625,
+      "latitude": 44.432565,
+      "stop_code": "27548"
+    },
+    {
+      "id": "_32",
+      "label": "Branka MIljkovića",
+      "longitude": 20.411275,
+      "latitude": 44.4366333,
+      "stop_code": "27532"
+    },
+    {
+      "id": "_33",
+      "label": "Mirosaljci - Dom",
+      "longitude": 20.4181033,
+      "latitude": 44.4370117,
+      "stop_code": "27524"
+    },
+    {
+      "id": "_34",
+      "label": "Mirosaljci (Peskuša)",
+      "longitude": 20.424668,
+      "latitude": 44.438042,
+      "stop_code": "27382"
+    },
+    {
+      "id": "_35",
+      "label": "Gunjevac - Raskrsnica",
+      "longitude": 20.4264189159,
+      "latitude": 44.4349454283,
+      "stop_code": "27385"
+    },
+    {
+      "id": "_36",
+      "label": "Gunjevac - Toze Markovića",
+      "longitude": 20.429225,
+      "latitude": 44.438226,
+      "stop_code": "27393"
+    },
+    {
+      "id": "_37",
+      "label": "Gunjevac - Mariće kuće",
+      "longitude": 20.431295,
+      "latitude": 44.441245,
+      "stop_code": "27514"
+    },
+    {
+      "id": "_38",
+      "label": "Gunjevac - Čaj. kuća",
+      "longitude": 20.4340837845,
+      "latitude": 44.4406978868,
+      "stop_code": "27387"
+    },
+    {
+      "id": "_39",
+      "label": "Gunjevac okretnica",
+      "longitude": 20.4350119985,
+      "latitude": 44.4378471666,
+      "stop_code": "27389"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Gunjevac okretnica",
+      "longitude": 20.4350119985,
+      "latitude": 44.4378471666,
+      "stop_code": "27389"
+    },
+    {
+      "id": "_2",
+      "label": "Gunjevac - Čaj. kuća",
+      "longitude": 20.434105,
+      "latitude": 44.4407417,
+      "stop_code": "27388"
+    },
+    {
+      "id": "_3",
+      "label": "Gunjevac - Mariće kuće",
+      "longitude": 20.4312305976,
+      "latitude": 44.4412794734,
+      "stop_code": "27515"
+    },
+    {
+      "id": "_4",
+      "label": "Gunjevac - Toze Markovića",
+      "longitude": 20.429289,
+      "latitude": 44.438423,
+      "stop_code": "27394"
+    },
+    {
+      "id": "_5",
+      "label": "Gunjevac - Raskrsnica",
+      "longitude": 20.4266067,
+      "latitude": 44.4348383,
+      "stop_code": "27386"
+    },
+    {
+      "id": "_6",
+      "label": "Mirosaljci (Peskuša)",
+      "longitude": 20.424761,
+      "latitude": 44.438121,
+      "stop_code": "27381"
+    },
+    {
+      "id": "_7",
+      "label": "Mirosaljci - Dom",
+      "longitude": 20.4179,
+      "latitude": 44.43701,
+      "stop_code": "27525"
+    },
+    {
+      "id": "_8",
+      "label": "Branka MIljkovića",
+      "longitude": 20.41126,
+      "latitude": 44.4367367,
+      "stop_code": "27533"
+    },
+    {
+      "id": "_9",
+      "label": "Mirosaljci (Jelina bara)",
+      "longitude": 20.406649,
+      "latitude": 44.432666,
+      "stop_code": "27549"
+    },
+    {
+      "id": "_10",
+      "label": "Mirosaljci - Perilo",
+      "longitude": 20.4033583,
+      "latitude": 44.4299283,
+      "stop_code": "27527"
+    },
+    {
+      "id": "_11",
+      "label": "Mirosaljci - Mejanište",
+      "longitude": 20.398128,
+      "latitude": 44.43142,
+      "stop_code": "27521"
+    },
+    {
+      "id": "_12",
+      "label": "Mirosaljci - Stev. kuće",
+      "longitude": 20.3941833,
+      "latitude": 44.4349117,
+      "stop_code": "27531"
+    },
+    {
+      "id": "_13",
+      "label": "Mirosaljci - R. kuće",
+      "longitude": 20.38803,
+      "latitude": 44.4388533,
+      "stop_code": "27529"
+    },
+    {
+      "id": "_14",
+      "label": "Arapovac - Panj",
+      "longitude": 20.3819064804,
+      "latitude": 44.4442891493,
+      "stop_code": "27270"
+    },
+    {
+      "id": "_15",
+      "label": "Arapovac - Bunar",
+      "longitude": 20.3759617,
+      "latitude": 44.4497367,
+      "stop_code": "27264"
+    },
+    {
+      "id": "_16",
+      "label": "Arapovac - Prodavnica",
+      "longitude": 20.372712662,
+      "latitude": 44.4551374535,
+      "stop_code": "27272"
+    },
+    {
+      "id": "_17",
+      "label": "Arapovac - Rož. put",
+      "longitude": 20.3599793822,
+      "latitude": 44.4533553116,
+      "stop_code": "27276"
+    },
+    {
+      "id": "_18",
+      "label": "Junkovac - Dom",
+      "longitude": 20.3504717,
+      "latitude": 44.4505817,
+      "stop_code": "27444"
+    },
+    {
+      "id": "_19",
+      "label": "Junkovac - Prodavnica",
+      "longitude": 20.342495,
+      "latitude": 44.4554017,
+      "stop_code": "27446"
+    },
+    {
+      "id": "_20",
+      "label": "Junkovac - Groblje",
+      "longitude": 20.3353357233,
+      "latitude": 44.4596529616,
+      "stop_code": "27384"
+    },
+    {
+      "id": "_21",
+      "label": "Volujak - Raskrsnica",
+      "longitude": 20.322855,
+      "latitude": 44.4657567,
+      "stop_code": "27356"
+    },
+    {
+      "id": "_22",
+      "label": "Kosmaj",
+      "longitude": 20.3153786534,
+      "latitude": 44.4690792583,
+      "stop_code": "27448"
+    },
+    {
+      "id": "_23",
+      "label": "Sokolovački put",
+      "longitude": 20.3094815606,
+      "latitude": 44.4727812599,
+      "stop_code": "27571"
+    },
+    {
+      "id": "_24",
+      "label": "Veliki Crljeni - Mar. kuća",
+      "longitude": 20.302722819,
+      "latitude": 44.47607,
+      "stop_code": "27513"
+    },
+    {
+      "id": "_25",
+      "label": "Veliki crljeni - Vaga",
+      "longitude": 20.2904374491,
+      "latitude": 44.4777276569,
+      "stop_code": "27352"
+    },
+    {
+      "id": "_26",
+      "label": "Veliki crljeni - Dom",
+      "longitude": 20.2840488104,
+      "latitude": 44.4673963694,
+      "stop_code": "27354"
+    },
+    {
+      "id": "_27",
+      "label": "Vreoci - Vaga",
+      "longitude": 20.2824132276,
+      "latitude": 44.4528881768,
+      "stop_code": "29755"
+    },
+    {
+      "id": "_28",
+      "label": "Vreoci - Stara toplana",
+      "longitude": 20.2815353699,
+      "latitude": 44.4483640443,
+      "stop_code": "27376"
+    },
+    {
+      "id": "_29",
+      "label": "Vreoci - Dom",
+      "longitude": 20.2823367258,
+      "latitude": 44.4434397851,
+      "stop_code": "27374"
+    },
+    {
+      "id": "_30",
+      "label": "Vreoci - Sušara",
+      "longitude": 20.2796255601,
+      "latitude": 44.4341790673,
+      "stop_code": "27380"
+    },
+    {
+      "id": "_31",
+      "label": "Vreoci - Zavod",
+      "longitude": 20.2790811748,
+      "latitude": 44.4286475662,
+      "stop_code": "27423"
+    },
+    {
+      "id": "_32",
+      "label": "Peštan",
+      "longitude": 20.2771203938,
+      "latitude": 44.4204614892,
+      "stop_code": "27545"
+    },
+    {
+      "id": "_33",
+      "label": "Staklenik",
+      "longitude": 20.2715513503,
+      "latitude": 44.4133868287,
+      "stop_code": "27579"
+    },
+    {
+      "id": "_34",
+      "label": "Šopić (Milana Topalovića)",
+      "longitude": 20.264438,
+      "latitude": 44.40709,
+      "stop_code": "27580"
+    },
+    {
+      "id": "_35",
+      "label": "Šopić - Krivaja",
+      "longitude": 20.2565871435,
+      "latitude": 44.4020199963,
+      "stop_code": "27625"
+    },
+    {
+      "id": "_36",
+      "label": "Šopić - Dom",
+      "longitude": 20.252092538,
+      "latitude": 44.3923601276,
+      "stop_code": "27623"
+    },
+    {
+      "id": "_37",
+      "label": "Lazarevac - Rampa",
+      "longitude": 20.253844408,
+      "latitude": 44.3866537072,
+      "stop_code": "27466"
+    },
+    {
+      "id": "_38",
+      "label": "Lazarevac (centar)",
+      "longitude": 20.2594535951,
+      "latitude": 44.3803917215,
+      "stop_code": "27452"
+    },
+    {
+      "id": "_39",
+      "label": "Lazarevac AS",
+      "longitude": 20.2645948393,
+      "latitude": 44.3790981385,
+      "stop_code": "27468"
+    }
+  ]
+}

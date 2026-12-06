@@ -1,0 +1,678 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Studentski trg",
+      "longitude": 20.458164,
+      "latitude": 44.818341,
+      "stop_code": "20082"
+    },
+    {
+      "id": "_2",
+      "label": "Trg Republike",
+      "longitude": 20.45983,
+      "latitude": 44.817026,
+      "stop_code": "20193"
+    },
+    {
+      "id": "_3",
+      "label": "Pionirski park",
+      "longitude": 20.465131,
+      "latitude": 44.810936,
+      "stop_code": "20703"
+    },
+    {
+      "id": "_4",
+      "label": "Resavska",
+      "longitude": 20.468167,
+      "latitude": 44.809038,
+      "stop_code": "20534"
+    },
+    {
+      "id": "_5",
+      "label": "Pravni fakultet",
+      "longitude": 20.472104,
+      "latitude": 44.806724,
+      "stop_code": "20582"
+    },
+    {
+      "id": "_6",
+      "label": "Tehnički fakulteti",
+      "longitude": 20.475601,
+      "latitude": 44.805251,
+      "stop_code": "20584"
+    },
+    {
+      "id": "_7",
+      "label": "GO Zvezdara",
+      "longitude": 20.482786,
+      "latitude": 44.802306,
+      "stop_code": "20087"
+    },
+    {
+      "id": "_8",
+      "label": "Pijaca Đeram",
+      "longitude": 20.48739,
+      "latitude": 44.800401,
+      "stop_code": "20089"
+    },
+    {
+      "id": "_9",
+      "label": "Pop Stojanova",
+      "longitude": 20.491679,
+      "latitude": 44.798609,
+      "stop_code": "20092"
+    },
+    {
+      "id": "_10",
+      "label": "Lion",
+      "longitude": 20.495523,
+      "latitude": 44.796983,
+      "stop_code": "20094"
+    },
+    {
+      "id": "_11",
+      "label": "Batutova",
+      "longitude": 20.499861,
+      "latitude": 44.795113,
+      "stop_code": "20096"
+    },
+    {
+      "id": "_12",
+      "label": "Pijaca Zvezdara",
+      "longitude": 20.504926,
+      "latitude": 44.793029,
+      "stop_code": "20098"
+    },
+    {
+      "id": "_13",
+      "label": "dr Velizara Kosanovića",
+      "longitude": 20.509039,
+      "latitude": 44.792503,
+      "stop_code": "20100"
+    },
+    {
+      "id": "_14",
+      "label": "Mite Ružića",
+      "longitude": 20.5136410012,
+      "latitude": 44.7904603882,
+      "stop_code": "20102"
+    },
+    {
+      "id": "_15",
+      "label": "Koste Trifkovića",
+      "longitude": 20.516323,
+      "latitude": 44.788606,
+      "stop_code": "20104"
+    },
+    {
+      "id": "_16",
+      "label": "Prvomajska",
+      "longitude": 20.521222,
+      "latitude": 44.783682,
+      "stop_code": "21564"
+    },
+    {
+      "id": "_17",
+      "label": "Bajdina",
+      "longitude": 20.52586,
+      "latitude": 44.779368,
+      "stop_code": "21428"
+    },
+    {
+      "id": "_18",
+      "label": "Mirijevska",
+      "longitude": 20.529992,
+      "latitude": 44.777609,
+      "stop_code": "21430"
+    },
+    {
+      "id": "_19",
+      "label": "OŠ Dragojlo Dudić",
+      "longitude": 20.534817,
+      "latitude": 44.775277,
+      "stop_code": "21432"
+    },
+    {
+      "id": "_20",
+      "label": "Pirandelova",
+      "longitude": 20.540571,
+      "latitude": 44.777176,
+      "stop_code": "21579"
+    },
+    {
+      "id": "_21",
+      "label": "Nine Kirsanove",
+      "longitude": 20.547963,
+      "latitude": 44.776312,
+      "stop_code": "21434"
+    },
+    {
+      "id": "_22",
+      "label": "Novo naselje",
+      "longitude": 20.554146,
+      "latitude": 44.772392,
+      "stop_code": "21436"
+    },
+    {
+      "id": "_23",
+      "label": "Ilije Guteše",
+      "longitude": 20.558266,
+      "latitude": 44.77031,
+      "stop_code": "23193"
+    },
+    {
+      "id": "_24",
+      "label": "Put za Kaluđericu",
+      "longitude": 20.560413,
+      "latitude": 44.767649,
+      "stop_code": "21438"
+    },
+    {
+      "id": "_25",
+      "label": "Dom zdravlja",
+      "longitude": 20.558278727,
+      "latitude": 44.7656201863,
+      "stop_code": "21581"
+    },
+    {
+      "id": "_26",
+      "label": "Kopaonička",
+      "longitude": 20.554292,
+      "latitude": 44.764485,
+      "stop_code": "21583"
+    },
+    {
+      "id": "_27",
+      "label": "Stepe Stepanovića",
+      "longitude": 20.549522,
+      "latitude": 44.762753,
+      "stop_code": "21585"
+    },
+    {
+      "id": "_28",
+      "label": "Željka Milivojevića",
+      "longitude": 20.551163,
+      "latitude": 44.759116,
+      "stop_code": "21587"
+    },
+    {
+      "id": "_29",
+      "label": "Radisava Ignjatovića",
+      "longitude": 20.552033,
+      "latitude": 44.756847,
+      "stop_code": "21589"
+    },
+    {
+      "id": "_30",
+      "label": "Kaluđerica (centar)",
+      "longitude": 20.553885,
+      "latitude": 44.753191,
+      "stop_code": "21591"
+    },
+    {
+      "id": "_31",
+      "label": "Isidora Blagojevića",
+      "longitude": 20.5563961632,
+      "latitude": 44.7526195998,
+      "stop_code": "21593"
+    },
+    {
+      "id": "_32",
+      "label": "Kaluđerica",
+      "longitude": 20.560634,
+      "latitude": 44.752225,
+      "stop_code": "21595"
+    },
+    {
+      "id": "_33",
+      "label": "Isidora Blagojevića",
+      "longitude": 20.555943,
+      "latitude": 44.752363,
+      "stop_code": "21594"
+    },
+    {
+      "id": "_34",
+      "label": "Kaluđerica (centar)",
+      "longitude": 20.5540316823,
+      "latitude": 44.7532306456,
+      "stop_code": "21592"
+    },
+    {
+      "id": "_35",
+      "label": "Radisava Ignjatovića",
+      "longitude": 20.552268311,
+      "latitude": 44.7567161359,
+      "stop_code": "21590"
+    },
+    {
+      "id": "_36",
+      "label": "Željka Milivojevića",
+      "longitude": 20.5511941282,
+      "latitude": 44.7593123423,
+      "stop_code": "21588"
+    },
+    {
+      "id": "_37",
+      "label": "Stepe Stepanovića",
+      "longitude": 20.549645,
+      "latitude": 44.762667,
+      "stop_code": "21586"
+    },
+    {
+      "id": "_38",
+      "label": "Kopaonička",
+      "longitude": 20.554416,
+      "latitude": 44.76446,
+      "stop_code": "21584"
+    },
+    {
+      "id": "_39",
+      "label": "Dom zdravlja",
+      "longitude": 20.5594897184,
+      "latitude": 44.7658457158,
+      "stop_code": "21582"
+    },
+    {
+      "id": "_40",
+      "label": "Put za Institut",
+      "longitude": 20.564354,
+      "latitude": 44.764518,
+      "stop_code": "21440"
+    },
+    {
+      "id": "_41",
+      "label": "Filipa Kljajića",
+      "longitude": 20.566197,
+      "latitude": 44.762216,
+      "stop_code": "21442"
+    },
+    {
+      "id": "_42",
+      "label": "Stara Kaluđerica",
+      "longitude": 20.569673,
+      "latitude": 44.759269,
+      "stop_code": "21444"
+    },
+    {
+      "id": "_43",
+      "label": "Čardak",
+      "longitude": 20.5759847288,
+      "latitude": 44.756412177,
+      "stop_code": "21446"
+    },
+    {
+      "id": "_44",
+      "label": "Hotel Radmilovac",
+      "longitude": 20.5808458,
+      "latitude": 44.7536646,
+      "stop_code": "21448"
+    },
+    {
+      "id": "_45",
+      "label": "Petra Kočića",
+      "longitude": 20.583964,
+      "latitude": 44.750894,
+      "stop_code": "21450"
+    },
+    {
+      "id": "_46",
+      "label": "Dušana Petrovića Šaneta",
+      "longitude": 20.5879057055,
+      "latitude": 44.7483619213,
+      "stop_code": "21452"
+    },
+    {
+      "id": "_47",
+      "label": "Zdravstvena stanica Leštane i Vinča",
+      "longitude": 20.600011173,
+      "latitude": 44.746457428,
+      "stop_code": "21547"
+    },
+    {
+      "id": "_48",
+      "label": "Babin lug",
+      "longitude": 20.604462,
+      "latitude": 44.748687,
+      "stop_code": "21548"
+    },
+    {
+      "id": "_49",
+      "label": "Vinča (ulaz)",
+      "longitude": 20.606658,
+      "latitude": 44.750135,
+      "stop_code": "21550"
+    },
+    {
+      "id": "_50",
+      "label": "Mike Petrovića Alasa",
+      "longitude": 20.6108862564,
+      "latitude": 44.7532606286,
+      "stop_code": "21552"
+    },
+    {
+      "id": "_51",
+      "label": "Svetosavska",
+      "longitude": 20.61336,
+      "latitude": 44.75576,
+      "stop_code": "21554"
+    },
+    {
+      "id": "_52",
+      "label": "Vinča (škola)",
+      "longitude": 20.616350881,
+      "latitude": 44.7581928943,
+      "stop_code": "21556"
+    },
+    {
+      "id": "_53",
+      "label": "Vinčanska",
+      "longitude": 20.6216734798,
+      "latitude": 44.7624037242,
+      "stop_code": "21558"
+    },
+    {
+      "id": "_54",
+      "label": "Miloša Obrenovića",
+      "longitude": 20.616176,
+      "latitude": 44.764793,
+      "stop_code": "21560"
+    },
+    {
+      "id": "_55",
+      "label": "Vinča",
+      "longitude": 20.6106818988,
+      "latitude": 44.7671085005,
+      "stop_code": "21562"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Vinča",
+      "longitude": 20.6106818988,
+      "latitude": 44.7671085005,
+      "stop_code": "21562"
+    },
+    {
+      "id": "_2",
+      "label": "Miloša Obrenovića",
+      "longitude": 20.616093,
+      "latitude": 44.764772,
+      "stop_code": "21561"
+    },
+    {
+      "id": "_3",
+      "label": "Vinčanska",
+      "longitude": 20.621442,
+      "latitude": 44.762295,
+      "stop_code": "21559"
+    },
+    {
+      "id": "_4",
+      "label": "Vinča (škola)",
+      "longitude": 20.616369,
+      "latitude": 44.758319,
+      "stop_code": "21557"
+    },
+    {
+      "id": "_5",
+      "label": "Svetosavska",
+      "longitude": 20.6135814331,
+      "latitude": 44.7561777674,
+      "stop_code": "21555"
+    },
+    {
+      "id": "_6",
+      "label": "Mike Petrovića Alasa",
+      "longitude": 20.6107,
+      "latitude": 44.753234,
+      "stop_code": "21553"
+    },
+    {
+      "id": "_7",
+      "label": "Vinča (ulaz)",
+      "longitude": 20.606894,
+      "latitude": 44.750421,
+      "stop_code": "21551"
+    },
+    {
+      "id": "_8",
+      "label": "Babin lug",
+      "longitude": 20.60323,
+      "latitude": 44.748287,
+      "stop_code": "21549"
+    },
+    {
+      "id": "_9",
+      "label": "Zdravstvena st. Leštane i Vinča",
+      "longitude": 20.5972950184,
+      "latitude": 44.7460574677,
+      "stop_code": "21455"
+    },
+    {
+      "id": "_10",
+      "label": "Dušana Petrovića Šaneta",
+      "longitude": 20.586719,
+      "latitude": 44.748961,
+      "stop_code": "21453"
+    },
+    {
+      "id": "_11",
+      "label": "Petra Kočića",
+      "longitude": 20.583689,
+      "latitude": 44.751263,
+      "stop_code": "21451"
+    },
+    {
+      "id": "_12",
+      "label": "Hotel Radmilovac",
+      "longitude": 20.5811489767,
+      "latitude": 44.7534860431,
+      "stop_code": "21449"
+    },
+    {
+      "id": "_13",
+      "label": "Čardak",
+      "longitude": 20.575579,
+      "latitude": 44.756828,
+      "stop_code": "21447"
+    },
+    {
+      "id": "_14",
+      "label": "Stara Kaluđerica",
+      "longitude": 20.5685736936,
+      "latitude": 44.7600414207,
+      "stop_code": "21445"
+    },
+    {
+      "id": "_15",
+      "label": "Filipa Kljajića",
+      "longitude": 20.565469,
+      "latitude": 44.763214,
+      "stop_code": "21443"
+    },
+    {
+      "id": "_16",
+      "label": "Put za Institut",
+      "longitude": 20.563253,
+      "latitude": 44.765642,
+      "stop_code": "21441"
+    },
+    {
+      "id": "_17",
+      "label": "Put za Kaluđericu",
+      "longitude": 20.560477,
+      "latitude": 44.767904,
+      "stop_code": "21439"
+    },
+    {
+      "id": "_18",
+      "label": "Ilije Guteše",
+      "longitude": 20.5574634693,
+      "latitude": 44.7707890315,
+      "stop_code": "23194"
+    },
+    {
+      "id": "_19",
+      "label": "Novo naselje",
+      "longitude": 20.553302,
+      "latitude": 44.773062,
+      "stop_code": "21437"
+    },
+    {
+      "id": "_20",
+      "label": "Nine Kirsanove",
+      "longitude": 20.548135,
+      "latitude": 44.776373,
+      "stop_code": "21435"
+    },
+    {
+      "id": "_21",
+      "label": "Pirandelova",
+      "longitude": 20.53924,
+      "latitude": 44.776841,
+      "stop_code": "21580"
+    },
+    {
+      "id": "_22",
+      "label": "OŠ Dragojlo Dudić",
+      "longitude": 20.533443,
+      "latitude": 44.776263,
+      "stop_code": "21433"
+    },
+    {
+      "id": "_23",
+      "label": "Mirijevska",
+      "longitude": 20.528981,
+      "latitude": 44.778206,
+      "stop_code": "21431"
+    },
+    {
+      "id": "_24",
+      "label": "Bajdina",
+      "longitude": 20.5234715337,
+      "latitude": 44.7811524631,
+      "stop_code": "21429"
+    },
+    {
+      "id": "_25",
+      "label": "Prvomajska",
+      "longitude": 20.520689,
+      "latitude": 44.78401,
+      "stop_code": "21565"
+    },
+    {
+      "id": "_26",
+      "label": "Koste Trifkovića",
+      "longitude": 20.515827,
+      "latitude": 44.789333,
+      "stop_code": "20105"
+    },
+    {
+      "id": "_27",
+      "label": "Mite Ružića",
+      "longitude": 20.512692,
+      "latitude": 44.791076,
+      "stop_code": "20103"
+    },
+    {
+      "id": "_28",
+      "label": "dr Velizara Kosanovića",
+      "longitude": 20.510842,
+      "latitude": 44.791955,
+      "stop_code": "20101"
+    },
+    {
+      "id": "_29",
+      "label": "Pijaca Zvezdara",
+      "longitude": 20.504776,
+      "latitude": 44.793288,
+      "stop_code": "20099"
+    },
+    {
+      "id": "_30",
+      "label": "Batutova",
+      "longitude": 20.498157,
+      "latitude": 44.795946,
+      "stop_code": "20097"
+    },
+    {
+      "id": "_31",
+      "label": "Lion",
+      "longitude": 20.494589,
+      "latitude": 44.797476,
+      "stop_code": "20095"
+    },
+    {
+      "id": "_32",
+      "label": "Pop Stojanova",
+      "longitude": 20.489873,
+      "latitude": 44.799455,
+      "stop_code": "20093"
+    },
+    {
+      "id": "_33",
+      "label": "Pijaca Đeram",
+      "longitude": 20.486153,
+      "latitude": 44.801002,
+      "stop_code": "20090"
+    },
+    {
+      "id": "_34",
+      "label": "GO Zvezdara",
+      "longitude": 20.482237,
+      "latitude": 44.802629,
+      "stop_code": "20088"
+    },
+    {
+      "id": "_35",
+      "label": "Vukov spomenik (Bul.kralja Aleksa.)",
+      "longitude": 20.477688,
+      "latitude": 44.80454,
+      "stop_code": "20108"
+    },
+    {
+      "id": "_36",
+      "label": "Tehnički fakulteti",
+      "longitude": 20.476285,
+      "latitude": 44.805207,
+      "stop_code": "20585"
+    },
+    {
+      "id": "_37",
+      "label": "Pravni fakultet",
+      "longitude": 20.472248,
+      "latitude": 44.806965,
+      "stop_code": "20583"
+    },
+    {
+      "id": "_38",
+      "label": "Glavna pošta",
+      "longitude": 20.467128,
+      "latitude": 44.809988,
+      "stop_code": "20535"
+    },
+    {
+      "id": "_39",
+      "label": "Terazije",
+      "longitude": 20.4610353,
+      "latitude": 44.8133684,
+      "stop_code": "20196"
+    },
+    {
+      "id": "_40",
+      "label": "Trg Republike",
+      "longitude": 20.459935,
+      "latitude": 44.817117,
+      "stop_code": "20194"
+    },
+    {
+      "id": "_41",
+      "label": "Studentski trg",
+      "longitude": 20.457747,
+      "latitude": 44.819036,
+      "stop_code": "20650"
+    }
+  ]
+}

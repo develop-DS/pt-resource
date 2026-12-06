@@ -1,0 +1,62 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Mladenovac AS",
+      "longitude": 20.6928965449,
+      "latitude": 44.4393496306,
+      "stop_code": "29208"
+    },
+    {
+      "id": "_2",
+      "label": "Crkvenac",
+      "longitude": 20.6982253994,
+      "latitude": 44.4324773423,
+      "stop_code": "28502"
+    },
+    {
+      "id": "_3",
+      "label": "Bataševo",
+      "longitude": 20.7019463558,
+      "latitude": 44.4243032024,
+      "stop_code": "27479"
+    },
+    {
+      "id": "_4",
+      "label": "Put za klisuru",
+      "longitude": 20.7502927,
+      "latitude": 44.4001152,
+      "stop_code": "29536"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Put za klisuru",
+      "longitude": 20.7506311,
+      "latitude": 44.4002419,
+      "stop_code": "29537"
+    },
+    {
+      "id": "_2",
+      "label": "Bataševo",
+      "longitude": 20.7020541601,
+      "latitude": 44.4243011258,
+      "stop_code": "27480"
+    },
+    {
+      "id": "_3",
+      "label": "Crkvenac",
+      "longitude": 20.6982267528,
+      "latitude": 44.4329448644,
+      "stop_code": "28512"
+    },
+    {
+      "id": "_4",
+      "label": "Mladenovac AS",
+      "longitude": 20.6927721715,
+      "latitude": 44.4389660336,
+      "stop_code": "29209"
+    }
+  ]
+}

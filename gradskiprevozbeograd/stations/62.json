@@ -1,0 +1,237 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Zvezdara",
+      "longitude": 20.50648,
+      "latitude": 44.798149,
+      "stop_code": "20257"
+    },
+    {
+      "id": "_2",
+      "label": "Miloša Jankovića",
+      "longitude": 20.503775,
+      "latitude": 44.799334,
+      "stop_code": "20255"
+    },
+    {
+      "id": "_3",
+      "label": "Batutova",
+      "longitude": 20.499483,
+      "latitude": 44.795128,
+      "stop_code": "22542"
+    },
+    {
+      "id": "_4",
+      "label": "Zvezdara (pijaca)",
+      "longitude": 20.504543,
+      "latitude": 44.79405,
+      "stop_code": "21577"
+    },
+    {
+      "id": "_5",
+      "label": "Deskaševa 1",
+      "longitude": 20.51359,
+      "latitude": 44.79391,
+      "stop_code": "24189"
+    },
+    {
+      "id": "_6",
+      "label": "Milana Rakića",
+      "longitude": 20.518501,
+      "latitude": 44.791051,
+      "stop_code": "22284"
+    },
+    {
+      "id": "_7",
+      "label": "Vitezova Karađorđeve zvezde",
+      "longitude": 20.525363,
+      "latitude": 44.790845,
+      "stop_code": "20477"
+    },
+    {
+      "id": "_8",
+      "label": "16. oktobra",
+      "longitude": 20.531047,
+      "latitude": 44.786465,
+      "stop_code": "20475"
+    },
+    {
+      "id": "_9",
+      "label": "Matice srpske",
+      "longitude": 20.535167,
+      "latitude": 44.786822,
+      "stop_code": "21918"
+    },
+    {
+      "id": "_10",
+      "label": "Mirijevski venac",
+      "longitude": 20.533492,
+      "latitude": 44.78935,
+      "stop_code": "20626"
+    },
+    {
+      "id": "_11",
+      "label": "Matice Srpske",
+      "longitude": 20.538654,
+      "latitude": 44.789921,
+      "stop_code": "20471"
+    },
+    {
+      "id": "_12",
+      "label": "Semjuela Beketa",
+      "longitude": 20.540554,
+      "latitude": 44.791014,
+      "stop_code": "20469"
+    },
+    {
+      "id": "_13",
+      "label": "OŠ Pavle Savić",
+      "longitude": 20.54237,
+      "latitude": 44.7924295,
+      "stop_code": "23250"
+    },
+    {
+      "id": "_14",
+      "label": "Vrtić Zvončica",
+      "longitude": 20.54564,
+      "latitude": 44.79111,
+      "stop_code": "23252"
+    },
+    {
+      "id": "_15",
+      "label": "Maja Dimitrijević",
+      "longitude": 20.55033,
+      "latitude": 44.78917,
+      "stop_code": "23254"
+    },
+    {
+      "id": "_16",
+      "label": "Mirijevo 4",
+      "longitude": 20.5459931894,
+      "latitude": 44.7859569832,
+      "stop_code": "20636"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Mirijevo 4",
+      "longitude": 20.545629,
+      "latitude": 44.786278,
+      "stop_code": "20637"
+    },
+    {
+      "id": "_2",
+      "label": "Maja Dimitrijević",
+      "longitude": 20.54974,
+      "latitude": 44.78945,
+      "stop_code": "23255"
+    },
+    {
+      "id": "_3",
+      "label": "Vrtić Zvončica",
+      "longitude": 20.54592,
+      "latitude": 44.79109,
+      "stop_code": "23253"
+    },
+    {
+      "id": "_4",
+      "label": "OŠ Pavle Savić",
+      "longitude": 20.5422751,
+      "latitude": 44.7925366,
+      "stop_code": "23251"
+    },
+    {
+      "id": "_5",
+      "label": "Semjuela Beketa",
+      "longitude": 20.540544,
+      "latitude": 44.790558,
+      "stop_code": "20468"
+    },
+    {
+      "id": "_6",
+      "label": "Matice Srpske",
+      "longitude": 20.538148,
+      "latitude": 44.7899,
+      "stop_code": "20470"
+    },
+    {
+      "id": "_7",
+      "label": "Mirijevski venac",
+      "longitude": 20.533369,
+      "latitude": 44.789384,
+      "stop_code": "20627"
+    },
+    {
+      "id": "_8",
+      "label": "Matice srpske",
+      "longitude": 20.535655,
+      "latitude": 44.786493,
+      "stop_code": "21917"
+    },
+    {
+      "id": "_9",
+      "label": "16. oktobra",
+      "longitude": 20.530562,
+      "latitude": 44.786517,
+      "stop_code": "20474"
+    },
+    {
+      "id": "_10",
+      "label": "Vitezova Karađorđeve zvezde",
+      "longitude": 20.524053,
+      "latitude": 44.791063,
+      "stop_code": "20476"
+    },
+    {
+      "id": "_11",
+      "label": "Milana Rakića",
+      "longitude": 20.5180126448,
+      "latitude": 44.7914128125,
+      "stop_code": "22283"
+    },
+    {
+      "id": "_12",
+      "label": "Deskaševa 1",
+      "longitude": 20.51336,
+      "latitude": 44.79411,
+      "stop_code": "24188"
+    },
+    {
+      "id": "_13",
+      "label": "Pijaca Zvezdara",
+      "longitude": 20.504776,
+      "latitude": 44.793288,
+      "stop_code": "20099"
+    },
+    {
+      "id": "_14",
+      "label": "Batutova",
+      "longitude": 20.4997128061,
+      "latitude": 44.7953737658,
+      "stop_code": "20091"
+    },
+    {
+      "id": "_15",
+      "label": "Gradska bolnica",
+      "longitude": 20.500413,
+      "latitude": 44.799651,
+      "stop_code": "20252"
+    },
+    {
+      "id": "_16",
+      "label": "Miloša Jankovića",
+      "longitude": 20.503327,
+      "latitude": 44.799284,
+      "stop_code": "20254"
+    },
+    {
+      "id": "_17",
+      "label": "Zvezdara",
+      "longitude": 20.506045,
+      "latitude": 44.798258,
+      "stop_code": "20256"
+    }
+  ]
+}

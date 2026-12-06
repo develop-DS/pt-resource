@@ -1,131 +1,152 @@
 {
-  "direction_a": [],
-  "direction_b": [
+  "direction_a": [
     {
       "id": "_1",
       "label": "Žuto brdo",
-      "longitude": 20.3547424026625,
-      "latitude": 44.3537017347315
+      "longitude": 20.3555402694,
+      "latitude": 44.3531459199,
+      "stop_code": "27420"
     },
     {
       "id": "_2",
       "label": "Trbušnica - Dom",
-      "longitude": 20.3729760672501,
-      "latitude": 44.3532491130979
+      "longitude": 20.3729559572,
+      "latitude": 44.3532771878,
+      "stop_code": "27612"
     },
     {
       "id": "_3",
       "label": "Lipar",
-      "longitude": 20.3830128574301,
-      "latitude": 44.3500461397819
+      "longitude": 20.3830332597,
+      "latitude": 44.3500601979,
+      "stop_code": "27493"
     },
     {
       "id": "_4",
       "label": "Kruševica",
-      "longitude": 20.3993797417812,
-      "latitude": 44.3488301148488
+      "longitude": 20.3993499874,
+      "latitude": 44.3488647707,
+      "stop_code": "27449"
     },
     {
       "id": "_5",
       "label": "Rudovci",
-      "longitude": 20.4090141839161,
-      "latitude": 44.3697445296103
+      "longitude": 20.4088183681,
+      "latitude": 44.3697037768,
+      "stop_code": "29386"
     },
     {
       "id": "_6",
       "label": "Mali Crljeni",
-      "longitude": 20.3940153686936,
-      "latitude": 44.3889992849556
+      "longitude": 20.3939208399,
+      "latitude": 44.3890198434,
+      "stop_code": "27510"
     },
     {
       "id": "_7",
       "label": "Baroševac",
-      "longitude": 20.368883008589,
-      "latitude": 44.3993793488153
+      "longitude": 20.36912567,
+      "latitude": 44.3993564983,
+      "stop_code": "27296"
     },
     {
       "id": "_8",
       "label": "Put za Bistricu",
-      "longitude": 20.3517705227784,
-      "latitude": 44.3983866527619
+      "longitude": 20.3535584211,
+      "latitude": 44.3977795402,
+      "stop_code": "28024"
     },
     {
       "id": "_9",
       "label": "Zeoke",
-      "longitude": 20.3305220783712,
-      "latitude": 44.4044805443309
+      "longitude": 20.330482,
+      "latitude": 44.40446,
+      "stop_code": "27441"
     },
     {
       "id": "_10",
       "label": "Medoševac - Vodovod",
-      "longitude": 20.3101211606502,
-      "latitude": 44.416015041138
+      "longitude": 20.3100620994,
+      "latitude": 44.4160053045,
+      "stop_code": "27517"
     },
     {
       "id": "_11",
       "label": "Vreoci - Zavod",
-      "longitude": 20.2795761926379,
-      "latitude": 44.4301062651598
+      "longitude": 20.279908,
+      "latitude": 44.429262,
+      "stop_code": "27485"
     },
     {
       "id": "_12",
       "label": "Vreoci - Dom",
-      "longitude": 20.2825695507392,
-      "latitude": 44.4427732070176
+      "longitude": 20.2825566949,
+      "latitude": 44.4428187551,
+      "stop_code": "27373"
     },
     {
       "id": "_13",
       "label": "Veliki crljeni - Dom",
-      "longitude": 20.2841466845037,
-      "latitude": 44.4672604567474
+      "longitude": 20.2841670497,
+      "latitude": 44.4673020134,
+      "stop_code": "27353"
     },
     {
       "id": "_14",
       "label": "Stepojevac",
-      "longitude": 20.2943391018734,
-      "latitude": 44.5143489432465
+      "longitude": 20.2943103264,
+      "latitude": 44.5143020535,
+      "stop_code": "29271"
     },
     {
       "id": "_15",
       "label": "Baćevac R Ibarska",
-      "longitude": 20.3599244690012,
-      "latitude": 44.6105619468303
+      "longitude": 20.3599032244,
+      "latitude": 44.6105684697,
+      "stop_code": "27672"
     },
     {
       "id": "_16",
       "label": "Meljak",
-      "longitude": 20.3716993485997,
-      "latitude": 44.6244343931842
+      "longitude": 20.3724924204,
+      "latitude": 44.6249659164,
+      "stop_code": "29546"
     },
     {
       "id": "_17",
       "label": "Lipovica (policija)",
-      "longitude": 20.4121497106517,
-      "latitude": 44.6372519084437
+      "longitude": 20.412086,
+      "latitude": 44.637097,
+      "stop_code": "22824"
     },
     {
       "id": "_18",
       "label": "Kneževac",
-      "longitude": 20.4193354172285,
-      "latitude": 44.7350908768268
+      "longitude": 20.419357,
+      "latitude": 44.735228,
+      "stop_code": "21012"
     },
     {
       "id": "_19",
       "label": "Žarkovo",
-      "longitude": 20.4154615894523,
-      "latitude": 44.7595213843687
+      "longitude": 20.415476,
+      "latitude": 44.759554,
+      "stop_code": "20725"
     },
     {
       "id": "_20",
       "label": "Ada Ciganlija",
-      "longitude": 20.4199404372204,
-      "latitude": 44.7884471855672
+      "longitude": 20.4200184945,
+      "latitude": 44.7884938958,
+      "stop_code": "20503"
     },
     {
       "id": "_21",
       "label": "BAS",
-      "longitude": 20.413362884315,
-      "latitude": 44.8057246427
+      "longitude": 20.413308,
+      "latitude": 44.805762,
+      "stop_code": "29559"
     }
-  ]
+  ],
+  "direction_b": []
 }

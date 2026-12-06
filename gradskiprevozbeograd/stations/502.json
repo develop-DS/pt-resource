@@ -3,226 +3,270 @@
     {
       "id": "_1",
       "label": "Miljakovac 1",
-      "longitude": 20.4482912468677,
-      "latitude": 44.7482400583482
+      "longitude": 20.448287,
+      "latitude": 44.748228,
+      "stop_code": "22486"
     },
     {
       "id": "_2",
       "label": "GO Rakovica",
-      "longitude": 20.4461644023972,
-      "latitude": 44.7437371968833
+      "longitude": 20.446048,
+      "latitude": 44.743645,
+      "stop_code": "20875"
     },
     {
       "id": "_3",
-      "label": "Pilota Mihaila Petrovića",
-      "longitude": 20.4378409308132,
-      "latitude": 44.7446956729623
+      "label": "Pilota Mihajla Petrovića",
+      "longitude": 20.43784,
+      "latitude": 44.744674,
+      "stop_code": "21265"
     },
     {
       "id": "_4",
       "label": "Stevana Lukovića",
-      "longitude": 20.4350536742186,
-      "latitude": 44.7430260487739
+      "longitude": 20.435081,
+      "latitude": 44.743052,
+      "stop_code": "21742"
     },
     {
       "id": "_5",
       "label": "Stojana Jankovića",
-      "longitude": 20.4317895174397,
-      "latitude": 44.7408122168528
+      "longitude": 20.431816,
+      "latitude": 44.74077,
+      "stop_code": "21744"
     },
     {
       "id": "_6",
       "label": "Slavka Rodića",
-      "longitude": 20.4301185808786,
-      "latitude": 44.7365866971944
+      "longitude": 20.430151,
+      "latitude": 44.736541,
+      "stop_code": "21746"
     },
     {
       "id": "_7",
-      "label": "OŠ 17. oktobar",
-      "longitude": 20.4274107571056,
-      "latitude": 44.7325485715974
+      "label": "OŠ 14. oktobar",
+      "longitude": 20.427502,
+      "latitude": 44.732388,
+      "stop_code": "21748"
     },
     {
       "id": "_8",
-      "label": "17. oktobra",
-      "longitude": 20.427698958705,
-      "latitude": 44.7301993009799
+      "label": "17. Oktobra",
+      "longitude": 20.427748,
+      "latitude": 44.73011,
+      "stop_code": "21750"
     },
     {
       "id": "_9",
       "label": "Sretena Mladenovića",
-      "longitude": 20.4316971013286,
-      "latitude": 44.7267219114382
+      "longitude": 20.431714,
+      "latitude": 44.726762,
+      "stop_code": "21752"
     },
     {
       "id": "_10",
       "label": "Dom zdravlja Labudovo brdo",
-      "longitude": 20.4274115815287,
-      "latitude": 44.7260382259198
+      "longitude": 20.428494,
+      "latitude": 44.725684,
+      "stop_code": "22928"
     },
     {
       "id": "_11",
       "label": "Serdar Janka Vukotića",
-      "longitude": 20.4257564886931,
-      "latitude": 44.7279684788438
+      "longitude": 20.4258222202,
+      "latitude": 44.7279616058,
+      "stop_code": "21016"
     },
     {
       "id": "_12",
       "label": "Labudovo brdo",
-      "longitude": 20.4215969873059,
-      "latitude": 44.7306132782993
+      "longitude": 20.421619,
+      "latitude": 44.730612,
+      "stop_code": "21014"
     },
     {
       "id": "_13",
       "label": "Naselje Petlovo brdo",
-      "longitude": 20.4175269197565,
-      "latitude": 44.7237165824988
+      "longitude": 20.417518,
+      "latitude": 44.723522,
+      "stop_code": "21692"
     },
     {
       "id": "_14",
       "label": "Orlovača (ulaz)",
-      "longitude": 20.4124006288453,
-      "latitude": 44.7073419877414
+      "longitude": 20.412375,
+      "latitude": 44.70721,
+      "stop_code": "22243"
     },
     {
       "id": "_15",
-      "label": "Orlovača (groblje)",
-      "longitude": 20.4125676242833,
-      "latitude": 44.7095567660037
+      "label": "Orlovača groblje",
+      "longitude": 20.41261,
+      "latitude": 44.709501,
+      "stop_code": "22257"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Orlovača groblje",
-      "longitude": 20.4116219900317,
-      "latitude": 44.7094673220366
+      "longitude": 20.411639,
+      "latitude": 44.709394,
+      "stop_code": "21716"
     },
     {
       "id": "_2",
       "label": "Orlovača (izlaz)",
-      "longitude": 20.4122389711539,
-      "latitude": 44.7071035676953
+      "longitude": 20.412219,
+      "latitude": 44.707,
+      "stop_code": "22244"
     },
     {
       "id": "_3",
       "label": "Naselje Petlovo brdo",
-      "longitude": 20.4181229965482,
-      "latitude": 44.7240081587061
+      "longitude": 20.41827,
+      "latitude": 44.724228,
+      "stop_code": "21693"
     },
     {
       "id": "_4",
       "label": "Labudovo brdo",
-      "longitude": 20.4221462260359,
-      "latitude": 44.7304810516745
+      "longitude": 20.4222099238,
+      "latitude": 44.7304703625,
+      "stop_code": "21013"
     },
     {
       "id": "_5",
       "label": "Serdar Janka Vukotića",
-      "longitude": 20.4259855982253,
-      "latitude": 44.7272658523726
+      "longitude": 20.426023,
+      "latitude": 44.727183,
+      "stop_code": "21015"
     },
     {
       "id": "_6",
-      "label": "Sretena Mladenovića",
-      "longitude": 20.4318473568568,
-      "latitude": 44.7268486509104
+      "label": "Dom zdravlja Labudovo brdo",
+      "longitude": 20.428827,
+      "latitude": 44.725489,
+      "stop_code": "22927"
     },
     {
       "id": "_7",
-      "label": "17. oktobra",
-      "longitude": 20.4278604254983,
-      "latitude": 44.7304700959918
+      "label": "Sretena Mladenovića",
+      "longitude": 20.431833,
+      "latitude": 44.726841,
+      "stop_code": "21753"
     },
     {
       "id": "_8",
-      "label": "OŠ 17. oktobar",
-      "longitude": 20.4274418888894,
-      "latitude": 44.733749280042
+      "label": "17. Oktobra",
+      "longitude": 20.427899,
+      "latitude": 44.730413,
+      "stop_code": "21751"
     },
     {
       "id": "_9",
-      "label": "Slavka Rodića",
-      "longitude": 20.4305914732892,
-      "latitude": 44.7370354277007
+      "label": "OŠ 14. oktobar",
+      "longitude": 20.427416,
+      "latitude": 44.733614,
+      "stop_code": "21749"
     },
     {
       "id": "_10",
-      "label": "Stojana Jankovića",
-      "longitude": 20.4329446738964,
-      "latitude": 44.741485705631
+      "label": "Slavka Rodića",
+      "longitude": 20.430572,
+      "latitude": 44.736983,
+      "stop_code": "21747"
     },
     {
       "id": "_11",
-      "label": "Stevana Lukovića",
-      "longitude": 20.4367767794064,
-      "latitude": 44.7440010817867
+      "label": "Stojana Jankovića",
+      "longitude": 20.432977,
+      "latitude": 44.741505,
+      "stop_code": "21745"
     },
     {
       "id": "_12",
-      "label": "Pilota Mihaila Petrovića",
-      "longitude": 20.4384605230232,
-      "latitude": 44.7448733002016
+      "label": "Stevana Lukovića",
+      "longitude": 20.4368141,
+      "latitude": 44.7440696,
+      "stop_code": "21743"
     },
     {
       "id": "_13",
-      "label": "GO Rakovica",
-      "longitude": 20.4451590305898,
-      "latitude": 44.743226559933
+      "label": "Pilota Mihajla Petrovića",
+      "longitude": 20.4384693656,
+      "latitude": 44.7448750234,
+      "stop_code": "21266"
     },
     {
       "id": "_14",
-      "label": "Miljakovac 1",
-      "longitude": 20.4499009458732,
-      "latitude": 44.7481577912253
+      "label": "GO Rakovica",
+      "longitude": 20.445207,
+      "latitude": 44.743221,
+      "stop_code": "20876"
     },
     {
       "id": "_15",
-      "label": "Božidara Stojanovića",
-      "longitude": 20.4527290096962,
-      "latitude": 44.7501260336921
+      "label": "Miljakovac 1",
+      "longitude": 20.450137,
+      "latitude": 44.748131,
+      "stop_code": "20874"
     },
     {
       "id": "_16",
-      "label": "OŠ Đuro Jakšić",
-      "longitude": 20.4508686289955,
-      "latitude": 44.7532166138453
+      "label": "Božidara Stojanovića",
+      "longitude": 20.452744,
+      "latitude": 44.750161,
+      "stop_code": "20940"
     },
     {
       "id": "_17",
-      "label": "Kanarevo brdo (Dom zdravlja)",
-      "longitude": 20.4539263546421,
-      "latitude": 44.7546981448019
+      "label": "OŠ Đura Jakšić",
+      "longitude": 20.450921,
+      "latitude": 44.753231,
+      "stop_code": "20939"
     },
     {
       "id": "_18",
-      "label": "Srpskih udarnih brigada",
-      "longitude": 20.4563627580518,
-      "latitude": 44.7542903323306
+      "label": "Kanarevo brdo (Dom zdravlja)",
+      "longitude": 20.453935,
+      "latitude": 44.754691,
+      "stop_code": "20938"
     },
     {
       "id": "_19",
-      "label": "Kanarevo brdo",
-      "longitude": 20.4550937068251,
-      "latitude": 44.7519642112501
+      "label": "Srpskih udarnih brigada",
+      "longitude": 20.456385,
+      "latitude": 44.754279,
+      "stop_code": "20865"
     },
     {
       "id": "_20",
-      "label": "Vareška",
-      "longitude": 20.455719864568,
-      "latitude": 44.7498306732597
+      "label": "Kanarevo brdo",
+      "longitude": 20.4551373386,
+      "latitude": 44.7520176522,
+      "stop_code": "20867"
     },
     {
       "id": "_21",
-      "label": "Stanka Paunovića",
-      "longitude": 20.4522648700849,
-      "latitude": 44.7484480890725
+      "label": "Vareška",
+      "longitude": 20.455775,
+      "latitude": 44.749782,
+      "stop_code": "20869"
     },
     {
       "id": "_22",
+      "label": "Stanka Paunovića",
+      "longitude": 20.452168,
+      "latitude": 44.748439,
+      "stop_code": "20871"
+    },
+    {
+      "id": "_23",
       "label": "Miljakovac 1",
-      "longitude": 20.4497333172447,
-      "latitude": 44.7482559832715
+      "longitude": 20.449724,
+      "latitude": 44.748247,
+      "stop_code": "20873"
     }
   ]
 }

@@ -3,214 +3,249 @@
     {
       "id": "_1",
       "label": "Banovo brdo",
-      "longitude": 20.4137161014555,
-      "latitude": 44.7687467281234
+      "longitude": 20.4135799473,
+      "latitude": 44.7684368606,
+      "stop_code": "29312"
     },
     {
       "id": "_2",
       "label": "Žarkovo",
-      "longitude": 20.4151557283503,
-      "latitude": 44.7585334682741
+      "longitude": 20.415127,
+      "latitude": 44.7585,
+      "stop_code": "20914"
     },
     {
       "id": "_3",
       "label": "Jablanička",
-      "longitude": 20.4118393017084,
-      "latitude": 44.7479779594282
+      "longitude": 20.411803,
+      "latitude": 44.747984,
+      "stop_code": "21009"
     },
     {
       "id": "_4",
       "label": "Kneževac",
-      "longitude": 20.4195843210249,
-      "latitude": 44.7336791921276
+      "longitude": 20.419523,
+      "latitude": 44.733576,
+      "stop_code": "21011"
     },
     {
       "id": "_5",
       "label": "Naselje Petlovo brdo",
-      "longitude": 20.4175269197565,
-      "latitude": 44.7237165824988
+      "longitude": 20.417518,
+      "latitude": 44.723522,
+      "stop_code": "21692"
     },
     {
       "id": "_6",
       "label": "Novo naselje (Rušanj)",
-      "longitude": 20.4275905008503,
-      "latitude": 44.6828549918993
+      "longitude": 20.4276828699,
+      "latitude": 44.6828048408,
+      "stop_code": "22757"
     },
     {
       "id": "_7",
       "label": "Lipovica",
-      "longitude": 20.4239326484338,
-      "latitude": 44.6492727945961
+      "longitude": 20.4239490957,
+      "latitude": 44.6492564655,
+      "stop_code": "29632"
     },
     {
       "id": "_8",
       "label": "Lipovica zavod",
-      "longitude": 20.4165350825851,
-      "latitude": 44.6463608352076
+      "longitude": 20.4163998901,
+      "latitude": 44.6462642713,
+      "stop_code": "29525"
     },
     {
       "id": "_9",
       "label": "Lipovica (milicija)",
-      "longitude": 20.4120922088623,
-      "latitude": 44.6366920471191
+      "longitude": 20.4121372564,
+      "latitude": 44.6367941555,
+      "stop_code": "27815"
     },
     {
       "id": "_10",
       "label": "Šumska uprava",
-      "longitude": 20.4089981266158,
-      "latitude": 44.6343107155171
+      "longitude": 20.4090105,
+      "latitude": 44.6342749,
+      "stop_code": "29523"
     },
     {
       "id": "_11",
       "label": "Guncati R",
-      "longitude": 20.4097973915166,
-      "latitude": 44.61851619358
+      "longitude": 20.4099975606,
+      "latitude": 44.6180525409,
+      "stop_code": "27768"
     },
     {
       "id": "_12",
-      "label": "Minel - Dinamo",
-      "longitude": 20.4110956063611,
-      "latitude": 44.6145258411196
+      "label": "Preduzeće Kolektor Etra",
+      "longitude": 20.4110874724,
+      "latitude": 44.6145078187,
+      "stop_code": "27748"
     },
     {
       "id": "_13",
       "label": "Vrelinska",
-      "longitude": 20.413058962815,
-      "latitude": 44.6073921642508
+      "longitude": 20.4130924491,
+      "latitude": 44.6073759044,
+      "stop_code": "27648"
     },
     {
       "id": "_14",
       "label": "Svetosavska (Beli Labud)",
-      "longitude": 20.4137402516091,
-      "latitude": 44.6014798666164
+      "longitude": 20.4137346503,
+      "latitude": 44.601475939,
+      "stop_code": "27811"
     },
     {
       "id": "_15",
       "label": "Barajevo IKL",
-      "longitude": 20.4133325429982,
-      "latitude": 44.5934889062635
+      "longitude": 20.4133643613,
+      "latitude": 44.5934470246,
+      "stop_code": "27658"
     },
     {
       "id": "_16",
       "label": "Barajevo (ulaz)",
-      "longitude": 20.4164224426471,
-      "latitude": 44.5860699279518
+      "longitude": 20.4164829368,
+      "latitude": 44.5860623525,
+      "stop_code": "29567"
     },
     {
       "id": "_17",
       "label": "Dom Zdravlja - Barajevo",
-      "longitude": 20.4165887447423,
-      "latitude": 44.5819015900865
+      "longitude": 20.4166986043,
+      "latitude": 44.581930604,
+      "stop_code": "29541"
     },
     {
       "id": "_18",
       "label": "Barajevo AS",
-      "longitude": 20.4134022984095,
-      "latitude": 44.579876533489
+      "longitude": 20.4133623218,
+      "latitude": 44.5799487351,
+      "stop_code": "27656"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Barajevo AS",
-      "longitude": 20.4132950378123,
-      "latitude": 44.5801309664163
+      "longitude": 20.4132448879,
+      "latitude": 44.5798895322,
+      "stop_code": "27655"
     },
     {
       "id": "_2",
       "label": "Barajevo (izlaz)",
-      "longitude": 20.417039402083,
-      "latitude": 44.5852790747223
+      "longitude": 20.4170477399,
+      "latitude": 44.5852784103,
+      "stop_code": "29566"
     },
     {
       "id": "_3",
       "label": "Barajevo IKL",
-      "longitude": 20.4135042608739,
-      "latitude": 44.5934965463297
+      "longitude": 20.4135549976,
+      "latitude": 44.5934318386,
+      "stop_code": "27657"
     },
     {
       "id": "_4",
       "label": "Svetosavska (Beli Labud)",
-      "longitude": 20.4136651882785,
-      "latitude": 44.6007083208632
+      "longitude": 20.4137175283,
+      "latitude": 44.6007073395,
+      "stop_code": "27810"
     },
     {
       "id": "_5",
       "label": "Vrelinska",
-      "longitude": 20.41323066785,
-      "latitude": 44.6073196009376
+      "longitude": 20.4131889012,
+      "latitude": 44.6074826056,
+      "stop_code": "27647"
     },
     {
       "id": "_6",
-      "label": "Minel - Dinamo",
-      "longitude": 20.4114013961656,
-      "latitude": 44.6139492220612
+      "label": "Preduzeće Kolektor Etra",
+      "longitude": 20.4114080932,
+      "latitude": 44.6138513542,
+      "stop_code": "27766"
     },
     {
       "id": "_7",
       "label": "Guncati R",
-      "longitude": 20.4100066526141,
-      "latitude": 44.6184856464688
+      "longitude": 20.4099175859,
+      "latitude": 44.618539185,
+      "stop_code": "27767"
     },
     {
       "id": "_8",
       "label": "Šumska uprava",
-      "longitude": 20.4099959391868,
-      "latitude": 44.6344481399212
+      "longitude": 20.4100194841,
+      "latitude": 44.6344830913,
+      "stop_code": "27816"
     },
     {
       "id": "_9",
       "label": "Lipovica (milicija)",
-      "longitude": 20.4123401590483,
-      "latitude": 44.6372919885637
+      "longitude": 20.4122879681,
+      "latitude": 44.6374112803,
+      "stop_code": "27814"
     },
     {
       "id": "_10",
       "label": "Lipovica zavod",
-      "longitude": 20.4166907816824,
-      "latitude": 44.6462692377833
+      "longitude": 20.416200765,
+      "latitude": 44.6460231103,
+      "stop_code": "29524"
     },
     {
       "id": "_11",
       "label": "Lipovica",
-      "longitude": 20.4246408517706,
-      "latitude": 44.6493758363525
+      "longitude": 20.42303,
+      "latitude": 44.64874,
+      "stop_code": "29633"
     },
     {
       "id": "_12",
       "label": "Novo naselje (Rušanj)",
-      "longitude": 20.4287549176062,
-      "latitude": 44.6822020162074
+      "longitude": 20.4287448098,
+      "latitude": 44.6821746657,
+      "stop_code": "21698"
     },
     {
       "id": "_13",
       "label": "Naselje Petlovo brdo",
-      "longitude": 20.4181229965482,
-      "latitude": 44.7240081587061
+      "longitude": 20.41827,
+      "latitude": 44.724228,
+      "stop_code": "21693"
     },
     {
       "id": "_14",
       "label": "Kneževac",
-      "longitude": 20.4193354172285,
-      "latitude": 44.7350908768268
+      "longitude": 20.419357,
+      "latitude": 44.735228,
+      "stop_code": "21012"
     },
     {
       "id": "_15",
       "label": "Jablanička",
-      "longitude": 20.4121628799153,
-      "latitude": 44.7497021461355
+      "longitude": 20.412295,
+      "latitude": 44.749764,
+      "stop_code": "21010"
     },
     {
       "id": "_16",
       "label": "Žarkovo",
-      "longitude": 20.4154615894523,
-      "latitude": 44.7595213843687
+      "longitude": 20.415476,
+      "latitude": 44.759554,
+      "stop_code": "20725"
     },
     {
       "id": "_17",
       "label": "Banovo brdo",
-      "longitude": 20.4136250154943,
-      "latitude": 44.7678517247831
+      "longitude": 20.4135236209,
+      "latitude": 44.7681500524,
+      "stop_code": "29313"
     }
   ]
 }

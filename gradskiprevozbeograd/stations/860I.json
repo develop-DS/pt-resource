@@ -3,646 +3,746 @@
     {
       "id": "_1",
       "label": "BAS",
-      "longitude": 20.413362884315,
-      "latitude": 44.8057246427
+      "longitude": 20.413308,
+      "latitude": 44.805762,
+      "stop_code": "29559"
     },
     {
       "id": "_2",
       "label": "Omladinskih brigada",
-      "longitude": 20.4101893320607,
-      "latitude": 44.8173417752466
+      "longitude": 20.410092,
+      "latitude": 44.817391,
+      "stop_code": "20399"
     },
     {
       "id": "_3",
       "label": "Tošin bunar",
-      "longitude": 20.3999624583207,
-      "latitude": 44.8220350702065
+      "longitude": 20.399877,
+      "latitude": 44.822049,
+      "stop_code": "21754"
     },
     {
       "id": "_4",
       "label": "Bežanijska kosa",
-      "longitude": 20.3888959117271,
-      "latitude": 44.827048755914
+      "longitude": 20.388845,
+      "latitude": 44.82707,
+      "stop_code": "21852"
     },
     {
       "id": "_5",
       "label": "Zmaj",
-      "longitude": 20.3702737510677,
-      "latitude": 44.8314351530495
+      "longitude": 20.370345,
+      "latitude": 44.831413,
+      "stop_code": "21854"
     },
     {
       "id": "_6",
       "label": "Grmeč",
-      "longitude": 20.3607937600953,
-      "latitude": 44.8325616301457
+      "longitude": 20.3608069677,
+      "latitude": 44.8325546763,
+      "stop_code": "21856"
     },
     {
       "id": "_7",
       "label": "Ikarbus",
-      "longitude": 20.3471576873892,
-      "latitude": 44.8338887168338
+      "longitude": 20.3470784529,
+      "latitude": 44.8338103074,
+      "stop_code": "21858"
     },
     {
       "id": "_8",
       "label": "Naselje Radiofar",
-      "longitude": 20.3098743529498,
-      "latitude": 44.8344762879114
+      "longitude": 20.309796,
+      "latitude": 44.834483,
+      "stop_code": "22553"
     },
     {
       "id": "_9",
       "label": "Put za Soko salaš",
-      "longitude": 20.2867684050329,
-      "latitude": 44.8336458662901
+      "longitude": 20.286645,
+      "latitude": 44.833657,
+      "stop_code": "21861"
     },
     {
       "id": "_10",
-      "label": "Parking garaža",
-      "longitude": 20.2877478022,
-      "latitude": 44.8184624514
+      "label": "Robni terminal",
+      "longitude": 20.288063,
+      "latitude": 44.816606,
+      "stop_code": "21082"
     },
     {
       "id": "_11",
-      "label": "Robni terminal",
-      "longitude": 20.2884628967621,
-      "latitude": 44.8173690999395
+      "label": "JAT Tehnika",
+      "longitude": 20.293902,
+      "latitude": 44.811732,
+      "stop_code": "22736"
     },
     {
       "id": "_12",
-      "label": "Jat tehnika",
-      "longitude": 20.2934495475383,
-      "latitude": 44.8119768396418
+      "label": "Malinjak",
+      "longitude": 20.319055,
+      "latitude": 44.798478,
+      "stop_code": "21762"
     },
     {
       "id": "_13",
-      "label": "Malinjak",
-      "longitude": 20.3191312062218,
-      "latitude": 44.7984655778568
+      "label": "Galovica",
+      "longitude": 20.311778,
+      "latitude": 44.797425,
+      "stop_code": "21764"
     },
     {
       "id": "_14",
-      "label": "Galovica",
-      "longitude": 20.3118556244609,
-      "latitude": 44.7974051823851
+      "label": "Orešac",
+      "longitude": 20.305198,
+      "latitude": 44.796446,
+      "stop_code": "21766"
     },
     {
       "id": "_15",
-      "label": "Orešac",
-      "longitude": 20.3052767749274,
-      "latitude": 44.7964475432666
+      "label": "Surčin (ulaz)",
+      "longitude": 20.297437,
+      "latitude": 44.795344,
+      "stop_code": "21768"
     },
     {
       "id": "_16",
-      "label": "Surčin (ulaz)",
-      "longitude": 20.2975926668554,
-      "latitude": 44.7953477636655
+      "label": "Crkva",
+      "longitude": 20.290564,
+      "latitude": 44.794368,
+      "stop_code": "21770"
     },
     {
       "id": "_17",
-      "label": "Crkva",
-      "longitude": 20.2906025174149,
-      "latitude": 44.7943687583691
+      "label": "Marka Raba",
+      "longitude": 20.284663,
+      "latitude": 44.793519,
+      "stop_code": "21772"
     },
     {
       "id": "_18",
-      "label": "Marka Raba",
-      "longitude": 20.284743514014,
-      "latitude": 44.7935133841489
+      "label": "Skopljanska",
+      "longitude": 20.278289,
+      "latitude": 44.792582,
+      "stop_code": "21774"
     },
     {
       "id": "_19",
-      "label": "Skopljanska",
-      "longitude": 20.2782943207582,
-      "latitude": 44.7925675983652
+      "label": "Surčin (centar)",
+      "longitude": 20.269593,
+      "latitude": 44.790944,
+      "stop_code": "21778"
     },
     {
       "id": "_20",
-      "label": "Surčin (centar)",
-      "longitude": 20.269576440419,
-      "latitude": 44.7909428436165
+      "label": "Krušedolska",
+      "longitude": 20.260934,
+      "latitude": 44.789279,
+      "stop_code": "21780"
     },
     {
       "id": "_21",
-      "label": "Krušedolska",
-      "longitude": 20.2618605005293,
-      "latitude": 44.7894750736203
+      "label": "Surčin (mlin)",
+      "longitude": 20.256089,
+      "latitude": 44.787185,
+      "stop_code": "21948"
     },
     {
       "id": "_22",
-      "label": "Surčin (mlin)",
-      "longitude": 20.2560733648775,
-      "latitude": 44.7872237587599
+      "label": "Braće Nikolić",
+      "longitude": 20.253876,
+      "latitude": 44.78332,
+      "stop_code": "21782"
     },
     {
       "id": "_23",
-      "label": "Braće Nikolić",
-      "longitude": 20.2538782515217,
-      "latitude": 44.7833846722943
+      "label": "Put za SRC",
+      "longitude": 20.250327,
+      "latitude": 44.78121,
+      "stop_code": "23039"
     },
     {
       "id": "_24",
-      "label": "Put za SRC",
-      "longitude": 20.250345076553,
-      "latitude": 44.7812287146776
+      "label": "Rimski kanal",
+      "longitude": 20.245588,
+      "latitude": 44.778434,
+      "stop_code": "21784"
     },
     {
       "id": "_25",
-      "label": "Rimski kanal",
-      "longitude": 20.2456151916687,
-      "latitude": 44.7784204051218
+      "label": "Put za Jakovo",
+      "longitude": 20.240293,
+      "latitude": 44.776061,
+      "stop_code": "21786"
     },
     {
       "id": "_26",
-      "label": "Put za Jakovo",
-      "longitude": 20.2402757330775,
-      "latitude": 44.7760776363002
+      "label": "Silosi",
+      "longitude": 20.2430481362,
+      "latitude": 44.770161953,
+      "stop_code": "21788"
     },
     {
       "id": "_27",
-      "label": "Silosi",
-      "longitude": 20.2429745515994,
-      "latitude": 44.7702565690588
+      "label": "Jakovo (ulaz)",
+      "longitude": 20.248627,
+      "latitude": 44.764321,
+      "stop_code": "22850"
     },
     {
       "id": "_28",
-      "label": "Jakovo (ulaz)",
-      "longitude": 20.2486121997479,
-      "latitude": 44.7643521452971
+      "label": "Servisi",
+      "longitude": 20.252124,
+      "latitude": 44.761766,
+      "stop_code": "21790"
     },
     {
       "id": "_29",
-      "label": "Servisi",
-      "longitude": 20.2521836420652,
-      "latitude": 44.7616792286397
+      "label": "Sremska",
+      "longitude": 20.254785,
+      "latitude": 44.759793,
+      "stop_code": "21792"
     },
     {
       "id": "_30",
-      "label": "Sremska",
-      "longitude": 20.2548358592448,
-      "latitude": 44.7597435925174
+      "label": "Sestara Krstonošić",
+      "longitude": 20.258384,
+      "latitude": 44.75594,
+      "stop_code": "21794"
     },
     {
       "id": "_31",
-      "label": "Sestara Krstonošić",
-      "longitude": 20.2582790216411,
-      "latitude": 44.7559914956221
+      "label": "MZ Jakovo",
+      "longitude": 20.259687,
+      "latitude": 44.753937,
+      "stop_code": "22142"
     },
     {
       "id": "_32",
-      "label": "MZ Jakovo",
-      "longitude": 20.259754495294,
-      "latitude": 44.7539887231753
+      "label": "Prilivak",
+      "longitude": 20.2565708756,
+      "latitude": 44.751044034,
+      "stop_code": "22132"
     },
     {
       "id": "_33",
-      "label": "Prilivak",
-      "longitude": 20.256548549884,
-      "latitude": 44.7510556932495
+      "label": "Jakovo čelik",
+      "longitude": 20.253392,
+      "latitude": 44.744908,
+      "stop_code": "22052"
     },
     {
       "id": "_34",
-      "label": "Jakovo čelik",
-      "longitude": 20.253393876839,
-      "latitude": 44.7449388388194
+      "label": "Stovarište",
+      "longitude": 20.25145,
+      "latitude": 44.738443,
+      "stop_code": "22232"
     },
     {
       "id": "_35",
-      "label": "Stovarište",
-      "longitude": 20.2515018798076,
-      "latitude": 44.7384809596825
+      "label": "Boljevci (zapis)",
+      "longitude": 20.2463858362,
+      "latitude": 44.7330793684,
+      "stop_code": "22054"
     },
     {
       "id": "_36",
-      "label": "Boljevci (zapis)",
-      "longitude": 20.2464572666575,
-      "latitude": 44.7331327090802
+      "label": "Šest topola",
+      "longitude": 20.240991706,
+      "latitude": 44.7273929267,
+      "stop_code": "22056"
     },
     {
       "id": "_37",
-      "label": "Šest topola",
-      "longitude": 20.2411270892324,
-      "latitude": 44.727487151276
+      "label": "Slovačko groblje",
+      "longitude": 20.236642,
+      "latitude": 44.722813,
+      "stop_code": "22104"
     },
     {
       "id": "_38",
-      "label": "Slovačko groblje",
-      "longitude": 20.2366815615215,
-      "latitude": 44.7228048000249
+      "label": "Ribarska",
+      "longitude": 20.232269,
+      "latitude": 44.721435,
+      "stop_code": "22058"
     },
     {
       "id": "_39",
-      "label": "Ribarska",
-      "longitude": 20.2331031674905,
-      "latitude": 44.7215335525091
+      "label": "Relje Oparušića",
+      "longitude": 20.224935,
+      "latitude": 44.721595,
+      "stop_code": "22060"
     },
     {
       "id": "_40",
-      "label": "Relje Oparušića",
-      "longitude": 20.2240146476735,
-      "latitude": 44.7217153515983
+      "label": "Branka Ostojića",
+      "longitude": 20.223089,
+      "latitude": 44.718964,
+      "stop_code": "29665"
     },
     {
       "id": "_41",
-      "label": "Branka Ostojića",
-      "longitude": 20.223089,
-      "latitude": 44.718964
+      "label": "TENT A (most)",
+      "longitude": 20.1641288,
+      "latitude": 44.6658788,
+      "stop_code": "29331"
     },
     {
       "id": "_42",
-      "label": "TENT A (most)",
-      "longitude": 20.1641288,
-      "latitude": 44.6658788
+      "label": "Barake",
+      "longitude": 20.172320111,
+      "latitude": 44.6666814239,
+      "stop_code": "28757"
     },
     {
       "id": "_43",
-      "label": "Barake",
-      "longitude": 20.1723067,
-      "latitude": 44.6667005
+      "label": "Uljarice",
+      "longitude": 20.1788952387,
+      "latitude": 44.6673146862,
+      "stop_code": "29234"
     },
     {
       "id": "_44",
-      "label": "Uljarice",
-      "longitude": 20.1788483,
-      "latitude": 44.6673433
+      "label": "Kasarna",
+      "longitude": 20.1858899853,
+      "latitude": 44.6685585311,
+      "stop_code": "28852"
     },
     {
       "id": "_45",
-      "label": "Kasarna",
-      "longitude": 20.185835,
-      "latitude": 44.6685633
+      "label": "Gaj",
+      "longitude": 20.1935217,
+      "latitude": 44.6667967,
+      "stop_code": "28849"
     },
     {
       "id": "_46",
-      "label": "Gaj",
-      "longitude": 20.1937442,
-      "latitude": 44.666676
+      "label": "Groblje",
+      "longitude": 20.1985749945,
+      "latitude": 44.6646485308,
+      "stop_code": "28987"
     },
     {
       "id": "_47",
-      "label": "Groblje",
-      "longitude": 20.1985817,
-      "latitude": 44.6646533
+      "label": "Nemanjina",
+      "longitude": 20.2031652773,
+      "latitude": 44.6609749681,
+      "stop_code": "28872"
     },
     {
       "id": "_48",
-      "label": "Nemanjina",
-      "longitude": 20.2031519232251,
-      "latitude": 44.6609382482657
+      "label": "Naselje Dudovi",
+      "longitude": 20.2077243325,
+      "latitude": 44.6587786123,
+      "stop_code": "28873"
     },
     {
       "id": "_49",
-      "label": "Naselje Dudovi",
-      "longitude": 20.2077466069697,
-      "latitude": 44.6587518699044
+      "label": "Bazeni",
+      "longitude": 20.2166914577,
+      "latitude": 44.6553947362,
+      "stop_code": "28847"
     },
     {
       "id": "_50",
-      "label": "Bazeni",
-      "longitude": 20.2166891187907,
-      "latitude": 44.6553920126273
+      "label": "Mislođin - r",
+      "longitude": 20.2250640625,
+      "latitude": 44.6513275923,
+      "stop_code": "29062"
     },
     {
       "id": "_51",
-      "label": "Mislođin - r",
-      "longitude": 20.2246337820869,
-      "latitude": 44.6513946545771
+      "label": "Barič - Izlaz",
+      "longitude": 20.2355276822,
+      "latitude": 44.6499143112,
+      "stop_code": "28760"
     },
     {
       "id": "_52",
-      "label": "Barič - Izlaz",
-      "longitude": 20.2355251312256,
-      "latitude": 44.6498985290527
+      "label": "Mislođinski kanal",
+      "longitude": 20.24398,
+      "latitude": 44.651441,
+      "stop_code": "28758"
     },
     {
       "id": "_53",
-      "label": "Mislođinski kanal",
-      "longitude": 20.2439296014444,
-      "latitude": 44.6514404492605
-    },
-    {
-      "id": "_54",
       "label": "Industrijska zona Barič",
-      "longitude": 20.2494066953659,
-      "latitude": 44.6552450979009
+      "longitude": 20.2493736135,
+      "latitude": 44.6552768837,
+      "stop_code": "28762"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Industrijska zona Barič",
-      "longitude": 20.2486664056778,
-      "latitude": 44.6553214172857
+      "longitude": 20.2486636356,
+      "latitude": 44.655344276,
+      "stop_code": "28763"
     },
     {
       "id": "_2",
       "label": "Mislođinski kanal",
-      "longitude": 20.2436238604342,
-      "latitude": 44.6522113210033
+      "longitude": 20.2436492331,
+      "latitude": 44.6522068162,
+      "stop_code": "28729"
     },
     {
       "id": "_3",
       "label": "Barič - Izlaz",
-      "longitude": 20.2348583988054,
-      "latitude": 44.6498986750362
+      "longitude": 20.2348513411,
+      "latitude": 44.6499098632,
+      "stop_code": "28761"
     },
     {
       "id": "_4",
       "label": "Mislođin r",
-      "longitude": 20.2242240905762,
-      "latitude": 44.6516036987305
+      "longitude": 20.2242826675,
+      "latitude": 44.651623127,
+      "stop_code": "29064"
     },
     {
       "id": "_5",
       "label": "Bazeni",
-      "longitude": 20.2164799154759,
-      "latitude": 44.6551802263448
+      "longitude": 20.216426589,
+      "latitude": 44.6551809201,
+      "stop_code": "28848"
     },
     {
       "id": "_6",
       "label": "Naselje Dudovi",
-      "longitude": 20.2087068750349,
-      "latitude": 44.6586412133102
+      "longitude": 20.2087930638,
+      "latitude": 44.6586813358,
+      "stop_code": "28876"
     },
     {
       "id": "_7",
       "label": "Nemanjina",
-      "longitude": 20.20329,
-      "latitude": 44.660995
+      "longitude": 20.2031947816,
+      "latitude": 44.6610951592,
+      "stop_code": "28871"
     },
     {
       "id": "_8",
       "label": "Groblje",
-      "longitude": 20.1980983,
-      "latitude": 44.6649033
+      "longitude": 20.198072819,
+      "latitude": 44.6649242844,
+      "stop_code": "28986"
     },
     {
       "id": "_9",
       "label": "Gaj",
-      "longitude": 20.1930033,
-      "latitude": 44.667125
+      "longitude": 20.1929509969,
+      "latitude": 44.6671736436,
+      "stop_code": "28846"
     },
     {
       "id": "_10",
       "label": "Kasarna",
-      "longitude": 20.184625,
-      "latitude": 44.6682833
+      "longitude": 20.1844895484,
+      "latitude": 44.6682556405,
+      "stop_code": "28851"
     },
     {
       "id": "_11",
       "label": "Uljarice",
-      "longitude": 20.177225,
-      "latitude": 44.6672033
+      "longitude": 20.1771592858,
+      "latitude": 44.6672366828,
+      "stop_code": "29233"
     },
     {
       "id": "_12",
       "label": "Barake",
-      "longitude": 20.1723067,
-      "latitude": 44.666745
+      "longitude": 20.1726392939,
+      "latitude": 44.6668203504,
+      "stop_code": "28756"
     },
     {
       "id": "_13",
       "label": "TENT A (most)",
       "longitude": 20.1636477,
-      "latitude": 44.6660103
+      "latitude": 44.6660103,
+      "stop_code": "29330"
     },
     {
       "id": "_14",
       "label": "Branka Ostojića",
-      "longitude": 20.223236426178,
-      "latitude": 44.7188758216041
+      "longitude": 20.2232582417,
+      "latitude": 44.7189781296,
+      "stop_code": "29664"
     },
     {
       "id": "_15",
       "label": "Relje Oparušića",
-      "longitude": 20.2234496626869,
-      "latitude": 44.7216755250971
+      "longitude": 20.2237685129,
+      "latitude": 44.7216387021,
+      "stop_code": "22061"
     },
     {
       "id": "_16",
       "label": "Ribarska",
-      "longitude": 20.2325145225269,
-      "latitude": 44.7213730170139
+      "longitude": 20.232009,
+      "latitude": 44.721331,
+      "stop_code": "22059"
     },
     {
       "id": "_17",
       "label": "Slovačko groblje",
-      "longitude": 20.2372020038202,
-      "latitude": 44.7231628525177
+      "longitude": 20.2373522325,
+      "latitude": 44.7232779046,
+      "stop_code": "22105"
     },
     {
       "id": "_18",
       "label": "Šest topola",
-      "longitude": 20.2419040807977,
-      "latitude": 44.728120470297
+      "longitude": 20.241816,
+      "latitude": 44.728076,
+      "stop_code": "22057"
     },
     {
       "id": "_19",
       "label": "Boljevci (zapis)",
-      "longitude": 20.246516923383,
-      "latitude": 44.7330107062006
+      "longitude": 20.247701,
+      "latitude": 44.734309,
+      "stop_code": "22055"
     },
     {
       "id": "_20",
       "label": "Stovarište",
-      "longitude": 20.2520724326034,
-      "latitude": 44.738887868804
+      "longitude": 20.2520822153,
+      "latitude": 44.7388982379,
+      "stop_code": "22233"
     },
     {
       "id": "_21",
       "label": "Jakovo čelik",
-      "longitude": 20.2539326192819,
-      "latitude": 44.7456659176262
+      "longitude": 20.25402,
+      "latitude": 44.745673,
+      "stop_code": "22053"
     },
     {
       "id": "_22",
       "label": "Prilivak",
-      "longitude": 20.2565081466306,
-      "latitude": 44.7506594479345
+      "longitude": 20.256572,
+      "latitude": 44.750714,
+      "stop_code": "22133"
     },
     {
       "id": "_23",
       "label": "MZ Jakovo",
-      "longitude": 20.2599176358391,
-      "latitude": 44.7544685562862
+      "longitude": 20.259995,
+      "latitude": 44.754373,
+      "stop_code": "21797"
     },
     {
       "id": "_24",
       "label": "Sestara Krstonošić",
-      "longitude": 20.2577028614764,
-      "latitude": 44.7567995296458
+      "longitude": 20.2576814822,
+      "latitude": 44.7568178966,
+      "stop_code": "21795"
     },
     {
       "id": "_25",
       "label": "Sremska",
-      "longitude": 20.2551992535148,
-      "latitude": 44.7595767624569
+      "longitude": 20.2551976055,
+      "latitude": 44.75957555,
+      "stop_code": "21793"
     },
     {
       "id": "_26",
       "label": "Servisi",
-      "longitude": 20.2513193774787,
-      "latitude": 44.7624835491885
+      "longitude": 20.251362,
+      "latitude": 44.762451,
+      "stop_code": "21791"
     },
     {
       "id": "_27",
       "label": "Jakovo (ulaz)",
-      "longitude": 20.2483345710509,
-      "latitude": 44.7647211078371
+      "longitude": 20.2483003903,
+      "latitude": 44.764716817,
+      "stop_code": "22851"
     },
     {
       "id": "_28",
       "label": "Silosi",
-      "longitude": 20.2432005364759,
-      "latitude": 44.7701716658024
+      "longitude": 20.243286,
+      "latitude": 44.770071,
+      "stop_code": "21789"
     },
     {
       "id": "_29",
       "label": "Put za Jakovo",
-      "longitude": 20.2412146727844,
-      "latitude": 44.7763556451547
+      "longitude": 20.241125,
+      "latitude": 44.776337,
+      "stop_code": "21787"
     },
     {
       "id": "_30",
       "label": "Rimski kanal",
-      "longitude": 20.2473377853238,
-      "latitude": 44.7790743025036
+      "longitude": 20.2469289803,
+      "latitude": 44.7788790023,
+      "stop_code": "21785"
     },
     {
       "id": "_31",
       "label": "Put za SRC",
-      "longitude": 20.2502028713941,
-      "latitude": 44.7810855910504
+      "longitude": 20.250273,
+      "latitude": 44.781077,
+      "stop_code": "21984"
     },
     {
       "id": "_32",
       "label": "Braće Nikolić",
-      "longitude": 20.254356505014,
-      "latitude": 44.7839295592062
+      "longitude": 20.254355,
+      "latitude": 44.783924,
+      "stop_code": "21783"
     },
     {
       "id": "_33",
       "label": "Surčin (mlin)",
-      "longitude": 20.2562724203282,
-      "latitude": 44.7872718485651
+      "longitude": 20.256282,
+      "latitude": 44.787274,
+      "stop_code": "21949"
     },
     {
       "id": "_34",
       "label": "Krušedolska",
-      "longitude": 20.2624342595165,
-      "latitude": 44.7894751680994
+      "longitude": 20.262255,
+      "latitude": 44.789445,
+      "stop_code": "21781"
     },
     {
       "id": "_35",
       "label": "Surčin (centar)",
-      "longitude": 20.2710959276357,
-      "latitude": 44.7911145102775
+      "longitude": 20.271215,
+      "latitude": 44.791106,
+      "stop_code": "22075"
     },
     {
       "id": "_36",
       "label": "Skopljanska",
-      "longitude": 20.2800239299124,
-      "latitude": 44.7927188702734
+      "longitude": 20.2801181314,
+      "latitude": 44.7927077344,
+      "stop_code": "21775"
     },
     {
       "id": "_37",
       "label": "Marka Raba",
-      "longitude": 20.2864707081862,
-      "latitude": 44.793659143584
+      "longitude": 20.286502,
+      "latitude": 44.793634,
+      "stop_code": "21773"
     },
     {
       "id": "_38",
       "label": "Crkva",
-      "longitude": 20.2908991251996,
-      "latitude": 44.7942985974551
+      "longitude": 20.290971,
+      "latitude": 44.79429,
+      "stop_code": "21771"
     },
     {
       "id": "_39",
       "label": "Surčin (ulaz)",
-      "longitude": 20.297800912615,
-      "latitude": 44.7952680437376
+      "longitude": 20.297882,
+      "latitude": 44.79525,
+      "stop_code": "21769"
     },
     {
       "id": "_40",
       "label": "Orešac",
-      "longitude": 20.3055531545006,
-      "latitude": 44.7963772217066
+      "longitude": 20.305729219,
+      "latitude": 44.7963921283,
+      "stop_code": "21767"
     },
     {
       "id": "_41",
       "label": "Galovica",
-      "longitude": 20.3125636059471,
-      "latitude": 44.7973914314327
+      "longitude": 20.3126655577,
+      "latitude": 44.7973786306,
+      "stop_code": "21765"
     },
     {
       "id": "_42",
       "label": "Malinjak",
-      "longitude": 20.3194907853936,
-      "latitude": 44.7984137158296
+      "longitude": 20.319474,
+      "latitude": 44.798403,
+      "stop_code": "21763"
     },
     {
       "id": "_43",
-      "label": "Jat tehnika",
-      "longitude": 20.2913289056503,
-      "latitude": 44.8137744507217
+      "label": "JAT Tehnika",
+      "longitude": 20.291399,
+      "latitude": 44.813743,
+      "stop_code": "22735"
     },
     {
       "id": "_44",
       "label": "Robni terminal",
-      "longitude": 20.28870116575,
-      "latitude": 44.8171167926197
+      "longitude": 20.288568,
+      "latitude": 44.816948,
+      "stop_code": "21032"
     },
     {
       "id": "_45",
       "label": "Put za Soko salaš",
-      "longitude": 20.2857264565633,
-      "latitude": 44.8334233895679
+      "longitude": 20.285829,
+      "latitude": 44.833365,
+      "stop_code": "21862"
     },
     {
       "id": "_46",
       "label": "Naselje Radiofar",
-      "longitude": 20.3118811707684,
-      "latitude": 44.8341586397701
+      "longitude": 20.312075,
+      "latitude": 44.834235,
+      "stop_code": "21860"
     },
     {
       "id": "_47",
       "label": "Ikarbus",
-      "longitude": 20.348342772843,
-      "latitude": 44.8333248912566
+      "longitude": 20.34845,
+      "latitude": 44.833356,
+      "stop_code": "21859"
     },
     {
       "id": "_48",
       "label": "Grmeč",
-      "longitude": 20.3622169519024,
-      "latitude": 44.8321825772601
+      "longitude": 20.362249,
+      "latitude": 44.832166,
+      "stop_code": "21857"
     },
     {
       "id": "_49",
       "label": "Zmaj",
-      "longitude": 20.3717328868403,
-      "latitude": 44.8309985821149
+      "longitude": 20.371832,
+      "latitude": 44.830935,
+      "stop_code": "21855"
     },
     {
       "id": "_50",
       "label": "Bežanijska kosa",
-      "longitude": 20.3886733908055,
-      "latitude": 44.826563396766
+      "longitude": 20.388801,
+      "latitude": 44.826524,
+      "stop_code": "21853"
     },
     {
       "id": "_51",
       "label": "Tošin bunar",
-      "longitude": 20.3997072113744,
-      "latitude": 44.821527962086
+      "longitude": 20.399803,
+      "latitude": 44.8215,
+      "stop_code": "21755"
     },
     {
       "id": "_52",
       "label": "Omladinskih brigada",
-      "longitude": 20.4098907178858,
-      "latitude": 44.8168650648114
+      "longitude": 20.409957,
+      "latitude": 44.816846,
+      "stop_code": "20400"
     },
     {
       "id": "_53",
       "label": "BAS",
-      "longitude": 20.413362884315,
-      "latitude": 44.8057246427
+      "longitude": 20.413308,
+      "latitude": 44.805762,
+      "stop_code": "29559"
     }
   ]
 }

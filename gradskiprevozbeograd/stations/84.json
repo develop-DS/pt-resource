@@ -2,233 +2,263 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Zeleni venac",
-      "longitude": 20.4567579495164,
-      "latitude": 44.8140043416284
-    },
-    {
-      "id": "_2",
-      "label": "Brankov most",
-      "longitude": 20.4520673994809,
-      "latitude": 44.8153355656855
-    },
-    {
-      "id": "_3",
-      "label": "Ušće",
-      "longitude": 20.4392792138466,
-      "latitude": 44.8151261862399
-    },
-    {
-      "id": "_4",
-      "label": "Palata Srbija",
-      "longitude": 20.430112880555,
-      "latitude": 44.8210368962738
-    },
-    {
-      "id": "_5",
-      "label": "Hotel Jugoslavija",
-      "longitude": 20.4195414026107,
-      "latitude": 44.8291806377152
-    },
-    {
-      "id": "_6",
-      "label": "Džona Kenedija",
-      "longitude": 20.418253187124,
-      "latitude": 44.8353207651787
-    },
-    {
-      "id": "_7",
-      "label": "Karađorđev trg",
-      "longitude": 20.4167764798883,
-      "latitude": 44.8380347107505
-    },
-    {
-      "id": "_8",
-      "label": "Zemun (pošta)",
-      "longitude": 20.4133320184886,
-      "latitude": 44.8421929039194
-    },
-    {
-      "id": "_9",
-      "label": "Trg Branka Radičevića",
-      "longitude": 20.4095506729016,
-      "latitude": 44.8460435738925
-    },
-    {
-      "id": "_10",
-      "label": "Nade Dimić",
-      "longitude": 20.4028827140265,
-      "latitude": 44.8491657672126
-    },
-    {
-      "id": "_11",
-      "label": "Dunavska",
-      "longitude": 20.3978588906259,
-      "latitude": 44.8510077899931
-    },
-    {
-      "id": "_12",
-      "label": "Tršćanska",
-      "longitude": 20.3905122701023,
-      "latitude": 44.8537768135237
-    },
-    {
-      "id": "_13",
-      "label": "Filipa Višnjića",
-      "longitude": 20.3867265075406,
-      "latitude": 44.8552415413263
-    },
-    {
-      "id": "_14",
-      "label": "Ruska",
-      "longitude": 20.3808914653133,
-      "latitude": 44.8578326286961
-    },
-    {
-      "id": "_15",
-      "label": "Zemun (Gornji grad)",
-      "longitude": 20.3780768215081,
-      "latitude": 44.8590737214802
-    },
-    {
-      "id": "_16",
-      "label": "Galenika",
-      "longitude": 20.3680025951228,
-      "latitude": 44.8623088372807
-    },
-    {
-      "id": "_17",
-      "label": "Galenika (kapija)",
-      "longitude": 20.3656790270894,
-      "latitude": 44.8595619744807
-    },
-    {
-      "id": "_18",
-      "label": "Mihajla Vukše",
-      "longitude": 20.3684183556983,
-      "latitude": 44.8580597884771
-    },
-    {
-      "id": "_19",
       "label": "Nova Galenika",
-      "longitude": 20.3698996376044,
-      "latitude": 44.8570456001051
-    }
-  ],
-  "direction_b": [
-    {
-      "id": "_1",
-      "label": "Nova Galenika",
-      "longitude": 20.3698996376044,
-      "latitude": 44.8570456001051
+      "longitude": 20.36998,
+      "latitude": 44.857092,
+      "stop_code": "21235"
     },
     {
       "id": "_2",
       "label": "Mihajla Vukše",
-      "longitude": 20.36772539134,
-      "latitude": 44.8584861432348
+      "longitude": 20.367691,
+      "latitude": 44.858493,
+      "stop_code": "21234"
     },
     {
       "id": "_3",
       "label": "Galenika",
-      "longitude": 20.3676875845358,
-      "latitude": 44.8617221365937
+      "longitude": 20.3676946688,
+      "latitude": 44.8617267812,
+      "stop_code": "21231"
     },
     {
       "id": "_4",
       "label": "Zemun (Gornji grad)",
-      "longitude": 20.3783375530751,
-      "latitude": 44.8588303502097
+      "longitude": 20.378385,
+      "latitude": 44.858816,
+      "stop_code": "21153"
     },
     {
       "id": "_5",
       "label": "Ruska",
-      "longitude": 20.381744584832,
-      "latitude": 44.8573278623746
+      "longitude": 20.3817923171,
+      "latitude": 44.8573121663,
+      "stop_code": "20424"
     },
     {
       "id": "_6",
       "label": "Filipa Višnjića",
-      "longitude": 20.3876555986787,
-      "latitude": 44.8547227377359
+      "longitude": 20.38769,
+      "latitude": 44.854677,
+      "stop_code": "20422"
     },
     {
       "id": "_7",
       "label": "Tršćanska",
-      "longitude": 20.3917837899724,
-      "latitude": 44.8531734007697
+      "longitude": 20.391847,
+      "latitude": 44.853129,
+      "stop_code": "20420"
     },
     {
       "id": "_8",
       "label": "Dunavska",
-      "longitude": 20.3969153254232,
-      "latitude": 44.8512296185574
+      "longitude": 20.396858,
+      "latitude": 44.851247,
+      "stop_code": "20418"
     },
     {
       "id": "_9",
       "label": "Nade Dimić",
-      "longitude": 20.4024598432292,
-      "latitude": 44.8491977628024
+      "longitude": 20.402446,
+      "latitude": 44.849175,
+      "stop_code": "20416"
     },
     {
       "id": "_10",
       "label": "Trg Branka Radičevića",
-      "longitude": 20.408636759713,
-      "latitude": 44.8463949450253
+      "longitude": 20.40858,
+      "latitude": 44.846395,
+      "stop_code": "20414"
     },
     {
       "id": "_11",
       "label": "RK Beograd",
-      "longitude": 20.4120435355163,
-      "latitude": 44.8435182287916
+      "longitude": 20.4122351664,
+      "latitude": 44.8434431945,
+      "stop_code": "20412"
     },
     {
       "id": "_12",
       "label": "Zemun (pošta)",
-      "longitude": 20.4142591498469,
-      "latitude": 44.8408207220637
+      "longitude": 20.414336,
+      "latitude": 44.84075,
+      "stop_code": "20411"
     },
     {
       "id": "_13",
       "label": "Karađorđev trg",
-      "longitude": 20.4173846006181,
-      "latitude": 44.8369272647968
+      "longitude": 20.417365,
+      "latitude": 44.836945,
+      "stop_code": "20310"
     },
     {
       "id": "_14",
       "label": "Džona Kenedija",
-      "longitude": 20.4183755630291,
-      "latitude": 44.8332047057775
+      "longitude": 20.418415,
+      "latitude": 44.833142,
+      "stop_code": "20308"
     },
     {
       "id": "_15",
       "label": "Hotel Jugoslavija",
-      "longitude": 20.4196373463238,
-      "latitude": 44.8271724349496
+      "longitude": 20.419685,
+      "latitude": 44.827091,
+      "stop_code": "20306"
     },
     {
       "id": "_16",
       "label": "Palata Srbija",
-      "longitude": 20.4311999689162,
-      "latitude": 44.8202989319791
+      "longitude": 20.4312131816,
+      "latitude": 44.8203151324,
+      "stop_code": "20304"
     },
     {
       "id": "_17",
       "label": "Ušće",
-      "longitude": 20.4389758364111,
-      "latitude": 44.8151193033414
+      "longitude": 20.439052,
+      "latitude": 44.814893,
+      "stop_code": "20300"
     },
     {
       "id": "_18",
       "label": "Brankov most",
-      "longitude": 20.4526067155746,
-      "latitude": 44.8149925584042
+      "longitude": 20.452724,
+      "latitude": 44.815007,
+      "stop_code": "20298"
     },
     {
       "id": "_19",
       "label": "Zeleni venac",
-      "longitude": 20.457370242161,
-      "latitude": 44.8139658411018
+      "longitude": 20.456686,
+      "latitude": 44.814048,
+      "stop_code": "21880"
+    },
+    {
+      "id": "_20",
+      "label": "Brankov most",
+      "longitude": 20.452046,
+      "latitude": 44.815305,
+      "stop_code": "20297"
+    },
+    {
+      "id": "_21",
+      "label": "Ušće",
+      "longitude": 20.439251,
+      "latitude": 44.815205,
+      "stop_code": "20299"
+    },
+    {
+      "id": "_22",
+      "label": "Palata Srbija",
+      "longitude": 20.430112,
+      "latitude": 44.821046,
+      "stop_code": "20303"
+    },
+    {
+      "id": "_23",
+      "label": "Hotel Jugoslavija",
+      "longitude": 20.419602,
+      "latitude": 44.829227,
+      "stop_code": "20305"
+    },
+    {
+      "id": "_24",
+      "label": "Džona Kenedija",
+      "longitude": 20.418271,
+      "latitude": 44.835356,
+      "stop_code": "20307"
+    },
+    {
+      "id": "_25",
+      "label": "Karađorđev trg",
+      "longitude": 20.416806,
+      "latitude": 44.838037,
+      "stop_code": "21227"
+    },
+    {
+      "id": "_26",
+      "label": "Zemun (pošta)",
+      "longitude": 20.4133157419,
+      "latitude": 44.8421231954,
+      "stop_code": "20410"
+    },
+    {
+      "id": "_27",
+      "label": "Trg Branka Radičevića",
+      "longitude": 20.409527,
+      "latitude": 44.846078,
+      "stop_code": "20413"
+    },
+    {
+      "id": "_28",
+      "label": "Nade Dimić",
+      "longitude": 20.402854,
+      "latitude": 44.849146,
+      "stop_code": "20415"
+    },
+    {
+      "id": "_29",
+      "label": "Dunavska",
+      "longitude": 20.397777,
+      "latitude": 44.851027,
+      "stop_code": "20417"
+    },
+    {
+      "id": "_30",
+      "label": "Tršćanska",
+      "longitude": 20.39045,
+      "latitude": 44.853823,
+      "stop_code": "20419"
+    },
+    {
+      "id": "_31",
+      "label": "Filipa Višnjića",
+      "longitude": 20.386646,
+      "latitude": 44.855274,
+      "stop_code": "20421"
+    },
+    {
+      "id": "_32",
+      "label": "Ruska",
+      "longitude": 20.380907338,
+      "latitude": 44.857851984,
+      "stop_code": "20423"
+    },
+    {
+      "id": "_33",
+      "label": "Zemun (Gornji grad)",
+      "longitude": 20.378125,
+      "latitude": 44.859101,
+      "stop_code": "21152"
+    },
+    {
+      "id": "_34",
+      "label": "Galenika",
+      "longitude": 20.367964,
+      "latitude": 44.862263,
+      "stop_code": "21230"
+    },
+    {
+      "id": "_35",
+      "label": "Galenika (kapija)",
+      "longitude": 20.365671,
+      "latitude": 44.859531,
+      "stop_code": "21232"
+    },
+    {
+      "id": "_36",
+      "label": "Mihajla Vukše",
+      "longitude": 20.368498,
+      "latitude": 44.858066,
+      "stop_code": "21233"
+    },
+    {
+      "id": "_37",
+      "label": "Nova Galenika",
+      "longitude": 20.36998,
+      "latitude": 44.857092,
+      "stop_code": "21235"
     }
-  ]
+  ],
+  "direction_b": []
 }

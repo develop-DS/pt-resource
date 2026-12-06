@@ -2,539 +2,642 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Trg republike",
-      "longitude": 20.4604999027432,
-      "latitude": 44.8154151225036
+      "label": "Trg Republike",
+      "longitude": 20.460349,
+      "latitude": 44.815173,
+      "stop_code": "20532"
     },
     {
       "id": "_2",
       "label": "Terazije",
-      "longitude": 20.4610174422408,
-      "latitude": 44.8127788949127
+      "longitude": 20.461043,
+      "latitude": 44.812661,
+      "stop_code": "20195"
     },
     {
       "id": "_3",
       "label": "RK Beograđanka",
-      "longitude": 20.4640015397818,
-      "latitude": 44.8072545633009
+      "longitude": 20.464024,
+      "latitude": 44.80719,
+      "stop_code": "20197"
     },
     {
       "id": "_4",
       "label": "Trg Slavija (Bulevar oslobođenja)",
-      "longitude": 20.4660196131815,
-      "latitude": 44.8014232725427
+      "longitude": 20.466037,
+      "latitude": 44.801321,
+      "stop_code": "20146"
     },
     {
       "id": "_5",
       "label": "Karađorđev park",
-      "longitude": 20.4651954172747,
-      "latitude": 44.7970276562542
+      "longitude": 20.465223,
+      "latitude": 44.79692,
+      "stop_code": "20148"
     },
     {
       "id": "_6",
-      "label": "Franše D'Eperea",
-      "longitude": 20.466428073984,
-      "latitude": 44.7927226092191
+      "label": "Franše DEperea",
+      "longitude": 20.466452,
+      "latitude": 44.792593,
+      "stop_code": "20746"
     },
     {
       "id": "_7",
       "label": "Trg oslobođenja",
-      "longitude": 20.4640180904667,
-      "latitude": 44.7870758534904
+      "longitude": 20.464046,
+      "latitude": 44.787079,
+      "stop_code": "20751"
     },
     {
       "id": "_8",
       "label": "Stadion Rajko Mitić",
-      "longitude": 20.4627404234817,
-      "latitude": 44.7842044165178
+      "longitude": 20.46273,
+      "latitude": 44.784137,
+      "stop_code": "20753"
     },
     {
       "id": "_9",
       "label": "Narodnog heroja Milana Tepića",
-      "longitude": 20.4586334577366,
-      "latitude": 44.7795881318613
+      "longitude": 20.458637,
+      "latitude": 44.779629,
+      "stop_code": "20756"
     },
     {
       "id": "_10",
       "label": "Bolnica Dragiša Mišović",
-      "longitude": 20.4581004763674,
-      "latitude": 44.7776615063441
+      "longitude": 20.458143,
+      "latitude": 44.777537,
+      "stop_code": "20279"
     },
     {
       "id": "_11",
       "label": "Paje Adamova",
-      "longitude": 20.4625884363578,
-      "latitude": 44.7727454426712
+      "longitude": 20.4626621687,
+      "latitude": 44.7727202712,
+      "stop_code": "20281"
     },
     {
       "id": "_12",
-      "label": "Banjica",
-      "longitude": 20.4659948316041,
-      "latitude": 44.7694170982456
+      "label": "Vojna akademija",
+      "longitude": 20.466124,
+      "latitude": 44.769358,
+      "stop_code": "20283"
     },
     {
       "id": "_13",
       "label": "Vojnomedicinska akademija",
-      "longitude": 20.4701203403659,
-      "latitude": 44.7655951952454
+      "longitude": 20.470142,
+      "latitude": 44.765598,
+      "stop_code": "20285"
     },
     {
       "id": "_14",
       "label": "Plivalište Banjica",
-      "longitude": 20.4724374903204,
-      "latitude": 44.763049984826
+      "longitude": 20.47246,
+      "latitude": 44.763028,
+      "stop_code": "20287"
     },
     {
       "id": "_15",
       "label": "Paunova",
-      "longitude": 20.4762859888743,
-      "latitude": 44.7599408157266
+      "longitude": 20.476307,
+      "latitude": 44.759898,
+      "stop_code": "20289"
     },
     {
       "id": "_16",
       "label": "Raška",
-      "longitude": 20.4675635831909,
-      "latitude": 44.7548054323683
+      "longitude": 20.468089,
+      "latitude": 44.754654,
+      "stop_code": "20861"
     },
     {
       "id": "_17",
       "label": "Pere Velimirovića",
-      "longitude": 20.4600218368766,
-      "latitude": 44.7571406885234
+      "longitude": 20.460011,
+      "latitude": 44.757153,
+      "stop_code": "20863"
     },
     {
       "id": "_18",
       "label": "Srpskih udarnih brigada",
-      "longitude": 20.4563627580518,
-      "latitude": 44.7542903323306
+      "longitude": 20.456385,
+      "latitude": 44.754279,
+      "stop_code": "20865"
     },
     {
       "id": "_19",
       "label": "Kanarevo brdo",
-      "longitude": 20.4550937068251,
-      "latitude": 44.7519642112501
+      "longitude": 20.4551373386,
+      "latitude": 44.7520176522,
+      "stop_code": "20867"
     },
     {
       "id": "_20",
       "label": "Slavoljuba Vuksanovića",
-      "longitude": 20.4567601397535,
-      "latitude": 44.7479744809625
+      "longitude": 20.456830443,
+      "latitude": 44.7480087653,
+      "stop_code": "20899"
     },
     {
       "id": "_21",
       "label": "Narod. heroja Velizara Stankovića",
-      "longitude": 20.4582534311743,
-      "latitude": 44.7457406340339
+      "longitude": 20.458282,
+      "latitude": 44.745766,
+      "stop_code": "20901"
     },
     {
       "id": "_22",
       "label": "Miljakovac 2",
-      "longitude": 20.4608866056305,
-      "latitude": 44.7477707523809
+      "longitude": 20.460934,
+      "latitude": 44.747712,
+      "stop_code": "20903"
     },
     {
       "id": "_23",
       "label": "Nikole Marakovića",
-      "longitude": 20.4618767652381,
-      "latitude": 44.7458494799946
+      "longitude": 20.461949,
+      "latitude": 44.745749,
+      "stop_code": "22086"
     },
     {
       "id": "_24",
       "label": "Miljakovačka šuma",
-      "longitude": 20.4631173974723,
-      "latitude": 44.7405833065322
+      "longitude": 20.463113,
+      "latitude": 44.740519,
+      "stop_code": "22368"
     },
     {
       "id": "_25",
       "label": "Miljakovac 3",
-      "longitude": 20.4631999122392,
-      "latitude": 44.7379305989967
+      "longitude": 20.463342,
+      "latitude": 44.737947,
+      "stop_code": "22076"
     },
     {
       "id": "_26",
       "label": "Miljakovačka šuma",
-      "longitude": 20.4632513519921,
-      "latitude": 44.7411203115367
+      "longitude": 20.463153,
+      "latitude": 44.741111,
+      "stop_code": "22369"
     },
     {
       "id": "_27",
       "label": "Nikole Marakovića",
-      "longitude": 20.4619612054487,
-      "latitude": 44.7460046695714
+      "longitude": 20.461869,
+      "latitude": 44.746156,
+      "stop_code": "22087"
     },
     {
       "id": "_28",
       "label": "Miljakovac 2",
-      "longitude": 20.459877029552,
-      "latitude": 44.7476922076474
+      "longitude": 20.459919,
+      "latitude": 44.747726,
+      "stop_code": "20904"
     },
     {
       "id": "_29",
       "label": "Narod. heroja Velizara Stankovića",
-      "longitude": 20.4581560541011,
-      "latitude": 44.7458913679972
+      "longitude": 20.458149,
+      "latitude": 44.74587,
+      "stop_code": "20902"
     },
     {
       "id": "_30",
       "label": "Slavoljuba Vuksanovića",
-      "longitude": 20.4569459241086,
-      "latitude": 44.7483659441273
+      "longitude": 20.4569526037,
+      "latitude": 44.7483615714,
+      "stop_code": "20900"
     },
     {
       "id": "_31",
       "label": "Stanka Paunovića",
-      "longitude": 20.4522648700849,
-      "latitude": 44.7484480890725
+      "longitude": 20.452168,
+      "latitude": 44.748439,
+      "stop_code": "20871"
     },
     {
       "id": "_32",
       "label": "Miljakovac 1",
-      "longitude": 20.4497333172447,
-      "latitude": 44.7482559832715
+      "longitude": 20.449724,
+      "latitude": 44.748247,
+      "stop_code": "20873"
     },
     {
       "id": "_33",
       "label": "GO Rakovica",
-      "longitude": 20.4461644023972,
-      "latitude": 44.7437371968833
+      "longitude": 20.446048,
+      "latitude": 44.743645,
+      "stop_code": "20875"
     },
     {
       "id": "_34",
       "label": "Miška Kranjca",
-      "longitude": 20.4421078008058,
-      "latitude": 44.7429993718767
+      "longitude": 20.442072,
+      "latitude": 44.742984,
+      "stop_code": "20738"
     },
     {
       "id": "_35",
       "label": "Ulica Oslobođenja",
-      "longitude": 20.4385425050469,
-      "latitude": 44.7389861405659
+      "longitude": 20.438593,
+      "latitude": 44.739033,
+      "stop_code": "20941"
     },
     {
       "id": "_36",
       "label": "Kneževac",
-      "longitude": 20.431480993017,
-      "latitude": 44.7346423343423
+      "longitude": 20.431475,
+      "latitude": 44.734617,
+      "stop_code": "20943"
     },
     {
       "id": "_37",
       "label": "Deponija",
-      "longitude": 20.4348327832827,
-      "latitude": 44.7288235227788
+      "longitude": 20.434877,
+      "latitude": 44.72879,
+      "stop_code": "21640"
     },
     {
       "id": "_38",
       "label": "Kijevo",
-      "longitude": 20.4379855967489,
-      "latitude": 44.7252427482934
+      "longitude": 20.437989,
+      "latitude": 44.725252,
+      "stop_code": "21642"
     },
     {
       "id": "_39",
       "label": "Ispod tunela",
-      "longitude": 20.4427250011704,
-      "latitude": 44.7244090999394
+      "longitude": 20.442728,
+      "latitude": 44.724433,
+      "stop_code": "21644"
     },
     {
       "id": "_40",
       "label": "Spomenik",
-      "longitude": 20.4462411239974,
-      "latitude": 44.7226369918408
+      "longitude": 20.446388,
+      "latitude": 44.722587,
+      "stop_code": "21649"
     },
     {
       "id": "_41",
       "label": "Resnik (izlaz)",
-      "longitude": 20.4479518789858,
-      "latitude": 44.7192721607595
+      "longitude": 20.447994,
+      "latitude": 44.719243,
+      "stop_code": "21648"
     },
     {
       "id": "_42",
       "label": "Palih boraca",
-      "longitude": 20.4482534947105,
-      "latitude": 44.7172774844387
+      "longitude": 20.448325189,
+      "latitude": 44.7172884211,
+      "stop_code": "20686"
     },
     {
       "id": "_43",
       "label": "Josipa Telarevića",
-      "longitude": 20.4521525194926,
-      "latitude": 44.7190205052489
+      "longitude": 20.452128,
+      "latitude": 44.718992,
+      "stop_code": "22143"
     },
     {
       "id": "_44",
-      "label": "Brđanska",
-      "longitude": 20.4571818320303,
-      "latitude": 44.7165263001475
+      "label": "Put za jezero",
+      "longitude": 20.4536389,
+      "latitude": 44.719378,
+      "stop_code": "22454"
     },
     {
       "id": "_45",
-      "label": "Avalska",
-      "longitude": 20.4595489479903,
-      "latitude": 44.7144297497313
+      "label": "Brđanska",
+      "longitude": 20.457218,
+      "latitude": 44.716518,
+      "stop_code": "22145"
     },
     {
       "id": "_46",
-      "label": "Kamenac",
-      "longitude": 20.4561742438505,
-      "latitude": 44.7125022729839
+      "label": "Avalska",
+      "longitude": 20.459469,
+      "latitude": 44.7143,
+      "stop_code": "20889"
     },
     {
       "id": "_47",
-      "label": "13. oktobra",
-      "longitude": 20.4526827807709,
-      "latitude": 44.7106677356935
+      "label": "Kamenac",
+      "longitude": 20.456218,
+      "latitude": 44.712479,
+      "stop_code": "20891"
     },
     {
       "id": "_48",
-      "label": "Aleksandra Vojinovića",
-      "longitude": 20.4512667225399,
-      "latitude": 44.7069117026575
+      "label": "13. oktobra",
+      "longitude": 20.45258928,
+      "latitude": 44.71055511,
+      "stop_code": "20893"
     },
     {
       "id": "_49",
+      "label": "Aleksandra Vojinovića",
+      "longitude": 20.451232,
+      "latitude": 44.706848,
+      "stop_code": "20895"
+    },
+    {
+      "id": "_50",
       "label": "Železnička stanica Resnik",
-      "longitude": 20.4493815046096,
-      "latitude": 44.7044835538808
+      "longitude": 20.4493698,
+      "latitude": 44.7044394,
+      "stop_code": "20897"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Železnička stanica Resnik",
-      "longitude": 20.4496684609275,
-      "latitude": 44.7045970299278
+      "longitude": 20.449672,
+      "latitude": 44.704614,
+      "stop_code": "20898"
     },
     {
       "id": "_2",
       "label": "Aleksandra Vojinovića",
-      "longitude": 20.4511403584804,
-      "latitude": 44.7066609068699
+      "longitude": 20.451127,
+      "latitude": 44.706584,
+      "stop_code": "20896"
     },
     {
       "id": "_3",
       "label": "13. oktobra",
-      "longitude": 20.4528498395663,
-      "latitude": 44.7106181342404
+      "longitude": 20.45295,
+      "latitude": 44.710626,
+      "stop_code": "20894"
     },
     {
       "id": "_4",
       "label": "Kamenac",
-      "longitude": 20.4566352515622,
-      "latitude": 44.7126016535935
+      "longitude": 20.456836,
+      "latitude": 44.712655,
+      "stop_code": "20892"
     },
     {
       "id": "_5",
       "label": "Avalska",
-      "longitude": 20.4595504819712,
-      "latitude": 44.7142641628815
+      "longitude": 20.459618,
+      "latitude": 44.71423,
+      "stop_code": "20890"
     },
     {
       "id": "_6",
       "label": "Brđanska",
-      "longitude": 20.4571622191188,
-      "latitude": 44.716734999807
+      "longitude": 20.457194,
+      "latitude": 44.71667,
+      "stop_code": "22146"
     },
     {
       "id": "_7",
-      "label": "Josipa Telarevića",
-      "longitude": 20.4515498632455,
-      "latitude": 44.7186774385306
+      "label": "Put za jezero",
+      "longitude": 20.4534982,
+      "latitude": 44.7196547,
+      "stop_code": "22288"
     },
     {
       "id": "_8",
-      "label": "Palih boraca",
-      "longitude": 20.4484662067073,
-      "latitude": 44.7174747000362
+      "label": "Josipa Telarevića",
+      "longitude": 20.451616,
+      "latitude": 44.718647,
+      "stop_code": "22144"
     },
     {
       "id": "_9",
-      "label": "Resnik (izlaz)",
-      "longitude": 20.4478944706857,
-      "latitude": 44.7197362674779
+      "label": "Palih boraca",
+      "longitude": 20.4484352644,
+      "latitude": 44.7173916534,
+      "stop_code": "21650"
     },
     {
       "id": "_10",
-      "label": "Spomenik",
-      "longitude": 20.4457205802655,
-      "latitude": 44.7229512664004
+      "label": "Resnik (izlaz)",
+      "longitude": 20.44787,
+      "latitude": 44.719712,
+      "stop_code": "21647"
     },
     {
       "id": "_11",
-      "label": "Ispod tunela",
-      "longitude": 20.4425697945519,
-      "latitude": 44.724534341204
+      "label": "Spomenik",
+      "longitude": 20.4456550135,
+      "latitude": 44.7229566838,
+      "stop_code": "21646"
     },
     {
       "id": "_12",
-      "label": "Kijevo",
-      "longitude": 20.4383790905881,
-      "latitude": 44.7255434640174
+      "label": "Ispod tunela",
+      "longitude": 20.442407,
+      "latitude": 44.724506,
+      "stop_code": "21645"
     },
     {
       "id": "_13",
-      "label": "Deponija",
-      "longitude": 20.434898458415,
-      "latitude": 44.7290812364338
+      "label": "Kijevo",
+      "longitude": 20.438437,
+      "latitude": 44.725542,
+      "stop_code": "21643"
     },
     {
       "id": "_14",
-      "label": "Kneževac",
-      "longitude": 20.4315839089465,
-      "latitude": 44.7344466520491
+      "label": "Deponija",
+      "longitude": 20.434734,
+      "latitude": 44.729402,
+      "stop_code": "21641"
     },
     {
       "id": "_15",
-      "label": "Ulica Oslobođenja",
-      "longitude": 20.4375931651185,
-      "latitude": 44.7385812848555
+      "label": "Kneževac",
+      "longitude": 20.4315833527,
+      "latitude": 44.7344257129,
+      "stop_code": "20944"
     },
     {
       "id": "_16",
-      "label": "Miška Kranjca",
-      "longitude": 20.4427275651333,
-      "latitude": 44.7428943883828
+      "label": "Ulica Oslobođenja",
+      "longitude": 20.437559,
+      "latitude": 44.738577,
+      "stop_code": "20942"
     },
     {
       "id": "_17",
-      "label": "GO Rakovica",
-      "longitude": 20.4451590305898,
-      "latitude": 44.743226559933
+      "label": "Miška Kranjca",
+      "longitude": 20.4427984981,
+      "latitude": 44.7428775901,
+      "stop_code": "20739"
     },
     {
       "id": "_18",
-      "label": "Miljakovac 1",
-      "longitude": 20.4499009458732,
-      "latitude": 44.7481577912253
+      "label": "GO Rakovica",
+      "longitude": 20.445207,
+      "latitude": 44.743221,
+      "stop_code": "20876"
     },
     {
       "id": "_19",
-      "label": "Stanka Paunovića",
-      "longitude": 20.4533082278884,
-      "latitude": 44.7484260662644
+      "label": "Miljakovac 1",
+      "longitude": 20.450137,
+      "latitude": 44.748131,
+      "stop_code": "20874"
     },
     {
       "id": "_20",
-      "label": "Vareška",
-      "longitude": 20.4556828756227,
-      "latitude": 44.7489233357899
+      "label": "Stanka Paunovića",
+      "longitude": 20.453565,
+      "latitude": 44.748428,
+      "stop_code": "20872"
     },
     {
       "id": "_21",
-      "label": "Kanarevo brdo",
-      "longitude": 20.4552760762549,
-      "latitude": 44.7527210451366
+      "label": "Vareška",
+      "longitude": 20.455751,
+      "latitude": 44.748941,
+      "stop_code": "20870"
     },
     {
       "id": "_22",
-      "label": "Srpskih udarnih brigada",
-      "longitude": 20.4571105884134,
-      "latitude": 44.7548194505904
+      "label": "Kanarevo brdo",
+      "longitude": 20.455289,
+      "latitude": 44.75277,
+      "stop_code": "20868"
     },
     {
       "id": "_23",
-      "label": "Pere Velimirovića",
-      "longitude": 20.4611463658405,
-      "latitude": 44.7570991769595
+      "label": "Srpskih udarnih brigada",
+      "longitude": 20.457179,
+      "latitude": 44.754842,
+      "stop_code": "20866"
     },
     {
       "id": "_24",
-      "label": "Raška",
-      "longitude": 20.4697494855673,
-      "latitude": 44.7544339701027
+      "label": "Pere Velimirovića",
+      "longitude": 20.461259,
+      "latitude": 44.757082,
+      "stop_code": "20864"
     },
     {
       "id": "_25",
-      "label": "Paunova",
-      "longitude": 20.4755839751161,
-      "latitude": 44.761098763206
+      "label": "Raška",
+      "longitude": 20.47015,
+      "latitude": 44.754504,
+      "stop_code": "20862"
     },
     {
       "id": "_26",
-      "label": "Plivalište Banjica",
-      "longitude": 20.4718053283322,
-      "latitude": 44.7639470370081
+      "label": "Paunova",
+      "longitude": 20.475101,
+      "latitude": 44.761184,
+      "stop_code": "20855"
     },
     {
       "id": "_27",
-      "label": "Vojnomedicinska akademija",
-      "longitude": 20.4694651303413,
-      "latitude": 44.766519126433
+      "label": "Plivalište Banjica",
+      "longitude": 20.471788,
+      "latitude": 44.763997,
+      "stop_code": "20288"
     },
     {
       "id": "_28",
-      "label": "Banjica",
-      "longitude": 20.4656895425013,
-      "latitude": 44.7699196542528
+      "label": "Vojnomedicinska akademija",
+      "longitude": 20.469451,
+      "latitude": 44.766599,
+      "stop_code": "20286"
     },
     {
       "id": "_29",
-      "label": "Paje Adamova",
-      "longitude": 20.4618812747399,
-      "latitude": 44.7738004797968
+      "label": "Vojna akademija",
+      "longitude": 20.46567,
+      "latitude": 44.769944,
+      "stop_code": "20284"
     },
     {
       "id": "_30",
-      "label": "Bolnica Dragiša Mišović",
-      "longitude": 20.4584663318714,
-      "latitude": 44.7777226308253
+      "label": "Paje Adamova",
+      "longitude": 20.461931,
+      "latitude": 44.773786,
+      "stop_code": "20282"
     },
     {
       "id": "_31",
-      "label": "Šekspirova",
-      "longitude": 20.4599428678735,
-      "latitude": 44.7814572141527
+      "label": "Bolnica Dragiša Mišović",
+      "longitude": 20.458509,
+      "latitude": 44.77768,
+      "stop_code": "20280"
     },
     {
       "id": "_32",
-      "label": "Stadion Rajko Mitić",
-      "longitude": 20.4630090294086,
-      "latitude": 44.7830321299895
+      "label": "Šekspirova",
+      "longitude": 20.459982,
+      "latitude": 44.78149,
+      "stop_code": "20755"
     },
     {
       "id": "_33",
-      "label": "Trg oslobođenja",
-      "longitude": 20.4644274835303,
-      "latitude": 44.7873567514878
+      "label": "Stadion Rajko Mitić",
+      "longitude": 20.463008235,
+      "latitude": 44.7830140487,
+      "stop_code": "20754"
     },
     {
       "id": "_34",
-      "label": "Franše D'Eperea",
-      "longitude": 20.4666800433672,
-      "latitude": 44.7928101762883
+      "label": "Trg oslobođenja",
+      "longitude": 20.464447,
+      "latitude": 44.787337,
+      "stop_code": "20752"
     },
     {
       "id": "_35",
-      "label": "Karađorđev park",
-      "longitude": 20.4657590648182,
-      "latitude": 44.7982550256383
+      "label": "Franše DEperea",
+      "longitude": 20.4667019669,
+      "latitude": 44.7928012933,
+      "stop_code": "20639"
     },
     {
       "id": "_36",
-      "label": "Trg Slavija (Bulevar oslobođenja)",
-      "longitude": 20.4664336279974,
-      "latitude": 44.8017635811315
+      "label": "Karađorđev park",
+      "longitude": 20.465748,
+      "latitude": 44.798342,
+      "stop_code": "20149"
     },
     {
       "id": "_37",
-      "label": "Trg Slavija",
-      "longitude": 20.4661770642646,
-      "latitude": 44.8035496964553
+      "label": "Trg Slavija (Bulevar oslobođenja)",
+      "longitude": 20.466265,
+      "latitude": 44.801366,
+      "stop_code": "20147"
     },
     {
       "id": "_38",
-      "label": "RK Beograđanka",
-      "longitude": 20.4640038424677,
-      "latitude": 44.8075533585267
+      "label": "Trg Slavija",
+      "longitude": 20.466221,
+      "latitude": 44.803593,
+      "stop_code": "20200"
     },
     {
       "id": "_39",
-      "label": "Terazije",
-      "longitude": 20.4610734378326,
-      "latitude": 44.8132849311366
+      "label": "RK Beograđanka",
+      "longitude": 20.463974,
+      "latitude": 44.807689,
+      "stop_code": "20198"
     },
     {
       "id": "_40",
-      "label": "Trg republike",
-      "longitude": 20.4607188559041,
-      "latitude": 44.8155277458009
+      "label": "Terazije",
+      "longitude": 20.4610353,
+      "latitude": 44.8133684,
+      "stop_code": "20196"
+    },
+    {
+      "id": "_41",
+      "label": "Trg Republike",
+      "longitude": 20.460703,
+      "latitude": 44.815517,
+      "stop_code": "20533"
     }
   ]
 }

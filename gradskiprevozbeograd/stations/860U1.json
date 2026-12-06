@@ -1,0 +1,426 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Obrenovac AS",
+      "longitude": 20.1980820281,
+      "latitude": 44.656226339,
+      "stop_code": "29086"
+    },
+    {
+      "id": "_2",
+      "label": "Crna tačka",
+      "longitude": 20.1873041689,
+      "latitude": 44.6533361266,
+      "stop_code": "29253"
+    },
+    {
+      "id": "_3",
+      "label": "Obrenovac - 14.oktobar",
+      "longitude": 20.1824801221,
+      "latitude": 44.6536840366,
+      "stop_code": "27023"
+    },
+    {
+      "id": "_4",
+      "label": "Zvečka - Piroćanci",
+      "longitude": 20.17324,
+      "latitude": 44.6545867,
+      "stop_code": "29119"
+    },
+    {
+      "id": "_5",
+      "label": "Zvečka - nadvožnjak",
+      "longitude": 20.1619617,
+      "latitude": 44.653785,
+      "stop_code": "29077"
+    },
+    {
+      "id": "_6",
+      "label": "Zvečka - Isailovići",
+      "longitude": 20.1516633,
+      "latitude": 44.6506283,
+      "stop_code": "28944"
+    },
+    {
+      "id": "_7",
+      "label": "Zvečka - Petronijevići",
+      "longitude": 20.1439070994,
+      "latitude": 44.6481781912,
+      "stop_code": "29112"
+    },
+    {
+      "id": "_8",
+      "label": "Zvečka - Radio stanica",
+      "longitude": 20.13613,
+      "latitude": 44.6463102662,
+      "stop_code": "29129"
+    },
+    {
+      "id": "_9",
+      "label": "Ratari - Nurča",
+      "longitude": 20.124375,
+      "latitude": 44.6480817,
+      "stop_code": "29084"
+    },
+    {
+      "id": "_10",
+      "label": "Ratari - Miškovići",
+      "longitude": 20.1153929627,
+      "latitude": 44.6511447665,
+      "stop_code": "29071"
+    },
+    {
+      "id": "_11",
+      "label": "Ratari - Dom",
+      "longitude": 20.1091071652,
+      "latitude": 44.6549418147,
+      "stop_code": "29138"
+    },
+    {
+      "id": "_12",
+      "label": "Ratari - Čivija",
+      "longitude": 20.1001817,
+      "latitude": 44.6579633,
+      "stop_code": "29396"
+    },
+    {
+      "id": "_13",
+      "label": "Skela - Spomenik",
+      "longitude": 20.0858741932,
+      "latitude": 44.6604921383,
+      "stop_code": "29175"
+    },
+    {
+      "id": "_14",
+      "label": "Skela - Vrovi",
+      "longitude": 20.07602,
+      "latitude": 44.663625,
+      "stop_code": "28832"
+    },
+    {
+      "id": "_15",
+      "label": "Skela - Markulići",
+      "longitude": 20.0649127024,
+      "latitude": 44.6722859258,
+      "stop_code": "29045"
+    },
+    {
+      "id": "_16",
+      "label": "Markovići",
+      "longitude": 20.055898,
+      "latitude": 44.679321,
+      "stop_code": "29069"
+    },
+    {
+      "id": "_17",
+      "label": "10. oktobra",
+      "longitude": 20.0504622711,
+      "latitude": 44.6741469109,
+      "stop_code": "29170"
+    },
+    {
+      "id": "_18",
+      "label": "Skela (okretnica)",
+      "longitude": 20.051415,
+      "latitude": 44.6701883,
+      "stop_code": "29174"
+    },
+    {
+      "id": "_19",
+      "label": "Skela - Paležpromet",
+      "longitude": 20.045823,
+      "latitude": 44.677783,
+      "stop_code": "29269"
+    },
+    {
+      "id": "_20",
+      "label": "Skela - Savski cvet",
+      "longitude": 20.0365719534,
+      "latitude": 44.6736889672,
+      "stop_code": "29158"
+    },
+    {
+      "id": "_21",
+      "label": "Skela - Kanal",
+      "longitude": 20.025874889,
+      "latitude": 44.669340612,
+      "stop_code": "29168"
+    },
+    {
+      "id": "_22",
+      "label": "Ušće - Vorbis",
+      "longitude": 20.0103802423,
+      "latitude": 44.6634064463,
+      "stop_code": "29237"
+    },
+    {
+      "id": "_23",
+      "label": "Ušće - Tent I",
+      "longitude": 20.0030909168,
+      "latitude": 44.6572546849,
+      "stop_code": "29239"
+    },
+    {
+      "id": "_24",
+      "label": "Ušće - Tent II",
+      "longitude": 19.9988483908,
+      "latitude": 44.6527840113,
+      "stop_code": "29241"
+    },
+    {
+      "id": "_25",
+      "label": "Ušće - Kafana",
+      "longitude": 19.9888833,
+      "latitude": 44.6413967,
+      "stop_code": "29238"
+    },
+    {
+      "id": "_26",
+      "label": "Ušće - Voćnjak",
+      "longitude": 19.9891521208,
+      "latitude": 44.6345697916,
+      "stop_code": "28830"
+    },
+    {
+      "id": "_27",
+      "label": "Ušće - Jakšići",
+      "longitude": 19.9999317,
+      "latitude": 44.6327633,
+      "stop_code": "28950"
+    },
+    {
+      "id": "_28",
+      "label": "Ušće - okretnica",
+      "longitude": 20.003345,
+      "latitude": 44.628085,
+      "stop_code": "29089"
+    },
+    {
+      "id": "_29",
+      "label": "Ušće - Marići",
+      "longitude": 20.0106783,
+      "latitude": 44.6302583,
+      "stop_code": "29042"
+    },
+    {
+      "id": "_30",
+      "label": "Staro ušće",
+      "longitude": 20.017343411,
+      "latitude": 44.6364663914,
+      "stop_code": "29186"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Staro Ušće",
+      "longitude": 20.017339,
+      "latitude": 44.636386,
+      "stop_code": "29104"
+    },
+    {
+      "id": "_2",
+      "label": "Ušće Marići",
+      "longitude": 20.010544,
+      "latitude": 44.630292,
+      "stop_code": "29105"
+    },
+    {
+      "id": "_3",
+      "label": "Ušće - okretnica",
+      "longitude": 20.003815,
+      "latitude": 44.628116,
+      "stop_code": "29188"
+    },
+    {
+      "id": "_4",
+      "label": "Ušće - Jakšići",
+      "longitude": 19.9995348471,
+      "latitude": 44.63318793,
+      "stop_code": "29222"
+    },
+    {
+      "id": "_5",
+      "label": "Ušće - Voćnjak",
+      "longitude": 19.9891720411,
+      "latitude": 44.6346429853,
+      "stop_code": "29242"
+    },
+    {
+      "id": "_6",
+      "label": "Ušće - Kafana",
+      "longitude": 19.988262,
+      "latitude": 44.640537,
+      "stop_code": "29262"
+    },
+    {
+      "id": "_7",
+      "label": "Ušće - Tent II",
+      "longitude": 19.9994733,
+      "latitude": 44.653655,
+      "stop_code": "29261"
+    },
+    {
+      "id": "_8",
+      "label": "Ušće - Tent I",
+      "longitude": 20.0056817,
+      "latitude": 44.6595133,
+      "stop_code": "29240"
+    },
+    {
+      "id": "_9",
+      "label": "Ušće - Vorbis",
+      "longitude": 20.0116422976,
+      "latitude": 44.6638600765,
+      "stop_code": "29200"
+    },
+    {
+      "id": "_10",
+      "label": "Skela - Kanal",
+      "longitude": 20.0256608509,
+      "latitude": 44.6691673645,
+      "stop_code": "29169"
+    },
+    {
+      "id": "_11",
+      "label": "Skela - Savski cvet",
+      "longitude": 20.0368053644,
+      "latitude": 44.6736832451,
+      "stop_code": "29159"
+    },
+    {
+      "id": "_12",
+      "label": "Skela - Paležpromet",
+      "longitude": 20.045845,
+      "latitude": 44.677728,
+      "stop_code": "29266"
+    },
+    {
+      "id": "_13",
+      "label": "10. oktobra",
+      "longitude": 20.0504622711,
+      "latitude": 44.6741469109,
+      "stop_code": "29170"
+    },
+    {
+      "id": "_14",
+      "label": "Skela (okretnica)",
+      "longitude": 20.051415,
+      "latitude": 44.6701883,
+      "stop_code": "29174"
+    },
+    {
+      "id": "_15",
+      "label": "Markovići",
+      "longitude": 20.05557,
+      "latitude": 44.6789083,
+      "stop_code": "29046"
+    },
+    {
+      "id": "_16",
+      "label": "Skela - Markulići",
+      "longitude": 20.0648783,
+      "latitude": 44.67221,
+      "stop_code": "29047"
+    },
+    {
+      "id": "_17",
+      "label": "Skela - Vrovi",
+      "longitude": 20.0762417,
+      "latitude": 44.6633817,
+      "stop_code": "28833"
+    },
+    {
+      "id": "_18",
+      "label": "Skela - Spomenik",
+      "longitude": 20.0871326114,
+      "latitude": 44.6602646149,
+      "stop_code": "29176"
+    },
+    {
+      "id": "_19",
+      "label": "Ratari - Čivija",
+      "longitude": 20.1002767,
+      "latitude": 44.657885,
+      "stop_code": "29397"
+    },
+    {
+      "id": "_20",
+      "label": "Ratari - Dom",
+      "longitude": 20.1092477933,
+      "latitude": 44.65477422,
+      "stop_code": "29139"
+    },
+    {
+      "id": "_21",
+      "label": "Ratari - Miškovići",
+      "longitude": 20.1149234202,
+      "latitude": 44.6513321162,
+      "stop_code": "29072"
+    },
+    {
+      "id": "_22",
+      "label": "Ratari - Nurča",
+      "longitude": 20.12531,
+      "latitude": 44.6478783,
+      "stop_code": "29085"
+    },
+    {
+      "id": "_23",
+      "label": "Zvečka - Radio stanica",
+      "longitude": 20.137315,
+      "latitude": 44.64616,
+      "stop_code": "29130"
+    },
+    {
+      "id": "_24",
+      "label": "Zvečka - Petronijevići",
+      "longitude": 20.1442170607,
+      "latitude": 44.648218587,
+      "stop_code": "29113"
+    },
+    {
+      "id": "_25",
+      "label": "Zvečka - Isailovići",
+      "longitude": 20.15174,
+      "latitude": 44.650575,
+      "stop_code": "28945"
+    },
+    {
+      "id": "_26",
+      "label": "Zvečka - nadvožnjak",
+      "longitude": 20.1610927933,
+      "latitude": 44.6533999437,
+      "stop_code": "29079"
+    },
+    {
+      "id": "_27",
+      "label": "Zvečka - Piroćanci",
+      "longitude": 20.1732273039,
+      "latitude": 44.6545113268,
+      "stop_code": "29122"
+    },
+    {
+      "id": "_28",
+      "label": "Obrenovac - 14.oktobar",
+      "longitude": 20.182899519,
+      "latitude": 44.653568253,
+      "stop_code": "27024"
+    },
+    {
+      "id": "_29",
+      "label": "Crna tačka",
+      "longitude": 20.1906199549,
+      "latitude": 44.6530773855,
+      "stop_code": "29254"
+    },
+    {
+      "id": "_30",
+      "label": "Obrenovac AS",
+      "longitude": 20.1957961137,
+      "latitude": 44.6552555931,
+      "stop_code": "29087"
+    }
+  ]
+}

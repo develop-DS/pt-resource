@@ -2,161 +2,187 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Sremčica (naselje Gorica)",
-      "longitude": 20.3847287202716,
-      "latitude": 44.6892784676892
+      "label": "Sremčica (Naselje Gorica)",
+      "longitude": 20.384725,
+      "latitude": 44.68926,
+      "stop_code": "22209"
     },
     {
       "id": "_2",
       "label": "Sremčica (ulaz)",
-      "longitude": 20.3807762971778,
-      "latitude": 44.6879522347456
+      "longitude": 20.380845,
+      "latitude": 44.687957,
+      "stop_code": "22632"
     },
     {
       "id": "_3",
-      "label": "Moštanička (Novo Naselje)",
-      "longitude": 20.3742667195174,
-      "latitude": 44.6877009054285
+      "label": "Moštanička (Novo naselje)",
+      "longitude": 20.374149,
+      "latitude": 44.687778,
+      "stop_code": "22925"
     },
     {
       "id": "_4",
       "label": "Velika Moštanica (groblje)",
-      "longitude": 20.3599735889834,
-      "latitude": 44.6846647076919
+      "longitude": 20.35989,
+      "latitude": 44.6846,
+      "stop_code": "22633"
     },
     {
       "id": "_5",
       "label": "Velika Moštanica (ulaz)",
-      "longitude": 20.3545731037508,
-      "latitude": 44.6836354652536
+      "longitude": 20.3539893776,
+      "latitude": 44.6833600829,
+      "stop_code": "22635"
     },
     {
       "id": "_6",
-      "label": "Dobrivoja Jovanovića 2. deo",
-      "longitude": 20.3529993387338,
-      "latitude": 44.6817636520281
+      "label": "Dobrivoja Jovanovića 2.deo",
+      "longitude": 20.3525617053,
+      "latitude": 44.6806187085,
+      "stop_code": "22637"
     },
     {
       "id": "_7",
       "label": "Dobrivoja Jovanovića (igralište)",
-      "longitude": 20.3518884995986,
-      "latitude": 44.6777434983898
+      "longitude": 20.351898,
+      "latitude": 44.677766,
+      "stop_code": "22639"
     },
     {
       "id": "_8",
       "label": "Dobrivoja Jovanovića",
-      "longitude": 20.3517062876649,
-      "latitude": 44.6737069863643
+      "longitude": 20.351644,
+      "latitude": 44.67383,
+      "stop_code": "21225"
     },
     {
       "id": "_9",
       "label": "MZ Velika Moštanica",
-      "longitude": 20.3527588021573,
-      "latitude": 44.6697836451161
+      "longitude": 20.3528179356,
+      "latitude": 44.6695516579,
+      "stop_code": "22601"
     },
     {
       "id": "_10",
-      "label": "Velika Moštanica (centar)",
-      "longitude": 20.3534020501483,
-      "latitude": 44.6652244015745
+      "label": "V. Moštanica (centar)",
+      "longitude": 20.35342,
+      "latitude": 44.66516,
+      "stop_code": "21343"
     },
     {
       "id": "_11",
       "label": "FK Moštanica",
-      "longitude": 20.3554372820855,
-      "latitude": 44.6682093787752
+      "longitude": 20.35537,
+      "latitude": 44.66815,
+      "stop_code": "22915"
     },
     {
       "id": "_12",
-      "label": "Živojina Tabakovića (srednji kraj)",
-      "longitude": 20.3575729647791,
-      "latitude": 44.6707952924172
+      "label": "Živojina Tabakovića (Srednji kraj)",
+      "longitude": 20.35736,
+      "latitude": 44.67073,
+      "stop_code": "22917"
     },
     {
       "id": "_13",
       "label": "Velika Moštanica (Živojina Tabakovića)",
-      "longitude": 20.360570952596,
-      "latitude": 44.6741257557025
+      "longitude": 20.3606780723,
+      "latitude": 44.6740728844,
+      "stop_code": "22924"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Velika Moštanica (Živojina Tabakovića)",
-      "longitude": 20.360570952596,
-      "latitude": 44.6741257557025
+      "longitude": 20.3606780723,
+      "latitude": 44.6740728844,
+      "stop_code": "22924"
     },
     {
       "id": "_2",
-      "label": "Živojina Tabakovića (srednji kraj)",
-      "longitude": 20.357431064609,
-      "latitude": 44.6708538955761
+      "label": "Živojina Tabakovića (Srednji kraj)",
+      "longitude": 20.35731,
+      "latitude": 44.6708,
+      "stop_code": "22918"
     },
     {
       "id": "_3",
       "label": "FK Moštanica",
-      "longitude": 20.3552115213187,
-      "latitude": 44.6680965125141
+      "longitude": 20.35523,
+      "latitude": 44.66809,
+      "stop_code": "22916"
     },
     {
       "id": "_4",
-      "label": "Velika Moštanica (centar)",
-      "longitude": 20.3533829825914,
-      "latitude": 44.6658074780054
+      "label": "V. Moštanica (centar)",
+      "longitude": 20.35337,
+      "latitude": 44.665891,
+      "stop_code": "21942"
     },
     {
       "id": "_5",
       "label": "MZ Velika Moštanica",
-      "longitude": 20.3528177674851,
-      "latitude": 44.6701529675373
+      "longitude": 20.352875,
+      "latitude": 44.669945,
+      "stop_code": "22602"
     },
     {
       "id": "_6",
       "label": "Dobrivoja Jovanovića",
-      "longitude": 20.3518710817813,
-      "latitude": 44.6736323202381
+      "longitude": 20.351851,
+      "latitude": 44.673703,
+      "stop_code": "21945"
     },
     {
       "id": "_7",
       "label": "Dobrivoja Jovanovića (igralište)",
-      "longitude": 20.3520695595798,
-      "latitude": 44.6784770999923
+      "longitude": 20.3520507977,
+      "latitude": 44.6785186309,
+      "stop_code": "22640"
     },
     {
       "id": "_8",
-      "label": "Dobrivoja Jovanovića 2. deo",
-      "longitude": 20.3529345093337,
-      "latitude": 44.681239502029
+      "label": "Dobrivoja Jovanovića 2.deo",
+      "longitude": 20.3529215105,
+      "latitude": 44.6812784979,
+      "stop_code": "22638"
     },
     {
       "id": "_9",
       "label": "Velika Moštanica (izlaz)",
-      "longitude": 20.3547000604561,
-      "latitude": 44.6835623821179
+      "longitude": 20.35475,
+      "latitude": 44.68361,
+      "stop_code": "22636"
     },
     {
       "id": "_10",
       "label": "Velika Moštanica (groblje)",
-      "longitude": 20.3599875455669,
-      "latitude": 44.6845423893655
+      "longitude": 20.360115,
+      "latitude": 44.684621,
+      "stop_code": "22634"
     },
     {
       "id": "_11",
-      "label": "Moštanička (Novo Naselje)",
-      "longitude": 20.3746102949975,
-      "latitude": 44.6874255884122
+      "label": "Moštanička (Novo naselje)",
+      "longitude": 20.37475,
+      "latitude": 44.687385,
+      "stop_code": "22926"
     },
     {
       "id": "_12",
       "label": "Sremčica (ulaz)",
-      "longitude": 20.3820294158984,
-      "latitude": 44.6880363920597
+      "longitude": 20.3819827,
+      "latitude": 44.6880445,
+      "stop_code": "22208"
     },
     {
       "id": "_13",
-      "label": "Sremčica (naselje Gorica)",
-      "longitude": 20.3847287202716,
-      "latitude": 44.6892784676892
+      "label": "Sremčica (Naselje Gorica)",
+      "longitude": 20.384725,
+      "latitude": 44.68926,
+      "stop_code": "22209"
     }
   ]
 }

@@ -2,275 +2,502 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Trg republike",
-      "longitude": 20.4617425740777,
-      "latitude": 44.8166646919616
+      "label": "Trg Republike",
+      "longitude": 20.4620694,
+      "latitude": 44.8166485,
+      "stop_code": "20603"
     },
     {
       "id": "_2",
       "label": "Zeleni venac",
-      "longitude": 20.4568371536344,
-      "latitude": 44.8144582924763
+      "longitude": 20.4569,
+      "latitude": 44.814505,
+      "stop_code": "20359"
     },
     {
       "id": "_3",
       "label": "Brankov most",
-      "longitude": 20.4522002771838,
-      "latitude": 44.8151886080544
+      "longitude": 20.452052,
+      "latitude": 44.815175,
+      "stop_code": "20361"
     },
     {
       "id": "_4",
       "label": "Šest kaplara",
-      "longitude": 20.4334922138324,
-      "latitude": 44.8152633463044
+      "longitude": 20.433457,
+      "latitude": 44.815298,
+      "stop_code": "20362"
     },
     {
       "id": "_5",
       "label": "Palata Srbija",
-      "longitude": 20.4295837328162,
-      "latitude": 44.816975485622
+      "longitude": 20.429616,
+      "latitude": 44.81698,
+      "stop_code": "20364"
     },
     {
       "id": "_6",
       "label": "Španskih boraca",
-      "longitude": 20.4233603118083,
-      "latitude": 44.8197882167728
+      "longitude": 20.42338,
+      "latitude": 44.819782,
+      "stop_code": "20366"
     },
     {
       "id": "_7",
       "label": "Blok 30",
-      "longitude": 20.4165827290295,
-      "latitude": 44.8228227777265
+      "longitude": 20.416509,
+      "latitude": 44.822872,
+      "stop_code": "20368"
     },
     {
       "id": "_8",
-      "label": "Ulaz u Pariske komune",
-      "longitude": 20.4119895565675,
-      "latitude": 44.8248656094871
+      "label": "Ulaz u pariske komune",
+      "longitude": 20.411909,
+      "latitude": 44.8249,
+      "stop_code": "20454"
     },
     {
       "id": "_9",
       "label": "Fontana",
-      "longitude": 20.407628611625,
-      "latitude": 44.8266736684514
+      "longitude": 20.40755,
+      "latitude": 44.826703,
+      "stop_code": "20455"
     },
     {
       "id": "_10",
       "label": "Studentska",
-      "longitude": 20.4023678868337,
-      "latitude": 44.8261802027231
+      "longitude": 20.402384,
+      "latitude": 44.826152,
+      "stop_code": "21116"
     },
     {
       "id": "_11",
       "label": "Studentski grad",
-      "longitude": 20.3984521306407,
-      "latitude": 44.8274574593508
+      "longitude": 20.398513,
+      "latitude": 44.827506,
+      "stop_code": "21740"
     },
     {
       "id": "_12",
       "label": "Pariske komune",
-      "longitude": 20.4001034066394,
-      "latitude": 44.8316508746266
+      "longitude": 20.400141,
+      "latitude": 44.831688,
+      "stop_code": "20459"
     },
     {
       "id": "_13",
       "label": "Paviljoni",
-      "longitude": 20.4015647620767,
-      "latitude": 44.8351503116112
+      "longitude": 20.401588,
+      "latitude": 44.83518,
+      "stop_code": "20461"
     },
     {
       "id": "_14",
       "label": "Birotehnička škola",
-      "longitude": 20.4032653411432,
-      "latitude": 44.8390199514812
+      "longitude": 20.403279,
+      "latitude": 44.839035,
+      "stop_code": "22262"
     },
     {
       "id": "_15",
       "label": "Prilaz",
-      "longitude": 20.403429836462,
-      "latitude": 44.8414758654433
+      "longitude": 20.404655,
+      "latitude": 44.841659,
+      "stop_code": "20316"
     },
     {
       "id": "_16",
-      "label": "Zlatiborska",
-      "longitude": 20.3960208655267,
-      "latitude": 44.8411401043499
+      "label": "Novogradska",
+      "longitude": 20.401863,
+      "latitude": 44.845558,
+      "stop_code": "22506"
     },
     {
       "id": "_17",
-      "label": "Bosanska",
-      "longitude": 20.3897463439512,
-      "latitude": 44.8414308690138
+      "label": "Ugrinovačka",
+      "longitude": 20.3993,
+      "latitude": 44.84652,
+      "stop_code": "20804"
     },
     {
       "id": "_18",
-      "label": "Rada Končara",
-      "longitude": 20.3835267035069,
-      "latitude": 44.8422651523699
+      "label": "Gornjogradska 1",
+      "longitude": 20.396294,
+      "latitude": 44.846943,
+      "stop_code": "23572"
     },
     {
       "id": "_19",
-      "label": "Prvomajska",
-      "longitude": 20.3796665616237,
-      "latitude": 44.8429318956947
+      "label": "Prvomajska 1",
+      "longitude": 20.393089,
+      "latitude": 44.841656,
+      "stop_code": "23609"
     },
     {
       "id": "_20",
-      "label": "Vojni put",
-      "longitude": 20.3762719659402,
-      "latitude": 44.8414681657469
+      "label": "Bosanska",
+      "longitude": 20.389552,
+      "latitude": 44.841504,
+      "stop_code": "20319"
     },
     {
       "id": "_21",
-      "label": "Branko Plećaš",
-      "longitude": 20.3743588863482,
-      "latitude": 44.8396380490463
+      "label": "Krajiška",
+      "longitude": 20.383586,
+      "latitude": 44.838658,
+      "stop_code": "20815"
     },
     {
       "id": "_22",
-      "label": "OŠ Gavrilo Princip",
-      "longitude": 20.3712859724594,
-      "latitude": 44.8400352176704
+      "label": "Atanasija Pulje",
+      "longitude": 20.3819953536,
+      "latitude": 44.8356917017,
+      "stop_code": "21728"
     },
     {
       "id": "_23",
+      "label": "Železnička stanica Zemun",
+      "longitude": 20.375207,
+      "latitude": 44.836618,
+      "stop_code": "20818"
+    },
+    {
+      "id": "_24",
+      "label": "Branko Plećaš",
+      "longitude": 20.3743008503,
+      "latitude": 44.8396109268,
+      "stop_code": "20327"
+    },
+    {
+      "id": "_25",
+      "label": "OŠ Gavrilo Princip",
+      "longitude": 20.37123,
+      "latitude": 44.84003,
+      "stop_code": "20329"
+    },
+    {
+      "id": "_26",
       "label": "Zemun (Novi grad)",
-      "longitude": 20.3686725786025,
-      "latitude": 44.8419071492534
+      "longitude": 20.368729,
+      "latitude": 44.841766,
+      "stop_code": "20333"
+    },
+    {
+      "id": "_27",
+      "label": "Novosadski put",
+      "longitude": 20.363198,
+      "latitude": 44.837123,
+      "stop_code": "22427"
+    },
+    {
+      "id": "_28",
+      "label": "Kineski tržni centar",
+      "longitude": 20.359633,
+      "latitude": 44.83778,
+      "stop_code": "22754"
+    },
+    {
+      "id": "_29",
+      "label": "Železnička tehnička stanica",
+      "longitude": 20.35659,
+      "latitude": 44.838681,
+      "stop_code": "22429"
+    },
+    {
+      "id": "_30",
+      "label": "Železnička tehnička stanica 1",
+      "longitude": 20.352978,
+      "latitude": 44.840147,
+      "stop_code": "22540"
+    },
+    {
+      "id": "_31",
+      "label": "Crkva Sv. Atanasija Velikog",
+      "longitude": 20.348716,
+      "latitude": 44.845144,
+      "stop_code": "22675"
+    },
+    {
+      "id": "_32",
+      "label": "Milana Nedeljkovića",
+      "longitude": 20.345078,
+      "latitude": 44.845925,
+      "stop_code": "22431"
+    },
+    {
+      "id": "_33",
+      "label": "Koste Cukića",
+      "longitude": 20.342139,
+      "latitude": 44.847927,
+      "stop_code": "22433"
+    },
+    {
+      "id": "_34",
+      "label": "Koste Alkovića",
+      "longitude": 20.339181,
+      "latitude": 44.849959,
+      "stop_code": "22435"
+    },
+    {
+      "id": "_35",
+      "label": "Koste Brankovića",
+      "longitude": 20.33624761,
+      "latitude": 44.85193559,
+      "stop_code": "22526"
+    },
+    {
+      "id": "_36",
+      "label": "Mihajla Bandura",
+      "longitude": 20.33055,
+      "latitude": 44.855841,
+      "stop_code": "22805"
+    },
+    {
+      "id": "_37",
+      "label": "Železnička stanica Zemun polje",
+      "longitude": 20.33409,
+      "latitude": 44.857434,
+      "stop_code": "22203"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Zemun (Novi grad)",
-      "longitude": 20.3686725786025,
-      "latitude": 44.8419071492534
+      "label": "Železnička stanica Zemun polje",
+      "longitude": 20.33409,
+      "latitude": 44.857434,
+      "stop_code": "22203"
     },
     {
       "id": "_2",
-      "label": "OŠ Gavrilo Princip",
-      "longitude": 20.3716392482535,
-      "latitude": 44.8398841629729
+      "label": "Mihajla Bandura",
+      "longitude": 20.33101,
+      "latitude": 44.855393,
+      "stop_code": "22806"
     },
     {
       "id": "_3",
-      "label": "Branko Plećaš",
-      "longitude": 20.3759425074896,
-      "latitude": 44.8396394788829
+      "label": "Koste Brankovića (Plavi horizonti)",
+      "longitude": 20.3371324256,
+      "latitude": 44.8512706156,
+      "stop_code": "22424"
     },
     {
       "id": "_4",
-      "label": "Vojni put",
-      "longitude": 20.3766956524302,
-      "latitude": 44.8425342077564
+      "label": "Koste Alkovića",
+      "longitude": 20.3400886,
+      "latitude": 44.8492232,
+      "stop_code": "22436"
     },
     {
       "id": "_5",
-      "label": "Prvomajska",
-      "longitude": 20.3797352975625,
-      "latitude": 44.8426550836463
+      "label": "Koste Cukića",
+      "longitude": 20.342911,
+      "latitude": 44.847287,
+      "stop_code": "22434"
     },
     {
       "id": "_6",
-      "label": "Rada Končara",
-      "longitude": 20.3854354484707,
-      "latitude": 44.8419118186068
+      "label": "Milana Nedeljkovića",
+      "longitude": 20.3443972,
+      "latitude": 44.8462925,
+      "stop_code": "22432"
     },
     {
       "id": "_7",
-      "label": "Bosanska",
-      "longitude": 20.390725550375,
-      "latitude": 44.8411750906423
+      "label": "Crkva Sv. Atanasija Velikog",
+      "longitude": 20.348928,
+      "latitude": 44.844539,
+      "stop_code": "22676"
     },
     {
       "id": "_8",
-      "label": "Zlatiborska",
-      "longitude": 20.3955286988905,
-      "latitude": 44.841029517593
+      "label": "Železnička tehnička stanica 1",
+      "longitude": 20.3527622,
+      "latitude": 44.8401508,
+      "stop_code": "22541"
     },
     {
       "id": "_9",
-      "label": "Prilaz",
-      "longitude": 20.4037439572691,
-      "latitude": 44.8404497583993
+      "label": "Železnička tehnička stanica",
+      "longitude": 20.35776,
+      "latitude": 44.838187,
+      "stop_code": "22430"
     },
     {
       "id": "_10",
-      "label": "Paviljoni",
-      "longitude": 20.4014943709723,
-      "latitude": 44.835353332729
+      "label": "Novosadski put",
+      "longitude": 20.363631,
+      "latitude": 44.837013,
+      "stop_code": "22428"
     },
     {
       "id": "_11",
-      "label": "Pariske komune",
-      "longitude": 20.399786131086,
-      "latitude": 44.8312676360823
+      "label": "Zemun (Novi grad)",
+      "longitude": 20.368729,
+      "latitude": 44.841766,
+      "stop_code": "20333"
     },
     {
       "id": "_12",
-      "label": "Studentski grad",
-      "longitude": 20.3991145103976,
-      "latitude": 44.8262621981325
+      "label": "OŠ Gavrilo Princip",
+      "longitude": 20.371686,
+      "latitude": 44.83986,
+      "stop_code": "20330"
     },
     {
       "id": "_13",
-      "label": "Studentska",
-      "longitude": 20.4031927311623,
-      "latitude": 44.8268864589955
+      "label": "Železnička stanica Zemun",
+      "longitude": 20.374982,
+      "latitude": 44.836701,
+      "stop_code": "20819"
     },
     {
       "id": "_14",
-      "label": "Fontana",
-      "longitude": 20.4094089526943,
-      "latitude": 44.8257001039461
+      "label": "Atanasija Pulje",
+      "longitude": 20.38258,
+      "latitude": 44.835541,
+      "stop_code": "20817"
     },
     {
       "id": "_15",
-      "label": "GO Novi Beograd",
-      "longitude": 20.4143294950621,
-      "latitude": 44.8235618536657
+      "label": "Krajiška",
+      "longitude": 20.383661,
+      "latitude": 44.838226,
+      "stop_code": "20816"
     },
     {
       "id": "_16",
-      "label": "Blok 30",
-      "longitude": 20.4184323780619,
-      "latitude": 44.821719831442
+      "label": "Rada Končara",
+      "longitude": 20.3855579319,
+      "latitude": 44.8418807248,
+      "stop_code": "20322"
     },
     {
       "id": "_17",
-      "label": "Španskih boraca",
-      "longitude": 20.4232029819831,
-      "latitude": 44.8195876365891
+      "label": "Bosanska",
+      "longitude": 20.390622,
+      "latitude": 44.841188,
+      "stop_code": "20320"
     },
     {
       "id": "_18",
-      "label": "Palata Srbija",
-      "longitude": 20.4287330074861,
-      "latitude": 44.8170828462379
+      "label": "Prvomajska 1",
+      "longitude": 20.393357,
+      "latitude": 44.841626,
+      "stop_code": "23608"
     },
     {
       "id": "_19",
-      "label": "Šest kaplara",
-      "longitude": 20.4353431924352,
-      "latitude": 44.814485913854
+      "label": "Stadion Zemun",
+      "longitude": 20.397039,
+      "latitude": 44.847218,
+      "stop_code": "20807"
     },
     {
       "id": "_20",
-      "label": "Brankov most",
-      "longitude": 20.4526067155746,
-      "latitude": 44.8149925584042
+      "label": "Novogradska",
+      "longitude": 20.401618,
+      "latitude": 44.845536,
+      "stop_code": "22507"
     },
     {
       "id": "_21",
-      "label": "Zeleni venac",
-      "longitude": 20.4568381962374,
-      "latitude": 44.8143467033491
+      "label": "Prilaz",
+      "longitude": 20.403758,
+      "latitude": 44.840372,
+      "stop_code": "20463"
     },
     {
       "id": "_22",
-      "label": "Trg republike",
-      "longitude": 20.4610306188357,
-      "latitude": 44.8162671711599
+      "label": "Paviljoni",
+      "longitude": 20.401513,
+      "latitude": 44.835303,
+      "stop_code": "20462"
+    },
+    {
+      "id": "_23",
+      "label": "Pariske komune",
+      "longitude": 20.399795,
+      "latitude": 44.831217,
+      "stop_code": "20460"
+    },
+    {
+      "id": "_24",
+      "label": "Studentski grad",
+      "longitude": 20.399217,
+      "latitude": 44.826233,
+      "stop_code": "21119"
+    },
+    {
+      "id": "_25",
+      "label": "Studentska",
+      "longitude": 20.403303,
+      "latitude": 44.826958,
+      "stop_code": "21117"
+    },
+    {
+      "id": "_26",
+      "label": "Fontana",
+      "longitude": 20.409577,
+      "latitude": 44.825637,
+      "stop_code": "20456"
+    },
+    {
+      "id": "_27",
+      "label": "GO Novi Beograd",
+      "longitude": 20.414413,
+      "latitude": 44.823534,
+      "stop_code": "20370"
+    },
+    {
+      "id": "_28",
+      "label": "Blok 30",
+      "longitude": 20.418648,
+      "latitude": 44.821644,
+      "stop_code": "20369"
+    },
+    {
+      "id": "_29",
+      "label": "Španskih boraca",
+      "longitude": 20.423252,
+      "latitude": 44.81956,
+      "stop_code": "20367"
+    },
+    {
+      "id": "_30",
+      "label": "Palata Srbija",
+      "longitude": 20.428828,
+      "latitude": 44.817054,
+      "stop_code": "20365"
+    },
+    {
+      "id": "_31",
+      "label": "Šest kaplara",
+      "longitude": 20.435501,
+      "latitude": 44.814477,
+      "stop_code": "20363"
+    },
+    {
+      "id": "_32",
+      "label": "Brankov most",
+      "longitude": 20.452724,
+      "latitude": 44.815007,
+      "stop_code": "20298"
+    },
+    {
+      "id": "_33",
+      "label": "Zeleni venac",
+      "longitude": 20.456928,
+      "latitude": 44.814294,
+      "stop_code": "20360"
+    },
+    {
+      "id": "_34",
+      "label": "Trg Republike",
+      "longitude": 20.461068,
+      "latitude": 44.816289,
+      "stop_code": "20702"
     }
   ]
 }

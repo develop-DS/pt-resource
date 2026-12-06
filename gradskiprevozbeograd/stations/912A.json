@@ -1,0 +1,328 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Tent a (plato okretnica)",
+      "longitude": 20.16145,
+      "latitude": 44.6707,
+      "stop_code": "28921"
+    },
+    {
+      "id": "_2",
+      "label": "Tent A (Izlaz za mladost)",
+      "longitude": 20.16084,
+      "latitude": 44.66617,
+      "stop_code": "29213"
+    },
+    {
+      "id": "_3",
+      "label": "Barake",
+      "longitude": 20.172320111,
+      "latitude": 44.6666814239,
+      "stop_code": "28757"
+    },
+    {
+      "id": "_4",
+      "label": "Uljarice",
+      "longitude": 20.1788952387,
+      "latitude": 44.6673146862,
+      "stop_code": "29234"
+    },
+    {
+      "id": "_5",
+      "label": "Kasarna",
+      "longitude": 20.1858899853,
+      "latitude": 44.6685585311,
+      "stop_code": "28852"
+    },
+    {
+      "id": "_6",
+      "label": "Gaj",
+      "longitude": 20.1938160933,
+      "latitude": 44.6672651482,
+      "stop_code": "28413"
+    },
+    {
+      "id": "_7",
+      "label": "Naselje Sava",
+      "longitude": 20.1945143878,
+      "latitude": 44.671089603,
+      "stop_code": "29156"
+    },
+    {
+      "id": "_8",
+      "label": "Rojkovac",
+      "longitude": 20.1987435479,
+      "latitude": 44.6677852901,
+      "stop_code": "29146"
+    },
+    {
+      "id": "_9",
+      "label": "Groblje",
+      "longitude": 20.1985749945,
+      "latitude": 44.6646485308,
+      "stop_code": "28987"
+    },
+    {
+      "id": "_10",
+      "label": "Nemanjina",
+      "longitude": 20.2031652773,
+      "latitude": 44.6609749681,
+      "stop_code": "28872"
+    },
+    {
+      "id": "_11",
+      "label": "Vuka Karadžića",
+      "longitude": 20.2038939067,
+      "latitude": 44.6573345856,
+      "stop_code": "29248"
+    },
+    {
+      "id": "_12",
+      "label": "GO Obrenovac",
+      "longitude": 20.2002691546,
+      "latitude": 44.654986426,
+      "stop_code": "28867"
+    },
+    {
+      "id": "_13",
+      "label": "OŠ - J.J. Zmaj",
+      "longitude": 20.1936383,
+      "latitude": 44.6516883,
+      "stop_code": "28939"
+    },
+    {
+      "id": "_14",
+      "label": "Cara Lazara",
+      "longitude": 20.1890833,
+      "latitude": 44.6481917,
+      "stop_code": "29081"
+    },
+    {
+      "id": "_15",
+      "label": "Filipovića kraj",
+      "longitude": 20.184765,
+      "latitude": 44.644315,
+      "stop_code": "29246"
+    },
+    {
+      "id": "_16",
+      "label": "Cveja Puškara",
+      "longitude": 20.1822250082,
+      "latitude": 44.6365024884,
+      "stop_code": "29000"
+    },
+    {
+      "id": "_17",
+      "label": "Zvečka poljica",
+      "longitude": 20.1730117,
+      "latitude": 44.6390967,
+      "stop_code": "28938"
+    },
+    {
+      "id": "_18",
+      "label": "Zvečka - Lipa",
+      "longitude": 20.1662832671,
+      "latitude": 44.632046403,
+      "stop_code": "27021"
+    },
+    {
+      "id": "_19",
+      "label": "Stara okretnica",
+      "longitude": 20.163085,
+      "latitude": 44.6260133,
+      "stop_code": "29184"
+    },
+    {
+      "id": "_20",
+      "label": "Zvečka - nova okretnica",
+      "longitude": 20.1556516909,
+      "latitude": 44.623997043,
+      "stop_code": "28934"
+    },
+    {
+      "id": "_21",
+      "label": "Groblje",
+      "longitude": 20.1451391313,
+      "latitude": 44.6234105452,
+      "stop_code": "28979"
+    },
+    {
+      "id": "_22",
+      "label": "Zvečka (Čede Todorovića)",
+      "longitude": 20.138378,
+      "latitude": 44.625818,
+      "stop_code": "28949"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Zvečka (Čede Todorovića)",
+      "longitude": 20.138378,
+      "latitude": 44.625818,
+      "stop_code": "28949"
+    },
+    {
+      "id": "_2",
+      "label": "Groblje",
+      "longitude": 20.14475,
+      "latitude": 44.62345,
+      "stop_code": "28983"
+    },
+    {
+      "id": "_3",
+      "label": "Zvečka - nova okretnica",
+      "longitude": 20.1556516909,
+      "latitude": 44.623997043,
+      "stop_code": "28934"
+    },
+    {
+      "id": "_4",
+      "label": "Stara okretnica",
+      "longitude": 20.1631270552,
+      "latitude": 44.6259170926,
+      "stop_code": "29185"
+    },
+    {
+      "id": "_5",
+      "label": "Zvečka - Lipa",
+      "longitude": 20.1663640288,
+      "latitude": 44.6320180913,
+      "stop_code": "27022"
+    },
+    {
+      "id": "_6",
+      "label": "Zvečka - dom",
+      "longitude": 20.165538892,
+      "latitude": 44.6388893341,
+      "stop_code": "28931"
+    },
+    {
+      "id": "_7",
+      "label": "Zvečka - Jasen",
+      "longitude": 20.16134,
+      "latitude": 44.6464783,
+      "stop_code": "28975"
+    },
+    {
+      "id": "_8",
+      "label": "Zvečka - nadvožnjak",
+      "longitude": 20.1610927933,
+      "latitude": 44.6533999437,
+      "stop_code": "29079"
+    },
+    {
+      "id": "_9",
+      "label": "Zvečka - Piroćanci",
+      "longitude": 20.1732273039,
+      "latitude": 44.6545113268,
+      "stop_code": "29122"
+    },
+    {
+      "id": "_10",
+      "label": "Obrenovac - 14.oktobar",
+      "longitude": 20.182899519,
+      "latitude": 44.653568253,
+      "stop_code": "27024"
+    },
+    {
+      "id": "_11",
+      "label": "Crna tačka",
+      "longitude": 20.1906199549,
+      "latitude": 44.6530773855,
+      "stop_code": "29254"
+    },
+    {
+      "id": "_12",
+      "label": "OŠ - J.J. Zmaj",
+      "longitude": 20.1936383,
+      "latitude": 44.6516883,
+      "stop_code": "28939"
+    },
+    {
+      "id": "_13",
+      "label": "Gimnazija",
+      "longitude": 20.1995929154,
+      "latitude": 44.6525556895,
+      "stop_code": "28854"
+    },
+    {
+      "id": "_14",
+      "label": "Biblioteka",
+      "longitude": 20.2036192472,
+      "latitude": 44.6543306434,
+      "stop_code": "28972"
+    },
+    {
+      "id": "_15",
+      "label": "Nemanjina",
+      "longitude": 20.2031947816,
+      "latitude": 44.6610951592,
+      "stop_code": "28871"
+    },
+    {
+      "id": "_16",
+      "label": "Groblje",
+      "longitude": 20.198072819,
+      "latitude": 44.6649242844,
+      "stop_code": "28986"
+    },
+    {
+      "id": "_17",
+      "label": "Rojkovac",
+      "longitude": 20.19742,
+      "latitude": 44.667488,
+      "stop_code": "29147"
+    },
+    {
+      "id": "_18",
+      "label": "Naselje Sava",
+      "longitude": 20.1945143878,
+      "latitude": 44.671089603,
+      "stop_code": "29156"
+    },
+    {
+      "id": "_19",
+      "label": "Gaj",
+      "longitude": 20.1929509969,
+      "latitude": 44.6671736436,
+      "stop_code": "28846"
+    },
+    {
+      "id": "_20",
+      "label": "Kasarna",
+      "longitude": 20.1844895484,
+      "latitude": 44.6682556405,
+      "stop_code": "28851"
+    },
+    {
+      "id": "_21",
+      "label": "Uljarice",
+      "longitude": 20.1771592858,
+      "latitude": 44.6672366828,
+      "stop_code": "29233"
+    },
+    {
+      "id": "_22",
+      "label": "Barake",
+      "longitude": 20.1726392939,
+      "latitude": 44.6668203504,
+      "stop_code": "28756"
+    },
+    {
+      "id": "_23",
+      "label": "Tent A (Izlaz za mladost)",
+      "longitude": 20.1608709822,
+      "latitude": 44.6662524296,
+      "stop_code": "29212"
+    },
+    {
+      "id": "_24",
+      "label": "Tent a (plato okretnica)",
+      "longitude": 20.16145,
+      "latitude": 44.6707,
+      "stop_code": "28921"
+    }
+  ]
+}

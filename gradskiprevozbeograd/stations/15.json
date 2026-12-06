@@ -2,221 +2,270 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Zeleni venac",
-      "longitude": 20.4560061316883,
-      "latitude": 44.8140907748699
+      "label": "Zemun (Novi grad)",
+      "longitude": 20.368729,
+      "latitude": 44.841766,
+      "stop_code": "20333"
     },
     {
       "id": "_2",
-      "label": "Brankov most",
-      "longitude": 20.4520673994809,
-      "latitude": 44.8153355656855
+      "label": "OŠ Gavrilo Princip",
+      "longitude": 20.371686,
+      "latitude": 44.83986,
+      "stop_code": "20330"
     },
     {
       "id": "_3",
-      "label": "Ušće",
-      "longitude": 20.4392792138466,
-      "latitude": 44.8151261862399
+      "label": "Železnička stanica Zemun",
+      "longitude": 20.374982,
+      "latitude": 44.836701,
+      "stop_code": "20819"
     },
     {
       "id": "_4",
-      "label": "Palata Srbija",
-      "longitude": 20.430112880555,
-      "latitude": 44.8210368962738
+      "label": "Atanasija Pulje",
+      "longitude": 20.38258,
+      "latitude": 44.835541,
+      "stop_code": "20817"
     },
     {
       "id": "_5",
-      "label": "Hotel Jugoslavija",
-      "longitude": 20.4195414026107,
-      "latitude": 44.8291806377152
+      "label": "Krajiška",
+      "longitude": 20.383661,
+      "latitude": 44.838226,
+      "stop_code": "20816"
     },
     {
       "id": "_6",
-      "label": "Džona Kenedija",
-      "longitude": 20.418253187124,
-      "latitude": 44.8353207651787
+      "label": "Rada Končara",
+      "longitude": 20.3855579319,
+      "latitude": 44.8418807248,
+      "stop_code": "20322"
     },
     {
       "id": "_7",
-      "label": "Karađorđev trg",
-      "longitude": 20.4167764798883,
-      "latitude": 44.8380347107505
+      "label": "Bosanska",
+      "longitude": 20.390622,
+      "latitude": 44.841188,
+      "stop_code": "20320"
     },
     {
       "id": "_8",
-      "label": "Aleksandra Dubčeka",
-      "longitude": 20.4106325818005,
-      "latitude": 44.8392074367307
+      "label": "Prvomajska 1",
+      "longitude": 20.393357,
+      "latitude": 44.841626,
+      "stop_code": "23608"
     },
     {
       "id": "_9",
-      "label": "KBC Zemun",
-      "longitude": 20.4063517433083,
-      "latitude": 44.8412354412422
+      "label": "Stadion Zemun",
+      "longitude": 20.397039,
+      "latitude": 44.847218,
+      "stop_code": "20807"
     },
     {
       "id": "_10",
-      "label": "Prilaz",
-      "longitude": 20.403429836462,
-      "latitude": 44.8414758654433
+      "label": "Novogradska",
+      "longitude": 20.401618,
+      "latitude": 44.845536,
+      "stop_code": "22507"
     },
     {
       "id": "_11",
-      "label": "Zlatiborska",
-      "longitude": 20.3960208655267,
-      "latitude": 44.8411401043499
+      "label": "KBC Zemun",
+      "longitude": 20.407089,
+      "latitude": 44.84029,
+      "stop_code": "20314"
     },
     {
       "id": "_12",
-      "label": "Bosanska",
-      "longitude": 20.3897463439512,
-      "latitude": 44.8414308690138
+      "label": "Aleksandra Dubčeka",
+      "longitude": 20.410979,
+      "latitude": 44.83892,
+      "stop_code": "20312"
     },
     {
       "id": "_13",
-      "label": "Rada Končara",
-      "longitude": 20.3835267035069,
-      "latitude": 44.8422651523699
+      "label": "Karađorđev trg",
+      "longitude": 20.417365,
+      "latitude": 44.836945,
+      "stop_code": "20310"
     },
     {
       "id": "_14",
-      "label": "Prvomajska",
-      "longitude": 20.3796665616237,
-      "latitude": 44.8429318956947
+      "label": "Džona Kenedija",
+      "longitude": 20.418415,
+      "latitude": 44.833142,
+      "stop_code": "20308"
     },
     {
       "id": "_15",
-      "label": "Vojni put",
-      "longitude": 20.3762719659402,
-      "latitude": 44.8414681657469
+      "label": "Hotel Jugoslavija",
+      "longitude": 20.419685,
+      "latitude": 44.827091,
+      "stop_code": "20306"
     },
     {
       "id": "_16",
-      "label": "Branko Plećaš",
-      "longitude": 20.3743588863482,
-      "latitude": 44.8396380490463
+      "label": "Palata Srbija",
+      "longitude": 20.4312131816,
+      "latitude": 44.8203151324,
+      "stop_code": "20304"
     },
     {
       "id": "_17",
-      "label": "OŠ Gavrilo Princip",
-      "longitude": 20.3712859724594,
-      "latitude": 44.8400352176704
+      "label": "Ušće",
+      "longitude": 20.439052,
+      "latitude": 44.814893,
+      "stop_code": "20300"
     },
     {
       "id": "_18",
+      "label": "Brankov most",
+      "longitude": 20.452724,
+      "latitude": 44.815007,
+      "stop_code": "20298"
+    },
+    {
+      "id": "_19",
+      "label": "Zeleni venac",
+      "longitude": 20.456686,
+      "latitude": 44.814048,
+      "stop_code": "21880"
+    },
+    {
+      "id": "_20",
+      "label": "Brankov most",
+      "longitude": 20.452046,
+      "latitude": 44.815305,
+      "stop_code": "20297"
+    },
+    {
+      "id": "_21",
+      "label": "Ušće",
+      "longitude": 20.439251,
+      "latitude": 44.815205,
+      "stop_code": "20299"
+    },
+    {
+      "id": "_22",
+      "label": "Palata Srbija",
+      "longitude": 20.430112,
+      "latitude": 44.821046,
+      "stop_code": "20303"
+    },
+    {
+      "id": "_23",
+      "label": "Hotel Jugoslavija",
+      "longitude": 20.419602,
+      "latitude": 44.829227,
+      "stop_code": "20305"
+    },
+    {
+      "id": "_24",
+      "label": "Džona Kenedija",
+      "longitude": 20.418271,
+      "latitude": 44.835356,
+      "stop_code": "20307"
+    },
+    {
+      "id": "_25",
+      "label": "Karađorđev trg",
+      "longitude": 20.416806,
+      "latitude": 44.838037,
+      "stop_code": "21227"
+    },
+    {
+      "id": "_26",
+      "label": "Aleksandra Dubčeka",
+      "longitude": 20.4105862153,
+      "latitude": 44.8392335577,
+      "stop_code": "21741"
+    },
+    {
+      "id": "_27",
+      "label": "KBC Zemun",
+      "longitude": 20.406453,
+      "latitude": 44.841191,
+      "stop_code": "20313"
+    },
+    {
+      "id": "_28",
+      "label": "Novogradska",
+      "longitude": 20.401863,
+      "latitude": 44.845558,
+      "stop_code": "22506"
+    },
+    {
+      "id": "_29",
+      "label": "Ugrinovačka",
+      "longitude": 20.3993,
+      "latitude": 44.84652,
+      "stop_code": "20804"
+    },
+    {
+      "id": "_30",
+      "label": "Gornjogradska 1",
+      "longitude": 20.396294,
+      "latitude": 44.846943,
+      "stop_code": "23572"
+    },
+    {
+      "id": "_31",
+      "label": "Prvomajska 1",
+      "longitude": 20.393089,
+      "latitude": 44.841656,
+      "stop_code": "23609"
+    },
+    {
+      "id": "_32",
+      "label": "Bosanska",
+      "longitude": 20.389552,
+      "latitude": 44.841504,
+      "stop_code": "20319"
+    },
+    {
+      "id": "_33",
+      "label": "Krajiška",
+      "longitude": 20.383586,
+      "latitude": 44.838658,
+      "stop_code": "20815"
+    },
+    {
+      "id": "_34",
+      "label": "Atanasija Pulje",
+      "longitude": 20.3819953536,
+      "latitude": 44.8356917017,
+      "stop_code": "21728"
+    },
+    {
+      "id": "_35",
+      "label": "Železnička stanica Zemun",
+      "longitude": 20.375207,
+      "latitude": 44.836618,
+      "stop_code": "20818"
+    },
+    {
+      "id": "_36",
+      "label": "Branko Plećaš",
+      "longitude": 20.3743008503,
+      "latitude": 44.8396109268,
+      "stop_code": "20327"
+    },
+    {
+      "id": "_37",
+      "label": "OŠ Gavrilo Princip",
+      "longitude": 20.37123,
+      "latitude": 44.84003,
+      "stop_code": "20329"
+    },
+    {
+      "id": "_38",
       "label": "Zemun (Novi grad)",
-      "longitude": 20.3686725786025,
-      "latitude": 44.8419071492534
+      "longitude": 20.368729,
+      "latitude": 44.841766,
+      "stop_code": "20333"
     }
   ],
-  "direction_b": [
-    {
-      "id": "_1",
-      "label": "Zemun (Novi grad)",
-      "longitude": 20.3686725786025,
-      "latitude": 44.8419071492534
-    },
-    {
-      "id": "_2",
-      "label": "OŠ Gavrilo Princip",
-      "longitude": 20.3716392482535,
-      "latitude": 44.8398841629729
-    },
-    {
-      "id": "_3",
-      "label": "Branko Plećaš",
-      "longitude": 20.3759425074896,
-      "latitude": 44.8396394788829
-    },
-    {
-      "id": "_4",
-      "label": "Vojni put",
-      "longitude": 20.3766956524302,
-      "latitude": 44.8425342077564
-    },
-    {
-      "id": "_5",
-      "label": "Prvomajska",
-      "longitude": 20.3797352975625,
-      "latitude": 44.8426550836463
-    },
-    {
-      "id": "_6",
-      "label": "Rada Končara",
-      "longitude": 20.3854354484707,
-      "latitude": 44.8419118186068
-    },
-    {
-      "id": "_7",
-      "label": "Bosanska",
-      "longitude": 20.390725550375,
-      "latitude": 44.8411750906423
-    },
-    {
-      "id": "_8",
-      "label": "Zlatiborska",
-      "longitude": 20.3955286988905,
-      "latitude": 44.841029517593
-    },
-    {
-      "id": "_9",
-      "label": "Prilaz",
-      "longitude": 20.4046196901809,
-      "latitude": 44.8416422390108
-    },
-    {
-      "id": "_10",
-      "label": "KBC Zemun",
-      "longitude": 20.4070744215334,
-      "latitude": 44.8403284321712
-    },
-    {
-      "id": "_11",
-      "label": "Aleksandra Dubčeka",
-      "longitude": 20.4109439891515,
-      "latitude": 44.8389336523026
-    },
-    {
-      "id": "_12",
-      "label": "Karađorđev trg",
-      "longitude": 20.4173846006181,
-      "latitude": 44.8369272647968
-    },
-    {
-      "id": "_13",
-      "label": "Džona Kenedija",
-      "longitude": 20.4183755630291,
-      "latitude": 44.8332047057775
-    },
-    {
-      "id": "_14",
-      "label": "Hotel Jugoslavija",
-      "longitude": 20.4196373463238,
-      "latitude": 44.8271724349496
-    },
-    {
-      "id": "_15",
-      "label": "Palata Srbija",
-      "longitude": 20.4311999689162,
-      "latitude": 44.8202989319791
-    },
-    {
-      "id": "_16",
-      "label": "Ušće",
-      "longitude": 20.4389758364111,
-      "latitude": 44.8151193033414
-    },
-    {
-      "id": "_17",
-      "label": "Brankov most",
-      "longitude": 20.4526067155746,
-      "latitude": 44.8149925584042
-    },
-    {
-      "id": "_18",
-      "label": "Zeleni venac",
-      "longitude": 20.457370242161,
-      "latitude": 44.8139658411018
-    }
-  ]
+  "direction_b": []
 }

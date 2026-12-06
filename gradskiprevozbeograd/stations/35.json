@@ -2,275 +2,383 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Novi Beograd (Blok 20)",
-      "longitude": 20.4380491650084,
-      "latitude": 44.8112605381285
+      "label": "Novi Beograd (Blok 58)",
+      "longitude": 20.404764,
+      "latitude": 44.798841,
+      "stop_code": "23256"
     },
     {
       "id": "_2",
-      "label": "Vladimira Popovića",
-      "longitude": 20.4368228912354,
-      "latitude": 44.8101806640625
+      "label": "Beogradske elektrane",
+      "longitude": 20.404329,
+      "latitude": 44.801704,
+      "stop_code": "23258"
     },
     {
       "id": "_3",
-      "label": "Blok 21",
-      "longitude": 20.4340150754334,
-      "latitude": 44.8137988782263
+      "label": "Agostina Neta",
+      "longitude": 20.4051506055,
+      "latitude": 44.8042202296,
+      "stop_code": "21264"
     },
     {
       "id": "_4",
-      "label": "Brankov most",
-      "longitude": 20.4526067155746,
-      "latitude": 44.8149925584042
+      "label": "Naselje Belvil",
+      "longitude": 20.411487,
+      "latitude": 44.803914,
+      "stop_code": "22759"
     },
     {
       "id": "_5",
-      "label": "Zeleni venac",
-      "longitude": 20.4568381962374,
-      "latitude": 44.8143467033491
+      "label": "Beogradska autobuska stanica",
+      "longitude": 20.41898,
+      "latitude": 44.803562,
+      "stop_code": "21062"
     },
     {
       "id": "_6",
-      "label": "Dom omladine",
-      "longitude": 20.4624699332322,
-      "latitude": 44.8153973695586
+      "label": "Blok 23",
+      "longitude": 20.427679,
+      "latitude": 44.806782,
+      "stop_code": "20123"
     },
     {
       "id": "_7",
-      "label": "Džordža Vašingtona",
-      "longitude": 20.4698685349023,
-      "latitude": 44.8168285139703
+      "label": "Sava centar",
+      "longitude": 20.430722,
+      "latitude": 44.810147,
+      "stop_code": "20121"
     },
     {
       "id": "_8",
-      "label": "Cvijićeva",
-      "longitude": 20.4775075852578,
-      "latitude": 44.8171515332769
+      "label": "Blok 21",
+      "longitude": 20.434056549,
+      "latitude": 44.8138395517,
+      "stop_code": "20119"
     },
     {
       "id": "_9",
-      "label": "Centar za kulturu Vlada Divljan",
-      "longitude": 20.4830256257873,
-      "latitude": 44.8174105100631
+      "label": "Brankov most",
+      "longitude": 20.452724,
+      "latitude": 44.815007,
+      "stop_code": "20298"
     },
     {
       "id": "_10",
-      "label": "Pančevački most",
-      "longitude": 20.4885015962284,
-      "latitude": 44.8178580225643
+      "label": "Zeleni venac",
+      "longitude": 20.456928,
+      "latitude": 44.814294,
+      "stop_code": "20360"
     },
     {
       "id": "_11",
-      "label": "Vuka Vrčevića",
-      "longitude": 20.4954830533882,
-      "latitude": 44.8176369359186
+      "label": "Dom omladine",
+      "longitude": 20.462485,
+      "latitude": 44.815415,
+      "stop_code": "20358"
     },
     {
       "id": "_12",
-      "label": "Vojvode Micka Krstića",
-      "longitude": 20.5028801587146,
-      "latitude": 44.8175972135596
+      "label": "Džordža Vašingtona",
+      "longitude": 20.470027,
+      "latitude": 44.816815,
+      "stop_code": "20356"
     },
     {
       "id": "_13",
-      "label": "Diljska",
-      "longitude": 20.5109615243617,
-      "latitude": 44.8173799386268
+      "label": "Cvijićeva",
+      "longitude": 20.47775,
+      "latitude": 44.817132,
+      "stop_code": "20354"
     },
     {
       "id": "_14",
-      "label": "Put za Adu Huju",
-      "longitude": 20.5142866250105,
-      "latitude": 44.8174120537577
+      "label": "Centar za kulturu Vlada Divljan",
+      "longitude": 20.4831829399,
+      "latitude": 44.8174014569,
+      "stop_code": "20351"
     },
     {
       "id": "_15",
-      "label": "Mirijevski bulevar",
-      "longitude": 20.5196727797822,
-      "latitude": 44.8174347142419
+      "label": "Pančevački most",
+      "longitude": 20.488524,
+      "latitude": 44.817869,
+      "stop_code": "20349"
     },
     {
       "id": "_16",
-      "label": "Rospi ćuprija",
-      "longitude": 20.5230954184101,
-      "latitude": 44.8176001737516
+      "label": "Vuka Vrčevića",
+      "longitude": 20.49554,
+      "latitude": 44.817657,
+      "stop_code": "20347"
     },
     {
       "id": "_17",
-      "label": "Trudbenička",
-      "longitude": 20.5284316669652,
-      "latitude": 44.8156711182624
+      "label": "Vojvode Micka Krstića",
+      "longitude": 20.503026,
+      "latitude": 44.817569,
+      "stop_code": "20655"
     },
     {
       "id": "_18",
-      "label": "Višnjička banja",
-      "longitude": 20.5326527621815,
-      "latitude": 44.8155893811077
+      "label": "Diljska",
+      "longitude": 20.51104,
+      "latitude": 44.817363,
+      "stop_code": "20657"
     },
     {
       "id": "_19",
-      "label": "Toplana",
-      "longitude": 20.5371520280417,
-      "latitude": 44.8145510604222
+      "label": "Put za Adu Huju",
+      "longitude": 20.514346,
+      "latitude": 44.817446,
+      "stop_code": "20659"
     },
     {
       "id": "_20",
-      "label": "Novo naselje",
-      "longitude": 20.5418996400027,
-      "latitude": 44.8134235579533
+      "label": "Mirijevski bulevar",
+      "longitude": 20.519712,
+      "latitude": 44.817426,
+      "stop_code": "20661"
     },
     {
       "id": "_21",
-      "label": "Lešće",
-      "longitude": 20.543774803355,
-      "latitude": 44.8116257178208
+      "label": "Rospi ćuprija",
+      "longitude": 20.523106,
+      "latitude": 44.817594,
+      "stop_code": "21399"
     },
     {
       "id": "_22",
+      "label": "Trudbenička",
+      "longitude": 20.528479,
+      "latitude": 44.815691,
+      "stop_code": "21401"
+    },
+    {
+      "id": "_23",
+      "label": "Višnjička banja",
+      "longitude": 20.532674859,
+      "latitude": 44.8156144356,
+      "stop_code": "21403"
+    },
+    {
+      "id": "_24",
+      "label": "Toplana",
+      "longitude": 20.537339,
+      "latitude": 44.814501,
+      "stop_code": "21405"
+    },
+    {
+      "id": "_25",
+      "label": "Novo naselje",
+      "longitude": 20.5416174883,
+      "latitude": 44.8135715817,
+      "stop_code": "21046"
+    },
+    {
+      "id": "_26",
+      "label": "Lešće",
+      "longitude": 20.5438037172,
+      "latitude": 44.8116281899,
+      "stop_code": "21407"
+    },
+    {
+      "id": "_27",
       "label": "Lešće (groblje)",
-      "longitude": 20.5468381569559,
-      "latitude": 44.8101619235177
+      "longitude": 20.54695,
+      "latitude": 44.810075,
+      "stop_code": "21411"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Lešće (groblje)",
-      "longitude": 20.5468381569559,
-      "latitude": 44.8101619235177
+      "longitude": 20.54695,
+      "latitude": 44.810075,
+      "stop_code": "21411"
     },
     {
       "id": "_2",
       "label": "Lešće",
-      "longitude": 20.542805277794,
-      "latitude": 44.8124084207708
+      "longitude": 20.542761,
+      "latitude": 44.812372,
+      "stop_code": "21408"
     },
     {
       "id": "_3",
       "label": "Novo naselje",
-      "longitude": 20.5414187661415,
-      "latitude": 44.8137996187271
+      "longitude": 20.541103,
+      "latitude": 44.813914,
+      "stop_code": "22501"
     },
     {
       "id": "_4",
       "label": "Toplana",
-      "longitude": 20.5365779282551,
-      "latitude": 44.8148799274388
+      "longitude": 20.536502816,
+      "latitude": 44.8148906828,
+      "stop_code": "21406"
     },
     {
       "id": "_5",
-      "label": "Višnjika banja",
-      "longitude": 20.5319963250262,
-      "latitude": 44.8157756974849
+      "label": "Višnjička banja",
+      "longitude": 20.53191,
+      "latitude": 44.815784,
+      "stop_code": "21404"
     },
     {
       "id": "_6",
       "label": "Trudbenička",
-      "longitude": 20.5270544898722,
-      "latitude": 44.8161730269356
+      "longitude": 20.526885,
+      "latitude": 44.81625,
+      "stop_code": "21402"
     },
     {
       "id": "_7",
       "label": "Rospi ćuprija",
-      "longitude": 20.5218657930662,
-      "latitude": 44.8179838388451
+      "longitude": 20.52179,
+      "latitude": 44.817967,
+      "stop_code": "20664"
     },
     {
       "id": "_8",
       "label": "Mirijevski bulevar",
-      "longitude": 20.5193544597331,
-      "latitude": 44.8177033675796
+      "longitude": 20.519358,
+      "latitude": 44.817708,
+      "stop_code": "20662"
     },
     {
       "id": "_9",
       "label": "Put za Adu Huju",
-      "longitude": 20.5140747872485,
-      "latitude": 44.817645144763
+      "longitude": 20.51402,
+      "latitude": 44.817637,
+      "stop_code": "20660"
     },
     {
       "id": "_10",
       "label": "Diljska",
-      "longitude": 20.5096519067719,
-      "latitude": 44.8176443378156
+      "longitude": 20.509609,
+      "latitude": 44.817667,
+      "stop_code": "20658"
     },
     {
       "id": "_11",
       "label": "Vojvode Micka Krstića",
-      "longitude": 20.502974019314,
-      "latitude": 44.8178586059719
+      "longitude": 20.502874,
+      "latitude": 44.817852,
+      "stop_code": "20656"
     },
     {
       "id": "_12",
       "label": "Vuka Vrčevića",
-      "longitude": 20.4967449953722,
-      "latitude": 44.8179214607077
+      "longitude": 20.496692,
+      "latitude": 44.817918,
+      "stop_code": "20346"
     },
     {
       "id": "_13",
       "label": "Pančevački most",
-      "longitude": 20.4880669667056,
-      "latitude": 44.8181080712324
+      "longitude": 20.4879717325,
+      "latitude": 44.818095383,
+      "stop_code": "20348"
     },
     {
       "id": "_14",
       "label": "Centar za kulturu Vlada Divljan",
-      "longitude": 20.4847907935109,
-      "latitude": 44.8176884331184
+      "longitude": 20.484466,
+      "latitude": 44.817683,
+      "stop_code": "20350"
     },
     {
       "id": "_15",
       "label": "Jovana Avakumovića",
-      "longitude": 20.4794960488007,
-      "latitude": 44.8173405594268
+      "longitude": 20.479479,
+      "latitude": 44.817352,
+      "stop_code": "20352"
     },
     {
       "id": "_16",
       "label": "Cvijićeva",
-      "longitude": 20.4759899695334,
-      "latitude": 44.817189611341
+      "longitude": 20.475888,
+      "latitude": 44.817189,
+      "stop_code": "20353"
     },
     {
       "id": "_17",
       "label": "Džordža Vašingtona",
-      "longitude": 20.4700243278074,
-      "latitude": 44.8169372277923
+      "longitude": 20.4698412816,
+      "latitude": 44.8169444932,
+      "stop_code": "20355"
     },
     {
       "id": "_18",
       "label": "Skadarska",
-      "longitude": 20.4637812526913,
-      "latitude": 44.8166112403289
+      "longitude": 20.463672,
+      "latitude": 44.816605,
+      "stop_code": "20357"
     },
     {
       "id": "_19",
       "label": "Zeleni venac",
-      "longitude": 20.4568371536344,
-      "latitude": 44.8144582924763
+      "longitude": 20.4569,
+      "latitude": 44.814505,
+      "stop_code": "20359"
     },
     {
       "id": "_20",
       "label": "Brankov most",
-      "longitude": 20.4522002771838,
-      "latitude": 44.8151886080544
+      "longitude": 20.452052,
+      "latitude": 44.815175,
+      "stop_code": "20361"
     },
     {
       "id": "_21",
       "label": "Blok 21",
-      "longitude": 20.4335430447247,
-      "latitude": 44.8137037400579
+      "longitude": 20.433532,
+      "latitude": 44.813701,
+      "stop_code": "20118"
     },
     {
       "id": "_22",
-      "label": "Vladimira Popovića",
-      "longitude": 20.4347267150879,
-      "latitude": 44.8100433349609
+      "label": "Sava centar",
+      "longitude": 20.429385,
+      "latitude": 44.80915,
+      "stop_code": "20120"
     },
     {
       "id": "_23",
-      "label": "Novi Beograd (Blok 20)",
-      "longitude": 20.438749165206,
-      "latitude": 44.8115117131936
+      "label": "Blok 23",
+      "longitude": 20.427155,
+      "latitude": 44.806671,
+      "stop_code": "20122"
+    },
+    {
+      "id": "_24",
+      "label": "Beogradska autobuska stanica",
+      "longitude": 20.415836,
+      "latitude": 44.804119,
+      "stop_code": "21261"
+    },
+    {
+      "id": "_25",
+      "label": "Naselje Belvil",
+      "longitude": 20.408812,
+      "latitude": 44.804433,
+      "stop_code": "22758"
+    },
+    {
+      "id": "_26",
+      "label": "Beogradske elektrane",
+      "longitude": 20.403884,
+      "latitude": 44.803539,
+      "stop_code": "23257"
+    },
+    {
+      "id": "_27",
+      "label": "Novi Beograd (Blok 58)",
+      "longitude": 20.404396,
+      "latitude": 44.798872,
+      "stop_code": "23259"
     }
   ]
 }

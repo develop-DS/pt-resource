@@ -1,0 +1,222 @@
+{
+  "direction_a": [],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Senaja",
+      "longitude": 20.667505,
+      "latitude": 44.545921,
+      "stop_code": "29648"
+    },
+    {
+      "id": "_2",
+      "label": "Senaja ulaz",
+      "longitude": 20.672185,
+      "latitude": 44.5551183,
+      "stop_code": "28692"
+    },
+    {
+      "id": "_3",
+      "label": "Mali Požarevac - Raskrsnica",
+      "longitude": 20.6670628533,
+      "latitude": 44.55979001,
+      "stop_code": "28619"
+    },
+    {
+      "id": "_4",
+      "label": "Mali Požarevac - Centar",
+      "longitude": 20.6535118423,
+      "latitude": 44.563632855,
+      "stop_code": "28623"
+    },
+    {
+      "id": "_5",
+      "label": "Mali Požarevac I",
+      "longitude": 20.6498096944,
+      "latitude": 44.5629085224,
+      "stop_code": "28625"
+    },
+    {
+      "id": "_6",
+      "label": "Mali Požarevac II",
+      "longitude": 20.6440767,
+      "latitude": 44.5627733,
+      "stop_code": "28628"
+    },
+    {
+      "id": "_7",
+      "label": "Mali Požarevac - Ulaz",
+      "longitude": 20.6396563172,
+      "latitude": 44.5616164002,
+      "stop_code": "28622"
+    },
+    {
+      "id": "_8",
+      "label": "Sekulića kraj",
+      "longitude": 20.623269,
+      "latitude": 44.569516,
+      "stop_code": "28629"
+    },
+    {
+      "id": "_9",
+      "label": "Mali Popović R",
+      "longitude": 20.6139585945,
+      "latitude": 44.5727836893,
+      "stop_code": "28653"
+    },
+    {
+      "id": "_10",
+      "label": "Pekara",
+      "longitude": 20.6144284871,
+      "latitude": 44.5782999708,
+      "stop_code": "28666"
+    },
+    {
+      "id": "_11",
+      "label": "Mala Ivanča I",
+      "longitude": 20.6124818423,
+      "latitude": 44.5814963841,
+      "stop_code": "28591"
+    },
+    {
+      "id": "_12",
+      "label": "Ivanča - Centar",
+      "longitude": 20.6089392742,
+      "latitude": 44.5843481441,
+      "stop_code": "29480"
+    },
+    {
+      "id": "_13",
+      "label": "Stovarište",
+      "longitude": 20.610713,
+      "latitude": 44.5868033,
+      "stop_code": "29671"
+    },
+    {
+      "id": "_14",
+      "label": "Ivanča - Milijino brdo",
+      "longitude": 20.6078469797,
+      "latitude": 44.59448906,
+      "stop_code": "29478"
+    },
+    {
+      "id": "_15",
+      "label": "Ivanča - Okretnica",
+      "longitude": 20.607121505,
+      "latitude": 44.597604858,
+      "stop_code": "28599"
+    },
+    {
+      "id": "_16",
+      "label": "Ivanča - Milijino brdo",
+      "longitude": 20.6077168067,
+      "latitude": 44.5946868552,
+      "stop_code": "29479"
+    },
+    {
+      "id": "_17",
+      "label": "Stovarište",
+      "longitude": 20.6106425656,
+      "latitude": 44.5868424598,
+      "stop_code": "29672"
+    },
+    {
+      "id": "_18",
+      "label": "Ivanča - Centar",
+      "longitude": 20.6088517,
+      "latitude": 44.5842340004,
+      "stop_code": "29481"
+    },
+    {
+      "id": "_19",
+      "label": "Mala Ivanča I",
+      "longitude": 20.6123453,
+      "latitude": 44.5816407053,
+      "stop_code": "28592"
+    },
+    {
+      "id": "_20",
+      "label": "Pekara",
+      "longitude": 20.6142188724,
+      "latitude": 44.578351179,
+      "stop_code": "28667"
+    },
+    {
+      "id": "_21",
+      "label": "Mali Popović R",
+      "longitude": 20.613255,
+      "latitude": 44.572467,
+      "stop_code": "28652"
+    },
+    {
+      "id": "_22",
+      "label": "Mali Popović",
+      "longitude": 20.6049904902,
+      "latitude": 44.5685329503,
+      "stop_code": "28634"
+    },
+    {
+      "id": "_23",
+      "label": "Mali Popović - Izlaz",
+      "longitude": 20.5931965798,
+      "latitude": 44.5611190324,
+      "stop_code": "28632"
+    },
+    {
+      "id": "_24",
+      "label": "Kekina kafana",
+      "longitude": 20.5808880963,
+      "latitude": 44.5603866346,
+      "stop_code": "28608"
+    },
+    {
+      "id": "_25",
+      "label": "Dese Marković",
+      "longitude": 20.588562673,
+      "latitude": 44.5441353603,
+      "stop_code": "28560"
+    },
+    {
+      "id": "_26",
+      "label": "Karinac",
+      "longitude": 20.598534665,
+      "latitude": 44.5367222151,
+      "stop_code": "28604"
+    },
+    {
+      "id": "_27",
+      "label": "Đurinci",
+      "longitude": 20.614039111,
+      "latitude": 44.5232454126,
+      "stop_code": "28581"
+    },
+    {
+      "id": "_28",
+      "label": "Đurinci - Železnička stanica",
+      "longitude": 20.6116969228,
+      "latitude": 44.5232677513,
+      "stop_code": "28579"
+    },
+    {
+      "id": "_29",
+      "label": "Vojska",
+      "longitude": 20.5938385331,
+      "latitude": 44.5272311756,
+      "stop_code": "28551"
+    },
+    {
+      "id": "_30",
+      "label": "Pijaca",
+      "longitude": 20.5826934497,
+      "latitude": 44.5261950712,
+      "stop_code": "27179"
+    },
+    {
+      "id": "_31",
+      "label": "Sopot AS",
+      "longitude": 20.5768761982,
+      "latitude": 44.5223363651,
+      "stop_code": "27094"
+    }
+  ]
+}

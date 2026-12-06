@@ -1,0 +1,300 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Lazarevac AS",
+      "longitude": 20.2644309822,
+      "latitude": 44.3791319545,
+      "stop_code": "27467"
+    },
+    {
+      "id": "_2",
+      "label": "Lazarevac - Bolnica",
+      "longitude": 20.2727409686,
+      "latitude": 44.3817201281,
+      "stop_code": "27453"
+    },
+    {
+      "id": "_3",
+      "label": "Lazarevac - L. put",
+      "longitude": 20.280831215,
+      "latitude": 44.3791221266,
+      "stop_code": "27461"
+    },
+    {
+      "id": "_4",
+      "label": "Beko",
+      "longitude": 20.2895918752,
+      "latitude": 44.3761825937,
+      "stop_code": "27297"
+    },
+    {
+      "id": "_5",
+      "label": "Lukavica - Vodovod",
+      "longitude": 20.2941658152,
+      "latitude": 44.3748265932,
+      "stop_code": "27497"
+    },
+    {
+      "id": "_6",
+      "label": "Stolice",
+      "longitude": 20.3022897466,
+      "latitude": 44.3700329612,
+      "stop_code": "27589"
+    },
+    {
+      "id": "_7",
+      "label": "Dren I",
+      "longitude": 20.3055173123,
+      "latitude": 44.3718300809,
+      "stop_code": "27398"
+    },
+    {
+      "id": "_8",
+      "label": "Dren - Kafana",
+      "longitude": 20.3112643822,
+      "latitude": 44.3737157072,
+      "stop_code": "27395"
+    },
+    {
+      "id": "_9",
+      "label": "Šarena kapija",
+      "longitude": 20.3243858399,
+      "latitude": 44.3693137024,
+      "stop_code": "27620"
+    },
+    {
+      "id": "_10",
+      "label": "Bistrica - Krivina",
+      "longitude": 20.330828411,
+      "latitude": 44.3681837758,
+      "stop_code": "27299"
+    },
+    {
+      "id": "_11",
+      "label": "Bistrica - Centar",
+      "longitude": 20.3431130905,
+      "latitude": 44.3671099781,
+      "stop_code": "27301"
+    },
+    {
+      "id": "_12",
+      "label": "Žuto brdo",
+      "longitude": 20.3555402694,
+      "latitude": 44.3531459199,
+      "stop_code": "27420"
+    },
+    {
+      "id": "_13",
+      "label": "Nekića kuće",
+      "longitude": 20.3637596411,
+      "latitude": 44.3552930939,
+      "stop_code": "27534"
+    },
+    {
+      "id": "_14",
+      "label": "Trbušnica - Dom",
+      "longitude": 20.3729559572,
+      "latitude": 44.3532771878,
+      "stop_code": "27612"
+    },
+    {
+      "id": "_15",
+      "label": "Lipar",
+      "longitude": 20.3830332597,
+      "latitude": 44.3500601979,
+      "stop_code": "27493"
+    },
+    {
+      "id": "_16",
+      "label": "Kruševica",
+      "longitude": 20.3993499874,
+      "latitude": 44.3488647707,
+      "stop_code": "27449"
+    },
+    {
+      "id": "_17",
+      "label": "Rudovci - Simića kuće",
+      "longitude": 20.4045308804,
+      "latitude": 44.3583498064,
+      "stop_code": "27558"
+    },
+    {
+      "id": "_18",
+      "label": "Rudovci II",
+      "longitude": 20.4070363466,
+      "latitude": 44.3630504121,
+      "stop_code": "27560"
+    },
+    {
+      "id": "_19",
+      "label": "Rudovci I",
+      "longitude": 20.409275592,
+      "latitude": 44.3693647934,
+      "stop_code": "27562"
+    },
+    {
+      "id": "_20",
+      "label": "Rudovci - Selo",
+      "longitude": 20.4075445975,
+      "latitude": 44.3738636164,
+      "stop_code": "27567"
+    },
+    {
+      "id": "_21",
+      "label": "Rudovci - Dikovan",
+      "longitude": 20.4027983,
+      "latitude": 44.3817733,
+      "stop_code": "27392"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Rudovci - Dikovan",
+      "longitude": 20.4025052276,
+      "latitude": 44.3820386116,
+      "stop_code": "27391"
+    },
+    {
+      "id": "_2",
+      "label": "Rudovci - Selo",
+      "longitude": 20.4075650761,
+      "latitude": 44.3744374618,
+      "stop_code": "27568"
+    },
+    {
+      "id": "_3",
+      "label": "Rudovci I",
+      "longitude": 20.4089519736,
+      "latitude": 44.369587733,
+      "stop_code": "27563"
+    },
+    {
+      "id": "_4",
+      "label": "Rudovci II",
+      "longitude": 20.4072749945,
+      "latitude": 44.3632361764,
+      "stop_code": "27561"
+    },
+    {
+      "id": "_5",
+      "label": "Rudovci - Simića kuće",
+      "longitude": 20.4045879245,
+      "latitude": 44.3584869177,
+      "stop_code": "27559"
+    },
+    {
+      "id": "_6",
+      "label": "Kruševica",
+      "longitude": 20.3991732221,
+      "latitude": 44.3489754672,
+      "stop_code": "27450"
+    },
+    {
+      "id": "_7",
+      "label": "Lipar",
+      "longitude": 20.38287,
+      "latitude": 44.3502317,
+      "stop_code": "27494"
+    },
+    {
+      "id": "_8",
+      "label": "Trbušnica - Dom",
+      "longitude": 20.372801711,
+      "latitude": 44.3534132326,
+      "stop_code": "27613"
+    },
+    {
+      "id": "_9",
+      "label": "Nekića kuće",
+      "longitude": 20.3632846728,
+      "latitude": 44.3554783735,
+      "stop_code": "27535"
+    },
+    {
+      "id": "_10",
+      "label": "Žuto brdo",
+      "longitude": 20.354761363,
+      "latitude": 44.3538538032,
+      "stop_code": "27421"
+    },
+    {
+      "id": "_11",
+      "label": "Bistrica - Centar",
+      "longitude": 20.3434657047,
+      "latitude": 44.367138096,
+      "stop_code": "27302"
+    },
+    {
+      "id": "_12",
+      "label": "Bistrica - Krivina",
+      "longitude": 20.3312426281,
+      "latitude": 44.3683970936,
+      "stop_code": "27300"
+    },
+    {
+      "id": "_13",
+      "label": "Šarena kapija",
+      "longitude": 20.3239552503,
+      "latitude": 44.3692503959,
+      "stop_code": "27621"
+    },
+    {
+      "id": "_14",
+      "label": "Dren - Kafana",
+      "longitude": 20.3111843822,
+      "latitude": 44.3737820378,
+      "stop_code": "27396"
+    },
+    {
+      "id": "_15",
+      "label": "Dren I",
+      "longitude": 20.3062678079,
+      "latitude": 44.3720533456,
+      "stop_code": "27399"
+    },
+    {
+      "id": "_16",
+      "label": "Stolice",
+      "longitude": 20.3021581981,
+      "latitude": 44.3700593801,
+      "stop_code": "27590"
+    },
+    {
+      "id": "_17",
+      "label": "Lukavica - Vodovod",
+      "longitude": 20.2942365945,
+      "latitude": 44.3749425485,
+      "stop_code": "27498"
+    },
+    {
+      "id": "_18",
+      "label": "Beko",
+      "longitude": 20.2896357344,
+      "latitude": 44.3762754143,
+      "stop_code": "27298"
+    },
+    {
+      "id": "_19",
+      "label": "Lazarevac - L. put",
+      "longitude": 20.2806822976,
+      "latitude": 44.3792849306,
+      "stop_code": "27462"
+    },
+    {
+      "id": "_20",
+      "label": "Lazarevac - Bolnica",
+      "longitude": 20.2739217442,
+      "latitude": 44.381719458,
+      "stop_code": "27454"
+    },
+    {
+      "id": "_21",
+      "label": "Lazarevac AS",
+      "longitude": 20.2645948393,
+      "latitude": 44.3790981385,
+      "stop_code": "27468"
+    }
+  ]
+}

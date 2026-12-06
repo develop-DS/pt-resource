@@ -3,184 +3,200 @@
     {
       "id": "_1",
       "label": "Dorćol (SRC Milan Gale Muškatirović)",
-      "longitude": 20.4562490991147,
-      "latitude": 44.8297456732142
+      "longitude": 20.456251,
+      "latitude": 44.829817,
+      "stop_code": "20529"
     },
     {
       "id": "_2",
       "label": "Solunska",
-      "longitude": 20.4559528766742,
-      "latitude": 44.8274096295813
+      "longitude": 20.455788,
+      "latitude": 44.826284,
+      "stop_code": "22362"
     },
     {
       "id": "_3",
       "label": "Cara Uroša",
-      "longitude": 20.4546009184352,
-      "latitude": 44.8206978797881
+      "longitude": 20.4552962257,
+      "latitude": 44.8202322574,
+      "stop_code": "23140"
     },
     {
       "id": "_4",
       "label": "Studentski trg",
-      "longitude": 20.4577794214602,
-      "latitude": 44.8186241261782
+      "longitude": 20.458164,
+      "latitude": 44.818341,
+      "stop_code": "20082"
     },
     {
       "id": "_5",
-      "label": "Trg republike",
-      "longitude": 20.4597077308709,
-      "latitude": 44.8171213036315
+      "label": "Trg Republike",
+      "longitude": 20.45983,
+      "latitude": 44.817026,
+      "stop_code": "20193"
     },
     {
       "id": "_6",
       "label": "Terazije",
-      "longitude": 20.4610174422408,
-      "latitude": 44.8127788949127
+      "longitude": 20.461043,
+      "latitude": 44.812661,
+      "stop_code": "20195"
     },
     {
       "id": "_7",
       "label": "RK Beograđanka",
-      "longitude": 20.4640015397818,
-      "latitude": 44.8072545633009
+      "longitude": 20.464024,
+      "latitude": 44.80719,
+      "stop_code": "20197"
     },
     {
       "id": "_8",
       "label": "Trg Slavija",
-      "longitude": 20.4662567717776,
-      "latitude": 44.8031288888232
+      "longitude": 20.466204,
+      "latitude": 44.803201,
+      "stop_code": "20199"
     },
     {
       "id": "_9",
       "label": "Trg Slavija (Nemanjina)",
-      "longitude": 20.4645643189521,
-      "latitude": 44.8032487975536
+      "longitude": 20.464396,
+      "latitude": 44.803415,
+      "stop_code": "20925"
     },
     {
       "id": "_10",
       "label": "Kneza Miloša",
-      "longitude": 20.461314907081,
-      "latitude": 44.8052350860987
+      "longitude": 20.461305,
+      "latitude": 44.805257,
+      "stop_code": "21216"
     },
     {
       "id": "_11",
-      "label": "Nemanjina",
-      "longitude": 20.4583623579774,
-      "latitude": 44.8078994480017
+      "label": "Palata pravde",
+      "longitude": 20.452884,
+      "latitude": 44.804391,
+      "stop_code": "20706"
     },
     {
       "id": "_12",
-      "label": "Savski most",
-      "longitude": 20.4522672077257,
-      "latitude": 44.8099970348462
+      "label": "Kula Beograd",
+      "longitude": 20.448056,
+      "latitude": 44.80299,
+      "stop_code": "23106"
     },
     {
       "id": "_13",
-      "label": "Savski park",
-      "longitude": 20.4510402334204,
-      "latitude": 44.8055212704295
-    },
-    {
-      "id": "_14",
-      "label": "Kula Beograd",
-      "longitude": 20.4486263639051,
-      "latitude": 44.8032813106928
-    },
-    {
-      "id": "_15",
       "label": "TC Galerija",
-      "longitude": 20.4456286208991,
-      "latitude": 44.8013535627872
+      "longitude": 20.445412,
+      "latitude": 44.801245,
+      "stop_code": "23108"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "TC Galerija",
-      "longitude": 20.4461890099644,
-      "latitude": 44.8014426648003
+      "label": "Beograd na vodi",
+      "longitude": 20.44418,
+      "latitude": 44.80077,
+      "stop_code": "23111"
     },
     {
       "id": "_2",
-      "label": "Kula Beograd",
-      "longitude": 20.4490089204697,
-      "latitude": 44.8031967529456
+      "label": "TC Galerija",
+      "longitude": 20.4465,
+      "latitude": 44.801699,
+      "stop_code": "23109"
     },
     {
       "id": "_3",
-      "label": "Savski park",
-      "longitude": 20.4514809503669,
-      "latitude": 44.8057267978316
+      "label": "Kula Beograd",
+      "longitude": 20.449217,
+      "latitude": 44.803314,
+      "stop_code": "23107"
     },
     {
       "id": "_4",
-      "label": "Ekonomski fakultet",
-      "longitude": 20.454085060951,
-      "latitude": 44.8107842250184
+      "label": "Savski park",
+      "longitude": 20.45164,
+      "latitude": 44.807627,
+      "stop_code": "23105"
     },
     {
       "id": "_5",
       "label": "Savski trg",
-      "longitude": 20.4578441127691,
-      "latitude": 44.8070780430471
+      "longitude": 20.457736,
+      "latitude": 44.807112,
+      "stop_code": "21218"
     },
     {
       "id": "_6",
       "label": "Kneza Miloša",
-      "longitude": 20.4606080823449,
-      "latitude": 44.8053901574623
+      "longitude": 20.460656,
+      "latitude": 44.805373,
+      "stop_code": "21217"
     },
     {
       "id": "_7",
       "label": "Trg Slavija (Nemanjina)",
-      "longitude": 20.4645567418167,
-      "latitude": 44.8029733763053
+      "longitude": 20.464485,
+      "latitude": 44.803013,
+      "stop_code": "20926"
     },
     {
       "id": "_8",
       "label": "Trg Slavija",
-      "longitude": 20.4661770642646,
-      "latitude": 44.8035496964553
+      "longitude": 20.466221,
+      "latitude": 44.803593,
+      "stop_code": "20200"
     },
     {
       "id": "_9",
       "label": "RK Beograđanka",
-      "longitude": 20.4640038424677,
-      "latitude": 44.8075533585267
+      "longitude": 20.463974,
+      "latitude": 44.807689,
+      "stop_code": "20198"
     },
     {
       "id": "_10",
       "label": "Terazije",
-      "longitude": 20.4610734378326,
-      "latitude": 44.8132849311366
+      "longitude": 20.4610353,
+      "latitude": 44.8133684,
+      "stop_code": "20196"
     },
     {
       "id": "_11",
-      "label": "Trg republike",
-      "longitude": 20.4599736765335,
-      "latitude": 44.8170757580905
+      "label": "Trg Republike",
+      "longitude": 20.459935,
+      "latitude": 44.817117,
+      "stop_code": "20194"
     },
     {
       "id": "_12",
       "label": "Studentski trg",
-      "longitude": 20.4562622080264,
-      "latitude": 44.8196876253008
+      "longitude": 20.456917,
+      "latitude": 44.819353,
+      "stop_code": "23032"
     },
     {
       "id": "_13",
       "label": "Kalemegdan",
-      "longitude": 20.4545344435174,
-      "latitude": 44.821169706328
+      "longitude": 20.454638,
+      "latitude": 44.821211,
+      "stop_code": "23141"
     },
     {
       "id": "_14",
       "label": "Solunska",
-      "longitude": 20.4560351924503,
-      "latitude": 44.8269278160156
+      "longitude": 20.45602,
+      "latitude": 44.826948,
+      "stop_code": "22111"
     },
     {
       "id": "_15",
       "label": "Dorćol (SRC Milan Gale Muškatirović)",
-      "longitude": 20.4558911669509,
-      "latitude": 44.8296067588351
+      "longitude": 20.455854,
+      "latitude": 44.829487,
+      "stop_code": "20952"
     }
   ]
 }

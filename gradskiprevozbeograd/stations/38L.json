@@ -3,136 +3,158 @@
     {
       "id": "_1",
       "label": "Pogon Kosmaj",
-      "longitude": 20.5172308597793,
-      "latitude": 44.7722179204217
+      "longitude": 20.517254,
+      "latitude": 44.772261,
+      "stop_code": "22838"
     },
     {
       "id": "_2",
       "label": "SP Lasta",
-      "longitude": 20.5184292058015,
-      "latitude": 44.7718359708436
+      "longitude": 20.51843,
+      "latitude": 44.771841,
+      "stop_code": "20696"
     },
     {
       "id": "_3",
       "label": "Vladimira Tomanovića",
-      "longitude": 20.5020656605764,
-      "latitude": 44.7818762908247
+      "longitude": 20.50207,
+      "latitude": 44.781869,
+      "stop_code": "20259"
     },
     {
       "id": "_4",
       "label": "Šumice",
-      "longitude": 20.4998872053095,
-      "latitude": 44.7836379360318
+      "longitude": 20.49984,
+      "latitude": 44.783669,
+      "stop_code": "20380"
     },
     {
       "id": "_5",
       "label": "Hotel Srbija",
-      "longitude": 20.4937971026732,
-      "latitude": 44.7841332150496
+      "longitude": 20.493723,
+      "latitude": 44.784151,
+      "stop_code": "20381"
     },
     {
       "id": "_6",
       "label": "Grčića Milenka",
-      "longitude": 20.4864835556317,
-      "latitude": 44.7843527147831
+      "longitude": 20.486416,
+      "latitude": 44.784387,
+      "stop_code": "20383"
     },
     {
       "id": "_7",
       "label": "Dušanovac (pošta)",
-      "longitude": 20.481344054214,
-      "latitude": 44.7847921816981
+      "longitude": 20.481276,
+      "latitude": 44.784783,
+      "stop_code": "20385"
     },
     {
       "id": "_8",
       "label": "Dom zdravlja Voždovac",
-      "longitude": 20.4738168860646,
-      "latitude": 44.7876593766134
+      "longitude": 20.473824,
+      "latitude": 44.787647,
+      "stop_code": "20388"
     },
     {
       "id": "_9",
-      "label": "Franše D'Eperea",
-      "longitude": 20.4682170383353,
-      "latitude": 44.7908590058077
+      "label": "Franše DEperea",
+      "longitude": 20.468152,
+      "latitude": 44.79093,
+      "stop_code": "20391"
     },
     {
       "id": "_10",
       "label": "Deligradska",
-      "longitude": 20.4574991397711,
-      "latitude": 44.795814386296
+      "longitude": 20.457467,
+      "latitude": 44.795798,
+      "stop_code": "20393"
     },
     {
       "id": "_11",
       "label": "Mostar",
-      "longitude": 20.4492660247473,
-      "latitude": 44.7987396141814
+      "longitude": 20.449177,
+      "latitude": 44.798788,
+      "stop_code": "20493"
     },
     {
       "id": "_12",
       "label": "Ortopedski zavod",
-      "longitude": 20.449645218621,
-      "latitude": 44.7931293143198
+      "longitude": 20.449598,
+      "latitude": 44.79322,
+      "stop_code": "22849"
     },
     {
       "id": "_13",
       "label": "Železnička stanica BGD centar",
-      "longitude": 20.4539804454148,
-      "latitude": 44.7925740557622
+      "longitude": 20.453811,
+      "latitude": 44.792705,
+      "stop_code": "21041"
     },
     {
       "id": "_14",
       "label": "Gučevska",
-      "longitude": 20.4580126416515,
-      "latitude": 44.7925211767222
+      "longitude": 20.457979,
+      "latitude": 44.792508,
+      "stop_code": "22314"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Gučevska",
-      "longitude": 20.4580126416515,
-      "latitude": 44.7925211767222
+      "longitude": 20.457577,
+      "latitude": 44.792488,
+      "stop_code": "22904"
     },
     {
       "id": "_2",
-      "label": "Železnička stanica BGD centar",
-      "longitude": 20.4544106201988,
-      "latitude": 44.7926343820594
+      "label": "Železnička stanica Beograd centar",
+      "longitude": 20.454287,
+      "latitude": 44.792745,
+      "stop_code": "22903"
     },
     {
       "id": "_3",
       "label": "Ortopedski zavod",
-      "longitude": 20.4487869469579,
-      "latitude": 44.7951410939727
+      "longitude": 20.448795,
+      "latitude": 44.795163,
+      "stop_code": "20274"
     },
     {
       "id": "_4",
       "label": "Mostar",
-      "longitude": 20.4488893135074,
-      "latitude": 44.7982104318979
+      "longitude": 20.4489129159,
+      "latitude": 44.7981847359,
+      "stop_code": "20494"
     },
     {
       "id": "_5",
       "label": "Deligradska",
-      "longitude": 20.457407735647,
-      "latitude": 44.7953153789886
+      "longitude": 20.4574181472,
+      "latitude": 44.7953206717,
+      "stop_code": "20394"
     },
     {
       "id": "_6",
-      "label": "Franše D'Eperea",
-      "longitude": 20.4664495230787,
-      "latitude": 44.7914861699274
+      "label": "Franše DEperea",
+      "longitude": 20.4673424,
+      "latitude": 44.7908625,
+      "stop_code": "20392"
     },
     {
       "id": "_7",
       "label": "Toplice Milana",
-      "longitude": 20.4981507045294,
-      "latitude": 44.7807324949586
+      "longitude": 20.498293,
+      "latitude": 44.780741,
+      "stop_code": "22906"
     },
     {
       "id": "_8",
       "label": "Pogon Kosmaj",
-      "longitude": 20.5172308597793,
-      "latitude": 44.7722179204217
+      "longitude": 20.517254,
+      "latitude": 44.772261,
+      "stop_code": "22838"
     }
   ]
 }

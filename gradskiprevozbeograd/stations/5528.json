@@ -1,0 +1,293 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Barajevo AS",
+      "longitude": 20.4132448879,
+      "latitude": 44.5798895322,
+      "stop_code": "27655"
+    },
+    {
+      "id": "_2",
+      "label": "Boždarevac - Voće",
+      "longitude": 20.40188,
+      "latitude": 44.5704583,
+      "stop_code": "27692"
+    },
+    {
+      "id": "_3",
+      "label": "Boždarevac - Trafo",
+      "longitude": 20.3996863212,
+      "latitude": 44.5640135981,
+      "stop_code": "27702"
+    },
+    {
+      "id": "_4",
+      "label": "Boždarevac - Dom",
+      "longitude": 20.3958617,
+      "latitude": 44.55583,
+      "stop_code": "27694"
+    },
+    {
+      "id": "_5",
+      "label": "Boždarevac - Izlaz",
+      "longitude": 20.3858946702,
+      "latitude": 44.5526770971,
+      "stop_code": "27696"
+    },
+    {
+      "id": "_6",
+      "label": "Veliki Borak - Železnička stanica",
+      "longitude": 20.3780367038,
+      "latitude": 44.539861994,
+      "stop_code": "27717"
+    },
+    {
+      "id": "_7",
+      "label": "Izvor šenj",
+      "longitude": 20.365135312,
+      "latitude": 44.5338498827,
+      "stop_code": "27795"
+    },
+    {
+      "id": "_8",
+      "label": "Igralište",
+      "longitude": 20.352883,
+      "latitude": 44.536303,
+      "stop_code": "27793"
+    },
+    {
+      "id": "_9",
+      "label": "Veliki Borak - Dom",
+      "longitude": 20.3501967,
+      "latitude": 44.5391017,
+      "stop_code": "27715"
+    },
+    {
+      "id": "_10",
+      "label": "Šiljakovac R",
+      "longitude": 20.347872,
+      "latitude": 44.547204,
+      "stop_code": "27987"
+    },
+    {
+      "id": "_11",
+      "label": "Čedomira Nikolića - Gajina",
+      "longitude": 20.343606,
+      "latitude": 44.549042,
+      "stop_code": "27997"
+    },
+    {
+      "id": "_12",
+      "label": "Čedomira Jakovljevića",
+      "longitude": 20.340516,
+      "latitude": 44.552144,
+      "stop_code": "28005"
+    },
+    {
+      "id": "_13",
+      "label": "Ribnjak",
+      "longitude": 20.339489,
+      "latitude": 44.555709,
+      "stop_code": "28022"
+    },
+    {
+      "id": "_14",
+      "label": "Trstenička",
+      "longitude": 20.336514,
+      "latitude": 44.559612,
+      "stop_code": "28025"
+    },
+    {
+      "id": "_15",
+      "label": "Bogoljuba Jovanovića",
+      "longitude": 20.335772,
+      "latitude": 44.562396,
+      "stop_code": "28021"
+    },
+    {
+      "id": "_16",
+      "label": "Šiljakovac-Centar",
+      "longitude": 20.3330401,
+      "latitude": 44.56548,
+      "stop_code": "28017"
+    },
+    {
+      "id": "_17",
+      "label": "Žuberak",
+      "longitude": 20.3294339369,
+      "latitude": 44.5693012314,
+      "stop_code": "28015"
+    },
+    {
+      "id": "_18",
+      "label": "Šiljakovac - Selo",
+      "longitude": 20.327668736,
+      "latitude": 44.5740220248,
+      "stop_code": "28007"
+    },
+    {
+      "id": "_19",
+      "label": "Šiljakovac (trafo)",
+      "longitude": 20.328536,
+      "latitude": 44.579703,
+      "stop_code": "28000"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Šiljakovac (trafo)",
+      "longitude": 20.328536,
+      "latitude": 44.579703,
+      "stop_code": "28000"
+    },
+    {
+      "id": "_2",
+      "label": "Šiljakovac - Selo",
+      "longitude": 20.3275331313,
+      "latitude": 44.574047568,
+      "stop_code": "28006"
+    },
+    {
+      "id": "_3",
+      "label": "Žuberak",
+      "longitude": 20.329513,
+      "latitude": 44.569157,
+      "stop_code": "28014"
+    },
+    {
+      "id": "_4",
+      "label": "Šiljakovac-Centar",
+      "longitude": 20.3329462971,
+      "latitude": 44.5654049304,
+      "stop_code": "28016"
+    },
+    {
+      "id": "_5",
+      "label": "Bogoljuba Jovanovića",
+      "longitude": 20.335527,
+      "latitude": 44.562469,
+      "stop_code": "28020"
+    },
+    {
+      "id": "_6",
+      "label": "Trstenička",
+      "longitude": 20.336522,
+      "latitude": 44.559452,
+      "stop_code": "28026"
+    },
+    {
+      "id": "_7",
+      "label": "Ribnjak",
+      "longitude": 20.339017,
+      "latitude": 44.555855,
+      "stop_code": "28028"
+    },
+    {
+      "id": "_8",
+      "label": "Čedomira Jakovljevića",
+      "longitude": 20.340306,
+      "latitude": 44.552397,
+      "stop_code": "28004"
+    },
+    {
+      "id": "_9",
+      "label": "Čedomira Nikolića - Gajina",
+      "longitude": 20.343777,
+      "latitude": 44.548848,
+      "stop_code": "27996"
+    },
+    {
+      "id": "_10",
+      "label": "Šiljakovac - R",
+      "longitude": 20.3481843033,
+      "latitude": 44.5470867244,
+      "stop_code": "28010"
+    },
+    {
+      "id": "_11",
+      "label": "Veliki Borak - Okretnica",
+      "longitude": 20.3521534379,
+      "latitude": 44.5536409388,
+      "stop_code": "27719"
+    },
+    {
+      "id": "_12",
+      "label": "Veliki Borak 1",
+      "longitude": 20.3574573856,
+      "latitude": 44.5584516605,
+      "stop_code": "27721"
+    },
+    {
+      "id": "_13",
+      "label": "Veliki Borak - Vis",
+      "longitude": 20.3634064,
+      "latitude": 44.563544,
+      "stop_code": "27713"
+    },
+    {
+      "id": "_14",
+      "label": "Bučije",
+      "longitude": 20.3663387971,
+      "latitude": 44.56732069,
+      "stop_code": "27708"
+    },
+    {
+      "id": "_15",
+      "label": "Boždarevac - Ulaz",
+      "longitude": 20.3720450385,
+      "latitude": 44.5621521532,
+      "stop_code": "27704"
+    },
+    {
+      "id": "_16",
+      "label": "Staro selo",
+      "longitude": 20.3763111857,
+      "latitude": 44.5600107126,
+      "stop_code": "27737"
+    },
+    {
+      "id": "_17",
+      "label": "Boždarevac - Prodavnica",
+      "longitude": 20.3820517,
+      "latitude": 44.5596683,
+      "stop_code": "27700"
+    },
+    {
+      "id": "_18",
+      "label": "Boždarevac - Mlin",
+      "longitude": 20.3869,
+      "latitude": 44.55637,
+      "stop_code": "27698"
+    },
+    {
+      "id": "_19",
+      "label": "Boždarevac - Dom",
+      "longitude": 20.3959477063,
+      "latitude": 44.5557398751,
+      "stop_code": "27695"
+    },
+    {
+      "id": "_20",
+      "label": "Boždarevac - Trafo",
+      "longitude": 20.3997271174,
+      "latitude": 44.5640562304,
+      "stop_code": "27703"
+    },
+    {
+      "id": "_21",
+      "label": "Boždarevac - Voće",
+      "longitude": 20.4020271777,
+      "latitude": 44.5705976222,
+      "stop_code": "27693"
+    },
+    {
+      "id": "_22",
+      "label": "Barajevo AS",
+      "longitude": 20.4133623218,
+      "latitude": 44.5799487351,
+      "stop_code": "27656"
+    }
+  ]
+}

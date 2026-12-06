@@ -3,160 +3,186 @@
     {
       "id": "_1",
       "label": "Tašmajdan (park)",
-      "longitude": 20.4682214075284,
-      "latitude": 44.8097382681872
+      "longitude": 20.468026,
+      "latitude": 44.80956,
+      "stop_code": "20084"
     },
     {
       "id": "_2",
       "label": "Pravni fakultet",
-      "longitude": 20.4728884168429,
-      "latitude": 44.8064497728219
+      "longitude": 20.473268,
+      "latitude": 44.806329,
+      "stop_code": "20066"
     },
     {
       "id": "_3",
-      "label": "Vukov spomenik (Bulevar kralja Aleksandra)",
-      "longitude": 20.4787003419823,
-      "latitude": 44.8039870490846
+      "label": "Vukov spomenik (Bul.kralja Aleksa.)",
+      "longitude": 20.478766,
+      "latitude": 44.803998,
+      "stop_code": "20086"
     },
     {
       "id": "_4",
       "label": "GO Zvezdara",
-      "longitude": 20.4826770173225,
-      "latitude": 44.8023041305215
+      "longitude": 20.482786,
+      "latitude": 44.802306,
+      "stop_code": "20087"
     },
     {
       "id": "_5",
       "label": "Pijaca Đeram",
-      "longitude": 20.487277483137,
-      "latitude": 44.8003808736458
+      "longitude": 20.48739,
+      "latitude": 44.800401,
+      "stop_code": "20089"
     },
     {
       "id": "_6",
       "label": "Pop Stojanova",
-      "longitude": 20.4915655364201,
-      "latitude": 44.7985910404997
+      "longitude": 20.491679,
+      "latitude": 44.798609,
+      "stop_code": "20092"
     },
     {
       "id": "_7",
       "label": "Lion",
-      "longitude": 20.495472906767,
-      "latitude": 44.7969433658914
+      "longitude": 20.495523,
+      "latitude": 44.796983,
+      "stop_code": "20094"
     },
     {
       "id": "_8",
       "label": "Batutova",
-      "longitude": 20.499815055926,
-      "latitude": 44.7951411844009
+      "longitude": 20.499861,
+      "latitude": 44.795113,
+      "stop_code": "20096"
     },
     {
       "id": "_9",
       "label": "Pijaca Zvezdara",
-      "longitude": 20.5047073011366,
-      "latitude": 44.7930867763058
+      "longitude": 20.504926,
+      "latitude": 44.793029,
+      "stop_code": "20098"
     },
     {
       "id": "_10",
-      "label": "Dr Velizara Kosanovića",
-      "longitude": 20.5089844562786,
-      "latitude": 44.7924607823968
+      "label": "dr Velizara Kosanovića",
+      "longitude": 20.509039,
+      "latitude": 44.792503,
+      "stop_code": "20100"
     },
     {
       "id": "_11",
       "label": "Mite Ružića",
-      "longitude": 20.5136194698621,
-      "latitude": 44.7904394134507
+      "longitude": 20.5136410012,
+      "latitude": 44.7904603882,
+      "stop_code": "20102"
     },
     {
       "id": "_12",
       "label": "Koste Trifkovića",
-      "longitude": 20.5162784323904,
-      "latitude": 44.7886255365273
+      "longitude": 20.516323,
+      "latitude": 44.788606,
+      "stop_code": "20104"
     },
     {
       "id": "_13",
       "label": "Ustanička",
-      "longitude": 20.5176234559302,
-      "latitude": 44.7849197749785
+      "longitude": 20.517724,
+      "latitude": 44.784812,
+      "stop_code": "20106"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Ustanička",
-      "longitude": 20.5179804503104,
-      "latitude": 44.784537892735
+      "longitude": 20.518152,
+      "latitude": 44.784398,
+      "stop_code": "20107"
     },
     {
       "id": "_2",
       "label": "Koste Trifkovića",
-      "longitude": 20.5159594017901,
-      "latitude": 44.7893009589398
+      "longitude": 20.515827,
+      "latitude": 44.789333,
+      "stop_code": "20105"
     },
     {
       "id": "_3",
       "label": "Mite Ružića",
-      "longitude": 20.5127317422065,
-      "latitude": 44.791107016141
+      "longitude": 20.512692,
+      "latitude": 44.791076,
+      "stop_code": "20103"
     },
     {
       "id": "_4",
-      "label": "Dr Velizara Kosanovića",
-      "longitude": 20.5109171575512,
-      "latitude": 44.7919776567746
+      "label": "dr Velizara Kosanovića",
+      "longitude": 20.510842,
+      "latitude": 44.791955,
+      "stop_code": "20101"
     },
     {
       "id": "_5",
       "label": "Pijaca Zvezdara",
-      "longitude": 20.5047686392372,
-      "latitude": 44.7933048301686
+      "longitude": 20.504776,
+      "latitude": 44.793288,
+      "stop_code": "20099"
     },
     {
       "id": "_6",
       "label": "Batutova",
-      "longitude": 20.4981814692508,
-      "latitude": 44.7959274906804
+      "longitude": 20.498157,
+      "latitude": 44.795946,
+      "stop_code": "20097"
     },
     {
       "id": "_7",
       "label": "Lion",
-      "longitude": 20.4945406516858,
-      "latitude": 44.7974630380806
+      "longitude": 20.494589,
+      "latitude": 44.797476,
+      "stop_code": "20095"
     },
     {
       "id": "_8",
       "label": "Pop Stojanova",
-      "longitude": 20.489902533483,
-      "latitude": 44.7994098200475
+      "longitude": 20.489873,
+      "latitude": 44.799455,
+      "stop_code": "20093"
     },
     {
       "id": "_9",
       "label": "Pijaca Đeram",
-      "longitude": 20.4860837956229,
-      "latitude": 44.8010037029835
+      "longitude": 20.486153,
+      "latitude": 44.801002,
+      "stop_code": "20090"
     },
     {
       "id": "_10",
       "label": "GO Zvezdara",
-      "longitude": 20.4822394555881,
-      "latitude": 44.8026099416232
+      "longitude": 20.482237,
+      "latitude": 44.802629,
+      "stop_code": "20088"
     },
     {
       "id": "_11",
-      "label": "Vukov spomenik (Bulevar kralja Aleksandra)",
-      "longitude": 20.4777109725931,
-      "latitude": 44.804499331641
+      "label": "Vukov spomenik (Bul.kralja Aleksa.)",
+      "longitude": 20.477688,
+      "latitude": 44.80454,
+      "stop_code": "20108"
     },
     {
       "id": "_12",
       "label": "Pravni fakultet",
-      "longitude": 20.4709215420853,
-      "latitude": 44.8075440642306
+      "longitude": 20.470905,
+      "latitude": 44.807548,
+      "stop_code": "20109"
     },
     {
       "id": "_13",
       "label": "Tašmajdan (park)",
-      "longitude": 20.4682214075284,
-      "latitude": 44.8097382681872
+      "longitude": 20.468026,
+      "latitude": 44.80956,
+      "stop_code": "20084"
     }
   ]
 }

@@ -1,0 +1,244 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Lazarevac AS",
+      "longitude": 20.2644309822,
+      "latitude": 44.3791319545,
+      "stop_code": "27467"
+    },
+    {
+      "id": "_2",
+      "label": "Lazarevac (centar)",
+      "longitude": 20.2594119184,
+      "latitude": 44.380584447,
+      "stop_code": "27451"
+    },
+    {
+      "id": "_3",
+      "label": "Lazarevac - Ineks",
+      "longitude": 20.2493901914,
+      "latitude": 44.3848161824,
+      "stop_code": "27459"
+    },
+    {
+      "id": "_4",
+      "label": "Petka I",
+      "longitude": 20.2418147669,
+      "latitude": 44.3793915527,
+      "stop_code": "27542"
+    },
+    {
+      "id": "_5",
+      "label": "Petka - Dom",
+      "longitude": 20.2318513558,
+      "latitude": 44.3737762306,
+      "stop_code": "27536"
+    },
+    {
+      "id": "_6",
+      "label": "Petka II",
+      "longitude": 20.2191732165,
+      "latitude": 44.3702610162,
+      "stop_code": "27540"
+    },
+    {
+      "id": "_7",
+      "label": "Petka - Magistrala",
+      "longitude": 20.2131136644,
+      "latitude": 44.3693237497,
+      "stop_code": "27538"
+    },
+    {
+      "id": "_8",
+      "label": "Županjac I",
+      "longitude": 20.2028376715,
+      "latitude": 44.3428051855,
+      "stop_code": "27418"
+    },
+    {
+      "id": "_9",
+      "label": "Županjac II",
+      "longitude": 20.2122079301,
+      "latitude": 44.3369408157,
+      "stop_code": "27416"
+    },
+    {
+      "id": "_10",
+      "label": "Čibutkovica I",
+      "longitude": 20.2257256215,
+      "latitude": 44.3218024892,
+      "stop_code": "27556"
+    },
+    {
+      "id": "_11",
+      "label": "Čibutkovica II",
+      "longitude": 20.2412733,
+      "latitude": 44.312165,
+      "stop_code": "27614"
+    },
+    {
+      "id": "_12",
+      "label": "Čibutkovica III",
+      "longitude": 20.2568291656,
+      "latitude": 44.3049331781,
+      "stop_code": "27414"
+    },
+    {
+      "id": "_13",
+      "label": "Dudovica",
+      "longitude": 20.2640006574,
+      "latitude": 44.2970649695,
+      "stop_code": "27616"
+    },
+    {
+      "id": "_14",
+      "label": "Dudovica - A. kuće",
+      "longitude": 20.271428,
+      "latitude": 44.28717,
+      "stop_code": "27404"
+    },
+    {
+      "id": "_15",
+      "label": "Dudovica - P. kuće",
+      "longitude": 20.2797915378,
+      "latitude": 44.2859292481,
+      "stop_code": "27410"
+    },
+    {
+      "id": "_16",
+      "label": "Dudovica - Marinac",
+      "longitude": 20.287523,
+      "latitude": 44.276081,
+      "stop_code": "27408"
+    },
+    {
+      "id": "_17",
+      "label": "Dudovica - B. Velja",
+      "longitude": 20.283966,
+      "latitude": 44.271026,
+      "stop_code": "27406"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Dudovica - B. Velja",
+      "longitude": 20.2840131865,
+      "latitude": 44.2709773824,
+      "stop_code": "27407"
+    },
+    {
+      "id": "_2",
+      "label": "Dudovica - Marinac",
+      "longitude": 20.287686,
+      "latitude": 44.276085,
+      "stop_code": "27409"
+    },
+    {
+      "id": "_3",
+      "label": "Dudovica - P. kuće",
+      "longitude": 20.279861,
+      "latitude": 44.285981,
+      "stop_code": "27411"
+    },
+    {
+      "id": "_4",
+      "label": "Dudovica - A. kuće",
+      "longitude": 20.271098,
+      "latitude": 44.287245,
+      "stop_code": "27405"
+    },
+    {
+      "id": "_5",
+      "label": "Dudovica",
+      "longitude": 20.2639947055,
+      "latitude": 44.2967535217,
+      "stop_code": "27617"
+    },
+    {
+      "id": "_6",
+      "label": "Čibutkovica III",
+      "longitude": 20.2568794233,
+      "latitude": 44.3050618832,
+      "stop_code": "27415"
+    },
+    {
+      "id": "_7",
+      "label": "Čibutkovica II",
+      "longitude": 20.239905,
+      "latitude": 44.3133067,
+      "stop_code": "27615"
+    },
+    {
+      "id": "_8",
+      "label": "Čibutkovica I",
+      "longitude": 20.2258205139,
+      "latitude": 44.3219767002,
+      "stop_code": "27557"
+    },
+    {
+      "id": "_9",
+      "label": "Županjac II",
+      "longitude": 20.21284,
+      "latitude": 44.3365833,
+      "stop_code": "27417"
+    },
+    {
+      "id": "_10",
+      "label": "Županjac I",
+      "longitude": 20.2028486466,
+      "latitude": 44.3429348664,
+      "stop_code": "27419"
+    },
+    {
+      "id": "_11",
+      "label": "Petka - Magistrala",
+      "longitude": 20.2114757288,
+      "latitude": 44.3691308262,
+      "stop_code": "27539"
+    },
+    {
+      "id": "_12",
+      "label": "Petka II",
+      "longitude": 20.2197127344,
+      "latitude": 44.3702706774,
+      "stop_code": "27541"
+    },
+    {
+      "id": "_13",
+      "label": "Petka - Dom",
+      "longitude": 20.2321132209,
+      "latitude": 44.3737758928,
+      "stop_code": "27537"
+    },
+    {
+      "id": "_14",
+      "label": "Petka I",
+      "longitude": 20.2414608307,
+      "latitude": 44.3789223221,
+      "stop_code": "27543"
+    },
+    {
+      "id": "_15",
+      "label": "Lazarevac - Ineks",
+      "longitude": 20.249183727,
+      "latitude": 44.384583959,
+      "stop_code": "27460"
+    },
+    {
+      "id": "_16",
+      "label": "Lazarevac (centar)",
+      "longitude": 20.2594535951,
+      "latitude": 44.3803917215,
+      "stop_code": "27452"
+    },
+    {
+      "id": "_17",
+      "label": "Lazarevac AS",
+      "longitude": 20.2645948393,
+      "latitude": 44.3790981385,
+      "stop_code": "27468"
+    }
+  ]
+}

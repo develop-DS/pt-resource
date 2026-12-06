@@ -1,0 +1,559 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Blok 45",
+      "longitude": 20.3752183914,
+      "latitude": 44.7929770038,
+      "stop_code": "20782"
+    },
+    {
+      "id": "_2",
+      "label": "dr Ivana Ribara 1",
+      "longitude": 20.372936,
+      "latitude": 44.795891,
+      "stop_code": "20784"
+    },
+    {
+      "id": "_3",
+      "label": "dr Ivana Ribara",
+      "longitude": 20.372416,
+      "latitude": 44.79817,
+      "stop_code": "20771"
+    },
+    {
+      "id": "_4",
+      "label": "OŠ Branko Radičević",
+      "longitude": 20.375796,
+      "latitude": 44.799648,
+      "stop_code": "20786"
+    },
+    {
+      "id": "_5",
+      "label": "Nehruova",
+      "longitude": 20.380098,
+      "latitude": 44.801207,
+      "stop_code": "20788"
+    },
+    {
+      "id": "_6",
+      "label": "Gandijeva",
+      "longitude": 20.389043,
+      "latitude": 44.803392,
+      "stop_code": "20790"
+    },
+    {
+      "id": "_7",
+      "label": "Blok 70",
+      "longitude": 20.393984,
+      "latitude": 44.804023,
+      "stop_code": "20792"
+    },
+    {
+      "id": "_8",
+      "label": "Omladinskih brigada",
+      "longitude": 20.399407,
+      "latitude": 44.805499,
+      "stop_code": "22437"
+    },
+    {
+      "id": "_9",
+      "label": "Tehnička škola Novi Beograd",
+      "longitude": 20.399754,
+      "latitude": 44.808918,
+      "stop_code": "20796"
+    },
+    {
+      "id": "_10",
+      "label": "Erport siti",
+      "longitude": 20.402188,
+      "latitude": 44.811823,
+      "stop_code": "20798"
+    },
+    {
+      "id": "_11",
+      "label": "Milutina Milankovića",
+      "longitude": 20.406199,
+      "latitude": 44.816202,
+      "stop_code": "20800"
+    },
+    {
+      "id": "_12",
+      "label": "Bulevar Zorana Đinđića",
+      "longitude": 20.409812,
+      "latitude": 44.820241,
+      "stop_code": "20401"
+    },
+    {
+      "id": "_13",
+      "label": "GO Novi Beograd",
+      "longitude": 20.414413,
+      "latitude": 44.823534,
+      "stop_code": "20370"
+    },
+    {
+      "id": "_14",
+      "label": "Blok 30",
+      "longitude": 20.418648,
+      "latitude": 44.821644,
+      "stop_code": "20369"
+    },
+    {
+      "id": "_15",
+      "label": "Španskih boraca",
+      "longitude": 20.423252,
+      "latitude": 44.81956,
+      "stop_code": "20367"
+    },
+    {
+      "id": "_16",
+      "label": "Palata Srbija",
+      "longitude": 20.428828,
+      "latitude": 44.817054,
+      "stop_code": "20365"
+    },
+    {
+      "id": "_17",
+      "label": "Šest kaplara",
+      "longitude": 20.435501,
+      "latitude": 44.814477,
+      "stop_code": "20363"
+    },
+    {
+      "id": "_18",
+      "label": "Brankov most",
+      "longitude": 20.452724,
+      "latitude": 44.815007,
+      "stop_code": "20298"
+    },
+    {
+      "id": "_19",
+      "label": "Zeleni venac",
+      "longitude": 20.456928,
+      "latitude": 44.814294,
+      "stop_code": "20360"
+    },
+    {
+      "id": "_20",
+      "label": "Dom omladine",
+      "longitude": 20.462485,
+      "latitude": 44.815415,
+      "stop_code": "20358"
+    },
+    {
+      "id": "_21",
+      "label": "Džordža Vašingtona",
+      "longitude": 20.470027,
+      "latitude": 44.816815,
+      "stop_code": "20356"
+    },
+    {
+      "id": "_22",
+      "label": "Cvijićeva",
+      "longitude": 20.47775,
+      "latitude": 44.817132,
+      "stop_code": "20354"
+    },
+    {
+      "id": "_23",
+      "label": "Centar za kulturu Vlada Divljan",
+      "longitude": 20.4831829399,
+      "latitude": 44.8174014569,
+      "stop_code": "20351"
+    },
+    {
+      "id": "_24",
+      "label": "Pančevački most",
+      "longitude": 20.488524,
+      "latitude": 44.817869,
+      "stop_code": "20349"
+    },
+    {
+      "id": "_25",
+      "label": "MZ Krnjača",
+      "longitude": 20.494057,
+      "latitude": 44.837731,
+      "stop_code": "20769"
+    },
+    {
+      "id": "_26",
+      "label": "Blok Branko Momirov",
+      "longitude": 20.490967,
+      "latitude": 44.841412,
+      "stop_code": "20768"
+    },
+    {
+      "id": "_27",
+      "label": "Partizanski blok",
+      "longitude": 20.48826,
+      "latitude": 44.84642,
+      "stop_code": "20766"
+    },
+    {
+      "id": "_28",
+      "label": "Blok Sutjeska",
+      "longitude": 20.486353,
+      "latitude": 44.849473,
+      "stop_code": "20764"
+    },
+    {
+      "id": "_29",
+      "label": "Pirotsko naselje",
+      "longitude": 20.483606,
+      "latitude": 44.853642,
+      "stop_code": "21260"
+    },
+    {
+      "id": "_30",
+      "label": "Pakračka",
+      "longitude": 20.480354,
+      "latitude": 44.858503,
+      "stop_code": "21258"
+    },
+    {
+      "id": "_31",
+      "label": "Sebeš suvi",
+      "longitude": 20.47812,
+      "latitude": 44.86185,
+      "stop_code": "21256"
+    },
+    {
+      "id": "_32",
+      "label": "Sebeška reka",
+      "longitude": 20.473747,
+      "latitude": 44.868384,
+      "stop_code": "21254"
+    },
+    {
+      "id": "_33",
+      "label": "Sebeš mokri",
+      "longitude": 20.4713382479,
+      "latitude": 44.8720167765,
+      "stop_code": "21252"
+    },
+    {
+      "id": "_34",
+      "label": "Borča raskršće",
+      "longitude": 20.465847,
+      "latitude": 44.878048,
+      "stop_code": "21932"
+    },
+    {
+      "id": "_35",
+      "label": "Valjevskog odreda",
+      "longitude": 20.462029,
+      "latitude": 44.875599,
+      "stop_code": "21248"
+    },
+    {
+      "id": "_36",
+      "label": "Milana Ajvaza",
+      "longitude": 20.4595698287,
+      "latitude": 44.8771892302,
+      "stop_code": "21246"
+    },
+    {
+      "id": "_37",
+      "label": "Mihajla Šolohova",
+      "longitude": 20.4569731607,
+      "latitude": 44.8788281524,
+      "stop_code": "21244"
+    },
+    {
+      "id": "_38",
+      "label": "Kombinatova",
+      "longitude": 20.452099,
+      "latitude": 44.880079,
+      "stop_code": "21242"
+    },
+    {
+      "id": "_39",
+      "label": "Bele Bartoka",
+      "longitude": 20.4514730877,
+      "latitude": 44.8771552913,
+      "stop_code": "21240"
+    },
+    {
+      "id": "_40",
+      "label": "Borča 3",
+      "longitude": 20.448193,
+      "latitude": 44.874549,
+      "stop_code": "21237"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Borča 3",
+      "longitude": 20.448193,
+      "latitude": 44.874549,
+      "stop_code": "21237"
+    },
+    {
+      "id": "_2",
+      "label": "Bele Bartoka",
+      "longitude": 20.451787,
+      "latitude": 44.877723,
+      "stop_code": "21239"
+    },
+    {
+      "id": "_3",
+      "label": "Kombinatova",
+      "longitude": 20.452883,
+      "latitude": 44.880657,
+      "stop_code": "21241"
+    },
+    {
+      "id": "_4",
+      "label": "Mihajla Šolohova",
+      "longitude": 20.456474,
+      "latitude": 44.879036,
+      "stop_code": "21243"
+    },
+    {
+      "id": "_5",
+      "label": "Milana Ajvaza",
+      "longitude": 20.459124,
+      "latitude": 44.877358,
+      "stop_code": "21245"
+    },
+    {
+      "id": "_6",
+      "label": "Valjevskog odreda",
+      "longitude": 20.462956,
+      "latitude": 44.875499,
+      "stop_code": "21247"
+    },
+    {
+      "id": "_7",
+      "label": "Borča raskršće",
+      "longitude": 20.467574,
+      "latitude": 44.877155,
+      "stop_code": "21249"
+    },
+    {
+      "id": "_8",
+      "label": "Sebeš mokri",
+      "longitude": 20.470574,
+      "latitude": 44.872648,
+      "stop_code": "21251"
+    },
+    {
+      "id": "_9",
+      "label": "Sebeška reka",
+      "longitude": 20.473657,
+      "latitude": 44.868053,
+      "stop_code": "21253"
+    },
+    {
+      "id": "_10",
+      "label": "Sebeš suvi",
+      "longitude": 20.478654,
+      "latitude": 44.86059,
+      "stop_code": "21255"
+    },
+    {
+      "id": "_11",
+      "label": "Pakračka",
+      "longitude": 20.4808235098,
+      "latitude": 44.8573815414,
+      "stop_code": "21257"
+    },
+    {
+      "id": "_12",
+      "label": "Pirotsko naselje",
+      "longitude": 20.484113,
+      "latitude": 44.852394,
+      "stop_code": "21259"
+    },
+    {
+      "id": "_13",
+      "label": "Blok Sutjeska",
+      "longitude": 20.486756,
+      "latitude": 44.848414,
+      "stop_code": "21906"
+    },
+    {
+      "id": "_14",
+      "label": "Partizanski blok",
+      "longitude": 20.48823,
+      "latitude": 44.845902,
+      "stop_code": "20765"
+    },
+    {
+      "id": "_15",
+      "label": "Blok Branko Momirov",
+      "longitude": 20.490842,
+      "latitude": 44.841051,
+      "stop_code": "20767"
+    },
+    {
+      "id": "_16",
+      "label": "Pančevački most",
+      "longitude": 20.4879717325,
+      "latitude": 44.818095383,
+      "stop_code": "20348"
+    },
+    {
+      "id": "_17",
+      "label": "Centar za kulturu Vlada Divljan",
+      "longitude": 20.484466,
+      "latitude": 44.817683,
+      "stop_code": "20350"
+    },
+    {
+      "id": "_18",
+      "label": "Jovana Avakumovića",
+      "longitude": 20.479479,
+      "latitude": 44.817352,
+      "stop_code": "20352"
+    },
+    {
+      "id": "_19",
+      "label": "Cvijićeva",
+      "longitude": 20.475888,
+      "latitude": 44.817189,
+      "stop_code": "20353"
+    },
+    {
+      "id": "_20",
+      "label": "Džordža Vašingtona",
+      "longitude": 20.4698412816,
+      "latitude": 44.8169444932,
+      "stop_code": "20355"
+    },
+    {
+      "id": "_21",
+      "label": "Trg Republike",
+      "longitude": 20.4618063,
+      "latitude": 44.8166709,
+      "stop_code": "20546"
+    },
+    {
+      "id": "_22",
+      "label": "Zeleni venac",
+      "longitude": 20.4569,
+      "latitude": 44.814505,
+      "stop_code": "20359"
+    },
+    {
+      "id": "_23",
+      "label": "Brankov most",
+      "longitude": 20.452052,
+      "latitude": 44.815175,
+      "stop_code": "20361"
+    },
+    {
+      "id": "_24",
+      "label": "Šest kaplara",
+      "longitude": 20.433457,
+      "latitude": 44.815298,
+      "stop_code": "20362"
+    },
+    {
+      "id": "_25",
+      "label": "Palata Srbija",
+      "longitude": 20.429616,
+      "latitude": 44.81698,
+      "stop_code": "20364"
+    },
+    {
+      "id": "_26",
+      "label": "Španskih boraca",
+      "longitude": 20.42338,
+      "latitude": 44.819782,
+      "stop_code": "20366"
+    },
+    {
+      "id": "_27",
+      "label": "Blok 30",
+      "longitude": 20.416509,
+      "latitude": 44.822872,
+      "stop_code": "20368"
+    },
+    {
+      "id": "_28",
+      "label": "GO Novi Beograd",
+      "longitude": 20.41188,
+      "latitude": 44.822976,
+      "stop_code": "20404"
+    },
+    {
+      "id": "_29",
+      "label": "Bulevar Zorana Đinđića",
+      "longitude": 20.40934,
+      "latitude": 44.820162,
+      "stop_code": "20402"
+    },
+    {
+      "id": "_30",
+      "label": "Milutina Milankovića",
+      "longitude": 20.405615,
+      "latitude": 44.81604,
+      "stop_code": "20801"
+    },
+    {
+      "id": "_31",
+      "label": "Erport siti",
+      "longitude": 20.401154,
+      "latitude": 44.811133,
+      "stop_code": "20799"
+    },
+    {
+      "id": "_32",
+      "label": "Tehnička škola Novi Beograd",
+      "longitude": 20.3990918736,
+      "latitude": 44.8081264807,
+      "stop_code": "20797"
+    },
+    {
+      "id": "_33",
+      "label": "Omladinskih brigada",
+      "longitude": 20.398118,
+      "latitude": 44.804667,
+      "stop_code": "20795"
+    },
+    {
+      "id": "_34",
+      "label": "Blok 70",
+      "longitude": 20.393624,
+      "latitude": 44.804362,
+      "stop_code": "20793"
+    },
+    {
+      "id": "_35",
+      "label": "Gandijeva",
+      "longitude": 20.386696,
+      "latitude": 44.803309,
+      "stop_code": "20791"
+    },
+    {
+      "id": "_36",
+      "label": "Nehruova",
+      "longitude": 20.379705,
+      "latitude": 44.801471,
+      "stop_code": "20789"
+    },
+    {
+      "id": "_37",
+      "label": "OŠ Branko Radičević",
+      "longitude": 20.374944,
+      "latitude": 44.799709,
+      "stop_code": "20787"
+    },
+    {
+      "id": "_38",
+      "label": "dr Ivana Ribara 1",
+      "longitude": 20.372057,
+      "latitude": 44.796667,
+      "stop_code": "20785"
+    },
+    {
+      "id": "_39",
+      "label": "Blok 45",
+      "longitude": 20.37508,
+      "latitude": 44.792811,
+      "stop_code": "20783"
+    }
+  ]
+}

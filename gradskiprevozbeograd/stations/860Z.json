@@ -1,0 +1,440 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Duboko",
+      "longitude": 20.288214,
+      "latitude": 44.6635,
+      "stop_code": "29016"
+    },
+    {
+      "id": "_2",
+      "label": "Naselje Samar",
+      "longitude": 20.2945687558,
+      "latitude": 44.6527261919,
+      "stop_code": "27042"
+    },
+    {
+      "id": "_3",
+      "label": "Mala Moštanica (brdo)",
+      "longitude": 20.29408,
+      "latitude": 44.64817,
+      "stop_code": "29149"
+    },
+    {
+      "id": "_4",
+      "label": "Kraljevića Marka",
+      "longitude": 20.2934070903,
+      "latitude": 44.644196431,
+      "stop_code": "28144"
+    },
+    {
+      "id": "_5",
+      "label": "13. oktobra",
+      "longitude": 20.295951,
+      "latitude": 44.639306,
+      "stop_code": "29514"
+    },
+    {
+      "id": "_6",
+      "label": "OŠ 14.oktobra",
+      "longitude": 20.3026,
+      "latitude": 44.63797,
+      "stop_code": "29516"
+    },
+    {
+      "id": "_7",
+      "label": "Mala Moštanica - okretnica",
+      "longitude": 20.3085155049,
+      "latitude": 44.6378114115,
+      "stop_code": "29039"
+    },
+    {
+      "id": "_8",
+      "label": "Igralište",
+      "longitude": 20.3034480227,
+      "latitude": 44.6362757861,
+      "stop_code": "28943"
+    },
+    {
+      "id": "_9",
+      "label": "Put uz brdo",
+      "longitude": 20.2967317,
+      "latitude": 44.6347683,
+      "stop_code": "29128"
+    },
+    {
+      "id": "_10",
+      "label": "Dragiše Stojadinovića",
+      "longitude": 20.285762,
+      "latitude": 44.633606,
+      "stop_code": "29011"
+    },
+    {
+      "id": "_11",
+      "label": "Karaula",
+      "longitude": 20.2783324344,
+      "latitude": 44.6337557869,
+      "stop_code": "28981"
+    },
+    {
+      "id": "_12",
+      "label": "Put za groblje",
+      "longitude": 20.2709840233,
+      "latitude": 44.6381550795,
+      "stop_code": "29126"
+    },
+    {
+      "id": "_13",
+      "label": "Trafo",
+      "longitude": 20.2659867,
+      "latitude": 44.642115,
+      "stop_code": "29221"
+    },
+    {
+      "id": "_14",
+      "label": "Vojska",
+      "longitude": 20.2634631687,
+      "latitude": 44.6471297706,
+      "stop_code": "28827"
+    },
+    {
+      "id": "_15",
+      "label": "Barič (rampa)",
+      "longitude": 20.260879,
+      "latitude": 44.651614,
+      "stop_code": "28804"
+    },
+    {
+      "id": "_16",
+      "label": "Barič - Kolonija",
+      "longitude": 20.2476767,
+      "latitude": 44.6511283,
+      "stop_code": "28765"
+    },
+    {
+      "id": "_17",
+      "label": "Barič - Izlaz",
+      "longitude": 20.2348513411,
+      "latitude": 44.6499098632,
+      "stop_code": "28761"
+    },
+    {
+      "id": "_18",
+      "label": "Mislođin r",
+      "longitude": 20.2242826675,
+      "latitude": 44.651623127,
+      "stop_code": "29064"
+    },
+    {
+      "id": "_19",
+      "label": "Vašarište",
+      "longitude": 20.20746,
+      "latitude": 44.65311,
+      "stop_code": "28766"
+    },
+    {
+      "id": "_20",
+      "label": "Stara banja",
+      "longitude": 20.2024516,
+      "latitude": 44.6513596,
+      "stop_code": "28770"
+    },
+    {
+      "id": "_21",
+      "label": "Crkva",
+      "longitude": 20.19749,
+      "latitude": 44.64886,
+      "stop_code": "28772"
+    },
+    {
+      "id": "_22",
+      "label": "Bora Kečić",
+      "longitude": 20.194998,
+      "latitude": 44.651192,
+      "stop_code": "28779"
+    },
+    {
+      "id": "_23",
+      "label": "Gimnazija",
+      "longitude": 20.1995929154,
+      "latitude": 44.6525556895,
+      "stop_code": "28854"
+    },
+    {
+      "id": "_24",
+      "label": "Biblioteka",
+      "longitude": 20.2036192472,
+      "latitude": 44.6543306434,
+      "stop_code": "28972"
+    },
+    {
+      "id": "_25",
+      "label": "O.Š. Posavski partizani",
+      "longitude": 20.203878,
+      "latitude": 44.662346,
+      "stop_code": "29106"
+    },
+    {
+      "id": "_26",
+      "label": "Zabrežje - Rasadnik",
+      "longitude": 20.203352,
+      "latitude": 44.668557,
+      "stop_code": "29136"
+    },
+    {
+      "id": "_27",
+      "label": "Zabrežje - Asfaltna baza",
+      "longitude": 20.2027770755,
+      "latitude": 44.6752726537,
+      "stop_code": "28738"
+    },
+    {
+      "id": "_28",
+      "label": "Zabrežje - Bora Marković",
+      "longitude": 20.2024967,
+      "latitude": 44.678785,
+      "stop_code": "28780"
+    },
+    {
+      "id": "_29",
+      "label": "Zabrežje - pošta",
+      "longitude": 20.2021467,
+      "latitude": 44.682675,
+      "stop_code": "28926"
+    },
+    {
+      "id": "_30",
+      "label": "Zabrežje - Rajina prodavnica",
+      "longitude": 20.210251589,
+      "latitude": 44.6828234846,
+      "stop_code": "29132"
+    },
+    {
+      "id": "_31",
+      "label": "Zabrežje - okretnica",
+      "longitude": 20.2180572154,
+      "latitude": 44.6817295482,
+      "stop_code": "28924"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Zabrežje - okretnica",
+      "longitude": 20.2180276,
+      "latitude": 44.6818081,
+      "stop_code": "28925"
+    },
+    {
+      "id": "_2",
+      "label": "Zabrežje - Rajina prodavnica",
+      "longitude": 20.2101952626,
+      "latitude": 44.6828816505,
+      "stop_code": "29133"
+    },
+    {
+      "id": "_3",
+      "label": "Zabrežje - pošta",
+      "longitude": 20.2020967,
+      "latitude": 44.6827283,
+      "stop_code": "28927"
+    },
+    {
+      "id": "_4",
+      "label": "Zabrežje - Bora Marković",
+      "longitude": 20.2024175748,
+      "latitude": 44.6788851285,
+      "stop_code": "28781"
+    },
+    {
+      "id": "_5",
+      "label": "Zabrežje - Asfaltna baza",
+      "longitude": 20.202678892,
+      "latitude": 44.6753170509,
+      "stop_code": "28739"
+    },
+    {
+      "id": "_6",
+      "label": "Zabrežje - Rasadnik",
+      "longitude": 20.2032468687,
+      "latitude": 44.6682959076,
+      "stop_code": "29137"
+    },
+    {
+      "id": "_7",
+      "label": "O.Š. Posavski partizani",
+      "longitude": 20.203675,
+      "latitude": 44.662793,
+      "stop_code": "29107"
+    },
+    {
+      "id": "_8",
+      "label": "Vuka Karadžića",
+      "longitude": 20.2038939067,
+      "latitude": 44.6573345856,
+      "stop_code": "29248"
+    },
+    {
+      "id": "_9",
+      "label": "GO Obrenovac",
+      "longitude": 20.2002691546,
+      "latitude": 44.654986426,
+      "stop_code": "28867"
+    },
+    {
+      "id": "_10",
+      "label": "OŠ - J.J. Zmaj",
+      "longitude": 20.1936383,
+      "latitude": 44.6516883,
+      "stop_code": "28939"
+    },
+    {
+      "id": "_11",
+      "label": "Crkva",
+      "longitude": 20.19802,
+      "latitude": 44.64899,
+      "stop_code": "28775"
+    },
+    {
+      "id": "_12",
+      "label": "Stara banja",
+      "longitude": 20.2034626822,
+      "latitude": 44.652179046,
+      "stop_code": "28771"
+    },
+    {
+      "id": "_13",
+      "label": "Vašarište",
+      "longitude": 20.20846,
+      "latitude": 44.65271,
+      "stop_code": "28767"
+    },
+    {
+      "id": "_14",
+      "label": "Mislođin - r",
+      "longitude": 20.2250640625,
+      "latitude": 44.6513275923,
+      "stop_code": "29062"
+    },
+    {
+      "id": "_15",
+      "label": "Barič - Izlaz",
+      "longitude": 20.2355276822,
+      "latitude": 44.6499143112,
+      "stop_code": "28760"
+    },
+    {
+      "id": "_16",
+      "label": "Barič - Kolonija",
+      "longitude": 20.2476490288,
+      "latitude": 44.6510582647,
+      "stop_code": "28764"
+    },
+    {
+      "id": "_17",
+      "label": "Barič - Rampa",
+      "longitude": 20.2600094,
+      "latitude": 44.6522668,
+      "stop_code": "28768"
+    },
+    {
+      "id": "_18",
+      "label": "Vojska",
+      "longitude": 20.2634996503,
+      "latitude": 44.6467496603,
+      "stop_code": "28826"
+    },
+    {
+      "id": "_19",
+      "label": "Trafo",
+      "longitude": 20.2658351552,
+      "latitude": 44.642115,
+      "stop_code": "29220"
+    },
+    {
+      "id": "_20",
+      "label": "Put za groblje",
+      "longitude": 20.2711364883,
+      "latitude": 44.6379271896,
+      "stop_code": "29125"
+    },
+    {
+      "id": "_21",
+      "label": "Karaula",
+      "longitude": 20.279060111,
+      "latitude": 44.6334867651,
+      "stop_code": "28980"
+    },
+    {
+      "id": "_22",
+      "label": "Dragiše Stojadinovića",
+      "longitude": 20.284451,
+      "latitude": 44.633463,
+      "stop_code": "29014"
+    },
+    {
+      "id": "_23",
+      "label": "Put uz brdo",
+      "longitude": 20.2976748338,
+      "latitude": 44.6348622836,
+      "stop_code": "29127"
+    },
+    {
+      "id": "_24",
+      "label": "Igralište",
+      "longitude": 20.3036627061,
+      "latitude": 44.63623629,
+      "stop_code": "28941"
+    },
+    {
+      "id": "_25",
+      "label": "Mala Moštanica - okretnica",
+      "longitude": 20.3087767,
+      "latitude": 44.637875,
+      "stop_code": "29038"
+    },
+    {
+      "id": "_26",
+      "label": "OŠ 14.oktobra",
+      "longitude": 20.30249,
+      "latitude": 44.63808,
+      "stop_code": "29540"
+    },
+    {
+      "id": "_27",
+      "label": "13. oktobra",
+      "longitude": 20.295839,
+      "latitude": 44.639443,
+      "stop_code": "29515"
+    },
+    {
+      "id": "_28",
+      "label": "Kraljevića Marka",
+      "longitude": 20.2934489658,
+      "latitude": 44.6442313647,
+      "stop_code": "29681"
+    },
+    {
+      "id": "_29",
+      "label": "Mala Moštanica (brdo)",
+      "longitude": 20.294049038,
+      "latitude": 44.6479893957,
+      "stop_code": "29150"
+    },
+    {
+      "id": "_30",
+      "label": "Naselje Samar",
+      "longitude": 20.2946342712,
+      "latitude": 44.6531867127,
+      "stop_code": "27041"
+    },
+    {
+      "id": "_31",
+      "label": "Duboko",
+      "longitude": 20.2885023221,
+      "latitude": 44.6636083152,
+      "stop_code": "29015"
+    }
+  ]
+}

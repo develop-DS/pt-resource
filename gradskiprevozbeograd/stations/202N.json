@@ -2,401 +2,467 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Trg republike",
-      "longitude": 20.4617425740777,
-      "latitude": 44.8166646919616
+      "label": "Trg Republike",
+      "longitude": 20.4620694,
+      "latitude": 44.8166485,
+      "stop_code": "20603"
     },
     {
       "id": "_2",
       "label": "Pionirski park",
-      "longitude": 20.4651200189327,
-      "latitude": 44.8109999868147
+      "longitude": 20.465131,
+      "latitude": 44.810936,
+      "stop_code": "20703"
     },
     {
       "id": "_3",
       "label": "Resavska",
-      "longitude": 20.4681162674703,
-      "latitude": 44.8090700158441
+      "longitude": 20.468167,
+      "latitude": 44.809038,
+      "stop_code": "20534"
     },
     {
       "id": "_4",
       "label": "Pravni fakultet",
-      "longitude": 20.4719754000281,
-      "latitude": 44.8067605591121
+      "longitude": 20.472104,
+      "latitude": 44.806724,
+      "stop_code": "20582"
     },
     {
       "id": "_5",
       "label": "Tehnički fakulteti",
-      "longitude": 20.475579409314,
-      "latitude": 44.805232765126
+      "longitude": 20.475601,
+      "latitude": 44.805251,
+      "stop_code": "20584"
     },
     {
       "id": "_6",
       "label": "Vukov spomenik",
-      "longitude": 20.4783354886266,
-      "latitude": 44.8054847139866
+      "longitude": 20.478398,
+      "latitude": 44.805572,
+      "stop_code": "20064"
     },
     {
       "id": "_7",
       "label": "Dalmatinska",
-      "longitude": 20.4802461581991,
-      "latitude": 44.8066957208867
+      "longitude": 20.480231,
+      "latitude": 44.806754,
+      "stop_code": "20553"
     },
     {
       "id": "_8",
       "label": "Novo groblje",
-      "longitude": 20.4866497871415,
-      "latitude": 44.8107779308082
+      "longitude": 20.486763,
+      "latitude": 44.810889,
+      "stop_code": "20080"
     },
     {
       "id": "_9",
       "label": "Vatrogasna komanda",
-      "longitude": 20.4889041974732,
-      "latitude": 44.8126202954361
+      "longitude": 20.489438,
+      "latitude": 44.813133,
+      "stop_code": "20078"
     },
     {
       "id": "_10",
       "label": "Omladinski stadion",
-      "longitude": 20.4912152864622,
-      "latitude": 44.8146482563707
+      "longitude": 20.490999,
+      "latitude": 44.814525,
+      "stop_code": "20076"
     },
     {
       "id": "_11",
       "label": "Vuka Vrčevića",
-      "longitude": 20.4954830533882,
-      "latitude": 44.8176369359186
+      "longitude": 20.49554,
+      "latitude": 44.817657,
+      "stop_code": "20347"
     },
     {
       "id": "_12",
       "label": "Vojvode Micka Krstića",
-      "longitude": 20.5028801587146,
-      "latitude": 44.8175972135596
+      "longitude": 20.503026,
+      "latitude": 44.817569,
+      "stop_code": "20655"
     },
     {
       "id": "_13",
       "label": "Diljska",
-      "longitude": 20.5109615243617,
-      "latitude": 44.8173799386268
+      "longitude": 20.51104,
+      "latitude": 44.817363,
+      "stop_code": "20657"
     },
     {
       "id": "_14",
       "label": "Put za Adu Huju",
-      "longitude": 20.5142866250105,
-      "latitude": 44.8174120537577
+      "longitude": 20.514346,
+      "latitude": 44.817446,
+      "stop_code": "20659"
     },
     {
       "id": "_15",
       "label": "Mirijevski bulevar",
-      "longitude": 20.5196727797822,
-      "latitude": 44.8174347142419
+      "longitude": 20.519712,
+      "latitude": 44.817426,
+      "stop_code": "20661"
     },
     {
       "id": "_16",
       "label": "Rospi ćuprija",
-      "longitude": 20.5230954184101,
-      "latitude": 44.8176001737516
+      "longitude": 20.523106,
+      "latitude": 44.817594,
+      "stop_code": "21399"
     },
     {
       "id": "_17",
       "label": "Trudbenička",
-      "longitude": 20.5284316669652,
-      "latitude": 44.8156711182624
+      "longitude": 20.528479,
+      "latitude": 44.815691,
+      "stop_code": "21401"
     },
     {
       "id": "_18",
       "label": "Višnjička banja",
-      "longitude": 20.5326527621815,
-      "latitude": 44.8155893811077
+      "longitude": 20.532674859,
+      "latitude": 44.8156144356,
+      "stop_code": "21403"
     },
     {
       "id": "_19",
       "label": "Toplana",
-      "longitude": 20.5371520280417,
-      "latitude": 44.8145510604222
+      "longitude": 20.537339,
+      "latitude": 44.814501,
+      "stop_code": "21405"
     },
     {
       "id": "_20",
       "label": "Novo naselje",
-      "longitude": 20.5418996400027,
-      "latitude": 44.8134235579533
+      "longitude": 20.5416174883,
+      "latitude": 44.8135715817,
+      "stop_code": "21046"
     },
     {
       "id": "_21",
       "label": "Lešće",
-      "longitude": 20.543774803355,
-      "latitude": 44.8116257178208
+      "longitude": 20.5438037172,
+      "latitude": 44.8116281899,
+      "stop_code": "21407"
     },
     {
       "id": "_22",
       "label": "Lešće (ulaz)",
-      "longitude": 20.5476882464974,
-      "latitude": 44.8100950782368
+      "longitude": 20.547869,
+      "latitude": 44.810015,
+      "stop_code": "21409"
     },
     {
       "id": "_23",
       "label": "Srpska kruna",
-      "longitude": 20.5527136277702,
-      "latitude": 44.8076236888704
+      "longitude": 20.552722,
+      "latitude": 44.807674,
+      "stop_code": "22162"
     },
     {
       "id": "_24",
       "label": "Slanci (ulaz)",
-      "longitude": 20.5568410884744,
-      "latitude": 44.8064751480484
+      "longitude": 20.556932,
+      "latitude": 44.806471,
+      "stop_code": "21412"
     },
     {
       "id": "_25",
       "label": "Pekara",
-      "longitude": 20.5619762773375,
-      "latitude": 44.8071248121234
+      "longitude": 20.562081,
+      "latitude": 44.807086,
+      "stop_code": "22189"
     },
     {
       "id": "_26",
       "label": "Izvorska",
-      "longitude": 20.5660921594016,
-      "latitude": 44.8075004137522
+      "longitude": 20.566132,
+      "latitude": 44.807557,
+      "stop_code": "21414"
     },
     {
       "id": "_27",
       "label": "Slanci (škola)",
-      "longitude": 20.5706768358336,
-      "latitude": 44.808084609085
+      "longitude": 20.570742,
+      "latitude": 44.808138,
+      "stop_code": "21416"
     },
     {
       "id": "_28",
       "label": "Veterinarska stanica",
-      "longitude": 20.5769197627914,
-      "latitude": 44.8090833172081
+      "longitude": 20.577086,
+      "latitude": 44.809116,
+      "stop_code": "21418"
     },
     {
       "id": "_29",
       "label": "Veliko selo (ulaz)",
-      "longitude": 20.5857183841195,
-      "latitude": 44.8066423058699
+      "longitude": 20.585821,
+      "latitude": 44.806629,
+      "stop_code": "22852"
     },
     {
       "id": "_30",
       "label": "Teslina",
-      "longitude": 20.5889697825987,
-      "latitude": 44.8062886005772
+      "longitude": 20.589074,
+      "latitude": 44.806391,
+      "stop_code": "21420"
     },
     {
       "id": "_31",
       "label": "Omladinska",
-      "longitude": 20.5917696405139,
-      "latitude": 44.8079472952847
+      "longitude": 20.5917546865,
+      "latitude": 44.807967938,
+      "stop_code": "21422"
     },
     {
       "id": "_32",
-      "label": "MZ Veliko selo",
-      "longitude": 20.5977609953146,
-      "latitude": 44.8106430813571
+      "label": "MZ Veliko Selo",
+      "longitude": 20.597842,
+      "latitude": 44.810709,
+      "stop_code": "21424"
     },
     {
       "id": "_33",
       "label": "Veliko selo",
-      "longitude": 20.6014119694876,
-      "latitude": 44.8121479222327
+      "longitude": 20.601504,
+      "latitude": 44.81219,
+      "stop_code": "21426"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Veliko selo",
-      "longitude": 20.6014119694876,
-      "latitude": 44.8121479222327
+      "longitude": 20.601504,
+      "latitude": 44.81219,
+      "stop_code": "21426"
     },
     {
       "id": "_2",
-      "label": "MZ Veliko selo",
-      "longitude": 20.5976642679365,
-      "latitude": 44.8107363378818
+      "label": "MZ Veliko Selo",
+      "longitude": 20.597633,
+      "latitude": 44.810714,
+      "stop_code": "21425"
     },
     {
       "id": "_3",
       "label": "Omladinska",
-      "longitude": 20.5915597644968,
-      "latitude": 44.8079501493706
+      "longitude": 20.591626,
+      "latitude": 44.808005,
+      "stop_code": "21423"
     },
     {
       "id": "_4",
       "label": "Teslina",
-      "longitude": 20.5888326980378,
-      "latitude": 44.8063673060808
+      "longitude": 20.5888418168,
+      "latitude": 44.8063685075,
+      "stop_code": "21421"
     },
     {
       "id": "_5",
       "label": "Veliko selo (ulaz)",
-      "longitude": 20.5854662539423,
-      "latitude": 44.8068987832763
+      "longitude": 20.58542,
+      "latitude": 44.8069,
+      "stop_code": "22853"
     },
     {
       "id": "_6",
       "label": "Veterinarska stanica",
-      "longitude": 20.5767145070532,
-      "latitude": 44.8091455579243
+      "longitude": 20.576723,
+      "latitude": 44.80913,
+      "stop_code": "21419"
     },
     {
       "id": "_7",
       "label": "Slanci (škola)",
-      "longitude": 20.570257014857,
-      "latitude": 44.8080992386159
+      "longitude": 20.570217,
+      "latitude": 44.808059,
+      "stop_code": "21417"
     },
     {
       "id": "_8",
       "label": "Izvorska",
-      "longitude": 20.5665226350617,
-      "latitude": 44.8077522259024
+      "longitude": 20.566554,
+      "latitude": 44.80774,
+      "stop_code": "21415"
     },
     {
       "id": "_9",
       "label": "Pekara",
-      "longitude": 20.5618512132358,
-      "latitude": 44.8072809270465
+      "longitude": 20.561838,
+      "latitude": 44.807238,
+      "stop_code": "22190"
     },
     {
       "id": "_10",
       "label": "Slanci (ulaz)",
-      "longitude": 20.5564552530836,
-      "latitude": 44.8067011399956
+      "longitude": 20.556524,
+      "latitude": 44.806715,
+      "stop_code": "21413"
     },
     {
       "id": "_11",
       "label": "Srpska kruna",
-      "longitude": 20.5522115713866,
-      "latitude": 44.8078107228102
+      "longitude": 20.5522498883,
+      "latitude": 44.8077935337,
+      "stop_code": "22163"
     },
     {
       "id": "_12",
       "label": "Lešće (ulaz)",
-      "longitude": 20.5473111030396,
-      "latitude": 44.8104715725147
+      "longitude": 20.547215,
+      "latitude": 44.810517,
+      "stop_code": "21410"
     },
     {
       "id": "_13",
       "label": "Lešće",
-      "longitude": 20.542805277794,
-      "latitude": 44.8124084207708
+      "longitude": 20.542761,
+      "latitude": 44.812372,
+      "stop_code": "21408"
     },
     {
       "id": "_14",
       "label": "Novo naselje",
-      "longitude": 20.5414187661415,
-      "latitude": 44.8137996187271
+      "longitude": 20.541103,
+      "latitude": 44.813914,
+      "stop_code": "22501"
     },
     {
       "id": "_15",
       "label": "Toplana",
-      "longitude": 20.5365779282551,
-      "latitude": 44.8148799274388
+      "longitude": 20.536502816,
+      "latitude": 44.8148906828,
+      "stop_code": "21406"
     },
     {
       "id": "_16",
-      "label": "Višnjika banja",
-      "longitude": 20.5319963250262,
-      "latitude": 44.8157756974849
+      "label": "Višnjička banja",
+      "longitude": 20.53191,
+      "latitude": 44.815784,
+      "stop_code": "21404"
     },
     {
       "id": "_17",
       "label": "Trudbenička",
-      "longitude": 20.5270544898722,
-      "latitude": 44.8161730269356
+      "longitude": 20.526885,
+      "latitude": 44.81625,
+      "stop_code": "21402"
     },
     {
       "id": "_18",
       "label": "Rospi ćuprija",
-      "longitude": 20.5218657930662,
-      "latitude": 44.8179838388451
+      "longitude": 20.52179,
+      "latitude": 44.817967,
+      "stop_code": "20664"
     },
     {
       "id": "_19",
       "label": "Mirijevski bulevar",
-      "longitude": 20.5193544597331,
-      "latitude": 44.8177033675796
+      "longitude": 20.519358,
+      "latitude": 44.817708,
+      "stop_code": "20662"
     },
     {
       "id": "_20",
       "label": "Put za Adu Huju",
-      "longitude": 20.5140747872485,
-      "latitude": 44.817645144763
+      "longitude": 20.51402,
+      "latitude": 44.817637,
+      "stop_code": "20660"
     },
     {
       "id": "_21",
       "label": "Diljska",
-      "longitude": 20.5096519067719,
-      "latitude": 44.8176443378156
+      "longitude": 20.509609,
+      "latitude": 44.817667,
+      "stop_code": "20658"
     },
     {
       "id": "_22",
       "label": "Vojvode Micka Krstića",
-      "longitude": 20.502974019314,
-      "latitude": 44.8178586059719
+      "longitude": 20.502874,
+      "latitude": 44.817852,
+      "stop_code": "20656"
     },
     {
       "id": "_23",
       "label": "Vuka Vrčevića",
-      "longitude": 20.4967449953722,
-      "latitude": 44.8179214607077
+      "longitude": 20.496692,
+      "latitude": 44.817918,
+      "stop_code": "20346"
     },
     {
       "id": "_24",
       "label": "SUP Palilula",
-      "longitude": 20.4937449077625,
-      "latitude": 44.8171541083316
+      "longitude": 20.493796,
+      "latitude": 44.81716,
+      "stop_code": "20549"
     },
     {
       "id": "_25",
       "label": "Omladinski stadion",
-      "longitude": 20.4902263510143,
-      "latitude": 44.8140966974399
+      "longitude": 20.490265,
+      "latitude": 44.814082,
+      "stop_code": "20550"
     },
     {
       "id": "_26",
       "label": "Vatrogasna komanda",
-      "longitude": 20.4879102459397,
-      "latitude": 44.8120704938242
+      "longitude": 20.487876,
+      "latitude": 44.811979,
+      "stop_code": "20077"
     },
     {
       "id": "_27",
       "label": "Novo groblje",
-      "longitude": 20.4848471309767,
-      "latitude": 44.8099022992411
+      "longitude": 20.484683,
+      "latitude": 44.809761,
+      "stop_code": "20079"
     },
     {
       "id": "_28",
       "label": "Dalmatinska",
-      "longitude": 20.480615642886,
-      "latitude": 44.8072229663571
+      "longitude": 20.480414,
+      "latitude": 44.807063,
+      "stop_code": "20551"
     },
     {
       "id": "_29",
       "label": "Tehnički fakulteti",
-      "longitude": 20.4763383280773,
-      "latitude": 44.8051840333328
+      "longitude": 20.476285,
+      "latitude": 44.805207,
+      "stop_code": "20585"
     },
     {
       "id": "_30",
       "label": "Pravni fakultet",
-      "longitude": 20.4723282741585,
-      "latitude": 44.8068809760732
+      "longitude": 20.472248,
+      "latitude": 44.806965,
+      "stop_code": "20583"
     },
     {
       "id": "_31",
       "label": "Glavna pošta",
-      "longitude": 20.4672209588748,
-      "latitude": 44.8099244175882
+      "longitude": 20.467128,
+      "latitude": 44.809988,
+      "stop_code": "20535"
     },
     {
       "id": "_32",
       "label": "Terazije",
-      "longitude": 20.4610734378326,
-      "latitude": 44.8132849311366
+      "longitude": 20.4610353,
+      "latitude": 44.8133684,
+      "stop_code": "20196"
     },
     {
       "id": "_33",
-      "label": "Trg republike",
-      "longitude": 20.4607188559041,
-      "latitude": 44.8155277458009
+      "label": "Trg Republike",
+      "longitude": 20.460703,
+      "latitude": 44.815517,
+      "stop_code": "20533"
     }
   ]
 }

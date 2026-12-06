@@ -2,203 +2,236 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Omladinski stadion (ulaz)",
-      "longitude": 20.4901007929794,
-      "latitude": 44.8154388682299
+      "label": "Omladinski stadion",
+      "longitude": 20.490133,
+      "latitude": 44.815425,
+      "stop_code": "21279"
     },
     {
       "id": "_2",
       "label": "MZ Krnjača",
-      "longitude": 20.4941835071208,
-      "latitude": 44.8376623052089
+      "longitude": 20.494057,
+      "latitude": 44.837731,
+      "stop_code": "20769"
     },
     {
       "id": "_3",
-      "label": "Blok Branka Momirova",
-      "longitude": 20.4908417975942,
-      "latitude": 44.8414147132766
+      "label": "Blok Branko Momirov",
+      "longitude": 20.490967,
+      "latitude": 44.841412,
+      "stop_code": "20768"
     },
     {
       "id": "_4",
       "label": "Partizanski blok",
-      "longitude": 20.4881921537112,
-      "latitude": 44.846397637296
+      "longitude": 20.48826,
+      "latitude": 44.84642,
+      "stop_code": "20766"
     },
     {
       "id": "_5",
       "label": "Blok Sutjeska",
-      "longitude": 20.4863259678953,
-      "latitude": 44.8494311207245
+      "longitude": 20.486353,
+      "latitude": 44.849473,
+      "stop_code": "20764"
     },
     {
       "id": "_6",
       "label": "Pirotsko naselje",
-      "longitude": 20.4836376503621,
-      "latitude": 44.8535552105582
+      "longitude": 20.483606,
+      "latitude": 44.853642,
+      "stop_code": "21260"
     },
     {
       "id": "_7",
       "label": "Pakračka",
-      "longitude": 20.4803037155818,
-      "latitude": 44.8585204610583
+      "longitude": 20.480354,
+      "latitude": 44.858503,
+      "stop_code": "21258"
     },
     {
       "id": "_8",
       "label": "Sebeš suvi",
-      "longitude": 20.4780975569801,
-      "latitude": 44.8618402458717
+      "longitude": 20.47812,
+      "latitude": 44.86185,
+      "stop_code": "21256"
     },
     {
       "id": "_9",
       "label": "Sebeška reka",
-      "longitude": 20.4737486457741,
-      "latitude": 44.8683809788243
+      "longitude": 20.473747,
+      "latitude": 44.868384,
+      "stop_code": "21254"
     },
     {
       "id": "_10",
       "label": "Sebeš mokri",
-      "longitude": 20.4703541554214,
-      "latitude": 44.8734140439099
+      "longitude": 20.4713382479,
+      "latitude": 44.8720167765,
+      "stop_code": "21252"
     },
     {
       "id": "_11",
       "label": "Borča raskršće",
-      "longitude": 20.4675850646196,
-      "latitude": 44.8775409654627
+      "longitude": 20.467532,
+      "latitude": 44.877622,
+      "stop_code": "21250"
     },
     {
       "id": "_12",
       "label": "Kosovopoljska",
-      "longitude": 20.4633688578965,
-      "latitude": 44.8837093251119
+      "longitude": 20.462593,
+      "latitude": 44.884945,
+      "stop_code": "22154"
     },
     {
       "id": "_13",
       "label": "Bratstva i jedinstva",
-      "longitude": 20.4601084635954,
-      "latitude": 44.8885573114419
+      "longitude": 20.460188,
+      "latitude": 44.888541,
+      "stop_code": "21280"
     },
     {
       "id": "_14",
       "label": "Pretok",
-      "longitude": 20.4576305086878,
-      "latitude": 44.8922623784065
+      "longitude": 20.457693,
+      "latitude": 44.892289,
+      "stop_code": "22156"
     },
     {
       "id": "_15",
       "label": "Mali zbeg",
-      "longitude": 20.4557685618205,
-      "latitude": 44.8950523745025
+      "longitude": 20.455754,
+      "latitude": 44.895174,
+      "stop_code": "22210"
     },
     {
       "id": "_16",
       "label": "Groblje Zbeg",
-      "longitude": 20.4538291957137,
-      "latitude": 44.897976961232
+      "longitude": 20.453756,
+      "latitude": 44.898093,
+      "stop_code": "22212"
     },
     {
       "id": "_17",
       "label": "SC Kovilovo",
-      "longitude": 20.4562664031982,
-      "latitude": 44.9111862182617
+      "longitude": 20.456267,
+      "latitude": 44.911186,
+      "stop_code": "23122"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "SC Kovilovo",
-      "longitude": 20.4563015570981,
-      "latitude": 44.9109100481603
+      "longitude": 20.456382,
+      "latitude": 44.910942,
+      "stop_code": "23123"
     },
     {
       "id": "_2",
       "label": "Groblje Zbeg",
-      "longitude": 20.4529223276776,
-      "latitude": 44.8990813655596
+      "longitude": 20.452674,
+      "latitude": 44.899422,
+      "stop_code": "22213"
     },
     {
       "id": "_3",
       "label": "Mali zbeg",
-      "longitude": 20.4564027458025,
-      "latitude": 44.8938512616383
+      "longitude": 20.456466,
+      "latitude": 44.893742,
+      "stop_code": "22211"
     },
     {
       "id": "_4",
       "label": "Pretok",
-      "longitude": 20.4581746603036,
-      "latitude": 44.8912048199244
+      "longitude": 20.458201,
+      "latitude": 44.891155,
+      "stop_code": "22157"
     },
     {
       "id": "_5",
       "label": "Bratstva i jedinstva",
-      "longitude": 20.4610376509133,
-      "latitude": 44.8869255875895
+      "longitude": 20.461027,
+      "latitude": 44.886899,
+      "stop_code": "21274"
     },
     {
       "id": "_6",
       "label": "Kosovopoljska",
-      "longitude": 20.464092658278,
-      "latitude": 44.8823681953597
+      "longitude": 20.464126,
+      "latitude": 44.882316,
+      "stop_code": "22155"
     },
     {
       "id": "_7",
       "label": "Borča raskršće",
-      "longitude": 20.4675835368457,
-      "latitude": 44.8771557830855
+      "longitude": 20.467574,
+      "latitude": 44.877155,
+      "stop_code": "21249"
     },
     {
       "id": "_8",
       "label": "Sebeš mokri",
-      "longitude": 20.4705528288382,
-      "latitude": 44.8727238045324
+      "longitude": 20.470574,
+      "latitude": 44.872648,
+      "stop_code": "21251"
     },
     {
       "id": "_9",
       "label": "Sebeška reka",
-      "longitude": 20.4736906620926,
-      "latitude": 44.8680765319421
+      "longitude": 20.473657,
+      "latitude": 44.868053,
+      "stop_code": "21253"
     },
     {
       "id": "_10",
       "label": "Sebeš suvi",
-      "longitude": 20.4786295214143,
-      "latitude": 44.8606565365871
+      "longitude": 20.478654,
+      "latitude": 44.86059,
+      "stop_code": "21255"
     },
     {
       "id": "_11",
       "label": "Pakračka",
-      "longitude": 20.4807459919225,
-      "latitude": 44.8574533279554
+      "longitude": 20.4808235098,
+      "latitude": 44.8573815414,
+      "stop_code": "21257"
     },
     {
       "id": "_12",
       "label": "Pirotsko naselje",
-      "longitude": 20.4840466935259,
-      "latitude": 44.8525149126039
+      "longitude": 20.484113,
+      "latitude": 44.852394,
+      "stop_code": "21259"
     },
     {
       "id": "_13",
       "label": "Blok Sutjeska",
-      "longitude": 20.4867634268595,
-      "latitude": 44.8485100228802
+      "longitude": 20.486756,
+      "latitude": 44.848414,
+      "stop_code": "21906"
     },
     {
       "id": "_14",
       "label": "Partizanski blok",
-      "longitude": 20.4882681445937,
-      "latitude": 44.8459541940358
+      "longitude": 20.48823,
+      "latitude": 44.845902,
+      "stop_code": "20765"
     },
     {
       "id": "_15",
-      "label": "Blok Branka Momirova",
-      "longitude": 20.4908213801493,
-      "latitude": 44.8411464382178
+      "label": "Blok Branko Momirov",
+      "longitude": 20.490842,
+      "latitude": 44.841051,
+      "stop_code": "20767"
     },
     {
       "id": "_16",
       "label": "Omladinski stadion (izlaz)",
-      "longitude": 20.4895760577327,
-      "latitude": 44.8152979432564
+      "longitude": 20.489426,
+      "latitude": 44.815039,
+      "stop_code": "21093"
     }
   ]
 }

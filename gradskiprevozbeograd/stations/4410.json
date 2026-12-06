@@ -1,0 +1,202 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Sopot AS",
+      "longitude": 20.5771405162,
+      "latitude": 44.5224768498,
+      "stop_code": "27093"
+    },
+    {
+      "id": "_2",
+      "label": "Pijaca",
+      "longitude": 20.5839646356,
+      "latitude": 44.5262315288,
+      "stop_code": "27178"
+    },
+    {
+      "id": "_3",
+      "label": "Vojska",
+      "longitude": 20.5928786736,
+      "latitude": 44.5270394609,
+      "stop_code": "28550"
+    },
+    {
+      "id": "_4",
+      "label": "Đurinci - Železnička stanica",
+      "longitude": 20.6104538718,
+      "latitude": 44.523551509,
+      "stop_code": "28578"
+    },
+    {
+      "id": "_5",
+      "label": "Đurinci - Izlaz",
+      "longitude": 20.6236698926,
+      "latitude": 44.5159177382,
+      "stop_code": "28577"
+    },
+    {
+      "id": "_6",
+      "label": "Trnava",
+      "longitude": 20.6455496411,
+      "latitude": 44.4995411747,
+      "stop_code": "28722"
+    },
+    {
+      "id": "_7",
+      "label": "Stanojevac",
+      "longitude": 20.6573532804,
+      "latitude": 44.4899505466,
+      "stop_code": "29662"
+    },
+    {
+      "id": "_8",
+      "label": "Vlaško polje - Železnička stanica",
+      "longitude": 20.6606504865,
+      "latitude": 44.4810441808,
+      "stop_code": "29361"
+    },
+    {
+      "id": "_9",
+      "label": "Vlaško polje (centar)",
+      "longitude": 20.6654447669,
+      "latitude": 44.4742509275,
+      "stop_code": "28346"
+    },
+    {
+      "id": "_10",
+      "label": "Sutjeska II",
+      "longitude": 20.6675299073,
+      "latitude": 44.465937558,
+      "stop_code": "27247"
+    },
+    {
+      "id": "_11",
+      "label": "Stanoja Bugarskog",
+      "longitude": 20.6711322243,
+      "latitude": 44.4606444515,
+      "stop_code": "28468"
+    },
+    {
+      "id": "_12",
+      "label": "Rajkovački put",
+      "longitude": 20.68104,
+      "latitude": 44.4524556,
+      "stop_code": "28429"
+    },
+    {
+      "id": "_13",
+      "label": "Petar Drapšin",
+      "longitude": 20.6866908896,
+      "latitude": 44.4481184029,
+      "stop_code": "29591"
+    },
+    {
+      "id": "_14",
+      "label": "Mladenovac AS",
+      "longitude": 20.6920445245,
+      "latitude": 44.4398051069,
+      "stop_code": "28344"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Mladenovac AS",
+      "longitude": 20.692476,
+      "latitude": 44.439839,
+      "stop_code": "28343"
+    },
+    {
+      "id": "_2",
+      "label": "Petar Drapšin",
+      "longitude": 20.686711443,
+      "latitude": 44.448419155,
+      "stop_code": "28390"
+    },
+    {
+      "id": "_3",
+      "label": "Rajkovačka tabla",
+      "longitude": 20.680255,
+      "latitude": 44.4531917,
+      "stop_code": "28424"
+    },
+    {
+      "id": "_4",
+      "label": "Stanoja Bugarskog",
+      "longitude": 20.6702999663,
+      "latitude": 44.4613755435,
+      "stop_code": "28469"
+    },
+    {
+      "id": "_5",
+      "label": "Sutjeska II",
+      "longitude": 20.6675327785,
+      "latitude": 44.466248399,
+      "stop_code": "27248"
+    },
+    {
+      "id": "_6",
+      "label": "Vlaško polje (centar)",
+      "longitude": 20.6655411,
+      "latitude": 44.47441,
+      "stop_code": "28345"
+    },
+    {
+      "id": "_7",
+      "label": "Vlaško polje - Železnička stanica",
+      "longitude": 20.6607923123,
+      "latitude": 44.4810284879,
+      "stop_code": "29360"
+    },
+    {
+      "id": "_8",
+      "label": "Stanojevac",
+      "longitude": 20.657453327,
+      "latitude": 44.4909857739,
+      "stop_code": "29663"
+    },
+    {
+      "id": "_9",
+      "label": "Trnava",
+      "longitude": 20.6455885467,
+      "latitude": 44.4996220327,
+      "stop_code": "28721"
+    },
+    {
+      "id": "_10",
+      "label": "Đurinci - Izlaz",
+      "longitude": 20.62346987,
+      "latitude": 44.5162115079,
+      "stop_code": "29771"
+    },
+    {
+      "id": "_11",
+      "label": "Đurinci - Železnička stanica",
+      "longitude": 20.6116969228,
+      "latitude": 44.5232677513,
+      "stop_code": "28579"
+    },
+    {
+      "id": "_12",
+      "label": "Vojska",
+      "longitude": 20.5938385331,
+      "latitude": 44.5272311756,
+      "stop_code": "28551"
+    },
+    {
+      "id": "_13",
+      "label": "Pijaca",
+      "longitude": 20.5826934497,
+      "latitude": 44.5261950712,
+      "stop_code": "27179"
+    },
+    {
+      "id": "_14",
+      "label": "Sopot AS",
+      "longitude": 20.5768761982,
+      "latitude": 44.5223363651,
+      "stop_code": "27094"
+    }
+  ]
+}

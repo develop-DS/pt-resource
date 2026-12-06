@@ -2,341 +2,389 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Zeleni venac",
-      "longitude": 20.4560061316883,
-      "latitude": 44.8140907748699
-    },
-    {
-      "id": "_2",
-      "label": "Hotel Jugoslavija",
-      "longitude": 20.4195414026107,
-      "latitude": 44.8291806377152
-    },
-    {
-      "id": "_3",
-      "label": "Karađorđev trg",
-      "longitude": 20.4167764798883,
-      "latitude": 44.8380347107505
-    },
-    {
-      "id": "_4",
-      "label": "Zemun (pošta)",
-      "longitude": 20.4133320184886,
-      "latitude": 44.8421929039194
-    },
-    {
-      "id": "_5",
-      "label": "Nade Dimić",
-      "longitude": 20.4028827140265,
-      "latitude": 44.8491657672126
-    },
-    {
-      "id": "_6",
-      "label": "Tršćanska",
-      "longitude": 20.3905122701023,
-      "latitude": 44.8537768135237
-    },
-    {
-      "id": "_7",
-      "label": "Filipa Višnjića",
-      "longitude": 20.3867265075406,
-      "latitude": 44.8552415413263
-    },
-    {
-      "id": "_8",
-      "label": "Ruska",
-      "longitude": 20.3808914653133,
-      "latitude": 44.8578326286961
-    },
-    {
-      "id": "_9",
-      "label": "Zemun (Gornji grad)",
-      "longitude": 20.3780768215081,
-      "latitude": 44.8590737214802
-    },
-    {
-      "id": "_10",
-      "label": "Milice Šuvaković",
-      "longitude": 20.3736889186327,
-      "latitude": 44.858821253133
-    },
-    {
-      "id": "_11",
-      "label": "Svetozara Papića",
-      "longitude": 20.3699849079466,
-      "latitude": 44.854553219423
-    },
-    {
-      "id": "_12",
-      "label": "Ratarski put",
-      "longitude": 20.3701676228709,
-      "latitude": 44.8482114019594
-    },
-    {
-      "id": "_13",
-      "label": "Ugrinovački put",
-      "longitude": 20.3674022709742,
-      "latitude": 44.8500590684051
-    },
-    {
-      "id": "_14",
-      "label": "Juga Grizelja",
-      "longitude": 20.3650189246986,
-      "latitude": 44.8516657979556
-    },
-    {
-      "id": "_15",
-      "label": "Ljiljane Krstić",
-      "longitude": 20.3615844421344,
-      "latitude": 44.8540441826993
-    },
-    {
-      "id": "_16",
-      "label": "Ugrinovački put 12. deo",
-      "longitude": 20.3589252481437,
-      "latitude": 44.8558526353881
-    },
-    {
-      "id": "_17",
-      "label": "Ugrinovački put 26. deo",
-      "longitude": 20.355878328598,
-      "latitude": 44.8579234319151
-    },
-    {
-      "id": "_18",
-      "label": "Naselje Mala pruga",
-      "longitude": 20.3519385765772,
-      "latitude": 44.8606100651368
-    },
-    {
-      "id": "_19",
-      "label": "Privredna zona (ulaz)",
-      "longitude": 20.3519486304836,
-      "latitude": 44.8624280101795
-    },
-    {
-      "id": "_20",
-      "label": "Polimark",
-      "longitude": 20.3491608494156,
-      "latitude": 44.8639061263231
-    },
-    {
-      "id": "_21",
-      "label": "Zemun Park",
-      "longitude": 20.3442206541778,
-      "latitude": 44.8665922064327
-    },
-    {
-      "id": "_22",
-      "label": "Pupin Telekom",
-      "longitude": 20.3399684985473,
-      "latitude": 44.8694962213776
-    },
-    {
-      "id": "_23",
-      "label": "Put za Novi Sad",
-      "longitude": 20.335508095428,
-      "latitude": 44.872643654094
-    },
-    {
-      "id": "_24",
-      "label": "Institut za kukuruz",
-      "longitude": 20.329718432522,
-      "latitude": 44.8703024944262
-    },
-    {
-      "id": "_25",
-      "label": "Braće Krnješevac",
-      "longitude": 20.3239933351845,
-      "latitude": 44.8683252571178
-    },
-    {
-      "id": "_26",
-      "label": "Vrtić Bubamara",
-      "longitude": 20.3224496979237,
-      "latitude": 44.8708987222292
-    },
-    {
-      "id": "_27",
-      "label": "Franje Krča",
-      "longitude": 20.3239237810028,
-      "latitude": 44.8725525214473
-    },
-    {
-      "id": "_28",
       "label": "Zemun polje",
-      "longitude": 20.3188462382876,
-      "latitude": 44.8759926411738
-    }
-  ],
-  "direction_b": [
-    {
-      "id": "_1",
-      "label": "Zemun polje",
-      "longitude": 20.3191950253324,
-      "latitude": 44.8756077379847
+      "longitude": 20.319193,
+      "latitude": 44.875575,
+      "stop_code": "22215"
     },
     {
       "id": "_2",
       "label": "Franje Krča",
-      "longitude": 20.3238279983627,
-      "latitude": 44.8720839861667
+      "longitude": 20.323778,
+      "latitude": 44.87203,
+      "stop_code": "21888"
     },
     {
       "id": "_3",
       "label": "Vrtić Bubamara",
-      "longitude": 20.3224519294646,
-      "latitude": 44.8700581884343
+      "longitude": 20.322476,
+      "latitude": 44.870041,
+      "stop_code": "21886"
     },
     {
       "id": "_4",
       "label": "Braće Krnješevac",
-      "longitude": 20.3247336225484,
-      "latitude": 44.8682195683562
+      "longitude": 20.3246526,
+      "latitude": 44.8682101,
+      "stop_code": "21884"
     },
     {
       "id": "_5",
       "label": "Institut za kukuruz",
-      "longitude": 20.3309166627944,
-      "latitude": 44.8706532725522
+      "longitude": 20.330914,
+      "latitude": 44.870684,
+      "stop_code": "21882"
     },
     {
       "id": "_6",
-      "label": "Put za Novi Sad",
-      "longitude": 20.3364811747004,
-      "latitude": 44.8723271106666
+      "label": "Put za Novi sad",
+      "longitude": 20.336457,
+      "latitude": 44.872314,
+      "stop_code": "22742"
     },
     {
       "id": "_7",
-      "label": "Pupin Telekom",
-      "longitude": 20.3404445105597,
-      "latitude": 44.8690363899861
+      "label": "Pupin telekom",
+      "longitude": 20.340503,
+      "latitude": 44.869006,
+      "stop_code": "22840"
     },
     {
       "id": "_8",
-      "label": "Zemun Park",
-      "longitude": 20.3449835610101,
-      "latitude": 44.8660476019544
+      "label": "Zemun park",
+      "longitude": 20.344984,
+      "latitude": 44.866053,
+      "stop_code": "22741"
     },
     {
       "id": "_9",
       "label": "Polimark",
-      "longitude": 20.3503054896575,
-      "latitude": 44.8631656646408
+      "longitude": 20.350342,
+      "latitude": 44.863185,
+      "stop_code": "22739"
     },
     {
       "id": "_10",
       "label": "Privredna zona (izlaz)",
-      "longitude": 20.3523930766206,
-      "latitude": 44.8620615442184
+      "longitude": 20.352469,
+      "latitude": 44.862044,
+      "stop_code": "22737"
     },
     {
       "id": "_11",
       "label": "Naselje Mala pruga",
-      "longitude": 20.3520244970757,
-      "latitude": 44.8603945640089
+      "longitude": 20.352291,
+      "latitude": 44.860247,
+      "stop_code": "22709"
     },
     {
       "id": "_12",
       "label": "Ugrinovački put 26. deo",
-      "longitude": 20.3561806131936,
-      "latitude": 44.85759214999
+      "longitude": 20.356223,
+      "latitude": 44.85756,
+      "stop_code": "22707"
     },
     {
       "id": "_13",
       "label": "Ugrinovački put 12. deo",
-      "longitude": 20.3590365777219,
-      "latitude": 44.8556246716322
+      "longitude": 20.3590928,
+      "latitude": 44.8556227,
+      "stop_code": "22705"
     },
     {
       "id": "_14",
       "label": "Ljiljane Krstić",
-      "longitude": 20.362070809647,
-      "latitude": 44.853535720488
+      "longitude": 20.3622451,
+      "latitude": 44.8534399,
+      "stop_code": "22514"
     },
     {
       "id": "_15",
       "label": "Juga Grizelja",
-      "longitude": 20.3644087721254,
-      "latitude": 44.8519288014352
+      "longitude": 20.36458,
+      "latitude": 44.851895,
+      "stop_code": "22515"
     },
     {
       "id": "_16",
       "label": "Ugrinovački put",
-      "longitude": 20.3676665365169,
-      "latitude": 44.8497239460722
+      "longitude": 20.367824,
+      "latitude": 44.849697,
+      "stop_code": "22516"
     },
     {
       "id": "_17",
       "label": "Ratarski put",
-      "longitude": 20.3695220708732,
-      "latitude": 44.8484778382608
+      "longitude": 20.3696,
+      "latitude": 44.84846,
+      "stop_code": "22517"
     },
     {
       "id": "_18",
-      "label": "Svetozara Papića",
-      "longitude": 20.3703040153597,
-      "latitude": 44.8545279739107
+      "label": "Dunavski virovi",
+      "longitude": 20.37163359,
+      "latitude": 44.85600182,
+      "stop_code": "21894"
     },
     {
       "id": "_19",
       "label": "Milice Šuvaković",
-      "longitude": 20.3740953519663,
-      "latitude": 44.8589134668463
+      "longitude": 20.374106,
+      "latitude": 44.858892,
+      "stop_code": "21892"
     },
     {
       "id": "_20",
       "label": "Zemun (Gornji grad)",
-      "longitude": 20.3783375530751,
-      "latitude": 44.8588303502097
+      "longitude": 20.378385,
+      "latitude": 44.858816,
+      "stop_code": "21153"
     },
     {
       "id": "_21",
       "label": "Ruska",
-      "longitude": 20.381744584832,
-      "latitude": 44.8573278623746
+      "longitude": 20.3817923171,
+      "latitude": 44.8573121663,
+      "stop_code": "20424"
     },
     {
       "id": "_22",
       "label": "Filipa Višnjića",
-      "longitude": 20.3876555986787,
-      "latitude": 44.8547227377359
+      "longitude": 20.38769,
+      "latitude": 44.854677,
+      "stop_code": "20422"
     },
     {
       "id": "_23",
       "label": "Tršćanska",
-      "longitude": 20.3917837899724,
-      "latitude": 44.8531734007697
+      "longitude": 20.391847,
+      "latitude": 44.853129,
+      "stop_code": "20420"
     },
     {
       "id": "_24",
       "label": "Nade Dimić",
-      "longitude": 20.4024598432292,
-      "latitude": 44.8491977628024
+      "longitude": 20.402446,
+      "latitude": 44.849175,
+      "stop_code": "20416"
     },
     {
       "id": "_25",
       "label": "RK Beograd",
-      "longitude": 20.4120435355163,
-      "latitude": 44.8435182287916
+      "longitude": 20.4122351664,
+      "latitude": 44.8434431945,
+      "stop_code": "20412"
     },
     {
       "id": "_26",
       "label": "Karađorđev trg",
-      "longitude": 20.4173846006181,
-      "latitude": 44.8369272647968
+      "longitude": 20.417365,
+      "latitude": 44.836945,
+      "stop_code": "20310"
     },
     {
       "id": "_27",
       "label": "Hotel Jugoslavija",
-      "longitude": 20.4196373463238,
-      "latitude": 44.8271724349496
+      "longitude": 20.419685,
+      "latitude": 44.827091,
+      "stop_code": "20306"
     },
     {
       "id": "_28",
       "label": "Zeleni venac",
-      "longitude": 20.4560061316883,
-      "latitude": 44.8140907748699
+      "longitude": 20.4556078599,
+      "latitude": 44.8140885584,
+      "stop_code": "20296"
+    },
+    {
+      "id": "_29",
+      "label": "Hotel Jugoslavija",
+      "longitude": 20.419602,
+      "latitude": 44.829227,
+      "stop_code": "20305"
+    },
+    {
+      "id": "_30",
+      "label": "Karađorđev trg",
+      "longitude": 20.416806,
+      "latitude": 44.838037,
+      "stop_code": "21227"
+    },
+    {
+      "id": "_31",
+      "label": "Zemun (pošta)",
+      "longitude": 20.4133157419,
+      "latitude": 44.8421231954,
+      "stop_code": "20410"
+    },
+    {
+      "id": "_32",
+      "label": "Nade Dimić",
+      "longitude": 20.402854,
+      "latitude": 44.849146,
+      "stop_code": "20415"
+    },
+    {
+      "id": "_33",
+      "label": "Tršćanska",
+      "longitude": 20.39045,
+      "latitude": 44.853823,
+      "stop_code": "20419"
+    },
+    {
+      "id": "_34",
+      "label": "Filipa Višnjića",
+      "longitude": 20.386646,
+      "latitude": 44.855274,
+      "stop_code": "20421"
+    },
+    {
+      "id": "_35",
+      "label": "Ruska",
+      "longitude": 20.380907338,
+      "latitude": 44.857851984,
+      "stop_code": "20423"
+    },
+    {
+      "id": "_36",
+      "label": "Zemun (Gornji grad)",
+      "longitude": 20.378125,
+      "latitude": 44.859101,
+      "stop_code": "21152"
+    },
+    {
+      "id": "_37",
+      "label": "Milice Šuvaković",
+      "longitude": 20.373708,
+      "latitude": 44.858768,
+      "stop_code": "21891"
+    },
+    {
+      "id": "_38",
+      "label": "Dunavski virovi",
+      "longitude": 20.370463,
+      "latitude": 44.855011,
+      "stop_code": "21893"
+    },
+    {
+      "id": "_39",
+      "label": "Ratarski put",
+      "longitude": 20.370156,
+      "latitude": 44.848212,
+      "stop_code": "22305"
+    },
+    {
+      "id": "_40",
+      "label": "Ugrinovački put",
+      "longitude": 20.3674490626,
+      "latitude": 44.8500489063,
+      "stop_code": "22306"
+    },
+    {
+      "id": "_41",
+      "label": "Juga Grizelja",
+      "longitude": 20.365093,
+      "latitude": 44.851665,
+      "stop_code": "22308"
+    },
+    {
+      "id": "_42",
+      "label": "Ljiljane Krstić",
+      "longitude": 20.361584,
+      "latitude": 44.854047,
+      "stop_code": "22702"
+    },
+    {
+      "id": "_43",
+      "label": "Ugrinovački put 12. deo",
+      "longitude": 20.35878,
+      "latitude": 44.855954,
+      "stop_code": "22704"
+    },
+    {
+      "id": "_44",
+      "label": "Ugrinovački put 26. deo",
+      "longitude": 20.355774,
+      "latitude": 44.8579664,
+      "stop_code": "22706"
+    },
+    {
+      "id": "_45",
+      "label": "Naselje Mala pruga",
+      "longitude": 20.351857,
+      "latitude": 44.860682,
+      "stop_code": "22708"
+    },
+    {
+      "id": "_46",
+      "label": "Privredna zona (ulaz)",
+      "longitude": 20.351651,
+      "latitude": 44.862574,
+      "stop_code": "21895"
+    },
+    {
+      "id": "_47",
+      "label": "Polimark",
+      "longitude": 20.34916,
+      "latitude": 44.86392,
+      "stop_code": "22738"
+    },
+    {
+      "id": "_48",
+      "label": "Zemun park",
+      "longitude": 20.34422,
+      "latitude": 44.86658,
+      "stop_code": "22740"
+    },
+    {
+      "id": "_49",
+      "label": "Pupin telekom",
+      "longitude": 20.339791,
+      "latitude": 44.86962,
+      "stop_code": "22839"
+    },
+    {
+      "id": "_50",
+      "label": "Put za Novi Sad",
+      "longitude": 20.33543,
+      "latitude": 44.87264,
+      "stop_code": "22277"
+    },
+    {
+      "id": "_51",
+      "label": "Institut za kukuruz",
+      "longitude": 20.32966,
+      "latitude": 44.870298,
+      "stop_code": "21881"
+    },
+    {
+      "id": "_52",
+      "label": "Braće Krnješevac",
+      "longitude": 20.324337,
+      "latitude": 44.868126,
+      "stop_code": "21883"
+    },
+    {
+      "id": "_53",
+      "label": "Vrtić Bubamara",
+      "longitude": 20.322433,
+      "latitude": 44.870868,
+      "stop_code": "21885"
+    },
+    {
+      "id": "_54",
+      "label": "Franje Krča",
+      "longitude": 20.32394,
+      "latitude": 44.872511,
+      "stop_code": "21887"
+    },
+    {
+      "id": "_55",
+      "label": "Zemun polje",
+      "longitude": 20.318739,
+      "latitude": 44.876274,
+      "stop_code": "21889"
     }
-  ]
+  ],
+  "direction_b": []
 }

@@ -1,0 +1,104 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Mladenovac AS",
+      "longitude": 20.6928965449,
+      "latitude": 44.4393496306,
+      "stop_code": "29208"
+    },
+    {
+      "id": "_2",
+      "label": "Veterinarska",
+      "longitude": 20.6825876969,
+      "latitude": 44.4243871425,
+      "stop_code": "28104"
+    },
+    {
+      "id": "_3",
+      "label": "Karaula",
+      "longitude": 20.6794071957,
+      "latitude": 44.4159395624,
+      "stop_code": "28655"
+    },
+    {
+      "id": "_4",
+      "label": "Ravni gaj",
+      "longitude": 20.6715914577,
+      "latitude": 44.4196919546,
+      "stop_code": "28414"
+    },
+    {
+      "id": "_5",
+      "label": "Zabran",
+      "longitude": 20.6517309767,
+      "latitude": 44.4208000912,
+      "stop_code": "28181"
+    },
+    {
+      "id": "_6",
+      "label": "Jablanica",
+      "longitude": 20.6418979153,
+      "latitude": 44.421120674,
+      "stop_code": "28202"
+    },
+    {
+      "id": "_7",
+      "label": "Pružatovac",
+      "longitude": 20.6281783,
+      "latitude": 44.4155333,
+      "stop_code": "28405"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Pružatovac",
+      "longitude": 20.6282063264,
+      "latitude": 44.4153954152,
+      "stop_code": "28406"
+    },
+    {
+      "id": "_2",
+      "label": "Jablanica",
+      "longitude": 20.6419804663,
+      "latitude": 44.4210479514,
+      "stop_code": "28240"
+    },
+    {
+      "id": "_3",
+      "label": "Zabran",
+      "longitude": 20.6517874884,
+      "latitude": 44.4207472393,
+      "stop_code": "28182"
+    },
+    {
+      "id": "_4",
+      "label": "Ravni gaj",
+      "longitude": 20.6718153847,
+      "latitude": 44.4195472075,
+      "stop_code": "28415"
+    },
+    {
+      "id": "_5",
+      "label": "Karaula",
+      "longitude": 20.6794219479,
+      "latitude": 44.4158536356,
+      "stop_code": "28656"
+    },
+    {
+      "id": "_6",
+      "label": "Veterinarska",
+      "longitude": 20.6830995245,
+      "latitude": 44.4247830535,
+      "stop_code": "28106"
+    },
+    {
+      "id": "_7",
+      "label": "Mladenovac AS",
+      "longitude": 20.6927721715,
+      "latitude": 44.4389660336,
+      "stop_code": "29209"
+    }
+  ]
+}

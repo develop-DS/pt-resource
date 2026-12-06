@@ -3,136 +3,186 @@
     {
       "id": "_1",
       "label": "Zemun (Bačka)",
-      "longitude": 20.3797251982401,
-      "latitude": 44.8485712816992
+      "longitude": 20.379749,
+      "latitude": 44.848658,
+      "stop_code": "21236"
     },
     {
       "id": "_2",
-      "label": "Bačka",
-      "longitude": 20.3793491284847,
-      "latitude": 44.8506139254291
+      "label": "Glavni poštanski centar",
+      "longitude": 20.374422,
+      "latitude": 44.848425,
+      "stop_code": "22304"
     },
     {
       "id": "_3",
-      "label": "Banatska",
-      "longitude": 20.3779253341391,
-      "latitude": 44.8583331448915
+      "label": "Cara Dušana 1",
+      "longitude": 20.377457,
+      "latitude": 44.860196,
+      "stop_code": "24168"
     },
     {
       "id": "_4",
       "label": "Put za Kovilovo",
-      "longitude": 20.4433726952914,
-      "latitude": 44.9135856255537
+      "longitude": 20.44347,
+      "latitude": 44.913582,
+      "stop_code": "21283"
     },
     {
       "id": "_5",
       "label": "Put za Jabučki rit",
-      "longitude": 20.440545660414,
-      "latitude": 44.9178015749069
+      "longitude": 20.440901,
+      "latitude": 44.917399,
+      "stop_code": "21285"
     },
     {
       "id": "_6",
       "label": "Frikom",
-      "longitude": 20.4378028558233,
-      "latitude": 44.9219098717405
+      "longitude": 20.437817,
+      "latitude": 44.921969,
+      "stop_code": "21287"
     },
     {
       "id": "_7",
       "label": "PK Beograd",
-      "longitude": 20.4375972831387,
-      "latitude": 44.9300334740218
+      "longitude": 20.437606,
+      "latitude": 44.930044,
+      "stop_code": "21289"
     },
     {
       "id": "_8",
       "label": "Naselje Tovilište",
-      "longitude": 20.4360516721038,
-      "latitude": 44.9352383018753
+      "longitude": 20.436061,
+      "latitude": 44.935232,
+      "stop_code": "21291"
     },
     {
       "id": "_9",
       "label": "Marije Ilić Agapove",
-      "longitude": 20.4320657912273,
-      "latitude": 44.9378158449887
+      "longitude": 20.432072,
+      "latitude": 44.937751,
+      "stop_code": "21293"
     },
     {
       "id": "_10",
       "label": "Ratomira Stojadinovića",
-      "longitude": 20.4287176070256,
-      "latitude": 44.9417337247083
+      "longitude": 20.428697,
+      "latitude": 44.941736,
+      "stop_code": "21295"
     },
     {
       "id": "_11",
       "label": "Padinska skela",
-      "longitude": 20.4251665231332,
-      "latitude": 44.9448549474565
+      "longitude": 20.424905065,
+      "latitude": 44.9448267808,
+      "stop_code": "21297"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Padinska skela",
-      "longitude": 20.424549820332,
-      "latitude": 44.9449400487075
+      "longitude": 20.4246081457,
+      "latitude": 44.9450593247,
+      "stop_code": "21298"
     },
     {
       "id": "_2",
       "label": "Ratomira Stojadinovića",
-      "longitude": 20.4283695427275,
-      "latitude": 44.941821984016
+      "longitude": 20.428416,
+      "latitude": 44.941776,
+      "stop_code": "21296"
     },
     {
       "id": "_3",
       "label": "Marije Ilić Agapove",
-      "longitude": 20.4323147356985,
-      "latitude": 44.9372375204365
+      "longitude": 20.4323384185,
+      "latitude": 44.9371814334,
+      "stop_code": "21294"
     },
     {
       "id": "_4",
       "label": "Naselje Tovilište",
-      "longitude": 20.4354499925363,
-      "latitude": 44.9353541337153
+      "longitude": 20.435594,
+      "latitude": 44.93534,
+      "stop_code": "22141"
     },
     {
       "id": "_5",
       "label": "Naselje Tovilište 1",
-      "longitude": 20.4371546663162,
-      "latitude": 44.9338614211451
+      "longitude": 20.437115,
+      "latitude": 44.933777,
+      "stop_code": "21292"
     },
     {
       "id": "_6",
       "label": "PK Beograd",
-      "longitude": 20.4370301286255,
-      "latitude": 44.9284288095138
+      "longitude": 20.436995,
+      "latitude": 44.928487,
+      "stop_code": "21290"
     },
     {
       "id": "_7",
       "label": "Frikom",
-      "longitude": 20.4386228090009,
-      "latitude": 44.920430793462
+      "longitude": 20.438638,
+      "latitude": 44.920361,
+      "stop_code": "21288"
     },
     {
       "id": "_8",
       "label": "Put za Jabučki rit",
-      "longitude": 20.4417457476846,
-      "latitude": 44.9157663657918
+      "longitude": 20.441873,
+      "latitude": 44.91557,
+      "stop_code": "21286"
     },
     {
       "id": "_9",
       "label": "Put za Kovilovo",
-      "longitude": 20.444007257894,
-      "latitude": 44.9123935866201
+      "longitude": 20.444062,
+      "latitude": 44.912299,
+      "stop_code": "21284"
     },
     {
       "id": "_10",
-      "label": "Banatska",
-      "longitude": 20.3779346366211,
-      "latitude": 44.857465648138
+      "label": "Zemun (Gornji grad)",
+      "longitude": 20.378385,
+      "latitude": 44.858816,
+      "stop_code": "21153"
     },
     {
       "id": "_11",
+      "label": "Ruska",
+      "longitude": 20.3817923171,
+      "latitude": 44.8573121663,
+      "stop_code": "20424"
+    },
+    {
+      "id": "_12",
+      "label": "Zadužbinska",
+      "longitude": 20.3869752,
+      "latitude": 44.8544477,
+      "stop_code": "22911"
+    },
+    {
+      "id": "_13",
+      "label": "Filipa Višnjića",
+      "longitude": 20.385281,
+      "latitude": 44.850098,
+      "stop_code": "21963"
+    },
+    {
+      "id": "_14",
+      "label": "Zadrugarska",
+      "longitude": 20.381908,
+      "latitude": 44.850146,
+      "stop_code": "21222"
+    },
+    {
+      "id": "_15",
       "label": "Zemun (Bačka)",
-      "longitude": 20.3791195543265,
-      "latitude": 44.8484222127299
+      "longitude": 20.3791621043,
+      "latitude": 44.8484800721,
+      "stop_code": "21224"
     }
   ]
 }

@@ -3,178 +3,249 @@
     {
       "id": "_1",
       "label": "Železnička stanica BGD centar",
-      "longitude": 20.4539804454148,
-      "latitude": 44.7925740557622
+      "longitude": 20.453811,
+      "latitude": 44.792705,
+      "stop_code": "21041"
     },
     {
       "id": "_2",
       "label": "Gučevska",
-      "longitude": 20.4580126416515,
-      "latitude": 44.7925211767222
+      "longitude": 20.457979,
+      "latitude": 44.792508,
+      "stop_code": "22314"
     },
     {
       "id": "_3",
       "label": "Bulevar kneza Aleksandra Karađorđevića",
-      "longitude": 20.4560364486608,
-      "latitude": 44.7900369467188
+      "longitude": 20.456022,
+      "latitude": 44.790013,
+      "stop_code": "21043"
     },
     {
       "id": "_4",
       "label": "Dinarska",
-      "longitude": 20.4630243271085,
-      "latitude": 44.7876741781154
+      "longitude": 20.462992,
+      "latitude": 44.787687,
+      "stop_code": "22802"
     },
     {
       "id": "_5",
-      "label": "Franše D'Eperea",
-      "longitude": 20.4666800433672,
-      "latitude": 44.7928101762883
+      "label": "Beograd (Jug)",
+      "longitude": 20.472573,
+      "latitude": 44.787228,
+      "stop_code": "23263"
     },
     {
       "id": "_6",
-      "label": "Karađorđev park",
-      "longitude": 20.4657590648182,
-      "latitude": 44.7982550256383
+      "label": "Trg oslobođenja",
+      "longitude": 20.466393,
+      "latitude": 44.7876,
+      "stop_code": "20452"
     },
     {
       "id": "_7",
-      "label": "Trg Slavija (Bulevar oslobođenja)",
-      "longitude": 20.4664336279974,
-      "latitude": 44.8017635811315
+      "label": "Franše DEperea",
+      "longitude": 20.4667019669,
+      "latitude": 44.7928012933,
+      "stop_code": "20639"
     },
     {
       "id": "_8",
-      "label": "Trg Slavija (Nemanjina)",
-      "longitude": 20.4645643189521,
-      "latitude": 44.8032487975536
+      "label": "Karađorđev park",
+      "longitude": 20.465748,
+      "latitude": 44.798342,
+      "stop_code": "20149"
     },
     {
       "id": "_9",
-      "label": "Kneza Miloša",
-      "longitude": 20.461314907081,
-      "latitude": 44.8052350860987
+      "label": "Trg Slavija (Bulevar oslobođenja)",
+      "longitude": 20.466265,
+      "latitude": 44.801366,
+      "stop_code": "20147"
     },
     {
       "id": "_10",
-      "label": "Savski trg",
-      "longitude": 20.4551155399825,
-      "latitude": 44.8071299145412
+      "label": "Trg Slavija (Nemanjina)",
+      "longitude": 20.464396,
+      "latitude": 44.803415,
+      "stop_code": "20925"
     },
     {
       "id": "_11",
-      "label": "Palata pravde",
-      "longitude": 20.4528657838574,
-      "latitude": 44.8043923494829
+      "label": "Kneza Miloša",
+      "longitude": 20.461305,
+      "latitude": 44.805257,
+      "stop_code": "21216"
     },
     {
       "id": "_12",
-      "label": "Mostar",
-      "longitude": 20.4488893135074,
-      "latitude": 44.7982104318979
+      "label": "Savski trg (Savska)",
+      "longitude": 20.4552818515,
+      "latitude": 44.8072210644,
+      "stop_code": "21726"
     },
     {
       "id": "_13",
-      "label": "Ortopedski zavod",
-      "longitude": 20.449645218621,
-      "latitude": 44.7931293143198
+      "label": "Palata pravde",
+      "longitude": 20.452884,
+      "latitude": 44.804391,
+      "stop_code": "20706"
     },
     {
       "id": "_14",
+      "label": "Durmitorska",
+      "longitude": 20.451025,
+      "latitude": 44.8021285,
+      "stop_code": "21219"
+    },
+    {
+      "id": "_15",
+      "label": "Mostar",
+      "longitude": 20.4489129159,
+      "latitude": 44.7981847359,
+      "stop_code": "20494"
+    },
+    {
+      "id": "_16",
+      "label": "Ortopedski zavod",
+      "longitude": 20.449598,
+      "latitude": 44.79322,
+      "stop_code": "22849"
+    },
+    {
+      "id": "_17",
       "label": "Železnička stanica BGD centar",
-      "longitude": 20.4539804454148,
-      "latitude": 44.7925740557622
+      "longitude": 20.453811,
+      "latitude": 44.792705,
+      "stop_code": "21041"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Železnička stanica BGD centar",
-      "longitude": 20.4544106201988,
-      "latitude": 44.7926343820594
+      "label": "Železnička stanica Beograd centar",
+      "longitude": 20.454287,
+      "latitude": 44.792745,
+      "stop_code": "22903"
     },
     {
       "id": "_2",
       "label": "Ortopedski zavod",
-      "longitude": 20.4487869469579,
-      "latitude": 44.7951410939727
+      "longitude": 20.448795,
+      "latitude": 44.795163,
+      "stop_code": "20274"
     },
     {
       "id": "_3",
       "label": "Mostar",
-      "longitude": 20.4492660247473,
-      "latitude": 44.7987396141814
+      "longitude": 20.449177,
+      "latitude": 44.798788,
+      "stop_code": "20493"
     },
     {
       "id": "_4",
       "label": "TC Galerija",
-      "longitude": 20.4461890099644,
-      "latitude": 44.8014426648003
+      "longitude": 20.4465,
+      "latitude": 44.801699,
+      "stop_code": "23109"
     },
     {
       "id": "_5",
       "label": "Kula Beograd",
-      "longitude": 20.4490089204697,
-      "latitude": 44.8031967529456
+      "longitude": 20.449217,
+      "latitude": 44.803314,
+      "stop_code": "23107"
     },
     {
       "id": "_6",
-      "label": "Savski trg",
-      "longitude": 20.4578441127691,
-      "latitude": 44.8070780430471
+      "label": "Palata pravde",
+      "longitude": 20.453866,
+      "latitude": 44.804998,
+      "stop_code": "22496"
     },
     {
       "id": "_7",
-      "label": "Kneza Miloša",
-      "longitude": 20.4606080823449,
-      "latitude": 44.8053901574623
+      "label": "Savski trg (Savska)",
+      "longitude": 20.455408,
+      "latitude": 44.80691,
+      "stop_code": "20478"
     },
     {
       "id": "_8",
-      "label": "Trg Slavija (Nemanjina)",
-      "longitude": 20.4645567418167,
-      "latitude": 44.8029733763053
+      "label": "Savski trg",
+      "longitude": 20.457736,
+      "latitude": 44.807112,
+      "stop_code": "21218"
     },
     {
       "id": "_9",
-      "label": "Trg Slavija (Bulevar oslobođenja)",
-      "longitude": 20.4660196131815,
-      "latitude": 44.8014232725427
+      "label": "Kneza Miloša",
+      "longitude": 20.460656,
+      "latitude": 44.805373,
+      "stop_code": "21217"
     },
     {
       "id": "_10",
-      "label": "Karađorđev park",
-      "longitude": 20.4651954172747,
-      "latitude": 44.7970276562542
+      "label": "Trg Slavija (Nemanjina)",
+      "longitude": 20.464485,
+      "latitude": 44.803013,
+      "stop_code": "20926"
     },
     {
       "id": "_11",
-      "label": "Franše D'Eperea",
-      "longitude": 20.466428073984,
-      "latitude": 44.7927226092191
+      "label": "Trg Slavija (Bulevar oslobođenja)",
+      "longitude": 20.466037,
+      "latitude": 44.801321,
+      "stop_code": "20146"
     },
     {
       "id": "_12",
-      "label": "Dinarska",
-      "longitude": 20.4598269282814,
-      "latitude": 44.7876861693489
+      "label": "Karađorđev park",
+      "longitude": 20.465223,
+      "latitude": 44.79692,
+      "stop_code": "20148"
     },
     {
       "id": "_13",
-      "label": "Bulevar kneza Aleksandra Karađorđevića",
-      "longitude": 20.4559346728239,
-      "latitude": 44.7898384738614
+      "label": "Franše DEperea",
+      "longitude": 20.466452,
+      "latitude": 44.792593,
+      "stop_code": "20746"
     },
     {
       "id": "_14",
-      "label": "Gučevska",
-      "longitude": 20.4580126416515,
-      "latitude": 44.7925211767222
+      "label": "Beograd (Jug)",
+      "longitude": 20.4706437,
+      "latitude": 44.7874751,
+      "stop_code": "23264"
     },
     {
       "id": "_15",
-      "label": "Železnička stanica BGD centar",
-      "longitude": 20.4544106201988,
-      "latitude": 44.7926343820594
+      "label": "Dinarska",
+      "longitude": 20.462383,
+      "latitude": 44.787769,
+      "stop_code": "20075"
+    },
+    {
+      "id": "_16",
+      "label": "Bulevar kneza Aleksandra Karađorđevića",
+      "longitude": 20.456013,
+      "latitude": 44.789854,
+      "stop_code": "21044"
+    },
+    {
+      "id": "_17",
+      "label": "Gučevska",
+      "longitude": 20.457577,
+      "latitude": 44.792488,
+      "stop_code": "22904"
+    },
+    {
+      "id": "_18",
+      "label": "Železnička stanica Beograd centar",
+      "longitude": 20.454287,
+      "latitude": 44.792745,
+      "stop_code": "22903"
     }
   ]
 }

@@ -1,0 +1,272 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Mladenovac AS",
+      "longitude": 20.6928965449,
+      "latitude": 44.4393496306,
+      "stop_code": "29208"
+    },
+    {
+      "id": "_2",
+      "label": "Selters 2",
+      "longitude": 20.6838836644,
+      "latitude": 44.4306696843,
+      "stop_code": "28444"
+    },
+    {
+      "id": "_3",
+      "label": "Strelište",
+      "longitude": 20.6755991601,
+      "latitude": 44.4318859677,
+      "stop_code": "28463"
+    },
+    {
+      "id": "_4",
+      "label": "Koraćička banja - Strelište",
+      "longitude": 20.6712533,
+      "latitude": 44.4307467,
+      "stop_code": "28532"
+    },
+    {
+      "id": "_5",
+      "label": "Kamenica",
+      "longitude": 20.6532651221,
+      "latitude": 44.4316452219,
+      "stop_code": "28233"
+    },
+    {
+      "id": "_6",
+      "label": "Ćirkovići",
+      "longitude": 20.6464259767,
+      "latitude": 44.4298866039,
+      "stop_code": "28493"
+    },
+    {
+      "id": "_7",
+      "label": "Paljevina",
+      "longitude": 20.637445111,
+      "latitude": 44.431558938,
+      "stop_code": "28342"
+    },
+    {
+      "id": "_8",
+      "label": "Grobić - kosmajski put",
+      "longitude": 20.6296987755,
+      "latitude": 44.434997025,
+      "stop_code": "29050"
+    },
+    {
+      "id": "_9",
+      "label": "Ilići",
+      "longitude": 20.6197531834,
+      "latitude": 44.4375277695,
+      "stop_code": "28198"
+    },
+    {
+      "id": "_10",
+      "label": "Ekonomija",
+      "longitude": 20.612571411,
+      "latitude": 44.4399000232,
+      "stop_code": "28168"
+    },
+    {
+      "id": "_11",
+      "label": "Koraćica - Zadruga",
+      "longitude": 20.6069628043,
+      "latitude": 44.4444631513,
+      "stop_code": "28218"
+    },
+    {
+      "id": "_12",
+      "label": "Grab",
+      "longitude": 20.6039215687,
+      "latitude": 44.4480156994,
+      "stop_code": "28129"
+    },
+    {
+      "id": "_13",
+      "label": "Pavlovac",
+      "longitude": 20.6012632331,
+      "latitude": 44.4531921292,
+      "stop_code": "28371"
+    },
+    {
+      "id": "_14",
+      "label": "Koraćica - Zmajevac",
+      "longitude": 20.5996534196,
+      "latitude": 44.4581176578,
+      "stop_code": "28271"
+    },
+    {
+      "id": "_15",
+      "label": "Košutica",
+      "longitude": 20.594855,
+      "latitude": 44.4628083,
+      "stop_code": "28277"
+    },
+    {
+      "id": "_16",
+      "label": "Lukići",
+      "longitude": 20.5868533,
+      "latitude": 44.45933,
+      "stop_code": "28298"
+    },
+    {
+      "id": "_17",
+      "label": "Plandište",
+      "longitude": 20.5843217,
+      "latitude": 44.465045,
+      "stop_code": "28397"
+    },
+    {
+      "id": "_18",
+      "label": "Borići",
+      "longitude": 20.5834483,
+      "latitude": 44.4663533,
+      "stop_code": "28072"
+    },
+    {
+      "id": "_19",
+      "label": "Kosmaj - Zlatar",
+      "longitude": 20.5773753552,
+      "latitude": 44.4719250981,
+      "stop_code": "28275"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Kosmaj - Zlatar",
+      "longitude": 20.5772140472,
+      "latitude": 44.4719119756,
+      "stop_code": "28276"
+    },
+    {
+      "id": "_2",
+      "label": "Borići",
+      "longitude": 20.5833730428,
+      "latitude": 44.4662866147,
+      "stop_code": "28073"
+    },
+    {
+      "id": "_3",
+      "label": "Plandište",
+      "longitude": 20.5843883,
+      "latitude": 44.4650833,
+      "stop_code": "28398"
+    },
+    {
+      "id": "_4",
+      "label": "Lukići",
+      "longitude": 20.5869783,
+      "latitude": 44.45946,
+      "stop_code": "28299"
+    },
+    {
+      "id": "_5",
+      "label": "Košutica",
+      "longitude": 20.594868927,
+      "latitude": 44.4627106564,
+      "stop_code": "28278"
+    },
+    {
+      "id": "_6",
+      "label": "Koraćica - Zmajevac",
+      "longitude": 20.5994433294,
+      "latitude": 44.4582737265,
+      "stop_code": "28272"
+    },
+    {
+      "id": "_7",
+      "label": "Pavlovac",
+      "longitude": 20.60118,
+      "latitude": 44.4531583,
+      "stop_code": "28372"
+    },
+    {
+      "id": "_8",
+      "label": "Grab",
+      "longitude": 20.6041586644,
+      "latitude": 44.4478588296,
+      "stop_code": "28130"
+    },
+    {
+      "id": "_9",
+      "label": "Koraćica - Zadruga",
+      "longitude": 20.606897,
+      "latitude": 44.444395,
+      "stop_code": "28270"
+    },
+    {
+      "id": "_10",
+      "label": "Ekonomija",
+      "longitude": 20.6126883178,
+      "latitude": 44.4397214891,
+      "stop_code": "28169"
+    },
+    {
+      "id": "_11",
+      "label": "Ilići",
+      "longitude": 20.6202417,
+      "latitude": 44.4374183,
+      "stop_code": "28201"
+    },
+    {
+      "id": "_12",
+      "label": "Grobić - kosmajski put",
+      "longitude": 20.629669665,
+      "latitude": 44.4349335087,
+      "stop_code": "29051"
+    },
+    {
+      "id": "_13",
+      "label": "Paljevina",
+      "longitude": 20.6374317,
+      "latitude": 44.4314787,
+      "stop_code": "28375"
+    },
+    {
+      "id": "_14",
+      "label": "Ćirkovići",
+      "longitude": 20.6472290288,
+      "latitude": 44.4298354076,
+      "stop_code": "28494"
+    },
+    {
+      "id": "_15",
+      "label": "Kamenica",
+      "longitude": 20.6558592043,
+      "latitude": 44.4312368006,
+      "stop_code": "28234"
+    },
+    {
+      "id": "_16",
+      "label": "Koraćička banja - Strelište",
+      "longitude": 20.671355,
+      "latitude": 44.4307817,
+      "stop_code": "28533"
+    },
+    {
+      "id": "_17",
+      "label": "Strelište",
+      "longitude": 20.6757593933,
+      "latitude": 44.4318448791,
+      "stop_code": "28464"
+    },
+    {
+      "id": "_18",
+      "label": "Selters 2",
+      "longitude": 20.6839458896,
+      "latitude": 44.4305829695,
+      "stop_code": "28445"
+    },
+    {
+      "id": "_19",
+      "label": "Mladenovac AS",
+      "longitude": 20.6927721715,
+      "latitude": 44.4389660336,
+      "stop_code": "29209"
+    }
+  ]
+}

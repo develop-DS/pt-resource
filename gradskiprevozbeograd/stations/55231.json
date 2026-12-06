@@ -1,0 +1,188 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Barajevo AS",
+      "longitude": 20.4132448879,
+      "latitude": 44.5798895322,
+      "stop_code": "27655"
+    },
+    {
+      "id": "_2",
+      "label": "Barajevo - Centar",
+      "longitude": 20.4156100056,
+      "latitude": 44.5780039369,
+      "stop_code": "27651"
+    },
+    {
+      "id": "_3",
+      "label": "Guberevac R",
+      "longitude": 20.4233175657,
+      "latitude": 44.57052226,
+      "stop_code": "27756"
+    },
+    {
+      "id": "_4",
+      "label": "Naselje Gaj R",
+      "longitude": 20.4297518368,
+      "latitude": 44.5674222282,
+      "stop_code": "27857"
+    },
+    {
+      "id": "_5",
+      "label": "Lisović - Pogled",
+      "longitude": 20.4341891693,
+      "latitude": 44.5643440561,
+      "stop_code": "27822"
+    },
+    {
+      "id": "_6",
+      "label": "Lisović spomenik (Suva reka)",
+      "longitude": 20.44107,
+      "latitude": 44.5581517,
+      "stop_code": "27833"
+    },
+    {
+      "id": "_7",
+      "label": "Lisović - Mlekara",
+      "longitude": 20.4476007105,
+      "latitude": 44.5528910385,
+      "stop_code": "27819"
+    },
+    {
+      "id": "_8",
+      "label": "Guberevac - Dubrave",
+      "longitude": 20.4545933,
+      "latitude": 44.5475367,
+      "stop_code": "27746"
+    },
+    {
+      "id": "_9",
+      "label": "Guberevac I",
+      "longitude": 20.454670738,
+      "latitude": 44.5387458819,
+      "stop_code": "27754"
+    },
+    {
+      "id": "_10",
+      "label": "Guberevac II",
+      "longitude": 20.4576167,
+      "latitude": 44.5374933,
+      "stop_code": "27752"
+    },
+    {
+      "id": "_11",
+      "label": "Guberevac - Prodavnica",
+      "longitude": 20.4640483,
+      "latitude": 44.5374467,
+      "stop_code": "27750"
+    },
+    {
+      "id": "_12",
+      "label": "Guberevac - Dom Zdravlja",
+      "longitude": 20.4683703669,
+      "latitude": 44.5396506704,
+      "stop_code": "27744"
+    },
+    {
+      "id": "_13",
+      "label": "Guberevac - Okretnica",
+      "longitude": 20.4734841399,
+      "latitude": 44.5419167153,
+      "stop_code": "28554"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Guberevac - Okretnica",
+      "longitude": 20.4734841399,
+      "latitude": 44.5419167153,
+      "stop_code": "28554"
+    },
+    {
+      "id": "_2",
+      "label": "Guberevac - Dom Zdravlja",
+      "longitude": 20.468285,
+      "latitude": 44.5397113,
+      "stop_code": "27745"
+    },
+    {
+      "id": "_3",
+      "label": "Guberevac - Prodavnica",
+      "longitude": 20.4640117,
+      "latitude": 44.53751,
+      "stop_code": "27751"
+    },
+    {
+      "id": "_4",
+      "label": "Guberevac II",
+      "longitude": 20.4575931687,
+      "latitude": 44.5375778593,
+      "stop_code": "27753"
+    },
+    {
+      "id": "_5",
+      "label": "Guberevac I",
+      "longitude": 20.4547,
+      "latitude": 44.53886,
+      "stop_code": "27755"
+    },
+    {
+      "id": "_6",
+      "label": "Guberevac - Dubrave",
+      "longitude": 20.4546983,
+      "latitude": 44.54751,
+      "stop_code": "27747"
+    },
+    {
+      "id": "_7",
+      "label": "Lisović R Pajšuma R",
+      "longitude": 20.4478041013,
+      "latitude": 44.5530145285,
+      "stop_code": "27832"
+    },
+    {
+      "id": "_8",
+      "label": "Lisović spomenik (Suva reka)",
+      "longitude": 20.4411226914,
+      "latitude": 44.5582396324,
+      "stop_code": "27834"
+    },
+    {
+      "id": "_9",
+      "label": "Lisović - Pogled",
+      "longitude": 20.4342068276,
+      "latitude": 44.5644545549,
+      "stop_code": "27823"
+    },
+    {
+      "id": "_10",
+      "label": "Naselje gaj R",
+      "longitude": 20.4294290233,
+      "latitude": 44.5676824086,
+      "stop_code": "27859"
+    },
+    {
+      "id": "_11",
+      "label": "Guberevac R",
+      "longitude": 20.4232314521,
+      "latitude": 44.5703711784,
+      "stop_code": "27757"
+    },
+    {
+      "id": "_12",
+      "label": "Barajevo - Centar",
+      "longitude": 20.4151861282,
+      "latitude": 44.5780030448,
+      "stop_code": "27652"
+    },
+    {
+      "id": "_13",
+      "label": "Barajevo AS",
+      "longitude": 20.4133623218,
+      "latitude": 44.5799487351,
+      "stop_code": "27656"
+    }
+  ]
+}

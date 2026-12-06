@@ -2,677 +2,369 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Zemun",
-      "longitude": 20.3719943291078,
-      "latitude": 44.8367340119744
+      "label": "Bežanijska kosa",
+      "longitude": 20.363057,
+      "latitude": 44.807854,
+      "stop_code": "22102"
     },
     {
       "id": "_2",
-      "label": "Novi Beograd",
-      "longitude": 20.417932662659,
-      "latitude": 44.8068305435762
+      "label": "Magelanova",
+      "longitude": 20.365622,
+      "latitude": 44.808772,
+      "stop_code": "22193"
     },
     {
       "id": "_3",
-      "label": "Beograd centar",
-      "longitude": 20.4530933,
-      "latitude": 44.7932933
+      "label": "Milana Vujaklije",
+      "longitude": 20.368521,
+      "latitude": 44.810548,
+      "stop_code": "22281"
     },
     {
       "id": "_4",
-      "label": "Rakovica",
-      "longitude": 20.4436629775231,
-      "latitude": 44.7473999770486
+      "label": "Marka Ristića",
+      "longitude": 20.371397,
+      "latitude": 44.812574,
+      "stop_code": "22099"
     },
     {
       "id": "_5",
-      "label": "Resnik",
-      "longitude": 20.4476594542444,
-      "latitude": 44.705361475793
+      "label": "Ljubinke Bobić",
+      "longitude": 20.374706,
+      "latitude": 44.815365,
+      "stop_code": "22097"
     },
     {
       "id": "_6",
-      "label": "Ripanj",
-      "longitude": 20.508057,
-      "latitude": 44.661772
+      "label": "Peđe Milosavljevića",
+      "longitude": 20.377032,
+      "latitude": 44.817855,
+      "stop_code": "20225"
     },
     {
       "id": "_7",
-      "label": "Ralja",
-      "longitude": 20.5611919856581,
-      "latitude": 44.568420262767
+      "label": "Dr Huga Klajna",
+      "longitude": 20.379705,
+      "latitude": 44.820003,
+      "stop_code": "21190"
     },
     {
       "id": "_8",
-      "label": "Sopot Kosmajski",
-      "longitude": 20.6122558875728,
-      "latitude": 44.5231233643579
+      "label": "Marka Čelebonovića",
+      "longitude": 20.382968,
+      "latitude": 44.819167,
+      "stop_code": "21996"
     },
     {
       "id": "_9",
-      "label": "Mladenovac",
-      "longitude": 20.69105,
-      "latitude": 44.440518
+      "label": "Nikole Dobrovića",
+      "longitude": 20.38627,
+      "latitude": 44.818006,
+      "stop_code": "21187"
     },
     {
       "id": "_10",
-      "label": "Kovačevac",
-      "longitude": 20.7508108108885,
-      "latitude": 44.39931489761
+      "label": "Generala Nedeljkovića",
+      "longitude": 20.3890721638,
+      "latitude": 44.8167280015,
+      "stop_code": "21201"
     },
     {
       "id": "_11",
-      "label": "Rabrovac",
-      "longitude": 20.7750062594279,
-      "latitude": 44.3848382781333
+      "label": "Železnička stanica Tošin bunar",
+      "longitude": 20.395318,
+      "latitude": 44.816874,
+      "stop_code": "21123"
     },
     {
       "id": "_12",
-      "label": "Kusadak",
-      "longitude": 20.8285467294927,
-      "latitude": 44.3761278020433
+      "label": "Narodnih heroja",
+      "longitude": 20.401349,
+      "latitude": 44.816381,
+      "stop_code": "21004"
     },
     {
       "id": "_13",
-      "label": "Ratare",
-      "longitude": 20.8666748714257,
-      "latitude": 44.3681046258345
+      "label": "Omladinskih brigada 1",
+      "longitude": 20.405756,
+      "latitude": 44.814372,
+      "stop_code": "22322"
     },
     {
       "id": "_14",
-      "label": "Glibovac",
-      "longitude": 20.9052810806045,
-      "latitude": 44.3685833190541
+      "label": "Bulevar umetnosti",
+      "longitude": 20.409823,
+      "latitude": 44.812492,
+      "stop_code": "22323"
     },
     {
       "id": "_15",
-      "label": "Smederevska Palanka",
-      "longitude": 20.9597949981689,
-      "latitude": 44.3629989624023
+      "label": "Španskih boraca",
+      "longitude": 20.41438,
+      "latitude": 44.810395,
+      "stop_code": "21731"
     },
     {
       "id": "_16",
-      "label": "Mala Plana",
-      "longitude": 21.03514774303,
-      "latitude": 44.3367444115872
+      "label": "Milutina Milankovića",
+      "longitude": 20.4204376098,
+      "latitude": 44.8088404709,
+      "stop_code": "21103"
     },
     {
       "id": "_17",
-      "label": "Velika Plana",
-      "longitude": 21.0822572703003,
-      "latitude": 44.3251087885178
+      "label": "Blok 24",
+      "longitude": 20.421499,
+      "latitude": 44.810014,
+      "stop_code": "21105"
     },
     {
       "id": "_18",
-      "label": "Staro Selo",
-      "longitude": 21.0896064409211,
-      "latitude": 44.2943580047373
+      "label": "Sava centar",
+      "longitude": 20.43115,
+      "latitude": 44.807129,
+      "stop_code": "20398"
     },
     {
       "id": "_19",
-      "label": "Novo Selo",
-      "longitude": 21.0922105913997,
-      "latitude": 44.261711533251
+      "label": "Mostar",
+      "longitude": 20.450664,
+      "latitude": 44.797491,
+      "stop_code": "20396"
     },
     {
       "id": "_20",
-      "label": "Markovac",
-      "longitude": 21.0967440984302,
-      "latitude": 44.239206650121
+      "label": "Deligradska",
+      "longitude": 20.4574181472,
+      "latitude": 44.7953206717,
+      "stop_code": "20394"
     },
     {
       "id": "_21",
-      "label": "Lapovo Varoš",
-      "longitude": 21.1023970570727,
-      "latitude": 44.1865668338257
+      "label": "Franše DEperea",
+      "longitude": 20.4673424,
+      "latitude": 44.7908625,
+      "stop_code": "20392"
     },
     {
       "id": "_22",
-      "label": "Lapovo",
-      "longitude": 21.102096,
-      "latitude": 44.157598
+      "label": "Toplice Milana",
+      "longitude": 20.498293,
+      "latitude": 44.780741,
+      "stop_code": "22906"
     },
     {
       "id": "_23",
-      "label": "Brzan",
-      "longitude": 21.1353611395884,
-      "latitude": 44.1240768952508
+      "label": "Pogon Kosmaj",
+      "longitude": 20.517979,
+      "latitude": 44.771656,
+      "stop_code": "20745"
     },
     {
       "id": "_24",
-      "label": "Miloševo",
-      "longitude": 21.1602425824552,
-      "latitude": 44.1071589835435
+      "label": "Tranšped",
+      "longitude": 20.576232,
+      "latitude": 44.703874,
+      "stop_code": "22914"
     },
     {
       "id": "_25",
-      "label": "Bagrdan",
-      "longitude": 21.1797804300335,
-      "latitude": 44.0830797219045
+      "label": "Astrid Lindgren",
+      "longitude": 20.572505,
+      "latitude": 44.703593,
+      "stop_code": "22913"
     },
     {
       "id": "_26",
-      "label": "Lanište",
-      "longitude": 21.235785587042,
-      "latitude": 44.0433735242892
-    },
-    {
-      "id": "_27",
-      "label": "Bukovče",
-      "longitude": 21.231890173225,
-      "latitude": 44.0079905715994
-    },
-    {
-      "id": "_28",
-      "label": "Jagodina",
-      "longitude": 21.2630020219248,
-      "latitude": 43.98220718608
-    },
-    {
-      "id": "_29",
-      "label": "Gilje",
-      "longitude": 21.3159958322475,
-      "latitude": 43.9548711746314
-    },
-    {
-      "id": "_30",
-      "label": "Ćuprija",
-      "longitude": 21.3654228523154,
-      "latitude": 43.9164148659011
-    },
-    {
-      "id": "_31",
-      "label": "Paraćin",
-      "longitude": 21.3991560405206,
-      "latitude": 43.8648157088427
-    },
-    {
-      "id": "_32",
-      "label": "Sikirica-Ratari",
-      "longitude": 21.4221858978271,
-      "latitude": 43.7917289733887
-    },
-    {
-      "id": "_33",
-      "label": "Drenovac",
-      "longitude": 21.427841345565,
-      "latitude": 43.763953075393
-    },
-    {
-      "id": "_34",
-      "label": "Ćićevac",
-      "longitude": 21.4378937724845,
-      "latitude": 43.7205559862419
-    },
-    {
-      "id": "_35",
-      "label": "Lučina",
-      "longitude": 21.429997750345,
-      "latitude": 43.7029346822323
-    },
-    {
-      "id": "_36",
-      "label": "Stalać",
-      "longitude": 21.4148857641322,
-      "latitude": 43.6814957996781
-    },
-    {
-      "id": "_37",
-      "label": "Braljina",
-      "longitude": 21.4835521389813,
-      "latitude": 43.6573709564478
-    },
-    {
-      "id": "_38",
-      "label": "Cerovo Ražanj",
-      "longitude": 21.4862383302315,
-      "latitude": 43.6262778143745
-    },
-    {
-      "id": "_39",
-      "label": "Staro Trubarevo",
-      "longitude": 21.4857222172179,
-      "latitude": 43.6099694919495
-    },
-    {
-      "id": "_40",
-      "label": "Đunis",
-      "longitude": 21.5130703392282,
-      "latitude": 43.6050246691592
-    },
-    {
-      "id": "_41",
-      "label": "Vitkovac",
-      "longitude": 21.5525301275138,
-      "latitude": 43.5909146991979
-    },
-    {
-      "id": "_42",
-      "label": "Donji Ljubeš",
-      "longitude": 21.5705738067627,
-      "latitude": 43.5785064697266
-    },
-    {
-      "id": "_43",
-      "label": "Gornji Ljubeš",
-      "longitude": 21.5935897827148,
-      "latitude": 43.5658226013184
-    },
-    {
-      "id": "_44",
-      "label": "Korman",
-      "longitude": 21.6126151919314,
-      "latitude": 43.5528550838349
-    },
-    {
-      "id": "_45",
-      "label": "Trinjani",
-      "longitude": 21.6330223083496,
-      "latitude": 43.5366973876953
-    },
-    {
-      "id": "_46",
-      "label": "Adrovac",
-      "longitude": 21.6504554748535,
-      "latitude": 43.5230865478516
-    },
-    {
-      "id": "_47",
-      "label": "Aleksinac",
-      "longitude": 21.693713209996,
-      "latitude": 43.5083095759056
-    },
-    {
-      "id": "_48",
-      "label": "Nozrina",
-      "longitude": 21.7136268465658,
-      "latitude": 43.482334084704
-    },
-    {
-      "id": "_49",
-      "label": "Lužane",
-      "longitude": 21.7201858112426,
-      "latitude": 43.471517908852
-    },
-    {
-      "id": "_50",
-      "label": "Tešica",
-      "longitude": 21.7368034300505,
-      "latitude": 43.4446228460775
-    },
-    {
-      "id": "_51",
-      "label": "Grejač",
-      "longitude": 21.7475896317352,
-      "latitude": 43.4226875725597
-    },
-    {
-      "id": "_52",
-      "label": "Supovački Most",
-      "longitude": 21.7662048339844,
-      "latitude": 43.3961067199707
-    },
-    {
-      "id": "_53",
-      "label": "Mezgraja",
-      "longitude": 21.7796604830076,
-      "latitude": 43.3927941205831
-    },
-    {
-      "id": "_54",
-      "label": "Vrtište",
-      "longitude": 21.8084084767484,
-      "latitude": 43.3751395331968
-    },
-    {
-      "id": "_55",
-      "label": "Trupale",
-      "longitude": 21.8194268730146,
-      "latitude": 43.3576694864575
-    },
-    {
-      "id": "_56",
-      "label": "Crveni krst",
-      "longitude": 21.8809148980713,
-      "latitude": 43.3331312946622
-    },
-    {
-      "id": "_57",
-      "label": "Niš",
-      "longitude": 21.8773306684819,
-      "latitude": 43.3163435441997
+      "label": "IKEA",
+      "longitude": 20.561189,
+      "latitude": 44.709915,
+      "stop_code": "22908"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Beograd centar",
-      "longitude": 20.4530933,
-      "latitude": 44.7932933
+      "label": "IKEA",
+      "longitude": 20.561189,
+      "latitude": 44.709915,
+      "stop_code": "22908"
     },
     {
       "id": "_2",
-      "label": "Rakovica",
-      "longitude": 20.4436629775231,
-      "latitude": 44.7473999770486
+      "label": "Tržni centar",
+      "longitude": 20.55929,
+      "latitude": 44.7134049937,
+      "stop_code": "23239"
     },
     {
       "id": "_3",
-      "label": "Resnik",
-      "longitude": 20.4476594542444,
-      "latitude": 44.705361475793
+      "label": "Tranšped",
+      "longitude": 20.576232,
+      "latitude": 44.703874,
+      "stop_code": "22914"
     },
     {
       "id": "_4",
-      "label": "Ripanj",
-      "longitude": 20.508057,
-      "latitude": 44.661772
+      "label": "SP Lasta",
+      "longitude": 20.51843,
+      "latitude": 44.771841,
+      "stop_code": "20696"
     },
     {
       "id": "_5",
-      "label": "Ralja",
-      "longitude": 20.5611919856581,
-      "latitude": 44.568420262767
+      "label": "Vladimira Tomanovića",
+      "longitude": 20.500277,
+      "latitude": 44.781487,
+      "stop_code": "22907"
     },
     {
       "id": "_6",
-      "label": "Sopot Kosmajski",
-      "longitude": 20.6122558875728,
-      "latitude": 44.5231233643579
+      "label": "Dom zdravlja Voždovac",
+      "longitude": 20.473824,
+      "latitude": 44.787647,
+      "stop_code": "20388"
     },
     {
       "id": "_7",
-      "label": "Mladenovac",
-      "longitude": 20.69105,
-      "latitude": 44.440518
+      "label": "Franše DEperea",
+      "longitude": 20.468152,
+      "latitude": 44.79093,
+      "stop_code": "20391"
     },
     {
       "id": "_8",
-      "label": "Kovačevac",
-      "longitude": 20.7508108108885,
-      "latitude": 44.39931489761
+      "label": "Deligradska",
+      "longitude": 20.457467,
+      "latitude": 44.795798,
+      "stop_code": "20393"
     },
     {
       "id": "_9",
-      "label": "Rabrovac",
-      "longitude": 20.7750062594279,
-      "latitude": 44.3848382781333
+      "label": "Mostar",
+      "longitude": 20.450609,
+      "latitude": 44.797846,
+      "stop_code": "20395"
     },
     {
       "id": "_10",
-      "label": "Kusadak",
-      "longitude": 20.8285467294927,
-      "latitude": 44.3761278020433
+      "label": "Sava centar",
+      "longitude": 20.4312133981,
+      "latitude": 44.8077083608,
+      "stop_code": "20397"
     },
     {
       "id": "_11",
-      "label": "Ratare",
-      "longitude": 20.8666748714257,
-      "latitude": 44.3681046258345
+      "label": "Blok 24",
+      "longitude": 20.4208940387,
+      "latitude": 44.8098087277,
+      "stop_code": "21106"
     },
     {
       "id": "_12",
-      "label": "Glibovac",
-      "longitude": 20.9052810806045,
-      "latitude": 44.3685833190541
+      "label": "Milutina Milankovića",
+      "longitude": 20.418861,
+      "latitude": 44.808782,
+      "stop_code": "21104"
     },
     {
       "id": "_13",
-      "label": "Smederevska Palanka",
-      "longitude": 20.9597949981689,
-      "latitude": 44.3629989624023
+      "label": "Španskih boraca",
+      "longitude": 20.414657,
+      "latitude": 44.810708,
+      "stop_code": "21102"
     },
     {
       "id": "_14",
-      "label": "Mala Plana",
-      "longitude": 21.03514774303,
-      "latitude": 44.3367444115872
+      "label": "Bulevar umetnosti",
+      "longitude": 20.408237,
+      "latitude": 44.813647,
+      "stop_code": "22324"
     },
     {
       "id": "_15",
-      "label": "Velika Plana",
-      "longitude": 21.0822572703003,
-      "latitude": 44.3251087885178
+      "label": "Omladinskih brigada 1",
+      "longitude": 20.403982,
+      "latitude": 44.815607,
+      "stop_code": "20453"
     },
     {
       "id": "_16",
-      "label": "Staro Selo",
-      "longitude": 21.0896064409211,
-      "latitude": 44.2943580047373
+      "label": "Narodnih heroja",
+      "longitude": 20.399692,
+      "latitude": 44.81756,
+      "stop_code": "21090"
     },
     {
       "id": "_17",
-      "label": "Novo Selo",
-      "longitude": 21.0922105913997,
-      "latitude": 44.261711533251
+      "label": "Železnička stanica Tošin bunar",
+      "longitude": 20.395023,
+      "latitude": 44.817082,
+      "stop_code": "21122"
     },
     {
       "id": "_18",
-      "label": "Markovac",
-      "longitude": 21.0967440984302,
-      "latitude": 44.239206650121
+      "label": "Generala Nedeljkovića",
+      "longitude": 20.388995,
+      "latitude": 44.817029,
+      "stop_code": "21200"
     },
     {
       "id": "_19",
-      "label": "Lapovo Varoš",
-      "longitude": 21.1023970570727,
-      "latitude": 44.1865668338257
+      "label": "Nikole Dobrovića",
+      "longitude": 20.384607,
+      "latitude": 44.818881,
+      "stop_code": "21202"
     },
     {
       "id": "_20",
-      "label": "Lapovo",
-      "longitude": 21.102096,
-      "latitude": 44.157598
+      "label": "Dr Huga Klajna",
+      "longitude": 20.381133,
+      "latitude": 44.819918,
+      "stop_code": "21189"
     },
     {
       "id": "_21",
-      "label": "Brzan",
-      "longitude": 21.1353611395884,
-      "latitude": 44.1240768952508
+      "label": "Peđe Milosavljevića",
+      "longitude": 20.377224,
+      "latitude": 44.818248,
+      "stop_code": "22096"
     },
     {
       "id": "_22",
-      "label": "Miloševo",
-      "longitude": 21.1602425824552,
-      "latitude": 44.1071589835435
+      "label": "Ljubinke Bobić",
+      "longitude": 20.373452,
+      "latitude": 44.814388,
+      "stop_code": "22098"
     },
     {
       "id": "_23",
-      "label": "Bagrdan",
-      "longitude": 21.1797804300335,
-      "latitude": 44.0830797219045
+      "label": "Marka Ristića",
+      "longitude": 20.370303,
+      "latitude": 44.811981,
+      "stop_code": "22100"
     },
     {
       "id": "_24",
-      "label": "Lanište",
-      "longitude": 21.235785587042,
-      "latitude": 44.0433735242892
+      "label": "Milana Vujaklije",
+      "longitude": 20.367528,
+      "latitude": 44.81009,
+      "stop_code": "22101"
     },
     {
       "id": "_25",
-      "label": "Bukovče",
-      "longitude": 21.231890173225,
-      "latitude": 44.0079905715994
+      "label": "Magelanova",
+      "longitude": 20.364565,
+      "latitude": 44.808414,
+      "stop_code": "22107"
     },
     {
       "id": "_26",
-      "label": "Jagodina",
-      "longitude": 21.2630020219248,
-      "latitude": 43.98220718608
-    },
-    {
-      "id": "_27",
-      "label": "Gilje",
-      "longitude": 21.3159958322475,
-      "latitude": 43.9548711746314
-    },
-    {
-      "id": "_28",
-      "label": "Ćuprija",
-      "longitude": 21.3654228523154,
-      "latitude": 43.9164148659011
-    },
-    {
-      "id": "_29",
-      "label": "Paraćin",
-      "longitude": 21.3991560405206,
-      "latitude": 43.8648157088427
-    },
-    {
-      "id": "_30",
-      "label": "Sikirica-Ratari",
-      "longitude": 21.4221858978271,
-      "latitude": 43.7917289733887
-    },
-    {
-      "id": "_31",
-      "label": "Drenovac",
-      "longitude": 21.427841345565,
-      "latitude": 43.763953075393
-    },
-    {
-      "id": "_32",
-      "label": "Ćićevac",
-      "longitude": 21.4378937724845,
-      "latitude": 43.7205559862419
-    },
-    {
-      "id": "_33",
-      "label": "Lučina",
-      "longitude": 21.429997750345,
-      "latitude": 43.7029346822323
-    },
-    {
-      "id": "_34",
-      "label": "Stalać",
-      "longitude": 21.4148857641322,
-      "latitude": 43.6814957996781
-    },
-    {
-      "id": "_35",
-      "label": "Braljina",
-      "longitude": 21.4835521389813,
-      "latitude": 43.6573709564478
-    },
-    {
-      "id": "_36",
-      "label": "Cerovo Ražanj",
-      "longitude": 21.4862383302315,
-      "latitude": 43.6262778143745
-    },
-    {
-      "id": "_37",
-      "label": "Staro Trubarevo",
-      "longitude": 21.4857222172179,
-      "latitude": 43.6099694919495
-    },
-    {
-      "id": "_38",
-      "label": "Đunis",
-      "longitude": 21.5130703392282,
-      "latitude": 43.6050246691592
-    },
-    {
-      "id": "_39",
-      "label": "Vitkovac",
-      "longitude": 21.5525301275138,
-      "latitude": 43.5909146991979
-    },
-    {
-      "id": "_40",
-      "label": "Donji Ljubeš",
-      "longitude": 21.5705738067627,
-      "latitude": 43.5785064697266
-    },
-    {
-      "id": "_41",
-      "label": "Gornji Ljubeš",
-      "longitude": 21.5935897827148,
-      "latitude": 43.5658226013184
-    },
-    {
-      "id": "_42",
-      "label": "Korman",
-      "longitude": 21.6126151919314,
-      "latitude": 43.5528550838349
-    },
-    {
-      "id": "_43",
-      "label": "Trinjani",
-      "longitude": 21.6330223083496,
-      "latitude": 43.5366973876953
-    },
-    {
-      "id": "_44",
-      "label": "Adrovac",
-      "longitude": 21.6504554748535,
-      "latitude": 43.5230865478516
-    },
-    {
-      "id": "_45",
-      "label": "Aleksinac",
-      "longitude": 21.693713209996,
-      "latitude": 43.5083095759056
-    },
-    {
-      "id": "_46",
-      "label": "Nozrina",
-      "longitude": 21.7136268465658,
-      "latitude": 43.482334084704
-    },
-    {
-      "id": "_47",
-      "label": "Lužane",
-      "longitude": 21.7201858112426,
-      "latitude": 43.471517908852
-    },
-    {
-      "id": "_48",
-      "label": "Tešica",
-      "longitude": 21.7368034300505,
-      "latitude": 43.4446228460775
-    },
-    {
-      "id": "_49",
-      "label": "Grejač",
-      "longitude": 21.7475896317352,
-      "latitude": 43.4226875725597
-    },
-    {
-      "id": "_50",
-      "label": "Supovački Most",
-      "longitude": 21.7662048339844,
-      "latitude": 43.3961067199707
-    },
-    {
-      "id": "_51",
-      "label": "Mezgraja",
-      "longitude": 21.7796604830076,
-      "latitude": 43.3927941205831
-    },
-    {
-      "id": "_52",
-      "label": "Vrtište",
-      "longitude": 21.8084084767484,
-      "latitude": 43.3751395331968
-    },
-    {
-      "id": "_53",
-      "label": "Trupale",
-      "longitude": 21.8194268730146,
-      "latitude": 43.3576694864575
-    },
-    {
-      "id": "_54",
-      "label": "Crveni krst",
-      "longitude": 21.8809148980713,
-      "latitude": 43.3331312946622
-    },
-    {
-      "id": "_55",
-      "label": "Niš",
-      "longitude": 21.8773306684819,
-      "latitude": 43.3163435441997
+      "label": "Bežanijska kosa",
+      "longitude": 20.363057,
+      "latitude": 44.807854,
+      "stop_code": "22102"
     }
   ]
 }

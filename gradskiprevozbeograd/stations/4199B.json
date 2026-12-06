@@ -1,0 +1,314 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Granice (vinogradi)",
+      "longitude": 20.729849,
+      "latitude": 44.463559,
+      "stop_code": "27988"
+    },
+    {
+      "id": "_2",
+      "label": "Zapis stari hrast",
+      "longitude": 20.72601,
+      "latitude": 44.45843,
+      "stop_code": "28479"
+    },
+    {
+      "id": "_3",
+      "label": "Granice - Okretnica",
+      "longitude": 20.7195933,
+      "latitude": 44.4544133,
+      "stop_code": "28134"
+    },
+    {
+      "id": "_4",
+      "label": "Mlekara",
+      "longitude": 20.71813,
+      "latitude": 44.45109,
+      "stop_code": "28154"
+    },
+    {
+      "id": "_5",
+      "label": "Granice - Škola",
+      "longitude": 20.7161237286,
+      "latitude": 44.4474850014,
+      "stop_code": "28136"
+    },
+    {
+      "id": "_6",
+      "label": "Jaruga",
+      "longitude": 20.7117358888,
+      "latitude": 44.4442937175,
+      "stop_code": "28226"
+    },
+    {
+      "id": "_7",
+      "label": "Ornice",
+      "longitude": 20.7097777139,
+      "latitude": 44.4404404262,
+      "stop_code": "28370"
+    },
+    {
+      "id": "_8",
+      "label": "Dedinje-Pumpa",
+      "longitude": 20.7001767,
+      "latitude": 44.437605,
+      "stop_code": "28146"
+    },
+    {
+      "id": "_9",
+      "label": "Obdanište",
+      "longitude": 20.7000042,
+      "latitude": 44.4393619,
+      "stop_code": "28362"
+    },
+    {
+      "id": "_10",
+      "label": "Pijaca",
+      "longitude": 20.6946569,
+      "latitude": 44.4403761,
+      "stop_code": "28264"
+    },
+    {
+      "id": "_11",
+      "label": "Ulica Nikole Pašića",
+      "longitude": 20.6935183,
+      "latitude": 44.4378817,
+      "stop_code": "28357"
+    },
+    {
+      "id": "_12",
+      "label": "Minel",
+      "longitude": 20.6918665104,
+      "latitude": 44.4339584102,
+      "stop_code": "28336"
+    },
+    {
+      "id": "_13",
+      "label": "Selters",
+      "longitude": 20.6877811172,
+      "latitude": 44.4298843578,
+      "stop_code": "28446"
+    },
+    {
+      "id": "_14",
+      "label": "Selters 2",
+      "longitude": 20.6838836644,
+      "latitude": 44.4306696843,
+      "stop_code": "28444"
+    },
+    {
+      "id": "_15",
+      "label": "Vojska - Selters",
+      "longitude": 20.68222,
+      "latitude": 44.432605,
+      "stop_code": "28535"
+    },
+    {
+      "id": "_16",
+      "label": "Auto otpad",
+      "longitude": 20.67955,
+      "latitude": 44.4347117,
+      "stop_code": "28041"
+    },
+    {
+      "id": "_17",
+      "label": "Kovač - Selters",
+      "longitude": 20.6746767,
+      "latitude": 44.4360483,
+      "stop_code": "28534"
+    },
+    {
+      "id": "_18",
+      "label": "Rotor",
+      "longitude": 20.6716583,
+      "latitude": 44.4366833,
+      "stop_code": "28440"
+    },
+    {
+      "id": "_19",
+      "label": "Trstena",
+      "longitude": 20.6687469,
+      "latitude": 44.4389943,
+      "stop_code": "28491"
+    },
+    {
+      "id": "_20",
+      "label": "Male livade",
+      "longitude": 20.660913,
+      "latitude": 44.443364,
+      "stop_code": "28391"
+    },
+    {
+      "id": "_21",
+      "label": "Trstenska",
+      "longitude": 20.657609,
+      "latitude": 44.445303,
+      "stop_code": "28285"
+    },
+    {
+      "id": "_22",
+      "label": "Trstena (Livadarska)",
+      "longitude": 20.64725,
+      "latitude": 44.44368,
+      "stop_code": "28082"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Trstena (Livadarska)",
+      "longitude": 20.64725,
+      "latitude": 44.44368,
+      "stop_code": "28082"
+    },
+    {
+      "id": "_2",
+      "label": "Trstenska",
+      "longitude": 20.658092,
+      "latitude": 44.445057,
+      "stop_code": "28265"
+    },
+    {
+      "id": "_3",
+      "label": "Male livade",
+      "longitude": 20.661212,
+      "latitude": 44.443069,
+      "stop_code": "28366"
+    },
+    {
+      "id": "_4",
+      "label": "Trstena",
+      "longitude": 20.6688217,
+      "latitude": 44.438965,
+      "stop_code": "28492"
+    },
+    {
+      "id": "_5",
+      "label": "Rotor",
+      "longitude": 20.6717933,
+      "latitude": 44.4365717,
+      "stop_code": "28441"
+    },
+    {
+      "id": "_6",
+      "label": "Kovač - Selters",
+      "longitude": 20.6748083,
+      "latitude": 44.4359817,
+      "stop_code": "28536"
+    },
+    {
+      "id": "_7",
+      "label": "Auto otpad",
+      "longitude": 20.6792383,
+      "latitude": 44.4348667,
+      "stop_code": "28042"
+    },
+    {
+      "id": "_8",
+      "label": "Vojska - Selters",
+      "longitude": 20.6821446445,
+      "latitude": 44.4326227354,
+      "stop_code": "28537"
+    },
+    {
+      "id": "_9",
+      "label": "Selters 2",
+      "longitude": 20.6839458896,
+      "latitude": 44.4305829695,
+      "stop_code": "28445"
+    },
+    {
+      "id": "_10",
+      "label": "Selters",
+      "longitude": 20.688242808,
+      "latitude": 44.4299531846,
+      "stop_code": "28447"
+    },
+    {
+      "id": "_11",
+      "label": "Minel",
+      "longitude": 20.6920717,
+      "latitude": 44.433945,
+      "stop_code": "28338"
+    },
+    {
+      "id": "_12",
+      "label": "Opština",
+      "longitude": 20.6941052534,
+      "latitude": 44.4398030969,
+      "stop_code": "28368"
+    },
+    {
+      "id": "_13",
+      "label": "Mladenovac (centar)",
+      "longitude": 20.695695,
+      "latitude": 44.4402983,
+      "stop_code": "28284"
+    },
+    {
+      "id": "_14",
+      "label": "Obdanište",
+      "longitude": 20.6998229,
+      "latitude": 44.4391927,
+      "stop_code": "28361"
+    },
+    {
+      "id": "_15",
+      "label": "Dedinje-Pumpa",
+      "longitude": 20.6999883,
+      "latitude": 44.43766,
+      "stop_code": "28145"
+    },
+    {
+      "id": "_16",
+      "label": "Ornice",
+      "longitude": 20.709765,
+      "latitude": 44.4404567,
+      "stop_code": "28369"
+    },
+    {
+      "id": "_17",
+      "label": "Jaruga",
+      "longitude": 20.7117833,
+      "latitude": 44.444255,
+      "stop_code": "28225"
+    },
+    {
+      "id": "_18",
+      "label": "Granice - Škola",
+      "longitude": 20.7161873399,
+      "latitude": 44.4475017416,
+      "stop_code": "28135"
+    },
+    {
+      "id": "_19",
+      "label": "Mlekara",
+      "longitude": 20.71827,
+      "latitude": 44.45134,
+      "stop_code": "28153"
+    },
+    {
+      "id": "_20",
+      "label": "Granice - Okretnica",
+      "longitude": 20.719588,
+      "latitude": 44.4546083,
+      "stop_code": "28133"
+    },
+    {
+      "id": "_21",
+      "label": "Zapis stari hrast",
+      "longitude": 20.726063,
+      "latitude": 44.45849,
+      "stop_code": "28480"
+    },
+    {
+      "id": "_22",
+      "label": "Granice (vinogradi)",
+      "longitude": 20.729849,
+      "latitude": 44.463559,
+      "stop_code": "27988"
+    }
+  ]
+}

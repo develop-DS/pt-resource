@@ -2,185 +2,208 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "TC Galerija",
-      "longitude": 20.4456286208991,
-      "latitude": 44.8013535627872
+      "label": "Beograd na vodi",
+      "longitude": 20.444206,
+      "latitude": 44.800753,
+      "stop_code": "23117"
     },
     {
       "id": "_2",
       "label": "Sajam",
-      "longitude": 20.4415906546322,
-      "latitude": 44.7964130286058
+      "longitude": 20.44137,
+      "latitude": 44.796413,
+      "stop_code": "20495"
     },
     {
       "id": "_3",
       "label": "Čukarica",
-      "longitude": 20.4145017152671,
-      "latitude": 44.7863856515716
+      "longitude": 20.414389,
+      "latitude": 44.786331,
+      "stop_code": "21652"
     },
     {
       "id": "_4",
       "label": "Železnik R",
-      "longitude": 20.3589500715381,
-      "latitude": 44.7422083297655
+      "longitude": 20.3588764227,
+      "latitude": 44.7421904627,
+      "stop_code": "20911"
     },
     {
       "id": "_5",
       "label": "Ostružnica 1",
-      "longitude": 20.3210717392176,
-      "latitude": 44.7335972061237
+      "longitude": 20.321022,
+      "latitude": 44.733631,
+      "stop_code": "20932"
     },
     {
       "id": "_6",
       "label": "Ostružnica 2",
-      "longitude": 20.3145425020959,
-      "latitude": 44.7236605299118
+      "longitude": 20.31451,
+      "latitude": 44.723669,
+      "stop_code": "20963"
     },
     {
       "id": "_7",
       "label": "Pećani",
-      "longitude": 20.3168674129367,
-      "latitude": 44.6965529664518
+      "longitude": 20.316842,
+      "latitude": 44.696555,
+      "stop_code": "20964"
     },
     {
       "id": "_8",
       "label": "Zelengora",
-      "longitude": 20.3116150901158,
-      "latitude": 44.6895701694761
+      "longitude": 20.31158,
+      "latitude": 44.689559,
+      "stop_code": "22361"
     },
     {
       "id": "_9",
-      "label": "Umka (centar)",
-      "longitude": 20.3034499389404,
-      "latitude": 44.6785807791686
+      "label": "Umka - centar",
+      "longitude": 20.303297,
+      "latitude": 44.678461,
+      "stop_code": "22710"
     },
     {
       "id": "_10",
       "label": "Rucka 1",
-      "longitude": 20.3024140390074,
-      "latitude": 44.6755469690061
+      "longitude": 20.3025,
+      "latitude": 44.675485,
+      "stop_code": "22712"
     },
     {
       "id": "_11",
       "label": "Rucka 2",
-      "longitude": 20.3046500159533,
-      "latitude": 44.6714458746415
+      "longitude": 20.3046678285,
+      "latitude": 44.6714315407,
+      "stop_code": "22714"
     },
     {
       "id": "_12",
       "label": "Rucka 3",
-      "longitude": 20.3060549003861,
-      "latitude": 44.664241990688
+      "longitude": 20.3061,
+      "latitude": 44.664236,
+      "stop_code": "22716"
     },
     {
       "id": "_13",
       "label": "Rucka 4",
-      "longitude": 20.3098542961162,
-      "latitude": 44.6609512193089
+      "longitude": 20.309763,
+      "latitude": 44.661026,
+      "stop_code": "22718"
     },
     {
       "id": "_14",
-      "label": "Rucka (okretnica)",
-      "longitude": 20.3150135869371,
-      "latitude": 44.6560578941882
+      "label": "Rucka (Okretnica)",
+      "longitude": 20.3151335093,
+      "latitude": 44.6559145375,
+      "stop_code": "22719"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Rucka (okretnica)",
-      "longitude": 20.3150135869371,
-      "latitude": 44.6560578941882
+      "label": "Rucka (Okretnica)",
+      "longitude": 20.3151335093,
+      "latitude": 44.6559145375,
+      "stop_code": "22719"
     },
     {
       "id": "_2",
       "label": "Rucka 4",
-      "longitude": 20.3098449223652,
-      "latitude": 44.6611041587668
+      "longitude": 20.30978,
+      "latitude": 44.66111,
+      "stop_code": "22717"
     },
     {
       "id": "_3",
       "label": "Rucka 3",
-      "longitude": 20.3060548978213,
-      "latitude": 44.6644543848514
+      "longitude": 20.3060279436,
+      "latitude": 44.6644589295,
+      "stop_code": "22715"
     },
     {
       "id": "_4",
       "label": "Rucka 2",
-      "longitude": 20.3047749069066,
-      "latitude": 44.6715492292781
+      "longitude": 20.304747,
+      "latitude": 44.671648,
+      "stop_code": "22713"
     },
     {
       "id": "_5",
       "label": "Rucka 1",
-      "longitude": 20.3024089777482,
-      "latitude": 44.6757593319646
+      "longitude": 20.302437,
+      "latitude": 44.67575,
+      "stop_code": "22711"
     },
     {
       "id": "_6",
-      "label": "Umka (centar)",
-      "longitude": 20.3051606406909,
-      "latitude": 44.6808878931564
+      "label": "Umka-centar",
+      "longitude": 20.3053639767,
+      "latitude": 44.6811913,
+      "stop_code": "21960"
     },
     {
       "id": "_7",
       "label": "Zelengora",
-      "longitude": 20.3120479690909,
-      "latitude": 44.6898787585724
+      "longitude": 20.312035,
+      "latitude": 44.689759,
+      "stop_code": "22367"
     },
     {
       "id": "_8",
       "label": "Pećani",
-      "longitude": 20.3175732163403,
-      "latitude": 44.6976983327742
+      "longitude": 20.317679,
+      "latitude": 44.697749,
+      "stop_code": "21981"
     },
     {
       "id": "_9",
       "label": "Ostružnica 2",
-      "longitude": 20.3146318941812,
-      "latitude": 44.7225001080304
+      "longitude": 20.314713,
+      "latitude": 44.722565,
+      "stop_code": "21982"
     },
     {
       "id": "_10",
       "label": "Ostružnica 1",
-      "longitude": 20.3209580667347,
-      "latitude": 44.7333841411753
+      "longitude": 20.32102,
+      "latitude": 44.733404,
+      "stop_code": "21967"
     },
     {
       "id": "_11",
       "label": "Železnik R",
-      "longitude": 20.3612220070836,
-      "latitude": 44.7427627874396
+      "longitude": 20.361323,
+      "latitude": 44.742796,
+      "stop_code": "21980"
     },
     {
       "id": "_12",
       "label": "Čukarica",
-      "longitude": 20.4151354377319,
-      "latitude": 44.786451881637
+      "longitude": 20.415076,
+      "latitude": 44.786426,
+      "stop_code": "21653"
     },
     {
       "id": "_13",
       "label": "Sajam",
-      "longitude": 20.4420563488721,
-      "latitude": 44.7963250729334
+      "longitude": 20.4421144469,
+      "latitude": 44.7963526039,
+      "stop_code": "20496"
     },
     {
       "id": "_14",
-      "label": "Palata pravde 1",
-      "longitude": 20.451327814778,
-      "latitude": 44.8034058554644
+      "label": "Kula Beograd",
+      "longitude": 20.448056,
+      "latitude": 44.80299,
+      "stop_code": "23106"
     },
     {
       "id": "_15",
-      "label": "Kula Beograd",
-      "longitude": 20.4486263639051,
-      "latitude": 44.8032813106928
-    },
-    {
-      "id": "_16",
       "label": "TC Galerija",
-      "longitude": 20.4456286208991,
-      "latitude": 44.8013535627872
+      "longitude": 20.445412,
+      "latitude": 44.801245,
+      "stop_code": "23108"
     }
   ]
 }

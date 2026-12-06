@@ -2,185 +2,509 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Batajnica",
-      "longitude": 20.2718085874391,
-      "latitude": 44.898998604568
+      "label": "Zvezdara",
+      "longitude": 20.50370849,
+      "latitude": 44.79274538,
+      "stop_code": "22256"
     },
     {
       "id": "_2",
-      "label": "Kamendin",
-      "longitude": 20.3206882476807,
-      "latitude": 44.8670310974121
+      "label": "Škola Vojislav Ilić",
+      "longitude": 20.4968607086,
+      "latitude": 44.7913483126,
+      "stop_code": "20831"
     },
     {
       "id": "_3",
-      "label": "Zemunsko polje",
-      "longitude": 20.33475,
-      "latitude": 44.857585
+      "label": "Bačvanska",
+      "longitude": 20.4943766528,
+      "latitude": 44.7910103332,
+      "stop_code": "20229"
     },
     {
       "id": "_4",
-      "label": "Altina",
-      "longitude": 20.3454055786133,
-      "latitude": 44.850040435791
+      "label": "Grčića Milenka",
+      "longitude": 20.490838,
+      "latitude": 44.79147,
+      "stop_code": "20231"
     },
     {
       "id": "_5",
-      "label": "Zemun",
-      "longitude": 20.3719943291078,
-      "latitude": 44.8367340119744
+      "label": "Đerdapska",
+      "longitude": 20.486683,
+      "latitude": 44.792921,
+      "stop_code": "20829"
     },
     {
       "id": "_6",
-      "label": "Tošin bunar",
-      "longitude": 20.3945583,
-      "latitude": 44.8178583
+      "label": "Kapije Vračara",
+      "longitude": 20.481153,
+      "latitude": 44.793637,
+      "stop_code": "20827"
     },
     {
       "id": "_7",
-      "label": "Novi Beograd",
-      "longitude": 20.417932662659,
-      "latitude": 44.8068305435762
+      "label": "Maksima Gorkog",
+      "longitude": 20.476524,
+      "latitude": 44.793281,
+      "stop_code": "20826"
     },
     {
       "id": "_8",
-      "label": "Beograd centar",
-      "longitude": 20.4530933,
-      "latitude": 44.7932933
+      "label": "Mihajla Gavrilovića",
+      "longitude": 20.472072,
+      "latitude": 44.792484,
+      "stop_code": "20824"
     },
     {
       "id": "_9",
-      "label": "Karađorđev park",
-      "longitude": 20.4657965677851,
-      "latitude": 44.7935347116048
+      "label": "Franše DEperea",
+      "longitude": 20.468152,
+      "latitude": 44.79093,
+      "stop_code": "20391"
     },
     {
       "id": "_10",
-      "label": "Vukov spomenik",
-      "longitude": 20.4780650580181,
-      "latitude": 44.8053195483783
+      "label": "Deligradska",
+      "longitude": 20.457467,
+      "latitude": 44.795798,
+      "stop_code": "20393"
     },
     {
       "id": "_11",
-      "label": "Pančevački most",
-      "longitude": 20.4903467,
-      "latitude": 44.8198183
+      "label": "Mostar",
+      "longitude": 20.449177,
+      "latitude": 44.798788,
+      "stop_code": "20493"
     },
     {
       "id": "_12",
-      "label": "Krnjača most",
-      "longitude": 20.497489514199,
-      "latitude": 44.8403286891358
+      "label": "Sajam",
+      "longitude": 20.44137,
+      "latitude": 44.796413,
+      "stop_code": "20495"
     },
     {
       "id": "_13",
-      "label": "Krnjača",
-      "longitude": 20.5055037,
-      "latitude": 44.8480722
+      "label": "Čukarica",
+      "longitude": 20.414389,
+      "latitude": 44.786331,
+      "stop_code": "21652"
     },
     {
       "id": "_14",
-      "label": "Sebeš",
-      "longitude": 20.5190572083758,
-      "latitude": 44.8608768066229
+      "label": "Svetolika Lazarevića Laze",
+      "longitude": 20.412335,
+      "latitude": 44.783715,
+      "stop_code": "20966"
     },
     {
       "id": "_15",
-      "label": "Ovča",
-      "longitude": 20.5437487,
-      "latitude": 44.8752154
+      "label": "Obalskih radnika",
+      "longitude": 20.409308,
+      "latitude": 44.780542,
+      "stop_code": "20968"
+    },
+    {
+      "id": "_16",
+      "label": "MZ Čukarička padina",
+      "longitude": 20.407846,
+      "latitude": 44.776593,
+      "stop_code": "20970"
+    },
+    {
+      "id": "_17",
+      "label": "Inos",
+      "longitude": 20.407447,
+      "latitude": 44.769127,
+      "stop_code": "20974"
+    },
+    {
+      "id": "_18",
+      "label": "Kontaktor",
+      "longitude": 20.40656,
+      "latitude": 44.766916,
+      "stop_code": "20976"
+    },
+    {
+      "id": "_19",
+      "label": "Ateks",
+      "longitude": 20.40456,
+      "latitude": 44.762447,
+      "stop_code": "20978"
+    },
+    {
+      "id": "_20",
+      "label": "Bele vode",
+      "longitude": 20.403701,
+      "latitude": 44.754975,
+      "stop_code": "20980"
+    },
+    {
+      "id": "_21",
+      "label": "Železnički tunel",
+      "longitude": 20.399973,
+      "latitude": 44.749142,
+      "stop_code": "20982"
+    },
+    {
+      "id": "_22",
+      "label": "Makiške terase",
+      "longitude": 20.396004,
+      "latitude": 44.746173,
+      "stop_code": "20984"
+    },
+    {
+      "id": "_23",
+      "label": "Savska terasa",
+      "longitude": 20.3920459201,
+      "latitude": 44.7433899242,
+      "stop_code": "22469"
+    },
+    {
+      "id": "_24",
+      "label": "Put za ŽTP",
+      "longitude": 20.389295,
+      "latitude": 44.740883,
+      "stop_code": "20986"
+    },
+    {
+      "id": "_25",
+      "label": "Ranžirna stanica",
+      "longitude": 20.385631,
+      "latitude": 44.737907,
+      "stop_code": "20988"
+    },
+    {
+      "id": "_26",
+      "label": "Železnik (ulaz)",
+      "longitude": 20.3802686822,
+      "latitude": 44.7353446122,
+      "stop_code": "20990"
+    },
+    {
+      "id": "_27",
+      "label": "Zlatanovići",
+      "longitude": 20.3766303675,
+      "latitude": 44.7339912062,
+      "stop_code": "22226"
+    },
+    {
+      "id": "_28",
+      "label": "Radnih akcija",
+      "longitude": 20.374669,
+      "latitude": 44.729436,
+      "stop_code": "22228"
+    },
+    {
+      "id": "_29",
+      "label": "Pijaca",
+      "longitude": 20.373165,
+      "latitude": 44.727066,
+      "stop_code": "20467"
+    },
+    {
+      "id": "_30",
+      "label": "Milorada Ćirića",
+      "longitude": 20.370642,
+      "latitude": 44.725877,
+      "stop_code": "22230"
+    },
+    {
+      "id": "_31",
+      "label": "MZ Železnik",
+      "longitude": 20.372932,
+      "latitude": 44.724179,
+      "stop_code": "21943"
+    },
+    {
+      "id": "_32",
+      "label": "Crkva",
+      "longitude": 20.37656,
+      "latitude": 44.722188,
+      "stop_code": "21718"
+    },
+    {
+      "id": "_33",
+      "label": "Gradine",
+      "longitude": 20.3793813399,
+      "latitude": 44.7197188003,
+      "stop_code": "22184"
+    },
+    {
+      "id": "_34",
+      "label": "Trafostanica",
+      "longitude": 20.381268,
+      "latitude": 44.718623,
+      "stop_code": "22186"
+    },
+    {
+      "id": "_35",
+      "label": "Stari Železnik",
+      "longitude": 20.382831,
+      "latitude": 44.720737,
+      "stop_code": "22188"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Ovča",
-      "longitude": 20.5437487,
-      "latitude": 44.8752154
+      "label": "Stari Železnik",
+      "longitude": 20.382831,
+      "latitude": 44.720737,
+      "stop_code": "22188"
     },
     {
       "id": "_2",
-      "label": "Sebeš",
-      "longitude": 20.5190572083758,
-      "latitude": 44.8608768066229
+      "label": "Trafostanica",
+      "longitude": 20.380722,
+      "latitude": 44.718687,
+      "stop_code": "22187"
     },
     {
       "id": "_3",
-      "label": "Krnjača",
-      "longitude": 20.5055037,
-      "latitude": 44.8480722
+      "label": "Gradine",
+      "longitude": 20.379161,
+      "latitude": 44.720106,
+      "stop_code": "22185"
     },
     {
       "id": "_4",
-      "label": "Krnjača most",
-      "longitude": 20.497489514199,
-      "latitude": 44.8403286891358
+      "label": "Crkva",
+      "longitude": 20.375613,
+      "latitude": 44.722903,
+      "stop_code": "21596"
     },
     {
       "id": "_5",
-      "label": "Pančevački most",
-      "longitude": 20.4903467,
-      "latitude": 44.8198183
+      "label": "MZ Železnik",
+      "longitude": 20.372975,
+      "latitude": 44.724265,
+      "stop_code": "21944"
     },
     {
       "id": "_6",
-      "label": "Vukov spomenik",
-      "longitude": 20.4780650580181,
-      "latitude": 44.8053195483783
+      "label": "Svete Milutinovića",
+      "longitude": 20.369468,
+      "latitude": 44.72688,
+      "stop_code": "22225"
     },
     {
       "id": "_7",
-      "label": "Karađorđev park",
-      "longitude": 20.4657965677851,
-      "latitude": 44.7935347116048
+      "label": "Pijaca",
+      "longitude": 20.374049,
+      "latitude": 44.727205,
+      "stop_code": "20959"
     },
     {
       "id": "_8",
-      "label": "Beograd centar",
-      "longitude": 20.4530933,
-      "latitude": 44.7932933
+      "label": "Radnih akcija",
+      "longitude": 20.37482,
+      "latitude": 44.730939,
+      "stop_code": "22229"
     },
     {
       "id": "_9",
-      "label": "Novi Beograd",
-      "longitude": 20.417932662659,
-      "latitude": 44.8068305435762
+      "label": "Zlatanovići",
+      "longitude": 20.3767377159,
+      "latitude": 44.7339003522,
+      "stop_code": "22227"
     },
     {
       "id": "_10",
-      "label": "Tošin bunar",
-      "longitude": 20.3945583,
-      "latitude": 44.8178583
+      "label": "Železnik (ulaz)",
+      "longitude": 20.3811085994,
+      "latitude": 44.7355389978,
+      "stop_code": "20991"
     },
     {
       "id": "_11",
-      "label": "Zemun",
-      "longitude": 20.3719943291078,
-      "latitude": 44.8367340119744
+      "label": "Ranžirna stanica",
+      "longitude": 20.3853004375,
+      "latitude": 44.7375463673,
+      "stop_code": "20989"
     },
     {
       "id": "_12",
-      "label": "Altina",
-      "longitude": 20.3454055786133,
-      "latitude": 44.850040435791
+      "label": "Put za ŽTP",
+      "longitude": 20.390875,
+      "latitude": 44.741855,
+      "stop_code": "20987"
     },
     {
       "id": "_13",
-      "label": "Zemunsko polje",
-      "longitude": 20.33475,
-      "latitude": 44.857585
+      "label": "Savska terasa",
+      "longitude": 20.3933862871,
+      "latitude": 44.7442305635,
+      "stop_code": "22470"
     },
     {
       "id": "_14",
-      "label": "Kamendin",
-      "longitude": 20.3206882476807,
-      "latitude": 44.8670310974121
+      "label": "Makiške terase",
+      "longitude": 20.397097,
+      "latitude": 44.746668,
+      "stop_code": "20985"
     },
     {
       "id": "_15",
-      "label": "Batajnica",
-      "longitude": 20.2718085874391,
-      "latitude": 44.898998604568
+      "label": "Železnički tunel",
+      "longitude": 20.400505,
+      "latitude": 44.749518,
+      "stop_code": "20983"
+    },
+    {
+      "id": "_16",
+      "label": "Bele vode",
+      "longitude": 20.403799,
+      "latitude": 44.755363,
+      "stop_code": "20981"
+    },
+    {
+      "id": "_17",
+      "label": "Ateks",
+      "longitude": 20.405325,
+      "latitude": 44.763792,
+      "stop_code": "20979"
+    },
+    {
+      "id": "_18",
+      "label": "Kontaktor",
+      "longitude": 20.4065379711,
+      "latitude": 44.7665306467,
+      "stop_code": "20977"
+    },
+    {
+      "id": "_19",
+      "label": "Inos",
+      "longitude": 20.407886,
+      "latitude": 44.769885,
+      "stop_code": "20975"
+    },
+    {
+      "id": "_20",
+      "label": "MZ Čukarička padina",
+      "longitude": 20.40829,
+      "latitude": 44.77736,
+      "stop_code": "20971"
+    },
+    {
+      "id": "_21",
+      "label": "Obalskih radnika",
+      "longitude": 20.40982,
+      "latitude": 44.781268,
+      "stop_code": "20969"
+    },
+    {
+      "id": "_22",
+      "label": "Svetolika Lazarevića Laze",
+      "longitude": 20.41263,
+      "latitude": 44.784335,
+      "stop_code": "20967"
+    },
+    {
+      "id": "_23",
+      "label": "Čukarica",
+      "longitude": 20.415076,
+      "latitude": 44.786426,
+      "stop_code": "21653"
+    },
+    {
+      "id": "_24",
+      "label": "Ada Ciganlija",
+      "longitude": 20.4200184945,
+      "latitude": 44.7884938958,
+      "stop_code": "20503"
+    },
+    {
+      "id": "_25",
+      "label": "Gospodarska mehana",
+      "longitude": 20.433663,
+      "latitude": 44.794482,
+      "stop_code": "20499"
+    },
+    {
+      "id": "_26",
+      "label": "Ruska",
+      "longitude": 20.43821,
+      "latitude": 44.795291,
+      "stop_code": "20498"
+    },
+    {
+      "id": "_27",
+      "label": "Sajam",
+      "longitude": 20.4421144469,
+      "latitude": 44.7963526039,
+      "stop_code": "20496"
+    },
+    {
+      "id": "_28",
+      "label": "Mostar",
+      "longitude": 20.4489129159,
+      "latitude": 44.7981847359,
+      "stop_code": "20494"
+    },
+    {
+      "id": "_29",
+      "label": "Deligradska",
+      "longitude": 20.4574181472,
+      "latitude": 44.7953206717,
+      "stop_code": "20394"
+    },
+    {
+      "id": "_30",
+      "label": "Franše DEperea",
+      "longitude": 20.4673424,
+      "latitude": 44.7908625,
+      "stop_code": "20392"
+    },
+    {
+      "id": "_31",
+      "label": "Mihajla Gavrilovića",
+      "longitude": 20.471538,
+      "latitude": 44.792147,
+      "stop_code": "20823"
+    },
+    {
+      "id": "_32",
+      "label": "Maksima Gorkog",
+      "longitude": 20.479686,
+      "latitude": 44.793504,
+      "stop_code": "20825"
+    },
+    {
+      "id": "_33",
+      "label": "Đerdapska",
+      "longitude": 20.4850648933,
+      "latitude": 44.7931349192,
+      "stop_code": "20828"
+    },
+    {
+      "id": "_34",
+      "label": "Grčića Milenka",
+      "longitude": 20.489302,
+      "latitude": 44.791638,
+      "stop_code": "20232"
+    },
+    {
+      "id": "_35",
+      "label": "Bačvanska",
+      "longitude": 20.4937880208,
+      "latitude": 44.7908791254,
+      "stop_code": "20230"
+    },
+    {
+      "id": "_36",
+      "label": "Škola Vojislav Ilić",
+      "longitude": 20.496676,
+      "latitude": 44.791254,
+      "stop_code": "20830"
+    },
+    {
+      "id": "_37",
+      "label": "Zvezdara",
+      "longitude": 20.5036892411,
+      "latitude": 44.7928648244,
+      "stop_code": "20832"
     }
   ]
 }

@@ -2,233 +2,348 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Mladenovac",
-      "longitude": 20.69105,
-      "latitude": 44.440518
+      "label": "Zeleni venac",
+      "longitude": 20.457314,
+      "latitude": 44.813812,
+      "stop_code": "20933"
     },
     {
       "id": "_2",
-      "label": "Vlaško Polje",
-      "longitude": 20.6586473709474,
-      "latitude": 44.4830616283668
+      "label": "Vaznesenjska crkva",
+      "longitude": 20.46216,
+      "latitude": 44.807888,
+      "stop_code": "21730"
     },
     {
       "id": "_3",
-      "label": "Sopot Kosmajski",
-      "longitude": 20.6122558875728,
-      "latitude": 44.5231233643579
+      "label": "Miloša Pocerca",
+      "longitude": 20.455919,
+      "latitude": 44.802275,
+      "stop_code": "20271"
     },
     {
       "id": "_4",
-      "label": "Ralja",
-      "longitude": 20.5611919856581,
-      "latitude": 44.568420262767
+      "label": "Mostar",
+      "longitude": 20.449177,
+      "latitude": 44.798788,
+      "stop_code": "20493"
     },
     {
       "id": "_5",
-      "label": "Ripanj Tunel",
-      "longitude": 20.5319671630859,
-      "latitude": 44.6003074645996
+      "label": "Sajam",
+      "longitude": 20.44137,
+      "latitude": 44.796413,
+      "stop_code": "20495"
     },
     {
       "id": "_6",
-      "label": "Klenje",
-      "longitude": 20.5329000037786,
-      "latitude": 44.6416739146979
+      "label": "Ruska",
+      "longitude": 20.435928,
+      "latitude": 44.795092,
+      "stop_code": "20497"
     },
     {
       "id": "_7",
-      "label": "Ripanj",
-      "longitude": 20.508057,
-      "latitude": 44.661772
+      "label": "Šumarski fakultet",
+      "longitude": 20.421064,
+      "latitude": 44.783044,
+      "stop_code": "20179"
     },
     {
       "id": "_8",
-      "label": "Ripanj kolonija",
-      "longitude": 20.4948664653043,
-      "latitude": 44.6682980678771
+      "label": "Škola Josif Pančić",
+      "longitude": 20.417185,
+      "latitude": 44.780991,
+      "stop_code": "20181"
     },
     {
       "id": "_9",
-      "label": "Resnik",
-      "longitude": 20.4476594542444,
-      "latitude": 44.705361475793
+      "label": "Dom zdravlja",
+      "longitude": 20.4145009809,
+      "latitude": 44.7777267163,
+      "stop_code": "20183"
     },
     {
       "id": "_10",
-      "label": "Kijevo",
-      "longitude": 20.4365997,
-      "latitude": 44.7236461
+      "label": "Kijevska",
+      "longitude": 20.413588,
+      "latitude": 44.775349,
+      "stop_code": "20185"
     },
     {
       "id": "_11",
-      "label": "Kneževac",
-      "longitude": 20.4309634,
-      "latitude": 44.7320465
+      "label": "Petra Lekovića",
+      "longitude": 20.417000916,
+      "latitude": 44.7712467426,
+      "stop_code": "20506"
     },
     {
       "id": "_12",
-      "label": "Rakovica",
-      "longitude": 20.4436629775231,
-      "latitude": 44.7473999770486
+      "label": "Žarkovačka",
+      "longitude": 20.419805,
+      "latitude": 44.768085,
+      "stop_code": "20508"
     },
     {
       "id": "_13",
-      "label": "Karađorđev park",
-      "longitude": 20.4657965677851,
-      "latitude": 44.7935347116048
+      "label": "SC Košutnjak",
+      "longitude": 20.427986,
+      "latitude": 44.764258,
+      "stop_code": "20510"
     },
     {
       "id": "_14",
-      "label": "Vukov spomenik",
-      "longitude": 20.4780650580181,
-      "latitude": 44.8053195483783
+      "label": "Pionirski grad",
+      "longitude": 20.43277,
+      "latitude": 44.759467,
+      "stop_code": "20512"
     },
     {
       "id": "_15",
-      "label": "Pančevački most",
-      "longitude": 20.4903467,
-      "latitude": 44.8198183
+      "label": "Luke Vojvodića",
+      "longitude": 20.434731,
+      "latitude": 44.751736,
+      "stop_code": "20514"
     },
     {
       "id": "_16",
-      "label": "Krnjača most",
-      "longitude": 20.497489514199,
-      "latitude": 44.8403286891358
+      "label": "Miloja Zakića",
+      "longitude": 20.43317,
+      "latitude": 44.750318,
+      "stop_code": "20516"
     },
     {
       "id": "_17",
-      "label": "Krnjača",
-      "longitude": 20.5055037,
-      "latitude": 44.8480722
+      "label": "Ratka Mitrovića",
+      "longitude": 20.430844,
+      "latitude": 44.748294,
+      "stop_code": "20518"
     },
     {
       "id": "_18",
-      "label": "Sebeš",
-      "longitude": 20.5190572083758,
-      "latitude": 44.8608768066229
+      "label": "Vojno medicinski centar",
+      "longitude": 20.4283212097,
+      "latitude": 44.746302721,
+      "stop_code": "21028"
     },
     {
       "id": "_19",
-      "label": "Ovča",
-      "longitude": 20.5437487,
-      "latitude": 44.8752154
+      "label": "Pilota Mihajla Petrovića",
+      "longitude": 20.424446,
+      "latitude": 44.742628,
+      "stop_code": "20520"
+    },
+    {
+      "id": "_20",
+      "label": "MZ Vidikovac",
+      "longitude": 20.422679,
+      "latitude": 44.740241,
+      "stop_code": "20522"
+    },
+    {
+      "id": "_21",
+      "label": "Vidikovački venac",
+      "longitude": 20.4200292552,
+      "latitude": 44.7384944375,
+      "stop_code": "20524"
+    },
+    {
+      "id": "_22",
+      "label": "Toplana",
+      "longitude": 20.420708,
+      "latitude": 44.733641,
+      "stop_code": "20526"
+    },
+    {
+      "id": "_23",
+      "label": "Vidikovac",
+      "longitude": 20.4204629169,
+      "latitude": 44.7319388756,
+      "stop_code": "20822"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Ovča",
-      "longitude": 20.5437487,
-      "latitude": 44.8752154
+      "label": "Vidikovac",
+      "longitude": 20.420472,
+      "latitude": 44.731735,
+      "stop_code": "20528"
     },
     {
       "id": "_2",
-      "label": "Sebeš",
-      "longitude": 20.5190572083758,
-      "latitude": 44.8608768066229
+      "label": "Toplana",
+      "longitude": 20.420605,
+      "latitude": 44.734549,
+      "stop_code": "20527"
     },
     {
       "id": "_3",
-      "label": "Krnjača",
-      "longitude": 20.5055037,
-      "latitude": 44.8480722
+      "label": "Vidikovački venac",
+      "longitude": 20.420997,
+      "latitude": 44.739057,
+      "stop_code": "20525"
     },
     {
       "id": "_4",
-      "label": "Krnjača most",
-      "longitude": 20.497489514199,
-      "latitude": 44.8403286891358
+      "label": "MZ Vidikovac",
+      "longitude": 20.4231808061,
+      "latitude": 44.7404688379,
+      "stop_code": "20523"
     },
     {
       "id": "_5",
-      "label": "Pančevački most",
-      "longitude": 20.4903467,
-      "latitude": 44.8198183
+      "label": "Pilota Mihajla Petrovića",
+      "longitude": 20.425845,
+      "latitude": 44.744156,
+      "stop_code": "20521"
     },
     {
       "id": "_6",
-      "label": "Vukov spomenik",
-      "longitude": 20.4780650580181,
-      "latitude": 44.8053195483783
+      "label": "Ratka Mitrovića",
+      "longitude": 20.4307435344,
+      "latitude": 44.7480153903,
+      "stop_code": "20519"
     },
     {
       "id": "_7",
-      "label": "Karađorđev park",
-      "longitude": 20.4657965677851,
-      "latitude": 44.7935347116048
+      "label": "Miloja Zakića",
+      "longitude": 20.433163,
+      "latitude": 44.750102,
+      "stop_code": "20517"
     },
     {
       "id": "_8",
-      "label": "Rakovica",
-      "longitude": 20.4436629775231,
-      "latitude": 44.7473999770486
+      "label": "Luke Vojvodića",
+      "longitude": 20.43523,
+      "latitude": 44.751967,
+      "stop_code": "20515"
     },
     {
       "id": "_9",
-      "label": "Kneževac",
-      "longitude": 20.4309634,
-      "latitude": 44.7320465
+      "label": "Pionirski grad",
+      "longitude": 20.432763,
+      "latitude": 44.759695,
+      "stop_code": "20513"
     },
     {
       "id": "_10",
-      "label": "Kijevo",
-      "longitude": 20.4365997,
-      "latitude": 44.7236461
+      "label": "SC Košutnjak",
+      "longitude": 20.428737,
+      "latitude": 44.764043,
+      "stop_code": "20511"
     },
     {
       "id": "_11",
-      "label": "Resnik",
-      "longitude": 20.4476594542444,
-      "latitude": 44.705361475793
+      "label": "Žarkovačka",
+      "longitude": 20.420414,
+      "latitude": 44.767951,
+      "stop_code": "20509"
     },
     {
       "id": "_12",
-      "label": "Ripanj kolonija",
-      "longitude": 20.4948664653043,
-      "latitude": 44.6682980678771
+      "label": "Petra Lekovića",
+      "longitude": 20.417071,
+      "latitude": 44.771472,
+      "stop_code": "20507"
     },
     {
       "id": "_13",
-      "label": "Ripanj",
-      "longitude": 20.508057,
-      "latitude": 44.661772
+      "label": "Kijevska",
+      "longitude": 20.4138221332,
+      "latitude": 44.775816381,
+      "stop_code": "20186"
     },
     {
       "id": "_14",
-      "label": "Klenje",
-      "longitude": 20.5329000037786,
-      "latitude": 44.6416739146979
+      "label": "Dom zdravlja",
+      "longitude": 20.415941,
+      "latitude": 44.779039,
+      "stop_code": "20184"
     },
     {
       "id": "_15",
-      "label": "Ripanj Tunel",
-      "longitude": 20.5319671630859,
-      "latitude": 44.6003074645996
+      "label": "Škola Josif Pančić",
+      "longitude": 20.417828,
+      "latitude": 44.78154,
+      "stop_code": "20182"
     },
     {
       "id": "_16",
-      "label": "Ralja",
-      "longitude": 20.5611919856581,
-      "latitude": 44.568420262767
+      "label": "Kirovljeva",
+      "longitude": 20.417992,
+      "latitude": 44.784818,
+      "stop_code": "20505"
     },
     {
       "id": "_17",
-      "label": "Sopot Kosmajski",
-      "longitude": 20.6122558875728,
-      "latitude": 44.5231233643579
+      "label": "Ada Ciganlija",
+      "longitude": 20.4200184945,
+      "latitude": 44.7884938958,
+      "stop_code": "20503"
     },
     {
       "id": "_18",
-      "label": "Vlaško Polje",
-      "longitude": 20.6586473709474,
-      "latitude": 44.4830616283668
+      "label": "Petlja Radnička",
+      "longitude": 20.4271121778,
+      "latitude": 44.7923345276,
+      "stop_code": "20501"
     },
     {
       "id": "_19",
-      "label": "Mladenovac",
-      "longitude": 20.69105,
-      "latitude": 44.440518
+      "label": "Gospodarska mehana",
+      "longitude": 20.433663,
+      "latitude": 44.794482,
+      "stop_code": "20499"
+    },
+    {
+      "id": "_20",
+      "label": "Ruska",
+      "longitude": 20.43821,
+      "latitude": 44.795291,
+      "stop_code": "20498"
+    },
+    {
+      "id": "_21",
+      "label": "Sajam",
+      "longitude": 20.4421144469,
+      "latitude": 44.7963526039,
+      "stop_code": "20496"
+    },
+    {
+      "id": "_22",
+      "label": "Drinska",
+      "longitude": 20.451863,
+      "latitude": 44.800898,
+      "stop_code": "20913"
+    },
+    {
+      "id": "_23",
+      "label": "Miloša Pocerca",
+      "longitude": 20.455009,
+      "latitude": 44.803524,
+      "stop_code": "20936"
+    },
+    {
+      "id": "_24",
+      "label": "Nemanjina",
+      "longitude": 20.458359,
+      "latitude": 44.807923,
+      "stop_code": "20912"
+    },
+    {
+      "id": "_25",
+      "label": "Kamenička",
+      "longitude": 20.456225,
+      "latitude": 44.811825,
+      "stop_code": "22248"
+    },
+    {
+      "id": "_26",
+      "label": "Zeleni venac",
+      "longitude": 20.456424,
+      "latitude": 44.813919,
+      "stop_code": "20934"
     }
   ]
 }

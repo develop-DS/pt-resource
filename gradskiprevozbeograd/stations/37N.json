@@ -2,323 +2,390 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Trg republike",
-      "longitude": 20.4604999027432,
-      "latitude": 44.8154151225036
+      "label": "Trg Republike",
+      "longitude": 20.460349,
+      "latitude": 44.815173,
+      "stop_code": "20532"
     },
     {
       "id": "_2",
       "label": "Pionirski park",
-      "longitude": 20.4651200189327,
-      "latitude": 44.8109999868147
+      "longitude": 20.465131,
+      "latitude": 44.810936,
+      "stop_code": "20703"
     },
     {
       "id": "_3",
       "label": "Admirala Geprata",
-      "longitude": 20.4614722381804,
-      "latitude": 44.806810743113
+      "longitude": 20.461393,
+      "latitude": 44.806769,
+      "stop_code": "20268"
     },
     {
       "id": "_4",
       "label": "Miloša Pocerca",
-      "longitude": 20.4560783569759,
-      "latitude": 44.8023161310522
+      "longitude": 20.455919,
+      "latitude": 44.802275,
+      "stop_code": "20271"
     },
     {
       "id": "_5",
       "label": "Mostar",
-      "longitude": 20.4492660247473,
-      "latitude": 44.7987396141814
+      "longitude": 20.449177,
+      "latitude": 44.798788,
+      "stop_code": "20493"
     },
     {
       "id": "_6",
       "label": "Sajam",
-      "longitude": 20.4415906546322,
-      "latitude": 44.7964130286058
+      "longitude": 20.44137,
+      "latitude": 44.796413,
+      "stop_code": "20495"
     },
     {
       "id": "_7",
       "label": "Ruska",
-      "longitude": 20.4359385437038,
-      "latitude": 44.795085842923
+      "longitude": 20.435928,
+      "latitude": 44.795092,
+      "stop_code": "20497"
     },
     {
       "id": "_8",
-      "label": "Kneza Višeslava",
-      "longitude": 20.4211209252658,
-      "latitude": 44.7831002074612
+      "label": "Šumarski fakultet",
+      "longitude": 20.421064,
+      "latitude": 44.783044,
+      "stop_code": "20179"
     },
     {
       "id": "_9",
       "label": "Škola Josif Pančić",
-      "longitude": 20.4171984049806,
-      "latitude": 44.7810968392086
+      "longitude": 20.417185,
+      "latitude": 44.780991,
+      "stop_code": "20181"
     },
     {
       "id": "_10",
       "label": "Dom zdravlja",
-      "longitude": 20.4144724285048,
-      "latitude": 44.77774411363
+      "longitude": 20.4145009809,
+      "latitude": 44.7777267163,
+      "stop_code": "20183"
     },
     {
       "id": "_11",
       "label": "Kijevska",
-      "longitude": 20.4135459176844,
-      "latitude": 44.775395889586
+      "longitude": 20.413588,
+      "latitude": 44.775349,
+      "stop_code": "20185"
     },
     {
       "id": "_12",
-      "label": "Trebevićka",
-      "longitude": 20.4140922912439,
-      "latitude": 44.7713254696764
+      "label": "Petra Lekovića",
+      "longitude": 20.417000916,
+      "latitude": 44.7712467426,
+      "stop_code": "20506"
     },
     {
       "id": "_13",
-      "label": "Julino brdo",
-      "longitude": 20.4140163733096,
-      "latitude": 44.7625522766069
+      "label": "Žarkovačka",
+      "longitude": 20.419805,
+      "latitude": 44.768085,
+      "stop_code": "20508"
     },
     {
       "id": "_14",
-      "label": "Žarkovo",
-      "longitude": 20.4165212303255,
-      "latitude": 44.758652017694
+      "label": "Vrtić Bajka",
+      "longitude": 20.41937,
+      "latitude": 44.76532,
+      "stop_code": "22482"
     },
     {
       "id": "_15",
-      "label": "Ace Joksimovića",
-      "longitude": 20.4201565379576,
-      "latitude": 44.7566167412008
+      "label": "Mile Jevtović",
+      "longitude": 20.418902,
+      "latitude": 44.762097,
+      "stop_code": "22483"
     },
     {
       "id": "_16",
-      "label": "Ratka Mitrovića",
-      "longitude": 20.4251148012489,
-      "latitude": 44.7528348608567
+      "label": "Jovana Mikića",
+      "longitude": 20.420933,
+      "latitude": 44.758063,
+      "stop_code": "22378"
     },
     {
       "id": "_17",
-      "label": "Ane Ahmatove",
-      "longitude": 20.4279511485461,
-      "latitude": 44.7497819698933
+      "label": "Milovana Čelebića",
+      "longitude": 20.4241146,
+      "latitude": 44.7549349,
+      "stop_code": "22376"
     },
     {
       "id": "_18",
-      "label": "Kneza Višeslava",
-      "longitude": 20.4298768305368,
-      "latitude": 44.7478746367532
+      "label": "Ratka Mitrovića",
+      "longitude": 20.42519,
+      "latitude": 44.752806,
+      "stop_code": "20728"
     },
     {
       "id": "_19",
-      "label": "Vojno medicinski centar",
-      "longitude": 20.4283967675253,
-      "latitude": 44.7463265353822
+      "label": "Ane Ahmatove",
+      "longitude": 20.428025,
+      "latitude": 44.749733,
+      "stop_code": "22125"
     },
     {
       "id": "_20",
-      "label": "Pilota Mihaila Petrovića",
-      "longitude": 20.4262928861336,
-      "latitude": 44.7429897693867
+      "label": "Kneza Višeslava",
+      "longitude": 20.429942,
+      "latitude": 44.747831,
+      "stop_code": "20730"
     },
     {
       "id": "_21",
-      "label": "Janković Stojana",
-      "longitude": 20.4339134796884,
-      "latitude": 44.7449661483896
+      "label": "Vojno medicinski centar",
+      "longitude": 20.4283212097,
+      "latitude": 44.746302721,
+      "stop_code": "21028"
     },
     {
       "id": "_22",
-      "label": "Marička",
-      "longitude": 20.4382795032217,
-      "latitude": 44.7453115959368
+      "label": "Pilota Mihajla Petrovića",
+      "longitude": 20.426375,
+      "latitude": 44.742964,
+      "stop_code": "20732"
     },
     {
       "id": "_23",
-      "label": "Miška Kranjca",
-      "longitude": 20.4421078008058,
-      "latitude": 44.7429993718767
+      "label": "Janković Stojana",
+      "longitude": 20.434483,
+      "latitude": 44.744987,
+      "stop_code": "20734"
     },
     {
       "id": "_24",
-      "label": "Ulica Oslobođenja",
-      "longitude": 20.4385425050469,
-      "latitude": 44.7389861405659
+      "label": "Marička",
+      "longitude": 20.4383094288,
+      "latitude": 44.7452985884,
+      "stop_code": "20736"
     },
     {
       "id": "_25",
+      "label": "Miška Kranjca",
+      "longitude": 20.442072,
+      "latitude": 44.742984,
+      "stop_code": "20738"
+    },
+    {
+      "id": "_26",
+      "label": "Ulica Oslobođenja",
+      "longitude": 20.438593,
+      "latitude": 44.739033,
+      "stop_code": "20941"
+    },
+    {
+      "id": "_27",
       "label": "Kneževac",
-      "longitude": 20.4322205918256,
-      "latitude": 44.7344120064862
+      "longitude": 20.432359,
+      "latitude": 44.73434,
+      "stop_code": "22124"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Kneževac",
-      "longitude": 20.4322205918256,
-      "latitude": 44.7344120064862
+      "longitude": 20.432359,
+      "latitude": 44.73434,
+      "stop_code": "22124"
     },
     {
       "id": "_2",
       "label": "Ulica Oslobođenja",
-      "longitude": 20.4375931651185,
-      "latitude": 44.7385812848555
+      "longitude": 20.437559,
+      "latitude": 44.738577,
+      "stop_code": "20942"
     },
     {
       "id": "_3",
       "label": "Miška Kranjca",
-      "longitude": 20.4427275651333,
-      "latitude": 44.7428943883828
+      "longitude": 20.4427984981,
+      "latitude": 44.7428775901,
+      "stop_code": "20739"
     },
     {
       "id": "_4",
       "label": "Marička",
-      "longitude": 20.4380689292106,
-      "latitude": 44.7454095606263
+      "longitude": 20.438031,
+      "latitude": 44.745391,
+      "stop_code": "20737"
     },
     {
       "id": "_5",
       "label": "Janković Stojana",
-      "longitude": 20.4342883837084,
-      "latitude": 44.7451119918289
+      "longitude": 20.434289,
+      "latitude": 44.745094,
+      "stop_code": "20735"
     },
     {
       "id": "_6",
-      "label": "Pilota Mihaila Petrovića",
-      "longitude": 20.4257466213177,
-      "latitude": 44.7440903909167
+      "label": "Pilota Mihajla Petrovića",
+      "longitude": 20.425845,
+      "latitude": 44.744156,
+      "stop_code": "20521"
     },
     {
       "id": "_7",
       "label": "Kneza Višeslava",
-      "longitude": 20.429665921861,
-      "latitude": 44.7482623721539
+      "longitude": 20.42969,
+      "latitude": 44.748258,
+      "stop_code": "20731"
     },
     {
       "id": "_8",
       "label": "Ane Ahmatove",
-      "longitude": 20.4275946256043,
-      "latitude": 44.750334568134
+      "longitude": 20.427666,
+      "latitude": 44.750289,
+      "stop_code": "22126"
     },
     {
       "id": "_9",
-      "label": "Ratka Mitrovića",
-      "longitude": 20.4241310823089,
-      "latitude": 44.7539692780426
+      "label": "Milovana Čelebića",
+      "longitude": 20.424564,
+      "latitude": 44.754443,
+      "stop_code": "22375"
     },
     {
       "id": "_10",
-      "label": "Ace Joksimovića",
-      "longitude": 20.4194596900353,
-      "latitude": 44.7570865960254
+      "label": "Jovana Mikića",
+      "longitude": 20.4214985,
+      "latitude": 44.7577087,
+      "stop_code": "22377"
     },
     {
       "id": "_11",
-      "label": "Žarkovo",
-      "longitude": 20.4154615894523,
-      "latitude": 44.7595213843687
+      "label": "Mile Jevtović",
+      "longitude": 20.419103,
+      "latitude": 44.761562,
+      "stop_code": "22240"
     },
     {
       "id": "_12",
-      "label": "Julino brdo",
-      "longitude": 20.4139046683313,
-      "latitude": 44.7636100589606
+      "label": "Vrtić Bajka",
+      "longitude": 20.419571,
+      "latitude": 44.765343,
+      "stop_code": "22161"
     },
     {
       "id": "_13",
-      "label": "Trebevićka",
-      "longitude": 20.4143679959541,
-      "latitude": 44.7715482675454
+      "label": "Petra Lekovića",
+      "longitude": 20.417071,
+      "latitude": 44.771472,
+      "stop_code": "20507"
     },
     {
       "id": "_14",
       "label": "Kijevska",
-      "longitude": 20.4138574029671,
-      "latitude": 44.7758312615877
+      "longitude": 20.4138221332,
+      "latitude": 44.775816381,
+      "stop_code": "20186"
     },
     {
       "id": "_15",
       "label": "Dom zdravlja",
-      "longitude": 20.4159577149361,
-      "latitude": 44.7790656243339
+      "longitude": 20.415941,
+      "latitude": 44.779039,
+      "stop_code": "20184"
     },
     {
       "id": "_16",
       "label": "Škola Josif Pančić",
-      "longitude": 20.4177988662816,
-      "latitude": 44.7814508718708
+      "longitude": 20.417828,
+      "latitude": 44.78154,
+      "stop_code": "20182"
     },
     {
       "id": "_17",
       "label": "Kirovljeva",
-      "longitude": 20.4179117112584,
-      "latitude": 44.7848226834066
+      "longitude": 20.417992,
+      "latitude": 44.784818,
+      "stop_code": "20505"
     },
     {
       "id": "_18",
       "label": "Ada Ciganlija",
-      "longitude": 20.4199404372204,
-      "latitude": 44.7884471855672
+      "longitude": 20.4200184945,
+      "latitude": 44.7884938958,
+      "stop_code": "20503"
     },
     {
       "id": "_19",
       "label": "Petlja Radnička",
-      "longitude": 20.4269233361216,
-      "latitude": 44.7922118123979
+      "longitude": 20.4271121778,
+      "latitude": 44.7923345276,
+      "stop_code": "20501"
     },
     {
       "id": "_20",
       "label": "Gospodarska mehana",
-      "longitude": 20.4336127623586,
-      "latitude": 44.7944711917042
+      "longitude": 20.433663,
+      "latitude": 44.794482,
+      "stop_code": "20499"
     },
     {
       "id": "_21",
       "label": "Ruska",
-      "longitude": 20.4381751998929,
-      "latitude": 44.7952763240306
+      "longitude": 20.43821,
+      "latitude": 44.795291,
+      "stop_code": "20498"
     },
     {
       "id": "_22",
       "label": "Sajam",
-      "longitude": 20.4420563488721,
-      "latitude": 44.7963250729334
+      "longitude": 20.4421144469,
+      "latitude": 44.7963526039,
+      "stop_code": "20496"
     },
     {
       "id": "_23",
       "label": "Mostar",
-      "longitude": 20.4488893135074,
-      "latitude": 44.7982104318979
+      "longitude": 20.4489129159,
+      "latitude": 44.7981847359,
+      "stop_code": "20494"
     },
     {
       "id": "_24",
       "label": "Višegradska",
-      "longitude": 20.4555782103808,
-      "latitude": 44.8017305887954
+      "longitude": 20.455691,
+      "latitude": 44.801737,
+      "stop_code": "20272"
     },
     {
       "id": "_25",
       "label": "Birčaninova",
-      "longitude": 20.4595995767607,
-      "latitude": 44.8050884275429
+      "longitude": 20.459619,
+      "latitude": 44.805064,
+      "stop_code": "20270"
     },
     {
       "id": "_26",
       "label": "London",
-      "longitude": 20.462903918343,
-      "latitude": 44.8078362004198
+      "longitude": 20.462987,
+      "latitude": 44.807902,
+      "stop_code": "20269"
     },
     {
       "id": "_27",
       "label": "Pionirski park",
-      "longitude": 20.4641416836435,
-      "latitude": 44.812004545938
+      "longitude": 20.4640887736,
+      "latitude": 44.8121130172,
+      "stop_code": "20704"
     },
     {
       "id": "_28",
-      "label": "Trg republike",
-      "longitude": 20.4610306188357,
-      "latitude": 44.8162671711599
+      "label": "Trg Republike",
+      "longitude": 20.461068,
+      "latitude": 44.816289,
+      "stop_code": "20702"
     }
   ]
 }

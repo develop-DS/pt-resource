@@ -2,209 +2,236 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Vukov spomenik",
-      "longitude": 20.4795425077127,
-      "latitude": 44.8048044295645
+      "label": "Tehnički fakulteti",
+      "longitude": 20.476285,
+      "latitude": 44.805207,
+      "stop_code": "20585"
     },
     {
       "id": "_2",
-      "label": "Tehnički fakulteti",
-      "longitude": 20.4763383280773,
-      "latitude": 44.8051840333328
+      "label": "Pravni fakultet",
+      "longitude": 20.472248,
+      "latitude": 44.806965,
+      "stop_code": "20583"
     },
     {
       "id": "_3",
-      "label": "Pravni fakultet",
-      "longitude": 20.4723282741585,
-      "latitude": 44.8068809760732
+      "label": "Park Tašmajdan",
+      "longitude": 20.468932,
+      "latitude": 44.80892,
+      "stop_code": "20190"
     },
     {
       "id": "_4",
-      "label": "Park Tašmajdan",
-      "longitude": 20.4689501910393,
-      "latitude": 44.8088434901224
+      "label": "Glavna pošta",
+      "longitude": 20.467128,
+      "latitude": 44.809988,
+      "stop_code": "20535"
     },
     {
       "id": "_5",
-      "label": "Glavna pošta",
-      "longitude": 20.4672209588748,
-      "latitude": 44.8099244175882
+      "label": "Pionirski park",
+      "longitude": 20.4640887736,
+      "latitude": 44.8121130172,
+      "stop_code": "20704"
     },
     {
       "id": "_6",
-      "label": "Pionirski park",
-      "longitude": 20.4641416836435,
-      "latitude": 44.812004545938
+      "label": "Zeleni venac",
+      "longitude": 20.4569,
+      "latitude": 44.814505,
+      "stop_code": "20359"
     },
     {
       "id": "_7",
-      "label": "Zeleni venac",
-      "longitude": 20.4568371536344,
-      "latitude": 44.8144582924763
+      "label": "Brankov most",
+      "longitude": 20.452052,
+      "latitude": 44.815175,
+      "stop_code": "20361"
     },
     {
       "id": "_8",
-      "label": "Brankov most",
-      "longitude": 20.4522002771838,
-      "latitude": 44.8151886080544
+      "label": "Blok 21",
+      "longitude": 20.433532,
+      "latitude": 44.813701,
+      "stop_code": "20118"
     },
     {
       "id": "_9",
-      "label": "Blok 21",
-      "longitude": 20.4335430447247,
-      "latitude": 44.8137037400579
+      "label": "Milentija Popovića",
+      "longitude": 20.429028,
+      "latitude": 44.812863,
+      "stop_code": "20301"
     },
     {
       "id": "_10",
-      "label": "Milentija Popovića",
-      "longitude": 20.4290171713933,
-      "latitude": 44.8128688858187
+      "label": "Blok 25",
+      "longitude": 20.423708,
+      "latitude": 44.812827,
+      "stop_code": "20844"
     },
     {
       "id": "_11",
-      "label": "Blok 25",
-      "longitude": 20.42368956779,
-      "latitude": 44.8128530430819
+      "label": "Blok 24",
+      "longitude": 20.4208940387,
+      "latitude": 44.8098087277,
+      "stop_code": "21106"
     },
     {
       "id": "_12",
-      "label": "Blok 24",
-      "longitude": 20.4209005371346,
-      "latitude": 44.8098061564859
+      "label": "Železnička stanica Novi Beograd",
+      "longitude": 20.418487,
+      "latitude": 44.807179,
+      "stop_code": "22280"
     },
     {
       "id": "_13",
-      "label": "Milutina Milankovića",
-      "longitude": 20.4189697656124,
-      "latitude": 44.8086966501763
+      "label": "Beogradska autobuska stanica",
+      "longitude": 20.415836,
+      "latitude": 44.804119,
+      "stop_code": "21261"
     },
     {
       "id": "_14",
-      "label": "Španskih boraca",
-      "longitude": 20.4142711794279,
-      "latitude": 44.8090255346809
+      "label": "Beogradska autobuska stanica (ulaz)",
+      "longitude": 20.413291,
+      "latitude": 44.8049,
+      "stop_code": "22671"
     },
     {
       "id": "_15",
       "label": "Depo Sava",
-      "longitude": 20.4109050542309,
-      "latitude": 44.8068574077947
+      "longitude": 20.410885,
+      "latitude": 44.806855,
+      "stop_code": "22202"
     },
     {
       "id": "_16",
       "label": "Naselje Belvil",
-      "longitude": 20.4073152010743,
-      "latitude": 44.807067501794
+      "longitude": 20.407383,
+      "latitude": 44.807106,
+      "stop_code": "22843"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Garaža Novi Beograd",
-      "longitude": 20.4057105618059,
-      "latitude": 44.8077251638974
+      "longitude": 20.405758,
+      "latitude": 44.807747,
+      "stop_code": "22204"
     },
     {
       "id": "_2",
-      "label": "Airport City",
-      "longitude": 20.4021643034095,
-      "latitude": 44.8118015189396
+      "label": "Erport siti",
+      "longitude": 20.402188,
+      "latitude": 44.811823,
+      "stop_code": "20798"
     },
     {
       "id": "_3",
       "label": "Omladinskih brigada 1",
-      "longitude": 20.4056165137975,
-      "latitude": 44.814449122291
+      "longitude": 20.405756,
+      "latitude": 44.814372,
+      "stop_code": "22322"
     },
     {
       "id": "_4",
       "label": "Bulevar umetnosti",
-      "longitude": 20.4097194239664,
-      "latitude": 44.8125678124145
+      "longitude": 20.409823,
+      "latitude": 44.812492,
+      "stop_code": "22323"
     },
     {
       "id": "_5",
       "label": "Španskih boraca",
-      "longitude": 20.414424158055,
-      "latitude": 44.8104050434852
+      "longitude": 20.41438,
+      "latitude": 44.810395,
+      "stop_code": "21731"
     },
     {
       "id": "_6",
       "label": "Milutina Milankovića",
-      "longitude": 20.4204455155746,
-      "latitude": 44.808781511913
+      "longitude": 20.4204376098,
+      "latitude": 44.8088404709,
+      "stop_code": "21103"
     },
     {
       "id": "_7",
       "label": "Blok 24",
-      "longitude": 20.4215006697909,
-      "latitude": 44.8099711761983
+      "longitude": 20.421499,
+      "latitude": 44.810014,
+      "stop_code": "21105"
     },
     {
       "id": "_8",
       "label": "Blok 25",
-      "longitude": 20.4248142199166,
-      "latitude": 44.8136776444775
+      "longitude": 20.424799,
+      "latitude": 44.813641,
+      "stop_code": "20772"
     },
     {
       "id": "_9",
-      "label": "Antifašističke borbe",
-      "longitude": 20.4257884823493,
-      "latitude": 44.8138589161527
+      "label": "Milentija Popovića",
+      "longitude": 20.430604,
+      "latitude": 44.811638,
+      "stop_code": "20302"
     },
     {
       "id": "_10",
-      "label": "Milentija Popovića",
-      "longitude": 20.4305384158624,
-      "latitude": 44.8116777109727
+      "label": "Blok 21",
+      "longitude": 20.434056549,
+      "latitude": 44.8138395517,
+      "stop_code": "20119"
     },
     {
       "id": "_11",
-      "label": "Blok 21",
-      "longitude": 20.4340150754334,
-      "latitude": 44.8137988782263
+      "label": "Brankov most",
+      "longitude": 20.452724,
+      "latitude": 44.815007,
+      "stop_code": "20298"
     },
     {
       "id": "_12",
-      "label": "Brankov most",
-      "longitude": 20.4526067155746,
-      "latitude": 44.8149925584042
+      "label": "Zeleni venac",
+      "longitude": 20.456928,
+      "latitude": 44.814294,
+      "stop_code": "20360"
     },
     {
       "id": "_13",
-      "label": "Zeleni venac",
-      "longitude": 20.4568381962374,
-      "latitude": 44.8143467033491
+      "label": "Pionirski park",
+      "longitude": 20.465131,
+      "latitude": 44.810936,
+      "stop_code": "20703"
     },
     {
       "id": "_14",
-      "label": "Pionirski park",
-      "longitude": 20.4651200189327,
-      "latitude": 44.8109999868147
+      "label": "Resavska",
+      "longitude": 20.468167,
+      "latitude": 44.809038,
+      "stop_code": "20534"
     },
     {
       "id": "_15",
-      "label": "Resavska",
-      "longitude": 20.4681162674703,
-      "latitude": 44.8090700158441
+      "label": "Pravni fakultet",
+      "longitude": 20.472104,
+      "latitude": 44.806724,
+      "stop_code": "20582"
     },
     {
       "id": "_16",
-      "label": "Pravni fakultet",
-      "longitude": 20.4719754000281,
-      "latitude": 44.8067605591121
+      "label": "Tehnički fakulteti",
+      "longitude": 20.475601,
+      "latitude": 44.805251,
+      "stop_code": "20584"
     },
     {
       "id": "_17",
-      "label": "Tehnički fakulteti",
-      "longitude": 20.475579409314,
-      "latitude": 44.805232765126
-    },
-    {
-      "id": "_18",
       "label": "Vukov spomenik",
-      "longitude": 20.4783354886266,
-      "latitude": 44.8054847139866
+      "longitude": 20.478398,
+      "latitude": 44.805572,
+      "stop_code": "20064"
     }
   ]
 }

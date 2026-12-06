@@ -3,142 +3,165 @@
     {
       "id": "_1",
       "label": "Trg Slavija",
-      "longitude": 20.4658913763059,
-      "latitude": 44.8027240093001
+      "longitude": 20.4658870915,
+      "latitude": 44.8027340087,
+      "stop_code": "23054"
     },
     {
       "id": "_2",
       "label": "Katanićeva",
-      "longitude": 20.4717355606405,
-      "latitude": 44.7994842279664
+      "longitude": 20.471799,
+      "latitude": 44.799447,
+      "stop_code": "20201"
     },
     {
       "id": "_3",
       "label": "Mačvanska",
-      "longitude": 20.4740772330908,
-      "latitude": 44.7977256727693
+      "longitude": 20.474088,
+      "latitude": 44.797756,
+      "stop_code": "20203"
     },
     {
       "id": "_4",
       "label": "Vojvode Dragomira",
-      "longitude": 20.4791162226368,
-      "latitude": 44.7979178460651
+      "longitude": 20.479111,
+      "latitude": 44.797919,
+      "stop_code": "20205"
     },
     {
       "id": "_5",
       "label": "Crveni krst",
-      "longitude": 20.4873972933218,
-      "latitude": 44.7973989593364
+      "longitude": 20.487506,
+      "latitude": 44.797334,
+      "stop_code": "20207"
     },
     {
       "id": "_6",
       "label": "Bregalnička",
-      "longitude": 20.4907370115391,
-      "latitude": 44.7950505445845
+      "longitude": 20.490776,
+      "latitude": 44.795021,
+      "stop_code": "20209"
     },
     {
       "id": "_7",
-      "label": "Velimira Todorovića",
-      "longitude": 20.4950368418566,
-      "latitude": 44.7933020296051
+      "label": "Velimira Teodorovića",
+      "longitude": 20.495126,
+      "latitude": 44.793264,
+      "stop_code": "20211"
     },
     {
       "id": "_8",
       "label": "Škola Vojislav Ilić",
-      "longitude": 20.4979723500699,
-      "latitude": 44.7908279702732
+      "longitude": 20.497958,
+      "latitude": 44.790817,
+      "stop_code": "20213"
     },
     {
       "id": "_9",
       "label": "Rimska",
-      "longitude": 20.500991099003,
-      "latitude": 44.7866503956315
+      "longitude": 20.501615,
+      "latitude": 44.786973,
+      "stop_code": "20223"
     },
     {
       "id": "_10",
-      "label": "Dr Velizara Kosanovića",
-      "longitude": 20.5046690419625,
-      "latitude": 44.7880774567055
+      "label": "dr Velizara Kosanovića",
+      "longitude": 20.5046576,
+      "latitude": 44.788128,
+      "stop_code": "20226"
     },
     {
       "id": "_11",
       "label": "Učiteljsko naselje",
-      "longitude": 20.5069510687115,
-      "latitude": 44.7860263805064
+      "longitude": 20.506996,
+      "latitude": 44.786044,
+      "stop_code": "20228"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Učiteljsko naselje",
-      "longitude": 20.5069510687115,
-      "latitude": 44.7860263805064
+      "longitude": 20.506996,
+      "latitude": 44.786044,
+      "stop_code": "20228"
     },
     {
       "id": "_2",
       "label": "Marčanska",
-      "longitude": 20.5088519268514,
-      "latitude": 44.7871972726722
+      "longitude": 20.508866,
+      "latitude": 44.787202,
+      "stop_code": "20227"
     },
     {
       "id": "_3",
-      "label": "Dr Velizara Kosanovića",
-      "longitude": 20.505405979701,
-      "latitude": 44.7882066280708
+      "label": "dr Velizara Kosanovića",
+      "longitude": 20.505346,
+      "latitude": 44.78821,
+      "stop_code": "20489"
     },
     {
       "id": "_4",
       "label": "Rimska",
-      "longitude": 20.500120814078,
-      "latitude": 44.787042589884
+      "longitude": 20.500129,
+      "latitude": 44.787129,
+      "stop_code": "20216"
     },
     {
       "id": "_5",
       "label": "Škola Vojislav Ilić",
-      "longitude": 20.497423174079,
-      "latitude": 44.7918221764687
+      "longitude": 20.497395,
+      "latitude": 44.791855,
+      "stop_code": "20214"
     },
     {
       "id": "_6",
-      "label": "Velimira Todorovića",
-      "longitude": 20.4943810962527,
-      "latitude": 44.7937149222967
+      "label": "Velimira Teodorovića",
+      "longitude": 20.494287,
+      "latitude": 44.793755,
+      "stop_code": "20212"
     },
     {
       "id": "_7",
       "label": "Bregalnička",
-      "longitude": 20.4907486106064,
-      "latitude": 44.7951693901315
+      "longitude": 20.490668,
+      "latitude": 44.795222,
+      "stop_code": "20210"
     },
     {
       "id": "_8",
       "label": "Crveni krst",
-      "longitude": 20.4859194528292,
-      "latitude": 44.7978585259903
+      "longitude": 20.485738,
+      "latitude": 44.797938,
+      "stop_code": "20208"
     },
     {
       "id": "_9",
       "label": "Vojvode Dragomira",
-      "longitude": 20.4802070456083,
-      "latitude": 44.7980577850169
+      "longitude": 20.480184,
+      "latitude": 44.798036,
+      "stop_code": "20206"
     },
     {
       "id": "_10",
       "label": "Novopazarska",
-      "longitude": 20.4740420932187,
-      "latitude": 44.7979774990468
+      "longitude": 20.474005,
+      "latitude": 44.797988,
+      "stop_code": "20202"
     },
     {
       "id": "_11",
       "label": "Katanićeva",
-      "longitude": 20.4712045690011,
-      "latitude": 44.800052353489
+      "longitude": 20.471201,
+      "latitude": 44.80008,
+      "stop_code": "20204"
     },
     {
       "id": "_12",
       "label": "Trg Slavija",
-      "longitude": 20.4668319426505,
-      "latitude": 44.8027139840699
+      "longitude": 20.46670914,
+      "latitude": 44.80285037,
+      "stop_code": "23053"
     }
   ]
 }

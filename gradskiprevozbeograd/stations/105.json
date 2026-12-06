@@ -2,335 +2,390 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Omladinski stadion (ulaz)",
-      "longitude": 20.4901007929794,
-      "latitude": 44.8154388682299
+      "label": "Omladinski stadion",
+      "longitude": 20.490133,
+      "latitude": 44.815425,
+      "stop_code": "21279"
     },
     {
       "id": "_2",
       "label": "MZ Krnjača",
-      "longitude": 20.4941835071208,
-      "latitude": 44.8376623052089
+      "longitude": 20.494057,
+      "latitude": 44.837731,
+      "stop_code": "20769"
     },
     {
       "id": "_3",
-      "label": "Blok Branka Momirova",
-      "longitude": 20.4908417975942,
-      "latitude": 44.8414147132766
+      "label": "Blok Branko Momirov",
+      "longitude": 20.490967,
+      "latitude": 44.841412,
+      "stop_code": "20768"
     },
     {
       "id": "_4",
       "label": "Partizanski blok",
-      "longitude": 20.4881921537112,
-      "latitude": 44.846397637296
+      "longitude": 20.48826,
+      "latitude": 44.84642,
+      "stop_code": "20766"
     },
     {
       "id": "_5",
       "label": "Blok Sutjeska",
-      "longitude": 20.4863259678953,
-      "latitude": 44.8494311207245
+      "longitude": 20.486353,
+      "latitude": 44.849473,
+      "stop_code": "20764"
     },
     {
       "id": "_6",
       "label": "Pirotsko naselje",
-      "longitude": 20.4836376503621,
-      "latitude": 44.8535552105582
+      "longitude": 20.483606,
+      "latitude": 44.853642,
+      "stop_code": "21260"
     },
     {
       "id": "_7",
       "label": "Pakračka",
-      "longitude": 20.4803037155818,
-      "latitude": 44.8585204610583
+      "longitude": 20.480354,
+      "latitude": 44.858503,
+      "stop_code": "21258"
     },
     {
       "id": "_8",
       "label": "Sebeš suvi",
-      "longitude": 20.4780975569801,
-      "latitude": 44.8618402458717
+      "longitude": 20.47812,
+      "latitude": 44.86185,
+      "stop_code": "21256"
     },
     {
       "id": "_9",
       "label": "Sebeška reka",
-      "longitude": 20.4737486457741,
-      "latitude": 44.8683809788243
+      "longitude": 20.473747,
+      "latitude": 44.868384,
+      "stop_code": "21254"
     },
     {
       "id": "_10",
       "label": "Sebeš mokri",
-      "longitude": 20.4703541554214,
-      "latitude": 44.8734140439099
+      "longitude": 20.4713382479,
+      "latitude": 44.8720167765,
+      "stop_code": "21252"
     },
     {
       "id": "_11",
       "label": "Borča raskršće",
-      "longitude": 20.4675850646196,
-      "latitude": 44.8775409654627
+      "longitude": 20.467532,
+      "latitude": 44.877622,
+      "stop_code": "21250"
     },
     {
       "id": "_12",
       "label": "Popova bara",
-      "longitude": 20.4694618821182,
-      "latitude": 44.881027033668
+      "longitude": 20.46785,
+      "latitude": 44.87963,
+      "stop_code": "22241"
     },
     {
       "id": "_13",
       "label": "Mihaila Petrovića",
-      "longitude": 20.4726671988003,
-      "latitude": 44.8815475749535
+      "longitude": 20.472932,
+      "latitude": 44.881528,
+      "stop_code": "22859"
     },
     {
       "id": "_14",
       "label": "Put za Ovču",
-      "longitude": 20.4769608545235,
-      "latitude": 44.8812612443177
+      "longitude": 20.476885,
+      "latitude": 44.881268,
+      "stop_code": "21331"
     },
     {
       "id": "_15",
       "label": "Mirgorodska",
-      "longitude": 20.4828687157376,
-      "latitude": 44.8813600125448
+      "longitude": 20.482849,
+      "latitude": 44.881368,
+      "stop_code": "21335"
     },
     {
       "id": "_16",
       "label": "Branislava Cige Jerinića",
-      "longitude": 20.4917152998459,
-      "latitude": 44.8820924864876
+      "longitude": 20.491876,
+      "latitude": 44.882114,
+      "stop_code": "21333"
     },
     {
       "id": "_17",
       "label": "Efeska",
-      "longitude": 20.4966424344398,
-      "latitude": 44.8826091673597
+      "longitude": 20.496795,
+      "latitude": 44.882634,
+      "stop_code": "21988"
     },
     {
       "id": "_18",
       "label": "Vojvođanski salaši",
-      "longitude": 20.5041151940666,
-      "latitude": 44.8835776318719
+      "longitude": 20.504425,
+      "latitude": 44.883599,
+      "stop_code": "22147"
     },
     {
       "id": "_19",
       "label": "Atovi",
-      "longitude": 20.510690535986,
-      "latitude": 44.8844157939792
+      "longitude": 20.510754,
+      "latitude": 44.884439,
+      "stop_code": "21337"
     },
     {
       "id": "_20",
       "label": "Agro-koka",
-      "longitude": 20.5153388105037,
-      "latitude": 44.885020473175
+      "longitude": 20.515565,
+      "latitude": 44.885028,
+      "stop_code": "20675"
     },
     {
       "id": "_21",
       "label": "Ovča (izlaz)",
-      "longitude": 20.5233382296281,
-      "latitude": 44.8863678766631
+      "longitude": 20.523401,
+      "latitude": 44.886388,
+      "stop_code": "22149"
     },
     {
       "id": "_22",
       "label": "Ovča (ulaz)",
-      "longitude": 20.5301461277611,
-      "latitude": 44.8870132960377
+      "longitude": 20.530202,
+      "latitude": 44.887045,
+      "stop_code": "21339"
     },
     {
       "id": "_23",
       "label": "Ovča (centar)",
-      "longitude": 20.5348282971214,
-      "latitude": 44.8881788833171
+      "longitude": 20.535273,
+      "latitude": 44.887968,
+      "stop_code": "21341"
     },
     {
       "id": "_24",
       "label": "Njegoševa",
-      "longitude": 20.5361988423278,
-      "latitude": 44.8855458005601
+      "longitude": 20.536194,
+      "latitude": 44.885563,
+      "stop_code": "21048"
     },
     {
       "id": "_25",
       "label": "Železnička rampa",
-      "longitude": 20.5390814449843,
-      "latitude": 44.875800237906
+      "longitude": 20.539391,
+      "latitude": 44.875291,
+      "stop_code": "21347"
     },
     {
       "id": "_26",
       "label": "Ovča (Železnička stanica)",
-      "longitude": 20.5434995698431,
-      "latitude": 44.8753625142111
+      "longitude": 20.543387,
+      "latitude": 44.875347,
+      "stop_code": "21349"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Ovča (Železnička stanica)",
-      "longitude": 20.5434995698431,
-      "latitude": 44.8753625142111
+      "longitude": 20.543387,
+      "latitude": 44.875347,
+      "stop_code": "21349"
     },
     {
       "id": "_2",
-      "label": "Železničlka rampa",
-      "longitude": 20.538961161744,
-      "latitude": 44.8762839241372
+      "label": "Železnička rampa",
+      "longitude": 20.538817,
+      "latitude": 44.876396,
+      "stop_code": "21348"
     },
     {
       "id": "_3",
       "label": "Njegoševa",
-      "longitude": 20.5362854529681,
-      "latitude": 44.8857963339315
+      "longitude": 20.536105,
+      "latitude": 44.886279,
+      "stop_code": "21938"
     },
     {
       "id": "_4",
       "label": "Bolja",
-      "longitude": 20.53870027571,
-      "latitude": 44.8874529514584
+      "longitude": 20.538872,
+      "latitude": 44.887536,
+      "stop_code": "22191"
     },
     {
       "id": "_5",
       "label": "Nicu Rada",
-      "longitude": 20.5421620787376,
-      "latitude": 44.8883217485363
+      "longitude": 20.542153,
+      "latitude": 44.888357,
+      "stop_code": "22192"
     },
     {
       "id": "_6",
       "label": "Ovča (Beogradska)",
-      "longitude": 20.5427340899065,
-      "latitude": 44.890275098348
+      "longitude": 20.542699,
+      "latitude": 44.890221,
+      "stop_code": "21346"
     },
     {
       "id": "_7",
       "label": "Žarka Zrenjanina",
-      "longitude": 20.5383042731592,
-      "latitude": 44.8891738463062
+      "longitude": 20.538321,
+      "latitude": 44.889136,
+      "stop_code": "21344"
     },
     {
       "id": "_8",
       "label": "Ovča (centar)",
-      "longitude": 20.5348374866327,
-      "latitude": 44.8882959128185
+      "longitude": 20.534657,
+      "latitude": 44.88822,
+      "stop_code": "21342"
     },
     {
       "id": "_9",
       "label": "Ovča (ulaz)",
-      "longitude": 20.5294933415493,
-      "latitude": 44.8869602263714
+      "longitude": 20.529488,
+      "latitude": 44.886923,
+      "stop_code": "21340"
     },
     {
       "id": "_10",
       "label": "Ovča (izlaz)",
-      "longitude": 20.5227781247517,
-      "latitude": 44.8864375452913
+      "longitude": 20.522754,
+      "latitude": 44.886424,
+      "stop_code": "22150"
     },
     {
       "id": "_11",
-      "label": "Agro-koka",
-      "longitude": 20.5159999763295,
-      "latitude": 44.8852788456584
+      "label": "Preduzeće Agro-koka",
+      "longitude": 20.515897,
+      "latitude": 44.885218,
+      "stop_code": "22183"
     },
     {
       "id": "_12",
       "label": "Atovi",
-      "longitude": 20.5097184312101,
-      "latitude": 44.8844062468502
+      "longitude": 20.509514,
+      "latitude": 44.884343,
+      "stop_code": "21338"
     },
     {
       "id": "_13",
       "label": "Vojvođanski salaši",
-      "longitude": 20.5037753897709,
-      "latitude": 44.8836427591291
+      "longitude": 20.503619,
+      "latitude": 44.883581,
+      "stop_code": "22148"
     },
     {
       "id": "_14",
       "label": "Efeska",
-      "longitude": 20.4974077033987,
-      "latitude": 44.882819507228
+      "longitude": 20.497227,
+      "latitude": 44.882786,
+      "stop_code": "21989"
     },
     {
       "id": "_15",
       "label": "Branislava Cige Jerinića",
-      "longitude": 20.4910866903596,
-      "latitude": 44.8821796951729
+      "longitude": 20.491078,
+      "latitude": 44.882149,
+      "stop_code": "21334"
     },
     {
       "id": "_16",
       "label": "Mirgorodska",
-      "longitude": 20.4820967698427,
-      "latitude": 44.8813385328124
+      "longitude": 20.482122,
+      "latitude": 44.881327,
+      "stop_code": "21336"
     },
     {
       "id": "_17",
       "label": "Put za Ovču",
-      "longitude": 20.4764102215107,
-      "latitude": 44.8814027240837
+      "longitude": 20.476409,
+      "latitude": 44.881387,
+      "stop_code": "21332"
     },
     {
       "id": "_18",
       "label": "Mihaila Petrovića",
-      "longitude": 20.4718654091144,
-      "latitude": 44.8817454746657
+      "longitude": 20.471572,
+      "latitude": 44.881781,
+      "stop_code": "22868"
     },
     {
       "id": "_19",
       "label": "Popova bara",
-      "longitude": 20.4686616700074,
-      "latitude": 44.8804995651763
+      "longitude": 20.46882,
+      "latitude": 44.880636,
+      "stop_code": "22242"
     },
     {
       "id": "_20",
       "label": "Borča raskršće",
-      "longitude": 20.4675835368457,
-      "latitude": 44.8771557830855
+      "longitude": 20.467574,
+      "latitude": 44.877155,
+      "stop_code": "21249"
     },
     {
       "id": "_21",
       "label": "Sebeš mokri",
-      "longitude": 20.4705528288382,
-      "latitude": 44.8727238045324
+      "longitude": 20.470574,
+      "latitude": 44.872648,
+      "stop_code": "21251"
     },
     {
       "id": "_22",
       "label": "Sebeška reka",
-      "longitude": 20.4736906620926,
-      "latitude": 44.8680765319421
+      "longitude": 20.473657,
+      "latitude": 44.868053,
+      "stop_code": "21253"
     },
     {
       "id": "_23",
       "label": "Sebeš suvi",
-      "longitude": 20.4786295214143,
-      "latitude": 44.8606565365871
+      "longitude": 20.478654,
+      "latitude": 44.86059,
+      "stop_code": "21255"
     },
     {
       "id": "_24",
       "label": "Pakračka",
-      "longitude": 20.4807459919225,
-      "latitude": 44.8574533279554
+      "longitude": 20.4808235098,
+      "latitude": 44.8573815414,
+      "stop_code": "21257"
     },
     {
       "id": "_25",
       "label": "Pirotsko naselje",
-      "longitude": 20.4840466935259,
-      "latitude": 44.8525149126039
+      "longitude": 20.484113,
+      "latitude": 44.852394,
+      "stop_code": "21259"
     },
     {
       "id": "_26",
       "label": "Blok Sutjeska",
-      "longitude": 20.4867634268595,
-      "latitude": 44.8485100228802
+      "longitude": 20.486756,
+      "latitude": 44.848414,
+      "stop_code": "21906"
     },
     {
       "id": "_27",
       "label": "Partizanski blok",
-      "longitude": 20.4882681445937,
-      "latitude": 44.8459541940358
+      "longitude": 20.48823,
+      "latitude": 44.845902,
+      "stop_code": "20765"
     },
     {
       "id": "_28",
-      "label": "Blok Branka Momirova",
-      "longitude": 20.4908213801493,
-      "latitude": 44.8411464382178
+      "label": "Blok Branko Momirov",
+      "longitude": 20.490842,
+      "latitude": 44.841051,
+      "stop_code": "20767"
     },
     {
       "id": "_29",
       "label": "Omladinski stadion (izlaz)",
-      "longitude": 20.4895760577327,
-      "latitude": 44.8152979432564
+      "longitude": 20.489426,
+      "latitude": 44.815039,
+      "stop_code": "21093"
     }
   ]
 }

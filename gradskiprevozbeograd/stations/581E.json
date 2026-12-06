@@ -3,166 +3,193 @@
     {
       "id": "_1",
       "label": "BAS",
-      "longitude": 20.413362884315,
-      "latitude": 44.8057246427
+      "longitude": 20.413308,
+      "latitude": 44.805762,
+      "stop_code": "29559"
     },
     {
       "id": "_2",
       "label": "Sava centar",
-      "longitude": 20.4310428058399,
-      "latitude": 44.8071624502829
+      "longitude": 20.43115,
+      "latitude": 44.807129,
+      "stop_code": "20398"
     },
     {
       "id": "_3",
       "label": "Sajam",
-      "longitude": 20.4415906546322,
-      "latitude": 44.7964130286058
+      "longitude": 20.44137,
+      "latitude": 44.796413,
+      "stop_code": "20495"
     },
     {
       "id": "_4",
       "label": "Čukarica",
-      "longitude": 20.4145017152671,
-      "latitude": 44.7863856515716
+      "longitude": 20.414389,
+      "latitude": 44.786331,
+      "stop_code": "21652"
     },
     {
       "id": "_5",
       "label": "Žarkovo",
-      "longitude": 20.4151557283503,
-      "latitude": 44.7585334682741
+      "longitude": 20.415127,
+      "latitude": 44.7585,
+      "stop_code": "20914"
     },
     {
       "id": "_6",
       "label": "Meljak",
-      "longitude": 20.372314453125,
-      "latitude": 44.6250419616699
+      "longitude": 20.3722586736,
+      "latitude": 44.6249901575,
+      "stop_code": "29545"
     },
     {
       "id": "_7",
       "label": "Baćevac R Ibarska",
-      "longitude": 20.3598278632504,
-      "latitude": 44.6108101755115
+      "longitude": 20.3598259779,
+      "latitude": 44.6108219114,
+      "stop_code": "27010"
     },
     {
       "id": "_8",
       "label": "Šiljakovac R",
-      "longitude": 20.3307420554641,
-      "latitude": 44.5819321564382
+      "longitude": 20.3298921399,
+      "latitude": 44.5817571909,
+      "stop_code": "28012"
     },
     {
       "id": "_9",
       "label": "Stepojevac",
-      "longitude": 20.2946716148953,
-      "latitude": 44.5125854846983
+      "longitude": 20.2945661827,
+      "latitude": 44.5129989159,
+      "stop_code": "29268"
     },
     {
       "id": "_10",
       "label": "Veliki crljeni - Dom",
-      "longitude": 20.2840607998846,
-      "latitude": 44.4674135894041
+      "longitude": 20.2840488104,
+      "latitude": 44.4673963694,
+      "stop_code": "27354"
     },
     {
       "id": "_11",
       "label": "Vreoci - Zavod",
-      "longitude": 20.2790879869391,
-      "latitude": 44.4286045889612
+      "longitude": 20.2790811748,
+      "latitude": 44.4286475662,
+      "stop_code": "27423"
     },
     {
       "id": "_12",
       "label": "Lazarevac - Rampa",
-      "longitude": 20.2538108466146,
-      "latitude": 44.3866608333294
+      "longitude": 20.253844408,
+      "latitude": 44.3866537072,
+      "stop_code": "27466"
     },
     {
       "id": "_13",
       "label": "Lazarevac (centar)",
-      "longitude": 20.259395234033,
-      "latitude": 44.3803848874534
+      "longitude": 20.2594535951,
+      "latitude": 44.3803917215,
+      "stop_code": "27452"
     },
     {
       "id": "_14",
       "label": "Lazarevac AS",
-      "longitude": 20.2646310995547,
-      "latitude": 44.3789586165643
+      "longitude": 20.2645948393,
+      "latitude": 44.3790981385,
+      "stop_code": "27468"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Lazarevac AS",
-      "longitude": 20.2645237990092,
-      "latitude": 44.3790736396982
+      "longitude": 20.2644309822,
+      "latitude": 44.3791319545,
+      "stop_code": "27467"
     },
     {
       "id": "_2",
       "label": "Lazarevac (centar)",
-      "longitude": 20.2593684453285,
-      "latitude": 44.3805995918902
+      "longitude": 20.2594119184,
+      "latitude": 44.380584447,
+      "stop_code": "27451"
     },
     {
       "id": "_3",
       "label": "Lazarevac - Rampa",
-      "longitude": 20.2542936878954,
-      "latitude": 44.3862391353889
+      "longitude": 20.254381565,
+      "latitude": 44.386220208,
+      "stop_code": "27465"
     },
     {
       "id": "_4",
       "label": "Vreoci - Zavod",
-      "longitude": 20.2795761926379,
-      "latitude": 44.4301062651598
+      "longitude": 20.2792848541,
+      "latitude": 44.4287325129,
+      "stop_code": "27422"
     },
     {
       "id": "_5",
       "label": "Veliki crljeni - Dom",
-      "longitude": 20.2841466845037,
-      "latitude": 44.4672604567474
+      "longitude": 20.2841670497,
+      "latitude": 44.4673020134,
+      "stop_code": "27353"
     },
     {
       "id": "_6",
       "label": "Stepojevac",
-      "longitude": 20.2943391018734,
-      "latitude": 44.5143489432465
+      "longitude": 20.2943103264,
+      "latitude": 44.5143020535,
+      "stop_code": "29271"
     },
     {
       "id": "_7",
       "label": "Šiljakovac R",
-      "longitude": 20.3308601163189,
-      "latitude": 44.5818213533369
+      "longitude": 20.330688915,
+      "latitude": 44.581781147,
+      "stop_code": "28013"
     },
     {
       "id": "_8",
       "label": "Baćevac R Ibarska",
-      "longitude": 20.3599244690012,
-      "latitude": 44.6105619468303
+      "longitude": 20.3599032244,
+      "latitude": 44.6105684697,
+      "stop_code": "27672"
     },
     {
       "id": "_9",
       "label": "Meljak",
-      "longitude": 20.3716993485997,
-      "latitude": 44.6244343931842
+      "longitude": 20.3724924204,
+      "latitude": 44.6249659164,
+      "stop_code": "29546"
     },
     {
       "id": "_10",
       "label": "Žarkovo",
-      "longitude": 20.4154615894523,
-      "latitude": 44.7595213843687
+      "longitude": 20.415476,
+      "latitude": 44.759554,
+      "stop_code": "20725"
     },
     {
       "id": "_11",
       "label": "Čukarica",
-      "longitude": 20.4151354377319,
-      "latitude": 44.786451881637
+      "longitude": 20.415076,
+      "latitude": 44.786426,
+      "stop_code": "21653"
     },
     {
       "id": "_12",
       "label": "Sajam",
-      "longitude": 20.4420563488721,
-      "latitude": 44.7963250729334
+      "longitude": 20.4421144469,
+      "latitude": 44.7963526039,
+      "stop_code": "20496"
     },
     {
       "id": "_13",
       "label": "BAS",
-      "longitude": 20.413362884315,
-      "latitude": 44.8057246427
+      "longitude": 20.413308,
+      "latitude": 44.805762,
+      "stop_code": "29559"
     }
   ]
 }

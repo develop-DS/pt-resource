@@ -2,131 +2,341 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Beograd centar",
-      "longitude": 20.4530933,
-      "latitude": 44.7932933
+      "label": "Tadeuša Košćuška",
+      "longitude": 20.455258,
+      "latitude": 44.825891,
+      "stop_code": "20002"
     },
     {
       "id": "_2",
-      "label": "Novi Beograd",
-      "longitude": 20.417932662659,
-      "latitude": 44.8068305435762
+      "label": "Braće Baruh",
+      "longitude": 20.457614,
+      "latitude": 44.824606,
+      "stop_code": "20071"
     },
     {
       "id": "_3",
-      "label": "Tošin bunar",
-      "longitude": 20.3945583,
-      "latitude": 44.8178583
+      "label": "Kralja Petra",
+      "longitude": 20.46043,
+      "latitude": 44.823107,
+      "stop_code": "20073"
     },
     {
       "id": "_4",
-      "label": "Zemun",
-      "longitude": 20.3719943291078,
-      "latitude": 44.8367340119744
+      "label": "Dorćol (Kneginje Ljubice)",
+      "longitude": 20.464221,
+      "latitude": 44.821037,
+      "stop_code": "20052"
     },
     {
       "id": "_5",
-      "label": "Zemunsko polje",
-      "longitude": 20.33475,
-      "latitude": 44.857585
+      "label": "Pijaca Skadarlija",
+      "longitude": 20.4673329689,
+      "latitude": 44.817993289,
+      "stop_code": "20054"
     },
     {
       "id": "_6",
-      "label": "Batajnica",
-      "longitude": 20.2718085874391,
-      "latitude": 44.898998604568
+      "label": "Bulevar despota Stefana",
+      "longitude": 20.469422,
+      "latitude": 44.816322,
+      "stop_code": "20056"
     },
     {
       "id": "_7",
-      "label": "Nova Pazova",
-      "longitude": 20.2102416406834,
-      "latitude": 44.9377081072789
+      "label": "Takovska",
+      "longitude": 20.47195,
+      "latitude": 44.813523,
+      "stop_code": "20058"
     },
     {
       "id": "_8",
-      "label": "Stara Pazova",
-      "longitude": 20.1385478089977,
-      "latitude": 44.9856075698587
+      "label": "Palilulska pijaca",
+      "longitude": 20.474561,
+      "latitude": 44.810392,
+      "stop_code": "20743"
     },
     {
       "id": "_9",
-      "label": "Golubinci",
-      "longitude": 20.0514314216542,
-      "latitude": 45.0163444250298
+      "label": "Pravni fakultet",
+      "longitude": 20.471177,
+      "latitude": 44.806776,
+      "stop_code": "20065"
     },
     {
       "id": "_10",
-      "label": "Putinci",
-      "longitude": 19.9661355632981,
-      "latitude": 44.9807969263321
+      "label": "Trg Slavija (Bulevar oslobođenja)",
+      "longitude": 20.466037,
+      "latitude": 44.801321,
+      "stop_code": "20146"
     },
     {
       "id": "_11",
-      "label": "Kraljevci",
-      "longitude": 19.89076833043,
-      "latitude": 44.9839970639747
+      "label": "Karađorđev park",
+      "longitude": 20.465223,
+      "latitude": 44.79692,
+      "stop_code": "20148"
     },
     {
       "id": "_12",
-      "label": "Ruma",
-      "longitude": 19.8268830854998,
-      "latitude": 44.9896325260769
+      "label": "Franše DEperea",
+      "longitude": 20.466309,
+      "latitude": 44.792557,
+      "stop_code": "20150"
     },
     {
       "id": "_13",
-      "label": "Sremska Mitrovica",
-      "longitude": 19.6137267039715,
-      "latitude": 44.9822808473254
+      "label": "Zvečanska",
+      "longitude": 20.465725,
+      "latitude": 44.788623,
+      "stop_code": "20152"
     },
     {
       "id": "_14",
-      "label": "Martinci",
-      "longitude": 19.4680730129298,
-      "latitude": 45.0207573564268
+      "label": "Trg oslobođenja",
+      "longitude": 20.467388,
+      "latitude": 44.786173,
+      "stop_code": "20154"
     },
     {
       "id": "_15",
-      "label": "Kukujevci-Erdevik",
-      "longitude": 19.3427886962891,
-      "latitude": 45.0624084472656
+      "label": "Kralja Vladimira",
+      "longitude": 20.471433,
+      "latitude": 44.782068,
+      "stop_code": "20157"
     },
     {
       "id": "_16",
-      "label": "Šid",
-      "longitude": 19.2219453671701,
-      "latitude": 45.1177064660044
+      "label": "Vitanovačka",
+      "longitude": 20.47451,
+      "latitude": 44.777108,
+      "stop_code": "20159"
+    },
+    {
+      "id": "_17",
+      "label": "Petrovačka",
+      "longitude": 20.475425,
+      "latitude": 44.775205,
+      "stop_code": "20161"
+    },
+    {
+      "id": "_18",
+      "label": "Nikšićka",
+      "longitude": 20.477921,
+      "latitude": 44.771479,
+      "stop_code": "20163"
+    },
+    {
+      "id": "_19",
+      "label": "Visoka škola elektrotehnike",
+      "longitude": 20.479561,
+      "latitude": 44.768438,
+      "stop_code": "20165"
+    },
+    {
+      "id": "_20",
+      "label": "Saobraćajni fakultet",
+      "longitude": 20.482518,
+      "latitude": 44.765168,
+      "stop_code": "20167"
+    },
+    {
+      "id": "_21",
+      "label": "Voždovac",
+      "longitude": 20.48408,
+      "latitude": 44.761134,
+      "stop_code": "20175"
+    },
+    {
+      "id": "_22",
+      "label": "Bebelova",
+      "longitude": 20.483356,
+      "latitude": 44.75865,
+      "stop_code": "20543"
+    },
+    {
+      "id": "_23",
+      "label": "Vračarska",
+      "longitude": 20.48083,
+      "latitude": 44.757188,
+      "stop_code": "20173"
+    },
+    {
+      "id": "_24",
+      "label": "Banjica",
+      "longitude": 20.477674,
+      "latitude": 44.757337,
+      "stop_code": "20171"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Ruma",
-      "longitude": 19.8268830854998,
-      "latitude": 44.9896325260769
+      "label": "Banjica",
+      "longitude": 20.478068,
+      "latitude": 44.757215,
+      "stop_code": "20170"
     },
     {
       "id": "_2",
-      "label": "Sremska Mitrovica",
-      "longitude": 19.6137267039715,
-      "latitude": 44.9822808473254
+      "label": "Vračarska",
+      "longitude": 20.481255,
+      "latitude": 44.757012,
+      "stop_code": "20172"
     },
     {
       "id": "_3",
-      "label": "Martinci",
-      "longitude": 19.4680730129298,
-      "latitude": 45.0207573564268
+      "label": "Bebelova",
+      "longitude": 20.4835150178,
+      "latitude": 44.7589360183,
+      "stop_code": "20542"
     },
     {
       "id": "_4",
-      "label": "Kukujevci-Erdevik",
-      "longitude": 19.3427886962891,
-      "latitude": 45.0624084472656
+      "label": "Voždovac",
+      "longitude": 20.484268,
+      "latitude": 44.761379,
+      "stop_code": "20174"
     },
     {
       "id": "_5",
-      "label": "Šid",
-      "longitude": 19.2219453671701,
-      "latitude": 45.1177064660044
+      "label": "Saobraćajni fakultet",
+      "longitude": 20.48222,
+      "latitude": 44.765954,
+      "stop_code": "20168"
+    },
+    {
+      "id": "_6",
+      "label": "Visoka škola elektrotehnike",
+      "longitude": 20.479078,
+      "latitude": 44.769181,
+      "stop_code": "20166"
+    },
+    {
+      "id": "_7",
+      "label": "Nikšićka",
+      "longitude": 20.477145,
+      "latitude": 44.773039,
+      "stop_code": "20164"
+    },
+    {
+      "id": "_8",
+      "label": "Vitanovačka",
+      "longitude": 20.47457,
+      "latitude": 44.777336,
+      "stop_code": "20160"
+    },
+    {
+      "id": "_9",
+      "label": "Kralja Vladimira",
+      "longitude": 20.471822,
+      "latitude": 44.781682,
+      "stop_code": "20158"
+    },
+    {
+      "id": "_10",
+      "label": "Bože Jankovića",
+      "longitude": 20.470349,
+      "latitude": 44.783613,
+      "stop_code": "20156"
+    },
+    {
+      "id": "_11",
+      "label": "Trg oslobođenja",
+      "longitude": 20.466317,
+      "latitude": 44.787189,
+      "stop_code": "20153"
+    },
+    {
+      "id": "_12",
+      "label": "Franše DEperea",
+      "longitude": 20.466228,
+      "latitude": 44.793066,
+      "stop_code": "20151"
+    },
+    {
+      "id": "_13",
+      "label": "Karađorđev park",
+      "longitude": 20.465748,
+      "latitude": 44.798342,
+      "stop_code": "20149"
+    },
+    {
+      "id": "_14",
+      "label": "Trg Slavija (Bulevar oslobođenja)",
+      "longitude": 20.466265,
+      "latitude": 44.801366,
+      "stop_code": "20147"
+    },
+    {
+      "id": "_15",
+      "label": "Pravni fakultet",
+      "longitude": 20.472084,
+      "latitude": 44.80748,
+      "stop_code": "20176"
+    },
+    {
+      "id": "_16",
+      "label": "Palilulska pijaca",
+      "longitude": 20.4747484624,
+      "latitude": 44.8104408816,
+      "stop_code": "20061"
+    },
+    {
+      "id": "_17",
+      "label": "Takovska",
+      "longitude": 20.472615,
+      "latitude": 44.812989,
+      "stop_code": "20059"
+    },
+    {
+      "id": "_18",
+      "label": "Bulevar despota Stefana",
+      "longitude": 20.46942,
+      "latitude": 44.816573,
+      "stop_code": "20057"
+    },
+    {
+      "id": "_19",
+      "label": "Pijaca Skadarlija",
+      "longitude": 20.466954,
+      "latitude": 44.818624,
+      "stop_code": "20055"
+    },
+    {
+      "id": "_20",
+      "label": "Dorćol (Kneginje Ljubice)",
+      "longitude": 20.463999,
+      "latitude": 44.821395,
+      "stop_code": "20053"
+    },
+    {
+      "id": "_21",
+      "label": "Kralja Petra",
+      "longitude": 20.46019,
+      "latitude": 44.823421,
+      "stop_code": "20074"
+    },
+    {
+      "id": "_22",
+      "label": "Braće Baruh",
+      "longitude": 20.457045,
+      "latitude": 44.825144,
+      "stop_code": "20072"
+    },
+    {
+      "id": "_23",
+      "label": "Tadeuša Košćuška",
+      "longitude": 20.455014,
+      "latitude": 44.826216,
+      "stop_code": "20003"
+    },
+    {
+      "id": "_24",
+      "label": "Kalemegdan (Donji grad)",
+      "longitude": 20.453271,
+      "latitude": 44.827155,
+      "stop_code": "20001"
     }
   ]
 }

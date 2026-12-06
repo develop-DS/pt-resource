@@ -1,0 +1,299 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Obrenovac AS",
+      "longitude": 20.1980820281,
+      "latitude": 44.656226339,
+      "stop_code": "29086"
+    },
+    {
+      "id": "_2",
+      "label": "Naselje Dudovi",
+      "longitude": 20.2077243325,
+      "latitude": 44.6587786123,
+      "stop_code": "28873"
+    },
+    {
+      "id": "_3",
+      "label": "Bazeni",
+      "longitude": 20.2166914577,
+      "latitude": 44.6553947362,
+      "stop_code": "28847"
+    },
+    {
+      "id": "_4",
+      "label": "Mislođin - r",
+      "longitude": 20.2250640625,
+      "latitude": 44.6513275923,
+      "stop_code": "29062"
+    },
+    {
+      "id": "_5",
+      "label": "Mislođin (ulaz)",
+      "longitude": 20.2234661048,
+      "latitude": 44.6456079169,
+      "stop_code": "28685"
+    },
+    {
+      "id": "_6",
+      "label": "Mislođin (vojska)",
+      "longitude": 20.2189542859,
+      "latitude": 44.640762215,
+      "stop_code": "29055"
+    },
+    {
+      "id": "_7",
+      "label": "Mislođin - Bačevački put",
+      "longitude": 20.2151419828,
+      "latitude": 44.6362014113,
+      "stop_code": "28773"
+    },
+    {
+      "id": "_8",
+      "label": "Mislođin - Dom",
+      "longitude": 20.2193337012,
+      "latitude": 44.6315958984,
+      "stop_code": "29057"
+    },
+    {
+      "id": "_9",
+      "label": "Mislođin - Maričića potok",
+      "longitude": 20.2255499945,
+      "latitude": 44.6223458459,
+      "stop_code": "29043"
+    },
+    {
+      "id": "_10",
+      "label": "Jasenak (raskrsnica)",
+      "longitude": 20.233884,
+      "latitude": 44.615789,
+      "stop_code": "28902"
+    },
+    {
+      "id": "_11",
+      "label": "Senića kraj - Nikolići",
+      "longitude": 20.2373917,
+      "latitude": 44.6106033,
+      "stop_code": "29160"
+    },
+    {
+      "id": "_12",
+      "label": "Senića kraj - Stevanovići",
+      "longitude": 20.2421033,
+      "latitude": 44.6070917,
+      "stop_code": "29162"
+    },
+    {
+      "id": "_13",
+      "label": "Jasenak - reka",
+      "longitude": 20.25418,
+      "latitude": 44.602452,
+      "stop_code": "28963"
+    },
+    {
+      "id": "_14",
+      "label": "Veverički kraj",
+      "longitude": 20.260375,
+      "latitude": 44.600033,
+      "stop_code": "28684"
+    },
+    {
+      "id": "_15",
+      "label": "Jasenak - reka",
+      "longitude": 20.2539074724,
+      "latitude": 44.6027167223,
+      "stop_code": "28940"
+    },
+    {
+      "id": "_16",
+      "label": "Jasenak (groblje)",
+      "longitude": 20.252253038,
+      "latitude": 44.6081624523,
+      "stop_code": "29469"
+    },
+    {
+      "id": "_17",
+      "label": "Jasenak - Dom",
+      "longitude": 20.2514103699,
+      "latitude": 44.6112289491,
+      "stop_code": "28957"
+    },
+    {
+      "id": "_18",
+      "label": "Mihajla Desančića",
+      "longitude": 20.25387,
+      "latitude": 44.61848,
+      "stop_code": "28612"
+    },
+    {
+      "id": "_19",
+      "label": "Trafo - Šumadija",
+      "longitude": 20.260792,
+      "latitude": 44.617333,
+      "stop_code": "28614"
+    },
+    {
+      "id": "_20",
+      "label": "Čolakovići",
+      "longitude": 20.26943,
+      "latitude": 44.61857,
+      "stop_code": "28616"
+    },
+    {
+      "id": "_21",
+      "label": "Jasenak - Šumadija",
+      "longitude": 20.2794483,
+      "latitude": 44.6183983,
+      "stop_code": "28967"
+    },
+    {
+      "id": "_22",
+      "label": "Čolakovići",
+      "longitude": 20.26896,
+      "latitude": 44.61871,
+      "stop_code": "28615"
+    },
+    {
+      "id": "_23",
+      "label": "Trafo - Šumadija",
+      "longitude": 20.2630099931,
+      "latitude": 44.6180695735,
+      "stop_code": "28613"
+    },
+    {
+      "id": "_24",
+      "label": "Mihajla Desančića",
+      "longitude": 20.25441,
+      "latitude": 44.61894,
+      "stop_code": "28611"
+    },
+    {
+      "id": "_25",
+      "label": "Jasenak - Škola",
+      "longitude": 20.251018,
+      "latitude": 44.616086,
+      "stop_code": "29008"
+    },
+    {
+      "id": "_26",
+      "label": "Jasenak (Topolska)",
+      "longitude": 20.2504473123,
+      "latitude": 44.6192537301,
+      "stop_code": "28965"
+    },
+    {
+      "id": "_27",
+      "label": "Jasenak (raskrsnica)",
+      "longitude": 20.2339046589,
+      "latitude": 44.6163073156,
+      "stop_code": "28969"
+    },
+    {
+      "id": "_28",
+      "label": "Mislođin - Jovanovac",
+      "longitude": 20.2234067,
+      "latitude": 44.6147083,
+      "stop_code": "29060"
+    },
+    {
+      "id": "_29",
+      "label": "Draževac - Groblje",
+      "longitude": 20.223161589,
+      "latitude": 44.603365158,
+      "stop_code": "28874"
+    },
+    {
+      "id": "_30",
+      "label": "Put za Veliko polje",
+      "longitude": 20.2235858601,
+      "latitude": 44.5954151009,
+      "stop_code": "28881"
+    },
+    {
+      "id": "_31",
+      "label": "Draževac - Todorovići",
+      "longitude": 20.2243227933,
+      "latitude": 44.5862758257,
+      "stop_code": "28886"
+    },
+    {
+      "id": "_32",
+      "label": "Draževac - Dom",
+      "longitude": 20.231002819,
+      "latitude": 44.5748899643,
+      "stop_code": "28877"
+    },
+    {
+      "id": "_33",
+      "label": "Rankovići",
+      "longitude": 20.2344971663,
+      "latitude": 44.5699161937,
+      "stop_code": "28883"
+    },
+    {
+      "id": "_34",
+      "label": "Vinogradi",
+      "longitude": 20.2388738675,
+      "latitude": 44.5677845075,
+      "stop_code": "28664"
+    },
+    {
+      "id": "_35",
+      "label": "Draževac - Lukići",
+      "longitude": 20.2427680705,
+      "latitude": 44.567434725,
+      "stop_code": "28879"
+    },
+    {
+      "id": "_36",
+      "label": "Baljevac (Osredak)",
+      "longitude": 20.2502689884,
+      "latitude": 44.5669900464,
+      "stop_code": "28752"
+    },
+    {
+      "id": "_37",
+      "label": "Mijatovića kraj",
+      "longitude": 20.257733762,
+      "latitude": 44.5671895146,
+      "stop_code": "28973"
+    },
+    {
+      "id": "_38",
+      "label": "Baljevac (Dom)",
+      "longitude": 20.2688917,
+      "latitude": 44.5680533,
+      "stop_code": "28747"
+    },
+    {
+      "id": "_39",
+      "label": "Baljevac (Potok)",
+      "longitude": 20.2784283,
+      "latitude": 44.56657,
+      "stop_code": "28754"
+    },
+    {
+      "id": "_40",
+      "label": "Baljevac (Živanovići)",
+      "longitude": 20.2906288565,
+      "latitude": 44.5651220189,
+      "stop_code": "28749"
+    },
+    {
+      "id": "_41",
+      "label": "Baljevac (Božurova)",
+      "longitude": 20.29568,
+      "latitude": 44.566216,
+      "stop_code": "28745"
+    },
+    {
+      "id": "_42",
+      "label": "Baljevac (Ibarska magistrala)",
+      "longitude": 20.3006777036,
+      "latitude": 44.567915061,
+      "stop_code": "28744"
+    }
+  ],
+  "direction_b": []
+}

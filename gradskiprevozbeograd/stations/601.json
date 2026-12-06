@@ -2,473 +2,509 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Surčin",
-      "longitude": 20.2503850533377,
-      "latitude": 44.7806764025526
+      "label": "Beograd na vodi",
+      "longitude": 20.44418,
+      "latitude": 44.80077,
+      "stop_code": "23111"
     },
     {
       "id": "_2",
-      "label": "Braće Nikolić",
-      "longitude": 20.254356505014,
-      "latitude": 44.7839295592062
+      "label": "TC Galerija",
+      "longitude": 20.4465,
+      "latitude": 44.801699,
+      "stop_code": "23109"
     },
     {
       "id": "_3",
-      "label": "Surčin (mlin)",
-      "longitude": 20.2562724203282,
-      "latitude": 44.7872718485651
+      "label": "Kula Beograd",
+      "longitude": 20.449217,
+      "latitude": 44.803314,
+      "stop_code": "23107"
     },
     {
       "id": "_4",
-      "label": "Krušedolska",
-      "longitude": 20.2624342595165,
-      "latitude": 44.7894751680994
+      "label": "Savski park",
+      "longitude": 20.45164,
+      "latitude": 44.807627,
+      "stop_code": "23105"
     },
     {
       "id": "_5",
-      "label": "Surčin (centar)",
-      "longitude": 20.2710959276357,
-      "latitude": 44.7911145102775
+      "label": "Palata pravde",
+      "longitude": 20.452884,
+      "latitude": 44.804391,
+      "stop_code": "20706"
     },
     {
       "id": "_6",
-      "label": "Skopljanska",
-      "longitude": 20.2800239299124,
-      "latitude": 44.7927188702734
+      "label": "Durmitorska",
+      "longitude": 20.451025,
+      "latitude": 44.8021285,
+      "stop_code": "21219"
     },
     {
       "id": "_7",
-      "label": "Marka Raba",
-      "longitude": 20.2864707081862,
-      "latitude": 44.793659143584
+      "label": "Sava centar",
+      "longitude": 20.4312133981,
+      "latitude": 44.8077083608,
+      "stop_code": "20397"
     },
     {
       "id": "_8",
-      "label": "Crkva",
-      "longitude": 20.2908991251996,
-      "latitude": 44.7942985974551
+      "label": "Beogradska arena (antifašističke borbe)",
+      "longitude": 20.422387,
+      "latitude": 44.811758,
+      "stop_code": "20192"
     },
     {
       "id": "_9",
-      "label": "Surčin (ulaz)",
-      "longitude": 20.297800912615,
-      "latitude": 44.7952680437376
+      "label": "Beogradska arena (španskih boraca)",
+      "longitude": 20.418223,
+      "latitude": 44.813641,
+      "stop_code": "20237"
     },
     {
       "id": "_10",
-      "label": "Orešac",
-      "longitude": 20.3055531545006,
-      "latitude": 44.7963772217066
+      "label": "Omladinskih brigada",
+      "longitude": 20.410092,
+      "latitude": 44.817391,
+      "stop_code": "20399"
     },
     {
       "id": "_11",
-      "label": "Galovica",
-      "longitude": 20.3125636059471,
-      "latitude": 44.7973914314327
+      "label": "Tošin bunar",
+      "longitude": 20.399877,
+      "latitude": 44.822049,
+      "stop_code": "21754"
     },
     {
       "id": "_12",
-      "label": "Malinjak",
-      "longitude": 20.3194907853936,
-      "latitude": 44.7984137158296
+      "label": "SC Vizura",
+      "longitude": 20.396048678,
+      "latitude": 44.8208502922,
+      "stop_code": "21983"
     },
     {
       "id": "_13",
-      "label": "Vikend naselje",
-      "longitude": 20.3252701365787,
-      "latitude": 44.7992488386447
+      "label": "Železnička stanica Tošin bunar",
+      "longitude": 20.395023,
+      "latitude": 44.817082,
+      "stop_code": "21122"
     },
     {
       "id": "_14",
-      "label": "Novo naselje",
-      "longitude": 20.3304816124944,
-      "latitude": 44.8000173568798
+      "label": "Stari aerodrom",
+      "longitude": 20.392681,
+      "latitude": 44.813948,
+      "stop_code": "21124"
     },
     {
       "id": "_15",
-      "label": "Vila Mara",
-      "longitude": 20.3341745158971,
-      "latitude": 44.8007282298825
+      "label": "IMT",
+      "longitude": 20.389586,
+      "latitude": 44.812481,
+      "stop_code": "21126"
     },
     {
       "id": "_16",
-      "label": "SC Mladost",
-      "longitude": 20.3419693171963,
-      "latitude": 44.8031167161313
+      "label": "Gandijeva",
+      "longitude": 20.381341,
+      "latitude": 44.81003,
+      "stop_code": "21128"
     },
     {
       "id": "_17",
-      "label": "Ledine",
-      "longitude": 20.3487973784396,
-      "latitude": 44.8051949981605
+      "label": "Crkva Sv. Georgija",
+      "longitude": 20.375444,
+      "latitude": 44.807625,
+      "stop_code": "21135"
     },
     {
       "id": "_18",
-      "label": "Biodekor",
-      "longitude": 20.3533902928537,
-      "latitude": 44.806642919573
+      "label": "Dušana Vukasovića",
+      "longitude": 20.370524,
+      "latitude": 44.805629,
+      "stop_code": "21137"
     },
     {
       "id": "_19",
-      "label": "Nedeljka Gvozdenovića",
-      "longitude": 20.3602447283376,
-      "latitude": 44.8075489258295
+      "label": "Surčinska",
+      "longitude": 20.366797,
+      "latitude": 44.804081,
+      "stop_code": "21139"
     },
     {
       "id": "_20",
-      "label": "Surčinska",
-      "longitude": 20.367092552685,
-      "latitude": 44.8039745164506
+      "label": "Nedeljka Gvozdenovića",
+      "longitude": 20.359679,
+      "latitude": 44.807725,
+      "stop_code": "21141"
     },
     {
       "id": "_21",
-      "label": "Dušana Vukasovića",
-      "longitude": 20.3723030905809,
-      "latitude": 44.8060910504505
+      "label": "Biodekor",
+      "longitude": 20.352059,
+      "latitude": 44.80634,
+      "stop_code": "21042"
     },
     {
       "id": "_22",
-      "label": "Crkva Sv. Georgija",
-      "longitude": 20.3770480216612,
-      "latitude": 44.8080428259182
+      "label": "Ledine",
+      "longitude": 20.348406,
+      "latitude": 44.805198,
+      "stop_code": "21756"
     },
     {
       "id": "_23",
-      "label": "Gandijeva",
-      "longitude": 20.3834241270228,
-      "latitude": 44.8107105483979
+      "label": "SC Mladost",
+      "longitude": 20.340308,
+      "latitude": 44.802767,
+      "stop_code": "22538"
     },
     {
       "id": "_24",
-      "label": "IMT",
-      "longitude": 20.3912076546,
-      "latitude": 44.8128076243592
+      "label": "Vila Mara",
+      "longitude": 20.335385,
+      "latitude": 44.801251,
+      "stop_code": "21758"
     },
     {
       "id": "_25",
-      "label": "Železnička stanica Tošin bunar",
-      "longitude": 20.3953373586664,
-      "latitude": 44.8168900558092
+      "label": "Novo naselje",
+      "longitude": 20.329634,
+      "latitude": 44.799986,
+      "stop_code": "21953"
     },
     {
       "id": "_26",
-      "label": "Milutina Milankovića",
-      "longitude": 20.3962247743002,
-      "latitude": 44.8203145464976
+      "label": "Vikend naselje",
+      "longitude": 20.3247244025,
+      "latitude": 44.7992455125,
+      "stop_code": "21760"
     },
     {
       "id": "_27",
-      "label": "Tošin bunar",
-      "longitude": 20.3997072113744,
-      "latitude": 44.821527962086
+      "label": "Malinjak",
+      "longitude": 20.319055,
+      "latitude": 44.798478,
+      "stop_code": "21762"
     },
     {
       "id": "_28",
-      "label": "Omladinskih brigada",
-      "longitude": 20.4098907178858,
-      "latitude": 44.8168650648114
+      "label": "Galovica",
+      "longitude": 20.311778,
+      "latitude": 44.797425,
+      "stop_code": "21764"
     },
     {
       "id": "_29",
-      "label": "Beogradska arena (Španskih boraca)",
-      "longitude": 20.4183934889124,
-      "latitude": 44.8129721044885
+      "label": "Orešac",
+      "longitude": 20.305198,
+      "latitude": 44.796446,
+      "stop_code": "21766"
     },
     {
       "id": "_30",
-      "label": "Beogradska arena (Antifašističke borbe)",
-      "longitude": 20.4225797313787,
-      "latitude": 44.8110493567159
+      "label": "Surčin (ulaz)",
+      "longitude": 20.297437,
+      "latitude": 44.795344,
+      "stop_code": "21768"
     },
     {
       "id": "_31",
-      "label": "Sava centar",
-      "longitude": 20.4310428058399,
-      "latitude": 44.8071624502829
+      "label": "Crkva",
+      "longitude": 20.290564,
+      "latitude": 44.794368,
+      "stop_code": "21770"
     },
     {
       "id": "_32",
-      "label": "Durmitorska",
-      "longitude": 20.45156951314,
-      "latitude": 44.8021722742319
+      "label": "Marka Raba",
+      "longitude": 20.284663,
+      "latitude": 44.793519,
+      "stop_code": "21772"
     },
     {
       "id": "_33",
-      "label": "Palata pravde",
-      "longitude": 20.453773328507,
-      "latitude": 44.8049402456002
+      "label": "Skopljanska",
+      "longitude": 20.278289,
+      "latitude": 44.792582,
+      "stop_code": "21774"
     },
     {
       "id": "_34",
-      "label": "Savski trg",
-      "longitude": 20.4554103831243,
-      "latitude": 44.806963923035
+      "label": "Surčin (centar)",
+      "longitude": 20.269593,
+      "latitude": 44.790944,
+      "stop_code": "21778"
     },
     {
       "id": "_35",
-      "label": "Savski most",
-      "longitude": 20.4522672077257,
-      "latitude": 44.8099970348462
+      "label": "Krušedolska",
+      "longitude": 20.260934,
+      "latitude": 44.789279,
+      "stop_code": "21780"
     },
     {
       "id": "_36",
-      "label": "Savski park",
-      "longitude": 20.4510402334204,
-      "latitude": 44.8055212704295
+      "label": "Surčin (mlin)",
+      "longitude": 20.256089,
+      "latitude": 44.787185,
+      "stop_code": "21948"
     },
     {
       "id": "_37",
-      "label": "Kula Beograd",
-      "longitude": 20.4486263639051,
-      "latitude": 44.8032813106928
+      "label": "Braće Nikolić",
+      "longitude": 20.253876,
+      "latitude": 44.78332,
+      "stop_code": "21782"
     },
     {
       "id": "_38",
-      "label": "TC Galerija",
-      "longitude": 20.4456286208991,
-      "latitude": 44.8013535627872
-    },
-    {
-      "id": "_39",
-      "label": "Beograd na vodi",
-      "longitude": 20.4441511554856,
-      "latitude": 44.8008281955001
+      "label": "Surčin",
+      "longitude": 20.249574,
+      "latitude": 44.780887,
+      "stop_code": "21965"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Beograd na vodi",
-      "longitude": 20.4441511554856,
-      "latitude": 44.8008281955001
+      "label": "Surčin",
+      "longitude": 20.250407,
+      "latitude": 44.780708,
+      "stop_code": "21966"
     },
     {
       "id": "_2",
-      "label": "TC Galerija",
-      "longitude": 20.4461890099644,
-      "latitude": 44.8014426648003
+      "label": "Braće Nikolić",
+      "longitude": 20.254355,
+      "latitude": 44.783924,
+      "stop_code": "21783"
     },
     {
       "id": "_3",
-      "label": "Kula Beograd",
-      "longitude": 20.4490089204697,
-      "latitude": 44.8031967529456
+      "label": "Surčin (mlin)",
+      "longitude": 20.256282,
+      "latitude": 44.787274,
+      "stop_code": "21949"
     },
     {
       "id": "_4",
-      "label": "Savski park",
-      "longitude": 20.4514809503669,
-      "latitude": 44.8057267978316
+      "label": "Krušedolska",
+      "longitude": 20.262255,
+      "latitude": 44.789445,
+      "stop_code": "21781"
     },
     {
       "id": "_5",
-      "label": "Savski most",
-      "longitude": 20.4528071405128,
-      "latitude": 44.8101245281499
+      "label": "Surčin (centar)",
+      "longitude": 20.271215,
+      "latitude": 44.791106,
+      "stop_code": "22075"
     },
     {
       "id": "_6",
-      "label": "Savski trg",
-      "longitude": 20.4551155399825,
-      "latitude": 44.8071299145412
+      "label": "Skopljanska",
+      "longitude": 20.2801181314,
+      "latitude": 44.7927077344,
+      "stop_code": "21775"
     },
     {
       "id": "_7",
-      "label": "Palata pravde",
-      "longitude": 20.4528657838574,
-      "latitude": 44.8043923494829
+      "label": "Marka Raba",
+      "longitude": 20.286502,
+      "latitude": 44.793634,
+      "stop_code": "21773"
     },
     {
       "id": "_8",
-      "label": "Sava centar",
-      "longitude": 20.4312350069175,
-      "latitude": 44.8076745767943
+      "label": "Crkva",
+      "longitude": 20.290971,
+      "latitude": 44.79429,
+      "stop_code": "21771"
     },
     {
       "id": "_9",
-      "label": "Beogradska arena (Antifašističke borbe)",
-      "longitude": 20.4222965475852,
-      "latitude": 44.8117571786777
+      "label": "Surčin (ulaz)",
+      "longitude": 20.297882,
+      "latitude": 44.79525,
+      "stop_code": "21769"
     },
     {
       "id": "_10",
-      "label": "Beogradska arena (Španskih boraca)",
-      "longitude": 20.4183214608661,
-      "latitude": 44.8135743518971
+      "label": "Orešac",
+      "longitude": 20.305729219,
+      "latitude": 44.7963921283,
+      "stop_code": "21767"
     },
     {
       "id": "_11",
-      "label": "Omladinskih brigada",
-      "longitude": 20.4101893320607,
-      "latitude": 44.8173417752466
+      "label": "Galovica",
+      "longitude": 20.3126655577,
+      "latitude": 44.7973786306,
+      "stop_code": "21765"
     },
     {
       "id": "_12",
-      "label": "Tošin bunar",
-      "longitude": 20.3999624583207,
-      "latitude": 44.8220350702065
+      "label": "Malinjak",
+      "longitude": 20.319474,
+      "latitude": 44.798403,
+      "stop_code": "21763"
     },
     {
       "id": "_13",
-      "label": "SC Vizura",
-      "longitude": 20.3960791986334,
-      "latitude": 44.8209383460596
+      "label": "Vikend naselje",
+      "longitude": 20.325353,
+      "latitude": 44.799261,
+      "stop_code": "21761"
     },
     {
       "id": "_14",
-      "label": "Železnička stanica Tošin bunar",
-      "longitude": 20.3950441292173,
-      "latitude": 44.8171224968428
+      "label": "Novo naselje",
+      "longitude": 20.330592311,
+      "latitude": 44.7999960937,
+      "stop_code": "21954"
     },
     {
       "id": "_15",
-      "label": "Stari aerodrom",
-      "longitude": 20.3926850087571,
-      "latitude": 44.8139547969209
+      "label": "Vila Mara",
+      "longitude": 20.334236,
+      "latitude": 44.800747,
+      "stop_code": "21759"
     },
     {
       "id": "_16",
-      "label": "IMT",
-      "longitude": 20.3896383766496,
-      "latitude": 44.8124735002385
+      "label": "SC Mladost",
+      "longitude": 20.342069,
+      "latitude": 44.803125,
+      "stop_code": "22539"
     },
     {
       "id": "_17",
-      "label": "Gandijeva",
-      "longitude": 20.3814254977605,
-      "latitude": 44.8101022162771
+      "label": "Ledine",
+      "longitude": 20.348774,
+      "latitude": 44.805166,
+      "stop_code": "21757"
     },
     {
       "id": "_18",
-      "label": "Crkva Sv. Georgija",
-      "longitude": 20.375560014463,
-      "latitude": 44.8076945502935
+      "label": "Biodekor",
+      "longitude": 20.353628,
+      "latitude": 44.806684,
+      "stop_code": "22290"
     },
     {
       "id": "_19",
-      "label": "Dušana Vukasovića",
-      "longitude": 20.3705756133067,
-      "latitude": 44.8056838016113
+      "label": "Nedeljka Gvozdenovića",
+      "longitude": 20.360326,
+      "latitude": 44.807531,
+      "stop_code": "21142"
     },
     {
       "id": "_20",
       "label": "Surčinska",
-      "longitude": 20.3669089840462,
-      "latitude": 44.8041853244668
+      "longitude": 20.36718,
+      "latitude": 44.803952,
+      "stop_code": "21140"
     },
     {
       "id": "_21",
-      "label": "Nedeljka Gvozdenovića",
-      "longitude": 20.3596966512311,
-      "latitude": 44.8077258570245
+      "label": "Dušana Vukasovića",
+      "longitude": 20.372298,
+      "latitude": 44.806049,
+      "stop_code": "21138"
     },
     {
       "id": "_22",
-      "label": "Biodekor",
-      "longitude": 20.35238378008,
-      "latitude": 44.8064374490621
+      "label": "Crkva Sv. Georgija",
+      "longitude": 20.377234,
+      "latitude": 44.808076,
+      "stop_code": "21136"
     },
     {
       "id": "_23",
-      "label": "Ledine",
-      "longitude": 20.3484786557574,
-      "latitude": 44.8052093865501
+      "label": "Gandijeva",
+      "longitude": 20.383603,
+      "latitude": 44.810736,
+      "stop_code": "21194"
     },
     {
       "id": "_24",
-      "label": "SC Mladost",
-      "longitude": 20.3403779844709,
-      "latitude": 44.8027691885813
+      "label": "IMT",
+      "longitude": 20.39136381,
+      "latitude": 44.81285193,
+      "stop_code": "21127"
     },
     {
       "id": "_25",
-      "label": "Vila Mara",
-      "longitude": 20.3353947024312,
-      "latitude": 44.8012464841295
+      "label": "Železnička stanica Tošin bunar",
+      "longitude": 20.395318,
+      "latitude": 44.816874,
+      "stop_code": "21123"
     },
     {
       "id": "_26",
-      "label": "Novo naselje",
-      "longitude": 20.3296298247723,
-      "latitude": 44.8000033794298
+      "label": "Milutina Milankovića",
+      "longitude": 20.396229,
+      "latitude": 44.820318,
+      "stop_code": "21181"
     },
     {
       "id": "_27",
-      "label": "Vikend naselje",
-      "longitude": 20.3247211787591,
-      "latitude": 44.7992816043444
+      "label": "Tošin bunar",
+      "longitude": 20.399803,
+      "latitude": 44.8215,
+      "stop_code": "21755"
     },
     {
       "id": "_28",
-      "label": "Malinjak",
-      "longitude": 20.3191312062218,
-      "latitude": 44.7984655778568
+      "label": "Omladinskih brigada",
+      "longitude": 20.409957,
+      "latitude": 44.816846,
+      "stop_code": "20400"
     },
     {
       "id": "_29",
-      "label": "Galovica",
-      "longitude": 20.3118556244609,
-      "latitude": 44.7974051823851
+      "label": "Beogradska arena (španskih boraca)",
+      "longitude": 20.418444,
+      "latitude": 44.81297,
+      "stop_code": "20331"
     },
     {
       "id": "_30",
-      "label": "Orešac",
-      "longitude": 20.3052767749274,
-      "latitude": 44.7964475432666
+      "label": "Beogradska arena (antifašističke borbe)",
+      "longitude": 20.422604,
+      "latitude": 44.811083,
+      "stop_code": "20387"
     },
     {
       "id": "_31",
-      "label": "Surčin (ulaz)",
-      "longitude": 20.2975926668554,
-      "latitude": 44.7953477636655
+      "label": "Sava centar",
+      "longitude": 20.43115,
+      "latitude": 44.807129,
+      "stop_code": "20398"
     },
     {
       "id": "_32",
-      "label": "Crkva",
-      "longitude": 20.2906025174149,
-      "latitude": 44.7943687583691
+      "label": "Durmitorska",
+      "longitude": 20.451601,
+      "latitude": 44.802245,
+      "stop_code": "22498"
     },
     {
       "id": "_33",
-      "label": "Marka Raba",
-      "longitude": 20.284743514014,
-      "latitude": 44.7935133841489
+      "label": "Kula Beograd",
+      "longitude": 20.448056,
+      "latitude": 44.80299,
+      "stop_code": "23106"
     },
     {
       "id": "_34",
-      "label": "Skopljanska",
-      "longitude": 20.2782943207582,
-      "latitude": 44.7925675983652
-    },
-    {
-      "id": "_35",
-      "label": "Surčin (centar)",
-      "longitude": 20.269576440419,
-      "latitude": 44.7909428436165
-    },
-    {
-      "id": "_36",
-      "label": "Krušedolska",
-      "longitude": 20.2618605005293,
-      "latitude": 44.7894750736203
-    },
-    {
-      "id": "_37",
-      "label": "Surčin (mlin)",
-      "longitude": 20.2560733648775,
-      "latitude": 44.7872237587599
-    },
-    {
-      "id": "_38",
-      "label": "Braće Nikolić",
-      "longitude": 20.2538782515217,
-      "latitude": 44.7833846722943
-    },
-    {
-      "id": "_39",
-      "label": "Surčin",
-      "longitude": 20.2496792537806,
-      "latitude": 44.7809273710085
+      "label": "TC Galerija",
+      "longitude": 20.445412,
+      "latitude": 44.801245,
+      "stop_code": "23108"
     }
   ]
 }

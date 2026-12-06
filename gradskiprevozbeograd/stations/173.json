@@ -1,0 +1,412 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Lazarevac AS",
+      "longitude": 20.2644309822,
+      "latitude": 44.3791319545,
+      "stop_code": "27467"
+    },
+    {
+      "id": "_2",
+      "label": "Lazarevac - Vrtić",
+      "longitude": 20.272623635,
+      "latitude": 44.3822793993,
+      "stop_code": "27455"
+    },
+    {
+      "id": "_3",
+      "label": "Lazarevac - Groblje",
+      "longitude": 20.2765451359,
+      "latitude": 44.385103712,
+      "stop_code": "27457"
+    },
+    {
+      "id": "_4",
+      "label": "Burovo - Prodavnica",
+      "longitude": 20.2790383,
+      "latitude": 44.3917183,
+      "stop_code": "27343"
+    },
+    {
+      "id": "_5",
+      "label": "Burovo - Novo naselje",
+      "longitude": 20.281155,
+      "latitude": 44.3974067,
+      "stop_code": "27337"
+    },
+    {
+      "id": "_6",
+      "label": "Burovo - C. međe raskrsnica",
+      "longitude": 20.2815633,
+      "latitude": 44.39981,
+      "stop_code": "27345"
+    },
+    {
+      "id": "_7",
+      "label": "Burovo - Potok",
+      "longitude": 20.2842983,
+      "latitude": 44.4001667,
+      "stop_code": "27341"
+    },
+    {
+      "id": "_8",
+      "label": "Burovo - Dom",
+      "longitude": 20.2922683,
+      "latitude": 44.40111,
+      "stop_code": "27335"
+    },
+    {
+      "id": "_9",
+      "label": "Burovo - Okretnica",
+      "longitude": 20.3002033,
+      "latitude": 44.4014717,
+      "stop_code": "27339"
+    },
+    {
+      "id": "_10",
+      "label": "Zeoke - Žuta kuća",
+      "longitude": 20.313775,
+      "latitude": 44.403535,
+      "stop_code": "27428"
+    },
+    {
+      "id": "_11",
+      "label": "Zeoke - Železnička stanica",
+      "longitude": 20.320006711,
+      "latitude": 44.4027674303,
+      "stop_code": "27426"
+    },
+    {
+      "id": "_12",
+      "label": "Zeoke - Okretnica",
+      "longitude": 20.3281356123,
+      "latitude": 44.4023772951,
+      "stop_code": "27430"
+    },
+    {
+      "id": "_13",
+      "label": "Zeoke",
+      "longitude": 20.329992,
+      "latitude": 44.404393,
+      "stop_code": "27440"
+    },
+    {
+      "id": "_14",
+      "label": "Put za Bistricu",
+      "longitude": 20.3535375437,
+      "latitude": 44.3976670219,
+      "stop_code": "28001"
+    },
+    {
+      "id": "_15",
+      "label": "Baroševac",
+      "longitude": 20.3690543822,
+      "latitude": 44.3992403378,
+      "stop_code": "27295"
+    },
+    {
+      "id": "_16",
+      "label": "Ceroviti potok",
+      "longitude": 20.3844091748,
+      "latitude": 44.3940122866,
+      "stop_code": "27618"
+    },
+    {
+      "id": "_17",
+      "label": "Mali Crljeni",
+      "longitude": 20.3938260288,
+      "latitude": 44.3889698495,
+      "stop_code": "27511"
+    },
+    {
+      "id": "_18",
+      "label": "Mali Crljeni - Kupatilo",
+      "longitude": 20.3973877123,
+      "latitude": 44.3864554328,
+      "stop_code": "27508"
+    },
+    {
+      "id": "_19",
+      "label": "Rudovci - Dikovan",
+      "longitude": 20.4025052276,
+      "latitude": 44.3820386116,
+      "stop_code": "27391"
+    },
+    {
+      "id": "_20",
+      "label": "Prkosava - Kop",
+      "longitude": 20.4191617,
+      "latitude": 44.3919467,
+      "stop_code": "27554"
+    },
+    {
+      "id": "_21",
+      "label": "Prkosava - Dom",
+      "longitude": 20.424010445,
+      "latitude": 44.3957552175,
+      "stop_code": "27546"
+    },
+    {
+      "id": "_22",
+      "label": "Prkosava - N. kuće",
+      "longitude": 20.4300225564,
+      "latitude": 44.395244081,
+      "stop_code": "27550"
+    },
+    {
+      "id": "_23",
+      "label": "Prkosava - Okretnica",
+      "longitude": 20.4363862301,
+      "latitude": 44.3926485926,
+      "stop_code": "27552"
+    },
+    {
+      "id": "_24",
+      "label": "Prkosava - N. kuće",
+      "longitude": 20.4300617,
+      "latitude": 44.3952933,
+      "stop_code": "27551"
+    },
+    {
+      "id": "_25",
+      "label": "Strmovo - Okretnica",
+      "longitude": 20.412115,
+      "latitude": 44.40509,
+      "stop_code": "27592"
+    },
+    {
+      "id": "_26",
+      "label": "Strmovo prodavnica",
+      "longitude": 20.4092483,
+      "latitude": 44.4082133,
+      "stop_code": "27601"
+    },
+    {
+      "id": "_27",
+      "label": "Strmovo - Spomenik",
+      "longitude": 20.4067933,
+      "latitude": 44.4106583,
+      "stop_code": "27596"
+    },
+    {
+      "id": "_28",
+      "label": "Strmovo - Lazića kuće",
+      "longitude": 20.3994433,
+      "latitude": 44.4091333,
+      "stop_code": "27470"
+    },
+    {
+      "id": "_29",
+      "label": "Baroševac - Montaža",
+      "longitude": 20.3782567,
+      "latitude": 44.4164033,
+      "stop_code": "27288"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Baroševac - Montaža",
+      "longitude": 20.37817,
+      "latitude": 44.416395,
+      "stop_code": "27287"
+    },
+    {
+      "id": "_2",
+      "label": "Strmovo - Lazića kuće",
+      "longitude": 20.3995983,
+      "latitude": 44.4092383,
+      "stop_code": "27469"
+    },
+    {
+      "id": "_3",
+      "label": "Strmovo - Spomenik",
+      "longitude": 20.4068927,
+      "latitude": 44.4107521,
+      "stop_code": "27595"
+    },
+    {
+      "id": "_4",
+      "label": "Strmovo prodavnica",
+      "longitude": 20.4093417,
+      "latitude": 44.40817,
+      "stop_code": "27600"
+    },
+    {
+      "id": "_5",
+      "label": "Strmovo - Okretnica",
+      "longitude": 20.4123498595,
+      "latitude": 44.405120419,
+      "stop_code": "27591"
+    },
+    {
+      "id": "_6",
+      "label": "Prkosava - N. kuće",
+      "longitude": 20.4300225564,
+      "latitude": 44.395244081,
+      "stop_code": "27550"
+    },
+    {
+      "id": "_7",
+      "label": "Prkosava - Okretnica",
+      "longitude": 20.4363862301,
+      "latitude": 44.3926485926,
+      "stop_code": "27552"
+    },
+    {
+      "id": "_8",
+      "label": "Prkosava - N. kuće",
+      "longitude": 20.4300617,
+      "latitude": 44.3952933,
+      "stop_code": "27551"
+    },
+    {
+      "id": "_9",
+      "label": "Prkosava - Dom",
+      "longitude": 20.4240041491,
+      "latitude": 44.3958040495,
+      "stop_code": "27547"
+    },
+    {
+      "id": "_10",
+      "label": "Prkosava - Kop",
+      "longitude": 20.41909,
+      "latitude": 44.3918417,
+      "stop_code": "27555"
+    },
+    {
+      "id": "_11",
+      "label": "Rudovci - Dikovan",
+      "longitude": 20.4027983,
+      "latitude": 44.3817733,
+      "stop_code": "27392"
+    },
+    {
+      "id": "_12",
+      "label": "Mali Crljeni - Kupatilo",
+      "longitude": 20.3975888411,
+      "latitude": 44.3864009584,
+      "stop_code": "27509"
+    },
+    {
+      "id": "_13",
+      "label": "Mali Crljeni",
+      "longitude": 20.3939208399,
+      "latitude": 44.3890198434,
+      "stop_code": "27510"
+    },
+    {
+      "id": "_14",
+      "label": "Ceroviti potok",
+      "longitude": 20.3843683,
+      "latitude": 44.3941483,
+      "stop_code": "27619"
+    },
+    {
+      "id": "_15",
+      "label": "Baroševac",
+      "longitude": 20.36912567,
+      "latitude": 44.3993564983,
+      "stop_code": "27296"
+    },
+    {
+      "id": "_16",
+      "label": "Put za Bistricu",
+      "longitude": 20.3535584211,
+      "latitude": 44.3977795402,
+      "stop_code": "28024"
+    },
+    {
+      "id": "_17",
+      "label": "Zeoke",
+      "longitude": 20.330482,
+      "latitude": 44.40446,
+      "stop_code": "27441"
+    },
+    {
+      "id": "_18",
+      "label": "Zeoke - Okretnica",
+      "longitude": 20.3280133,
+      "latitude": 44.4023533,
+      "stop_code": "27431"
+    },
+    {
+      "id": "_19",
+      "label": "Zeoke - Železnička stanica",
+      "longitude": 20.3192888104,
+      "latitude": 44.4028305298,
+      "stop_code": "27427"
+    },
+    {
+      "id": "_20",
+      "label": "Zeoke - Žuta kuća",
+      "longitude": 20.31362,
+      "latitude": 44.4035617,
+      "stop_code": "27429"
+    },
+    {
+      "id": "_21",
+      "label": "Burovo - Okretnica",
+      "longitude": 20.2998267,
+      "latitude": 44.401445,
+      "stop_code": "27340"
+    },
+    {
+      "id": "_22",
+      "label": "Burovo - Dom",
+      "longitude": 20.2921717,
+      "latitude": 44.4011517,
+      "stop_code": "27336"
+    },
+    {
+      "id": "_23",
+      "label": "Burovo - Potok",
+      "longitude": 20.28427,
+      "latitude": 44.400125,
+      "stop_code": "27342"
+    },
+    {
+      "id": "_24",
+      "label": "Burovo - C. međe raskrsnica",
+      "longitude": 20.2815933,
+      "latitude": 44.3999483,
+      "stop_code": "27346"
+    },
+    {
+      "id": "_25",
+      "label": "Burovo - Novo naselje",
+      "longitude": 20.2810767,
+      "latitude": 44.39701,
+      "stop_code": "27338"
+    },
+    {
+      "id": "_26",
+      "label": "Burovo - Prodavnica",
+      "longitude": 20.27899,
+      "latitude": 44.3915317,
+      "stop_code": "27344"
+    },
+    {
+      "id": "_27",
+      "label": "Lazarevac - Groblje",
+      "longitude": 20.2765367,
+      "latitude": 44.38514,
+      "stop_code": "27458"
+    },
+    {
+      "id": "_28",
+      "label": "Lazarevac - Vrtić",
+      "longitude": 20.2724333,
+      "latitude": 44.3822017,
+      "stop_code": "27456"
+    },
+    {
+      "id": "_29",
+      "label": "Lazarevac AS",
+      "longitude": 20.2645948393,
+      "latitude": 44.3790981385,
+      "stop_code": "27468"
+    }
+  ]
+}

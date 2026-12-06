@@ -2,191 +2,214 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Zeleni venac",
-      "longitude": 20.4560061316883,
-      "latitude": 44.8140907748699
-    },
-    {
-      "id": "_2",
-      "label": "Brankov most",
-      "longitude": 20.4520673994809,
-      "latitude": 44.8153355656855
-    },
-    {
-      "id": "_3",
-      "label": "Blok 21",
-      "longitude": 20.4335430447247,
-      "latitude": 44.8137037400579
-    },
-    {
-      "id": "_4",
-      "label": "Milentija Popovića",
-      "longitude": 20.4290171713933,
-      "latitude": 44.8128688858187
-    },
-    {
-      "id": "_5",
-      "label": "Antifašističke borbe",
-      "longitude": 20.4246989886933,
-      "latitude": 44.8148452044611
-    },
-    {
-      "id": "_6",
-      "label": "Beogradska arena",
-      "longitude": 20.4204820167527,
-      "latitude": 44.8167858724293
-    },
-    {
-      "id": "_7",
-      "label": "Bulevar umetnosti",
-      "longitude": 20.4135011553039,
-      "latitude": 44.8199362185566
-    },
-    {
-      "id": "_8",
-      "label": "Bulevar Zorana Đinđića",
-      "longitude": 20.409434007589,
-      "latitude": 44.8202501313123
-    },
-    {
-      "id": "_9",
-      "label": "Milutina Milankovića",
-      "longitude": 20.4056530085192,
-      "latitude": 44.8160728247077
-    },
-    {
-      "id": "_10",
-      "label": "Airport City",
-      "longitude": 20.4012577009893,
-      "latitude": 44.8111992211083
-    },
-    {
-      "id": "_11",
-      "label": "Tehnička škola Novi Beograd",
-      "longitude": 20.3991193444385,
-      "latitude": 44.8081893949723
-    },
-    {
-      "id": "_12",
-      "label": "Omladinskih brigada",
-      "longitude": 20.3981750749657,
-      "latitude": 44.8046404276435
-    },
-    {
-      "id": "_13",
       "label": "Blok 70",
-      "longitude": 20.3936830200988,
-      "latitude": 44.8043377814529
-    },
-    {
-      "id": "_14",
-      "label": "Jurija Gagarina",
-      "longitude": 20.3886406804186,
-      "latitude": 44.8015535533325
-    },
-    {
-      "id": "_15",
-      "label": "Blok 70",
-      "longitude": 20.3895137222825,
-      "latitude": 44.7983435674004
-    }
-  ],
-  "direction_b": [
-    {
-      "id": "_1",
-      "label": "Blok 70",
-      "longitude": 20.3898714962857,
-      "latitude": 44.797494114327
+      "longitude": 20.389932,
+      "latitude": 44.797535,
+      "stop_code": "21111"
     },
     {
       "id": "_2",
       "label": "Jurija Gagarina",
-      "longitude": 20.3889797066584,
-      "latitude": 44.8010477860748
+      "longitude": 20.389036,
+      "latitude": 44.801005,
+      "stop_code": "21109"
     },
     {
       "id": "_3",
       "label": "Gandijeva",
-      "longitude": 20.3890031634022,
-      "latitude": 44.8033859914348
+      "longitude": 20.389043,
+      "latitude": 44.803392,
+      "stop_code": "20790"
     },
     {
       "id": "_4",
       "label": "Blok 70",
-      "longitude": 20.3938859295558,
-      "latitude": 44.8040328697862
+      "longitude": 20.393984,
+      "latitude": 44.804023,
+      "stop_code": "20792"
     },
     {
       "id": "_5",
       "label": "Omladinskih brigada",
-      "longitude": 20.3994128200582,
-      "latitude": 44.8054802730109
+      "longitude": 20.399407,
+      "latitude": 44.805499,
+      "stop_code": "22437"
     },
     {
       "id": "_6",
       "label": "Tehnička škola Novi Beograd",
-      "longitude": 20.3997241379568,
-      "latitude": 44.8088747264064
+      "longitude": 20.399754,
+      "latitude": 44.808918,
+      "stop_code": "20796"
     },
     {
       "id": "_7",
-      "label": "Airport City",
-      "longitude": 20.4021643034095,
-      "latitude": 44.8118015189396
+      "label": "Erport siti",
+      "longitude": 20.402188,
+      "latitude": 44.811823,
+      "stop_code": "20798"
     },
     {
       "id": "_8",
       "label": "Milutina Milankovića",
-      "longitude": 20.4061096377425,
-      "latitude": 44.8161777845772
+      "longitude": 20.406199,
+      "latitude": 44.816202,
+      "stop_code": "20800"
     },
     {
       "id": "_9",
       "label": "Bulevar Zorana Đinđića",
-      "longitude": 20.4096906040503,
-      "latitude": 44.8201344585727
+      "longitude": 20.409812,
+      "latitude": 44.820241,
+      "stop_code": "20401"
     },
     {
       "id": "_10",
       "label": "Bulevar umetnosti",
-      "longitude": 20.4153473421191,
-      "latitude": 44.8186713127311
+      "longitude": 20.415483,
+      "latitude": 44.818606,
+      "stop_code": "20435"
     },
     {
       "id": "_11",
       "label": "Beogradska arena",
-      "longitude": 20.4215588324432,
-      "latitude": 44.815813959992
+      "longitude": 20.421683,
+      "latitude": 44.815752,
+      "stop_code": "20434"
     },
     {
       "id": "_12",
       "label": "Antifašističke borbe",
-      "longitude": 20.4257884823493,
-      "latitude": 44.8138589161527
+      "longitude": 20.425891,
+      "latitude": 44.813818,
+      "stop_code": "20375"
     },
     {
       "id": "_13",
       "label": "Milentija Popovića",
-      "longitude": 20.4305384158624,
-      "latitude": 44.8116777109727
+      "longitude": 20.430604,
+      "latitude": 44.811638,
+      "stop_code": "20302"
     },
     {
       "id": "_14",
       "label": "Blok 21",
-      "longitude": 20.4340150754334,
-      "latitude": 44.8137988782263
+      "longitude": 20.434056549,
+      "latitude": 44.8138395517,
+      "stop_code": "20119"
     },
     {
       "id": "_15",
       "label": "Brankov most",
-      "longitude": 20.4526067155746,
-      "latitude": 44.8149925584042
+      "longitude": 20.452724,
+      "latitude": 44.815007,
+      "stop_code": "20298"
     },
     {
       "id": "_16",
       "label": "Zeleni venac",
-      "longitude": 20.457370242161,
-      "latitude": 44.8139658411018
+      "longitude": 20.456928,
+      "latitude": 44.814294,
+      "stop_code": "20360"
+    },
+    {
+      "id": "_17",
+      "label": "Brankov most",
+      "longitude": 20.452046,
+      "latitude": 44.815305,
+      "stop_code": "20297"
+    },
+    {
+      "id": "_18",
+      "label": "Blok 21",
+      "longitude": 20.433532,
+      "latitude": 44.813701,
+      "stop_code": "20118"
+    },
+    {
+      "id": "_19",
+      "label": "Milentija Popovića",
+      "longitude": 20.429028,
+      "latitude": 44.812863,
+      "stop_code": "20301"
+    },
+    {
+      "id": "_20",
+      "label": "Antifašističke borbe",
+      "longitude": 20.424588,
+      "latitude": 44.814901,
+      "stop_code": "20332"
+    },
+    {
+      "id": "_21",
+      "label": "Beogradska arena",
+      "longitude": 20.420391,
+      "latitude": 44.816824,
+      "stop_code": "20376"
+    },
+    {
+      "id": "_22",
+      "label": "Bulevar umetnosti",
+      "longitude": 20.413514,
+      "latitude": 44.819962,
+      "stop_code": "20707"
+    },
+    {
+      "id": "_23",
+      "label": "Bulevar Zorana Đinđića",
+      "longitude": 20.40934,
+      "latitude": 44.820162,
+      "stop_code": "20402"
+    },
+    {
+      "id": "_24",
+      "label": "Milutina Milankovića",
+      "longitude": 20.405615,
+      "latitude": 44.81604,
+      "stop_code": "20801"
+    },
+    {
+      "id": "_25",
+      "label": "Erport siti",
+      "longitude": 20.401154,
+      "latitude": 44.811133,
+      "stop_code": "20799"
+    },
+    {
+      "id": "_26",
+      "label": "Tehnička škola Novi Beograd",
+      "longitude": 20.3990918736,
+      "latitude": 44.8081264807,
+      "stop_code": "20797"
+    },
+    {
+      "id": "_27",
+      "label": "Omladinskih brigada",
+      "longitude": 20.398118,
+      "latitude": 44.804667,
+      "stop_code": "20795"
+    },
+    {
+      "id": "_28",
+      "label": "Blok 70",
+      "longitude": 20.393624,
+      "latitude": 44.804362,
+      "stop_code": "20793"
+    },
+    {
+      "id": "_29",
+      "label": "Jurija Gagarina",
+      "longitude": 20.3886459,
+      "latitude": 44.8015175,
+      "stop_code": "21108"
+    },
+    {
+      "id": "_30",
+      "label": "Blok 70",
+      "longitude": 20.389553,
+      "latitude": 44.798261,
+      "stop_code": "21110"
     }
-  ]
+  ],
+  "direction_b": []
 }

@@ -3,184 +3,172 @@
     {
       "id": "_1",
       "label": "Padinska skela",
-      "longitude": 20.424549820332,
-      "latitude": 44.9449400487075
+      "longitude": 20.4246081457,
+      "latitude": 44.9450593247,
+      "stop_code": "21298"
     },
     {
       "id": "_2",
       "label": "Ratomira Stojadinovića",
-      "longitude": 20.4283695427275,
-      "latitude": 44.941821984016
+      "longitude": 20.428416,
+      "latitude": 44.941776,
+      "stop_code": "21296"
     },
     {
       "id": "_3",
       "label": "Marije Ilić Agapove",
-      "longitude": 20.4323147356985,
-      "latitude": 44.9372375204365
+      "longitude": 20.4323384185,
+      "latitude": 44.9371814334,
+      "stop_code": "21294"
     },
     {
       "id": "_4",
       "label": "Naselje Tovilište",
-      "longitude": 20.4354499925363,
-      "latitude": 44.9353541337153
+      "longitude": 20.435594,
+      "latitude": 44.93534,
+      "stop_code": "22141"
     },
     {
       "id": "_5",
       "label": "KP dom",
-      "longitude": 20.4281132819616,
-      "latitude": 44.9541587632969
+      "longitude": 20.428242,
+      "latitude": 44.95412,
+      "stop_code": "21301"
     },
     {
       "id": "_6",
       "label": "Sefkereški kanal",
-      "longitude": 20.4185197456246,
-      "latitude": 44.9719885193896
+      "longitude": 20.418393,
+      "latitude": 44.972212,
+      "stop_code": "21303"
     },
     {
       "id": "_7",
       "label": "Put za Vrbovski",
-      "longitude": 20.4122699298122,
-      "latitude": 44.9926405608816
+      "longitude": 20.41235,
+      "latitude": 44.992654,
+      "stop_code": "21305"
     },
     {
       "id": "_8",
       "label": "Besni fok",
-      "longitude": 20.4090805388082,
-      "latitude": 45.0019113839974
+      "longitude": 20.409108,
+      "latitude": 45.001891,
+      "stop_code": "21908"
     },
     {
       "id": "_9",
       "label": "Preliv",
-      "longitude": 20.3989191138555,
-      "latitude": 45.021264482156
+      "longitude": 20.398839,
+      "latitude": 45.021377,
+      "stop_code": "21733"
     },
     {
       "id": "_10",
       "label": "Nasipska čuvarnica",
-      "longitude": 20.3937504476545,
-      "latitude": 45.0327832350732
+      "longitude": 20.393735,
+      "latitude": 45.032798,
+      "stop_code": "21735"
     },
     {
       "id": "_11",
       "label": "Japanski cvet",
-      "longitude": 20.3913259187153,
-      "latitude": 45.052062800978
+      "longitude": 20.391408,
+      "latitude": 45.05199,
+      "stop_code": "21737"
     },
     {
       "id": "_12",
       "label": "Put za Dunavac",
-      "longitude": 20.3805835646295,
-      "latitude": 45.0652268167122
-    },
-    {
-      "id": "_13",
-      "label": "Tržni centar",
-      "longitude": 20.3790662680584,
-      "latitude": 45.1015929739155
-    },
-    {
-      "id": "_14",
-      "label": "Faraon",
-      "longitude": 20.3842156652332,
-      "latitude": 45.1107853874216
-    },
-    {
-      "id": "_15",
-      "label": "PKB Magacin",
-      "longitude": 20.3893984382819,
-      "latitude": 45.1124419281823
-    },
-    {
-      "id": "_16",
-      "label": "Čenta",
-      "longitude": 20.3850455497425,
-      "latitude": 45.1071002258317
+      "longitude": 20.3807351234,
+      "latitude": 45.0645786478,
+      "stop_code": "21732"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Čenta",
-      "longitude": 20.3850455497425,
-      "latitude": 45.1071002258317
+      "label": "Put za Dunavac",
+      "longitude": 20.380216,
+      "latitude": 45.065919,
+      "stop_code": "21695"
     },
     {
       "id": "_2",
-      "label": "Tržni centar",
-      "longitude": 20.3796769751132,
-      "latitude": 45.1026977653379
+      "label": "Japanski cvet",
+      "longitude": 20.392104,
+      "latitude": 45.050229,
+      "stop_code": "21738"
     },
     {
       "id": "_3",
-      "label": "Put za Dunavac",
-      "longitude": 20.3805523624228,
-      "latitude": 45.0645859101818
+      "label": "Nasipska čuvarnica",
+      "longitude": 20.393514,
+      "latitude": 45.033488,
+      "stop_code": "21736"
     },
     {
       "id": "_4",
-      "label": "Japanski cvet",
-      "longitude": 20.3920878949072,
-      "latitude": 45.0503552041297
+      "label": "Preliv",
+      "longitude": 20.39818,
+      "latitude": 45.021745,
+      "stop_code": "21734"
     },
     {
       "id": "_5",
-      "label": "Nasipska čuvarnica",
-      "longitude": 20.393539031267,
-      "latitude": 45.0335776446804
+      "label": "Besni fok",
+      "longitude": 20.408795,
+      "latitude": 45.001965,
+      "stop_code": "21909"
     },
     {
       "id": "_6",
-      "label": "Preliv",
-      "longitude": 20.3981314436297,
-      "latitude": 45.0218434992644
+      "label": "Put za Vrbovski",
+      "longitude": 20.412227,
+      "latitude": 44.991849,
+      "stop_code": "21306"
     },
     {
       "id": "_7",
-      "label": "Besni fok",
-      "longitude": 20.4089101514766,
-      "latitude": 45.0019519024866
+      "label": "Sefkereški kanal",
+      "longitude": 20.4179421374,
+      "latitude": 44.9728986075,
+      "stop_code": "21304"
     },
     {
       "id": "_8",
-      "label": "Put za Vrbovski",
-      "longitude": 20.412252698524,
-      "latitude": 44.9918413398444
+      "label": "KP dom",
+      "longitude": 20.427314,
+      "latitude": 44.954598,
+      "stop_code": "21302"
     },
     {
       "id": "_9",
-      "label": "Sefkereški kanal",
-      "longitude": 20.417972949843,
-      "latitude": 44.9729072718031
+      "label": "Naselje Tovilište",
+      "longitude": 20.436061,
+      "latitude": 44.935232,
+      "stop_code": "21291"
     },
     {
       "id": "_10",
-      "label": "KP dom",
-      "longitude": 20.4273102979147,
-      "latitude": 44.9546155215837
+      "label": "Marije Ilić Agapove",
+      "longitude": 20.432072,
+      "latitude": 44.937751,
+      "stop_code": "21293"
     },
     {
       "id": "_11",
-      "label": "Naselje Tovilište",
-      "longitude": 20.4360516721038,
-      "latitude": 44.9352383018753
+      "label": "Ratomira Stojadinovića",
+      "longitude": 20.428697,
+      "latitude": 44.941736,
+      "stop_code": "21295"
     },
     {
       "id": "_12",
-      "label": "Marije Ilić Agapove",
-      "longitude": 20.4320657912273,
-      "latitude": 44.9378158449887
-    },
-    {
-      "id": "_13",
-      "label": "Ratomira Stojadinovića",
-      "longitude": 20.4287176070256,
-      "latitude": 44.9417337247083
-    },
-    {
-      "id": "_14",
       "label": "Padinska skela",
-      "longitude": 20.4251665231332,
-      "latitude": 44.9448549474565
+      "longitude": 20.424905065,
+      "latitude": 44.9448267808,
+      "stop_code": "21297"
     }
   ]
 }

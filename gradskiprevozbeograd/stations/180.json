@@ -1,0 +1,349 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Lazarevac AS",
+      "longitude": 20.2644309822,
+      "latitude": 44.3791319545,
+      "stop_code": "27467"
+    },
+    {
+      "id": "_2",
+      "label": "Lazarevac (Rasadnik)",
+      "longitude": 20.2751783,
+      "latitude": 44.3718583,
+      "stop_code": "27463"
+    },
+    {
+      "id": "_3",
+      "label": "Stubica I",
+      "longitude": 20.2797383,
+      "latitude": 44.366885,
+      "stop_code": "27606"
+    },
+    {
+      "id": "_4",
+      "label": "Stubica S. kuće",
+      "longitude": 20.283815,
+      "latitude": 44.3623067,
+      "stop_code": "27608"
+    },
+    {
+      "id": "_5",
+      "label": "Stubica - Česma",
+      "longitude": 20.2910217,
+      "latitude": 44.3585083,
+      "stop_code": "27602"
+    },
+    {
+      "id": "_6",
+      "label": "Stubica - Okretnica",
+      "longitude": 20.2946402331,
+      "latitude": 44.3533261674,
+      "stop_code": "27604"
+    },
+    {
+      "id": "_7",
+      "label": "Barzilovica - D. kuće",
+      "longitude": 20.296094089,
+      "latitude": 44.3479079314,
+      "stop_code": "27727"
+    },
+    {
+      "id": "_8",
+      "label": "Barzilovica - Vis",
+      "longitude": 20.2994683,
+      "latitude": 44.3475233,
+      "stop_code": "27303"
+    },
+    {
+      "id": "_9",
+      "label": "Barzilovica - Selo",
+      "longitude": 20.3050233,
+      "latitude": 44.3387283,
+      "stop_code": "27309"
+    },
+    {
+      "id": "_10",
+      "label": "Barzilovica - Centar",
+      "longitude": 20.3021483,
+      "latitude": 44.3332617,
+      "stop_code": "27313"
+    },
+    {
+      "id": "_11",
+      "label": "Brajkovac Ž. kuće",
+      "longitude": 20.308215,
+      "latitude": 44.3234267,
+      "stop_code": "27333"
+    },
+    {
+      "id": "_12",
+      "label": "Brajkovac - M kuće",
+      "longitude": 20.3126133,
+      "latitude": 44.3164167,
+      "stop_code": "27323"
+    },
+    {
+      "id": "_13",
+      "label": "Brajkovac - J. kuće",
+      "longitude": 20.3172,
+      "latitude": 44.3102817,
+      "stop_code": "27321"
+    },
+    {
+      "id": "_14",
+      "label": "Brajkovac - R. kuće",
+      "longitude": 20.3222517,
+      "latitude": 44.30162,
+      "stop_code": "27327"
+    },
+    {
+      "id": "_15",
+      "label": "Brajkovac - Dom",
+      "longitude": 20.32776,
+      "latitude": 44.29586,
+      "stop_code": "27319"
+    },
+    {
+      "id": "_16",
+      "label": "Brajkovac - P kuće",
+      "longitude": 20.3186133,
+      "latitude": 44.2923733,
+      "stop_code": "27325"
+    },
+    {
+      "id": "_17",
+      "label": "Brajkovac II",
+      "longitude": 20.3083292,
+      "latitude": 44.2931875,
+      "stop_code": "27331"
+    },
+    {
+      "id": "_18",
+      "label": "Barzilovica - I",
+      "longitude": 20.3009417,
+      "latitude": 44.2945017,
+      "stop_code": "27317"
+    },
+    {
+      "id": "_19",
+      "label": "Barzilovica - II",
+      "longitude": 20.2963178043,
+      "latitude": 44.2969807158,
+      "stop_code": "27315"
+    },
+    {
+      "id": "_20",
+      "label": "Barzilovica - Kamenica",
+      "longitude": 20.2882033,
+      "latitude": 44.3010883,
+      "stop_code": "27305"
+    },
+    {
+      "id": "_21",
+      "label": "Barzilovica - III",
+      "longitude": 20.2858716,
+      "latitude": 44.3008846,
+      "stop_code": "28219"
+    },
+    {
+      "id": "_22",
+      "label": "Barzilovica - Bug. potok",
+      "longitude": 20.28266,
+      "latitude": 44.3004433,
+      "stop_code": "27307"
+    },
+    {
+      "id": "_23",
+      "label": "Barzilovica - Tom. kuće",
+      "longitude": 20.2742983,
+      "latitude": 44.2998567,
+      "stop_code": "27311"
+    },
+    {
+      "id": "_24",
+      "label": "Dudovica okretnica",
+      "longitude": 20.264003,
+      "latitude": 44.297085,
+      "stop_code": "27412"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Dudovica okretnica",
+      "longitude": 20.2641983,
+      "latitude": 44.2970783,
+      "stop_code": "27413"
+    },
+    {
+      "id": "_2",
+      "label": "Barzilovica - Tom. kuće",
+      "longitude": 20.2740683,
+      "latitude": 44.2998183,
+      "stop_code": "27312"
+    },
+    {
+      "id": "_3",
+      "label": "Barzilovica - Bug. potok",
+      "longitude": 20.282605181,
+      "latitude": 44.3004713355,
+      "stop_code": "27308"
+    },
+    {
+      "id": "_4",
+      "label": "Barzilovica - III",
+      "longitude": 20.2858929098,
+      "latitude": 44.3008308177,
+      "stop_code": "28220"
+    },
+    {
+      "id": "_5",
+      "label": "Barzilovica - Kamenica",
+      "longitude": 20.2883617,
+      "latitude": 44.30106,
+      "stop_code": "27306"
+    },
+    {
+      "id": "_6",
+      "label": "Barzilovica - II",
+      "longitude": 20.296255,
+      "latitude": 44.296995,
+      "stop_code": "27316"
+    },
+    {
+      "id": "_7",
+      "label": "Barzilovica - I",
+      "longitude": 20.300892542,
+      "latitude": 44.2944549549,
+      "stop_code": "27318"
+    },
+    {
+      "id": "_8",
+      "label": "Brajkovac II",
+      "longitude": 20.3081444,
+      "latitude": 44.2931842,
+      "stop_code": "27332"
+    },
+    {
+      "id": "_9",
+      "label": "Brajkovac - P kuće",
+      "longitude": 20.3186989595,
+      "latitude": 44.2923468566,
+      "stop_code": "27326"
+    },
+    {
+      "id": "_10",
+      "label": "Brajkovac - Dom",
+      "longitude": 20.3280767,
+      "latitude": 44.296025,
+      "stop_code": "27320"
+    },
+    {
+      "id": "_11",
+      "label": "Brajkovac - R. kuće",
+      "longitude": 20.322155,
+      "latitude": 44.3017433,
+      "stop_code": "27328"
+    },
+    {
+      "id": "_12",
+      "label": "Brajkovac - Crkva",
+      "longitude": 20.319045,
+      "latitude": 44.3053867,
+      "stop_code": "27330"
+    },
+    {
+      "id": "_13",
+      "label": "Brajkovac - J. kuće",
+      "longitude": 20.3171217,
+      "latitude": 44.3103683,
+      "stop_code": "27322"
+    },
+    {
+      "id": "_14",
+      "label": "Brajkovac - M kuće",
+      "longitude": 20.3125967,
+      "latitude": 44.3164983,
+      "stop_code": "27324"
+    },
+    {
+      "id": "_15",
+      "label": "Brajkovac Ž. kuće",
+      "longitude": 20.30827,
+      "latitude": 44.32337,
+      "stop_code": "27334"
+    },
+    {
+      "id": "_16",
+      "label": "Barzilovica - Centar",
+      "longitude": 20.30225,
+      "latitude": 44.33316,
+      "stop_code": "27314"
+    },
+    {
+      "id": "_17",
+      "label": "Barzilovica - Selo",
+      "longitude": 20.30526,
+      "latitude": 44.3389717,
+      "stop_code": "27310"
+    },
+    {
+      "id": "_18",
+      "label": "Barzilovica - Vis",
+      "longitude": 20.2994417,
+      "latitude": 44.3475833,
+      "stop_code": "27304"
+    },
+    {
+      "id": "_19",
+      "label": "Barzilovica - D. kuće",
+      "longitude": 20.2961066264,
+      "latitude": 44.3480131109,
+      "stop_code": "27728"
+    },
+    {
+      "id": "_20",
+      "label": "Stubica - Okretnica",
+      "longitude": 20.2945583,
+      "latitude": 44.3532717,
+      "stop_code": "27605"
+    },
+    {
+      "id": "_21",
+      "label": "Stubica - Česma",
+      "longitude": 20.2906867,
+      "latitude": 44.358775,
+      "stop_code": "27603"
+    },
+    {
+      "id": "_22",
+      "label": "Stubica S. kuće",
+      "longitude": 20.2837214577,
+      "latitude": 44.3624295167,
+      "stop_code": "27609"
+    },
+    {
+      "id": "_23",
+      "label": "Stubica I",
+      "longitude": 20.279905,
+      "latitude": 44.3667883,
+      "stop_code": "27607"
+    },
+    {
+      "id": "_24",
+      "label": "Lazarevac (Rasadnik)",
+      "longitude": 20.2752717,
+      "latitude": 44.3718683,
+      "stop_code": "27464"
+    },
+    {
+      "id": "_25",
+      "label": "Lazarevac AS",
+      "longitude": 20.2645948393,
+      "latitude": 44.3790981385,
+      "stop_code": "27468"
+    }
+  ]
+}

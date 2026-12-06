@@ -1,0 +1,468 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Sopot AS",
+      "longitude": 20.5771405162,
+      "latitude": 44.5224768498,
+      "stop_code": "27093"
+    },
+    {
+      "id": "_2",
+      "label": "Sopot (spomenik)",
+      "longitude": 20.574495,
+      "latitude": 44.520173,
+      "stop_code": "28540"
+    },
+    {
+      "id": "_3",
+      "label": "Sopot - Izlaz",
+      "longitude": 20.5698183295,
+      "latitude": 44.514789611,
+      "stop_code": "27227"
+    },
+    {
+      "id": "_4",
+      "label": "Nemenikuće - Naselje",
+      "longitude": 20.5680280263,
+      "latitude": 44.5073342184,
+      "stop_code": "27118"
+    },
+    {
+      "id": "_5",
+      "label": "Nemenikuće - Jekića kuće",
+      "longitude": 20.5598370846,
+      "latitude": 44.5020841245,
+      "stop_code": "27085"
+    },
+    {
+      "id": "_6",
+      "label": "Nemenikuće - Škola",
+      "longitude": 20.564145,
+      "latitude": 44.4962633,
+      "stop_code": "27120"
+    },
+    {
+      "id": "_7",
+      "label": "Nemenikuće - prodavnica",
+      "longitude": 20.5639253645,
+      "latitude": 44.4911920943,
+      "stop_code": "27137"
+    },
+    {
+      "id": "_8",
+      "label": "Tresije - Raskrsnica",
+      "longitude": 20.5598719178,
+      "latitude": 44.4850296716,
+      "stop_code": "27256"
+    },
+    {
+      "id": "_9",
+      "label": "Vikend naselje",
+      "longitude": 20.529324889,
+      "latitude": 44.4795340165,
+      "stop_code": "27030"
+    },
+    {
+      "id": "_10",
+      "label": "Ostojići",
+      "longitude": 20.5137306123,
+      "latitude": 44.4779171812,
+      "stop_code": "27147"
+    },
+    {
+      "id": "_11",
+      "label": "Drlupa raskrsnica",
+      "longitude": 20.5057433429,
+      "latitude": 44.4783771035,
+      "stop_code": "27060"
+    },
+    {
+      "id": "_12",
+      "label": "Petlovac",
+      "longitude": 20.5016901369,
+      "latitude": 44.4827324993,
+      "stop_code": "29617"
+    },
+    {
+      "id": "_13",
+      "label": "Dučina - Centar",
+      "longitude": 20.4960081393,
+      "latitude": 44.4848372838,
+      "stop_code": "27071"
+    },
+    {
+      "id": "_14",
+      "label": "Dučina (prof. Milorada Milinkovića)",
+      "longitude": 20.4875072712,
+      "latitude": 44.4859326916,
+      "stop_code": "27054"
+    },
+    {
+      "id": "_15",
+      "label": "Dučina - Ulaz",
+      "longitude": 20.4735775601,
+      "latitude": 44.4863609541,
+      "stop_code": "27069"
+    },
+    {
+      "id": "_16",
+      "label": "Zoroljin (Raskrsnica Sibnice i Slatine)",
+      "longitude": 20.4636356123,
+      "latitude": 44.4861208328,
+      "stop_code": "27081"
+    },
+    {
+      "id": "_17",
+      "label": "Sibnica - Ulaz",
+      "longitude": 20.4558119974,
+      "latitude": 44.4773619608,
+      "stop_code": "27223"
+    },
+    {
+      "id": "_18",
+      "label": "Sibnica - Spomenik",
+      "longitude": 20.4495103589,
+      "latitude": 44.4740814682,
+      "stop_code": "27221"
+    },
+    {
+      "id": "_19",
+      "label": "Sibnica - Livada",
+      "longitude": 20.4307796558,
+      "latitude": 44.4537919067,
+      "stop_code": "29649"
+    },
+    {
+      "id": "_20",
+      "label": "Mirosaljci - Hrast",
+      "longitude": 20.4174941491,
+      "latitude": 44.4449715978,
+      "stop_code": "29555"
+    },
+    {
+      "id": "_21",
+      "label": "Mirosaljci - Spomenik",
+      "longitude": 20.4129508024,
+      "latitude": 44.4380883053,
+      "stop_code": "29554"
+    },
+    {
+      "id": "_22",
+      "label": "Branka MIljkovića",
+      "longitude": 20.41126,
+      "latitude": 44.4367367,
+      "stop_code": "27533"
+    },
+    {
+      "id": "_23",
+      "label": "Mirosaljci - Perilo",
+      "longitude": 20.4033583,
+      "latitude": 44.4299283,
+      "stop_code": "27527"
+    },
+    {
+      "id": "_24",
+      "label": "Mirosaljci - Stev. kuće",
+      "longitude": 20.3941833,
+      "latitude": 44.4349117,
+      "stop_code": "27531"
+    },
+    {
+      "id": "_25",
+      "label": "Mirosaljci - R. kuće",
+      "longitude": 20.38803,
+      "latitude": 44.4388533,
+      "stop_code": "27529"
+    },
+    {
+      "id": "_26",
+      "label": "Arapovac - Panj",
+      "longitude": 20.3819064804,
+      "latitude": 44.4442891493,
+      "stop_code": "27270"
+    },
+    {
+      "id": "_27",
+      "label": "Arapovac - Bunar",
+      "longitude": 20.3759617,
+      "latitude": 44.4497367,
+      "stop_code": "27264"
+    },
+    {
+      "id": "_28",
+      "label": "Arapovac - Prodavnica",
+      "longitude": 20.372712662,
+      "latitude": 44.4551374535,
+      "stop_code": "27272"
+    },
+    {
+      "id": "_29",
+      "label": "Arapovac - Rož. put",
+      "longitude": 20.3599793822,
+      "latitude": 44.4533553116,
+      "stop_code": "27276"
+    },
+    {
+      "id": "_30",
+      "label": "Junkovac - Dom",
+      "longitude": 20.3504717,
+      "latitude": 44.4505817,
+      "stop_code": "27444"
+    },
+    {
+      "id": "_31",
+      "label": "Junkovac - Dom",
+      "longitude": 20.3504163705,
+      "latitude": 44.4504696881,
+      "stop_code": "27443"
+    },
+    {
+      "id": "_32",
+      "label": "Arapovac - Rož. put",
+      "longitude": 20.3601357288,
+      "latitude": 44.4532819199,
+      "stop_code": "27275"
+    },
+    {
+      "id": "_33",
+      "label": "Arapovac - Prodavnica",
+      "longitude": 20.3725471196,
+      "latitude": 44.4551293661,
+      "stop_code": "27271"
+    },
+    {
+      "id": "_34",
+      "label": "Arapovac - Bunar",
+      "longitude": 20.3758771049,
+      "latitude": 44.4496651032,
+      "stop_code": "27263"
+    },
+    {
+      "id": "_35",
+      "label": "Arapovac - Panj",
+      "longitude": 20.3817254663,
+      "latitude": 44.4442820202,
+      "stop_code": "27269"
+    },
+    {
+      "id": "_36",
+      "label": "Mirosaljci - R. kuće",
+      "longitude": 20.3882581926,
+      "latitude": 44.4385430829,
+      "stop_code": "27528"
+    },
+    {
+      "id": "_37",
+      "label": "Mirosaljci - Stev. kuće",
+      "longitude": 20.3941101901,
+      "latitude": 44.4348737328,
+      "stop_code": "27530"
+    },
+    {
+      "id": "_38",
+      "label": "Mirosaljci - Perilo",
+      "longitude": 20.4034291454,
+      "latitude": 44.4298529615,
+      "stop_code": "27526"
+    },
+    {
+      "id": "_39",
+      "label": "Branka MIljkovića",
+      "longitude": 20.411275,
+      "latitude": 44.4366333,
+      "stop_code": "27532"
+    },
+    {
+      "id": "_40",
+      "label": "Mirosaljci - Spomenik",
+      "longitude": 20.41315,
+      "latitude": 44.43834,
+      "stop_code": "27523"
+    },
+    {
+      "id": "_41",
+      "label": "Mirosaljci - Hrast",
+      "longitude": 20.4175372976,
+      "latitude": 44.4448907426,
+      "stop_code": "29556"
+    },
+    {
+      "id": "_42",
+      "label": "Sibnica - Livada",
+      "longitude": 20.4307688976,
+      "latitude": 44.4536933068,
+      "stop_code": "29650"
+    },
+    {
+      "id": "_43",
+      "label": "Sibnica - Okretnica",
+      "longitude": 20.4556094104,
+      "latitude": 44.4624832862,
+      "stop_code": "27215"
+    },
+    {
+      "id": "_44",
+      "label": "Sibnica - Izlaz",
+      "longitude": 20.457975,
+      "latitude": 44.456415,
+      "stop_code": "27217"
+    },
+    {
+      "id": "_45",
+      "label": "Sibnica - Groblje",
+      "longitude": 20.4580713264,
+      "latitude": 44.4535371226,
+      "stop_code": "27219"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Sibnica - Groblje",
+      "longitude": 20.4572893374,
+      "latitude": 44.4536829127,
+      "stop_code": "27220"
+    },
+    {
+      "id": "_2",
+      "label": "Sibnica - Izlaz",
+      "longitude": 20.4575657196,
+      "latitude": 44.4573612731,
+      "stop_code": "27218"
+    },
+    {
+      "id": "_3",
+      "label": "Sibnica - Okretnica",
+      "longitude": 20.4554889375,
+      "latitude": 44.4624961999,
+      "stop_code": "27216"
+    },
+    {
+      "id": "_4",
+      "label": "Sibnica - Spomenik",
+      "longitude": 20.4494846153,
+      "latitude": 44.4736110756,
+      "stop_code": "27222"
+    },
+    {
+      "id": "_5",
+      "label": "Sibnica - Ulaz",
+      "longitude": 20.4561921663,
+      "latitude": 44.4774516299,
+      "stop_code": "27224"
+    },
+    {
+      "id": "_6",
+      "label": "Zoroljin (Raskrsnica Sibnice i Slatine)",
+      "longitude": 20.4629262552,
+      "latitude": 44.4859622339,
+      "stop_code": "27082"
+    },
+    {
+      "id": "_7",
+      "label": "Dučina - Ulaz",
+      "longitude": 20.4737207811,
+      "latitude": 44.4862969162,
+      "stop_code": "27070"
+    },
+    {
+      "id": "_8",
+      "label": "Dučina (prof. Milorada Milinkovića)",
+      "longitude": 20.4889382417,
+      "latitude": 44.485837389,
+      "stop_code": "27055"
+    },
+    {
+      "id": "_9",
+      "label": "Dučina - Centar",
+      "longitude": 20.4962630668,
+      "latitude": 44.4846835209,
+      "stop_code": "27072"
+    },
+    {
+      "id": "_10",
+      "label": "Petlovac",
+      "longitude": 20.5013881926,
+      "latitude": 44.4830663886,
+      "stop_code": "29618"
+    },
+    {
+      "id": "_11",
+      "label": "Drlupa raskrsnica",
+      "longitude": 20.5054317552,
+      "latitude": 44.4784455932,
+      "stop_code": "27061"
+    },
+    {
+      "id": "_12",
+      "label": "Ostojići",
+      "longitude": 20.513771108,
+      "latitude": 44.4778412929,
+      "stop_code": "27148"
+    },
+    {
+      "id": "_13",
+      "label": "Vikend naselje",
+      "longitude": 20.5295788681,
+      "latitude": 44.479501144,
+      "stop_code": "27031"
+    },
+    {
+      "id": "_14",
+      "label": "Tresije - Raskrsnica",
+      "longitude": 20.5608041644,
+      "latitude": 44.4849762271,
+      "stop_code": "27257"
+    },
+    {
+      "id": "_15",
+      "label": "Nemenikuće - prodavnica",
+      "longitude": 20.5637404957,
+      "latitude": 44.4907417322,
+      "stop_code": "27142"
+    },
+    {
+      "id": "_16",
+      "label": "Nemenikuće - Škola",
+      "longitude": 20.5640667,
+      "latitude": 44.49643,
+      "stop_code": "27121"
+    },
+    {
+      "id": "_17",
+      "label": "Nemenikuće - Jekića kuće",
+      "longitude": 20.5599688307,
+      "latitude": 44.5020723479,
+      "stop_code": "27086"
+    },
+    {
+      "id": "_18",
+      "label": "Nemenikuće - Naselje",
+      "longitude": 20.5680447374,
+      "latitude": 44.5072219559,
+      "stop_code": "27119"
+    },
+    {
+      "id": "_19",
+      "label": "Sopot - Izlaz",
+      "longitude": 20.570059251,
+      "latitude": 44.5147053605,
+      "stop_code": "27228"
+    },
+    {
+      "id": "_20",
+      "label": "Sopot (spomenik)",
+      "longitude": 20.574714,
+      "latitude": 44.519499,
+      "stop_code": "28541"
+    },
+    {
+      "id": "_21",
+      "label": "Sopot AS",
+      "longitude": 20.5768761982,
+      "latitude": 44.5223363651,
+      "stop_code": "27094"
+    }
+  ]
+}

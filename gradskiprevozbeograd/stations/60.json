@@ -3,148 +3,200 @@
     {
       "id": "_1",
       "label": "Zeleni venac",
-      "longitude": 20.4557075110311,
-      "latitude": 44.8141163572511
+      "longitude": 20.4556311596,
+      "latitude": 44.8141326611,
+      "stop_code": "21047"
     },
     {
       "id": "_2",
       "label": "Brankov most",
-      "longitude": 20.4520673994809,
-      "latitude": 44.8153355656855
+      "longitude": 20.452046,
+      "latitude": 44.815305,
+      "stop_code": "20297"
     },
     {
       "id": "_3",
-      "label": "Novi Beograd (Ušće)",
-      "longitude": 20.4404657079707,
-      "latitude": 44.8148079964437
+      "label": "Ušće",
+      "longitude": 20.439251,
+      "latitude": 44.815205,
+      "stop_code": "20299"
     },
     {
       "id": "_4",
-      "label": "Staro sajmište",
-      "longitude": 20.4415206868046,
-      "latitude": 44.8121222796777
+      "label": "Muzej savremene umetnosti",
+      "longitude": 20.443415,
+      "latitude": 44.819287,
+      "stop_code": "23115"
     },
     {
       "id": "_5",
-      "label": "Slavka Šlandera",
-      "longitude": 20.4434257411629,
-      "latitude": 44.8093722825989
+      "label": "Staro Sajmište 1",
+      "longitude": 20.44213,
+      "latitude": 44.8133,
+      "stop_code": "24155"
     },
     {
       "id": "_6",
-      "label": "Most Gazela",
-      "longitude": 20.4395229603535,
-      "latitude": 44.8053196921591
+      "label": "Staro sajmište",
+      "longitude": 20.4415502798,
+      "latitude": 44.812111771,
+      "stop_code": "21050"
     },
     {
       "id": "_7",
-      "label": "Železnički most Sava",
-      "longitude": 20.4363992589092,
-      "latitude": 44.8033658885278
+      "label": "Slavka Šlandera",
+      "longitude": 20.443368,
+      "latitude": 44.809335,
+      "stop_code": "21052"
     },
     {
       "id": "_8",
-      "label": "Novi železnički most",
-      "longitude": 20.4306948117073,
-      "latitude": 44.8037121019958
+      "label": "Most Gazela",
+      "longitude": 20.439532,
+      "latitude": 44.805347,
+      "stop_code": "21054"
     },
     {
       "id": "_9",
-      "label": "JRB",
-      "longitude": 20.4250578943975,
-      "latitude": 44.802591444235
+      "label": "Železnički most Sava",
+      "longitude": 20.436398,
+      "latitude": 44.803351,
+      "stop_code": "21056"
     },
     {
       "id": "_10",
-      "label": "Milutina Milankovića",
-      "longitude": 20.4222768941996,
-      "latitude": 44.807174434539
+      "label": "Novi železnički most",
+      "longitude": 20.43074,
+      "latitude": 44.8037,
+      "stop_code": "21058"
     },
     {
       "id": "_11",
-      "label": "Železnička stanica Novi Beograd",
-      "longitude": 20.4184994400701,
-      "latitude": 44.807184145511
+      "label": "JRB",
+      "longitude": 20.425757,
+      "latitude": 44.802339,
+      "stop_code": "21060"
     },
     {
       "id": "_12",
-      "label": "GP Rad",
-      "longitude": 20.4154321703661,
-      "latitude": 44.80118746247
+      "label": "Milutina Milankovića",
+      "longitude": 20.422304,
+      "latitude": 44.807196,
+      "stop_code": "20482"
     },
     {
       "id": "_13",
+      "label": "Železnička stanica Novi Beograd",
+      "longitude": 20.418487,
+      "latitude": 44.807179,
+      "stop_code": "22280"
+    },
+    {
+      "id": "_14",
+      "label": "GP Rad",
+      "longitude": 20.415514,
+      "latitude": 44.801149,
+      "stop_code": "21063"
+    },
+    {
+      "id": "_15",
       "label": "Toplana",
-      "longitude": 20.41380544,
-      "latitude": 44.80139424
+      "longitude": 20.413821,
+      "latitude": 44.801399,
+      "stop_code": "21065"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Toplana",
-      "longitude": 20.41380544,
-      "latitude": 44.80139424
+      "longitude": 20.413821,
+      "latitude": 44.801399,
+      "stop_code": "21065"
     },
     {
       "id": "_2",
       "label": "GP Rad",
-      "longitude": 20.4159779236425,
-      "latitude": 44.8009670539169
+      "longitude": 20.4161698,
+      "latitude": 44.8009834,
+      "stop_code": "21064"
     },
     {
       "id": "_3",
-      "label": "Blok 42",
-      "longitude": 20.4185832082903,
-      "latitude": 44.8036117547834
+      "label": "Beogradska autobuska stanica",
+      "longitude": 20.41898,
+      "latitude": 44.803562,
+      "stop_code": "21062"
     },
     {
       "id": "_4",
       "label": "JRB",
-      "longitude": 20.4253214831182,
-      "latitude": 44.8022687816423
+      "longitude": 20.425939,
+      "latitude": 44.802269,
+      "stop_code": "21061"
     },
     {
       "id": "_5",
       "label": "Novi železnički most",
-      "longitude": 20.4311573442357,
-      "latitude": 44.8037251959414
+      "longitude": 20.4312547077,
+      "latitude": 44.8037423642,
+      "stop_code": "21059"
     },
     {
       "id": "_6",
       "label": "Železnički most Sava",
-      "longitude": 20.4362047724459,
-      "latitude": 44.8033469338117
+      "longitude": 20.436218,
+      "latitude": 44.803357,
+      "stop_code": "21057"
     },
     {
       "id": "_7",
       "label": "Most Gazela",
-      "longitude": 20.4397677921853,
-      "latitude": 44.8053622858724
+      "longitude": 20.439803,
+      "latitude": 44.805432,
+      "stop_code": "21055"
     },
     {
       "id": "_8",
       "label": "Slavka Šlandera",
-      "longitude": 20.4436499702695,
-      "latitude": 44.8094561658414
+      "longitude": 20.4435748,
+      "latitude": 44.8094869,
+      "stop_code": "21053"
     },
     {
       "id": "_9",
       "label": "Staro sajmište",
-      "longitude": 20.441672791361,
-      "latitude": 44.8120816222015
+      "longitude": 20.441683,
+      "latitude": 44.812101,
+      "stop_code": "21051"
     },
     {
       "id": "_10",
-      "label": "Brankov most",
-      "longitude": 20.4526067155746,
-      "latitude": 44.8149925584042
+      "label": "Muzej savremene umetnosti",
+      "longitude": 20.443401,
+      "latitude": 44.819572,
+      "stop_code": "23116"
     },
     {
       "id": "_11",
+      "label": "Ušće",
+      "longitude": 20.439052,
+      "latitude": 44.814893,
+      "stop_code": "20300"
+    },
+    {
+      "id": "_12",
+      "label": "Brankov most",
+      "longitude": 20.452724,
+      "latitude": 44.815007,
+      "stop_code": "20298"
+    },
+    {
+      "id": "_13",
       "label": "Zeleni venac",
-      "longitude": 20.457370242161,
-      "latitude": 44.8139658411018
+      "longitude": 20.456989,
+      "latitude": 44.814007,
+      "stop_code": "21049"
     }
   ]
 }

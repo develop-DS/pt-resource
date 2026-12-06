@@ -2,233 +2,257 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Пристаниште",
-      "longitude": 20.449341,
-      "latitude": 44.819278
+      "label": "Pristanište 1",
+      "longitude": 20.4492928,
+      "latitude": 44.819832,
+      "stop_code": "23597"
     },
     {
       "id": "_2",
-      "label": "Калемегдан",
-      "longitude": 20.454054,
-      "latitude": 44.820807
+      "label": "Kalemegdan",
+      "longitude": 20.454102,
+      "latitude": 44.820867,
+      "stop_code": "20005"
     },
     {
       "id": "_3",
-      "label": "Браће Барух",
-      "longitude": 20.457017,
-      "latitude": 44.824912
+      "label": "Braće Baruh",
+      "longitude": 20.457614,
+      "latitude": 44.824606,
+      "stop_code": "20071"
     },
     {
       "id": "_4",
-      "label": "Краља Петра",
-      "longitude": 20.459449,
-      "latitude": 44.823566
+      "label": "Kralja Petra",
+      "longitude": 20.46043,
+      "latitude": 44.823107,
+      "stop_code": "20073"
     },
     {
       "id": "_5",
-      "label": "Дорћол /Кнегиње Љубице/",
-      "longitude": 20.464024,
-      "latitude": 44.821093
+      "label": "Dorćol (Kneginje Ljubice)",
+      "longitude": 20.464221,
+      "latitude": 44.821037,
+      "stop_code": "20052"
     },
     {
       "id": "_6",
-      "label": "Пијаца Скадарлија",
-      "longitude": 20.46697,
-      "latitude": 44.818239
+      "label": "Pijaca Skadarlija",
+      "longitude": 20.4673329689,
+      "latitude": 44.817993289,
+      "stop_code": "20054"
     },
     {
       "id": "_7",
-      "label": "Булевар Деспота Стефана",
-      "longitude": 20.469326,
-      "latitude": 44.816347
+      "label": "Bulevar despota Stefana",
+      "longitude": 20.469422,
+      "latitude": 44.816322,
+      "stop_code": "20056"
     },
     {
       "id": "_8",
-      "label": "Таковска",
-      "longitude": 20.471813,
-      "latitude": 44.813629
+      "label": "Takovska",
+      "longitude": 20.47195,
+      "latitude": 44.813523,
+      "stop_code": "20058"
     },
     {
       "id": "_9",
-      "label": "Палилулска Пијаца",
-      "longitude": 20.473879,
-      "latitude": 44.811072
+      "label": "Palilulska pijaca",
+      "longitude": 20.474561,
+      "latitude": 44.810392,
+      "stop_code": "20743"
     },
     {
       "id": "_10",
-      "label": "Машински Факултет",
-      "longitude": 20.476855,
-      "latitude": 44.80778
+      "label": "Mašinski fakultet",
+      "longitude": 20.476978,
+      "latitude": 44.807686,
+      "stop_code": "20085"
     },
     {
       "id": "_11",
-      "label": "Вуков Споменик",
-      "longitude": 20.478161,
-      "latitude": 44.805645
+      "label": "Vukov spomenik",
+      "longitude": 20.477927,
+      "latitude": 44.805481,
+      "stop_code": "20063"
     },
     {
       "id": "_12",
-      "label": "Правни факултет",
-      "longitude": 20.471193,
-      "latitude": 44.80682
+      "label": "Pravni fakultet",
+      "longitude": 20.471177,
+      "latitude": 44.806776,
+      "stop_code": "20065"
     },
     {
       "id": "_13",
-      "label": "Славија трг",
-      "longitude": 20.465947,
-      "latitude": 44.802772
+      "label": "Trg Slavija (Nemanjina)",
+      "longitude": 20.464055,
+      "latitude": 44.803494,
+      "stop_code": "20067"
     },
     {
       "id": "_14",
-      "label": "Савски трг",
-      "longitude": 20.455827,
-      "latitude": 44.807829
+      "label": "Savski trg",
+      "longitude": 20.457282,
+      "latitude": 44.807624,
+      "stop_code": "20069"
     },
     {
       "id": "_15",
-      "label": "Палата Правде",
-      "longitude": 20.453038,
-      "latitude": 44.804371
+      "label": "Palata pravde",
+      "longitude": 20.452994,
+      "latitude": 44.804311,
+      "stop_code": "20014"
     },
     {
       "id": "_16",
-      "label": "Мостар",
-      "longitude": 20.448636,
-      "latitude": 44.79867
+      "label": "Mostar",
+      "longitude": 20.448546,
+      "latitude": 44.798616,
+      "stop_code": "20016"
     },
     {
       "id": "_17",
-      "label": "Сајам",
-      "longitude": 20.442646,
-      "latitude": 44.796512
+      "label": "Sajam",
+      "longitude": 20.442649,
+      "latitude": 44.796509,
+      "stop_code": "20018"
     },
     {
       "id": "_18",
-      "label": "Руска",
-      "longitude": 20.437596,
-      "latitude": 44.795161
-    },
-    {
-      "id": "_19",
-      "label": "Господарска Механа",
-      "longitude": 20.43328,
-      "latitude": 44.794296
+      "label": "Ruska",
+      "longitude": 20.4382570088,
+      "latitude": 44.7952963094,
+      "stop_code": "20020"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Господарска Механа",
-      "longitude": 20.43328,
-      "latitude": 44.794296
+      "label": "Ruska",
+      "longitude": 20.437785,
+      "latitude": 44.795119,
+      "stop_code": "20021"
     },
     {
       "id": "_2",
-      "label": "Руска",
-      "longitude": 20.437678,
-      "latitude": 44.795049
+      "label": "Sajam",
+      "longitude": 20.442836,
+      "latitude": 44.79645,
+      "stop_code": "20019"
     },
     {
       "id": "_3",
-      "label": "Сајам",
-      "longitude": 20.442778,
-      "latitude": 44.796434
+      "label": "Mostar",
+      "longitude": 20.4488534,
+      "latitude": 44.7987781,
+      "stop_code": "20017"
     },
     {
       "id": "_4",
-      "label": "Мостар",
-      "longitude": 20.448732,
-      "latitude": 44.798655
+      "label": "Palata pravde",
+      "longitude": 20.453356,
+      "latitude": 44.804614,
+      "stop_code": "20015"
     },
     {
       "id": "_5",
-      "label": "Палата Правде",
-      "longitude": 20.453302,
-      "latitude": 44.804555
+      "label": "Savski trg",
+      "longitude": 20.457834,
+      "latitude": 44.807172,
+      "stop_code": "20070"
     },
     {
       "id": "_6",
-      "label": "Савски трг",
-      "longitude": 20.455942,
-      "latitude": 44.807733
+      "label": "Trg Slavija (Nemanjina)",
+      "longitude": 20.464338,
+      "latitude": 44.803196,
+      "stop_code": "20068"
     },
     {
       "id": "_7",
-      "label": "Славија трг",
-      "longitude": 20.467036,
-      "latitude": 44.803268
+      "label": "Pravni fakultet",
+      "longitude": 20.473268,
+      "latitude": 44.806329,
+      "stop_code": "20066"
     },
     {
       "id": "_8",
-      "label": "Правни факултет",
-      "longitude": 20.47258,
-      "latitude": 44.806622
+      "label": "Vukov spomenik",
+      "longitude": 20.478398,
+      "latitude": 44.805572,
+      "stop_code": "20064"
     },
     {
       "id": "_9",
-      "label": "Вуков Споменик",
-      "longitude": 20.478154,
-      "latitude": 44.805407
+      "label": "Mašinski fakultet",
+      "longitude": 20.477246,
+      "latitude": 44.807658,
+      "stop_code": "20062"
     },
     {
       "id": "_10",
-      "label": "Машински Факултет",
-      "longitude": 20.476958,
-      "latitude": 44.808056
+      "label": "Palilulska pijaca",
+      "longitude": 20.4747484624,
+      "latitude": 44.8104408816,
+      "stop_code": "20061"
     },
     {
       "id": "_11",
-      "label": "Палилулска Пијаца",
-      "longitude": 20.474998,
-      "latitude": 44.810217
+      "label": "Takovska",
+      "longitude": 20.472615,
+      "latitude": 44.812989,
+      "stop_code": "20059"
     },
     {
       "id": "_12",
-      "label": "Таковска",
-      "longitude": 20.47251,
-      "latitude": 44.813193
+      "label": "Bulevar despota Stefana",
+      "longitude": 20.46942,
+      "latitude": 44.816573,
+      "stop_code": "20057"
     },
     {
       "id": "_13",
-      "label": "Булевар Деспота Стефана",
-      "longitude": 20.469362,
-      "latitude": 44.816612
+      "label": "Pijaca Skadarlija",
+      "longitude": 20.466954,
+      "latitude": 44.818624,
+      "stop_code": "20055"
     },
     {
       "id": "_14",
-      "label": "Пијаца Скадарлија",
-      "longitude": 20.467083,
-      "latitude": 44.818495
+      "label": "Dorćol (Kneginje Ljubice)",
+      "longitude": 20.463999,
+      "latitude": 44.821395,
+      "stop_code": "20053"
     },
     {
       "id": "_15",
-      "label": "Дорћол /Кнегиње Љубице/",
-      "longitude": 20.464301,
-      "latitude": 44.821218
+      "label": "Kralja Petra",
+      "longitude": 20.46019,
+      "latitude": 44.823421,
+      "stop_code": "20074"
     },
     {
       "id": "_16",
-      "label": "Краља Петра",
-      "longitude": 20.460231,
-      "latitude": 44.823419
+      "label": "Braće Baruh",
+      "longitude": 20.457045,
+      "latitude": 44.825144,
+      "stop_code": "20072"
     },
     {
       "id": "_17",
-      "label": "Браће Барух",
-      "longitude": 20.457178,
-      "latitude": 44.825072
+      "label": "Kalemegdan",
+      "longitude": 20.45329,
+      "latitude": 44.820295,
+      "stop_code": "20004"
     },
     {
       "id": "_18",
-      "label": "Калемегдан",
-      "longitude": 20.453363,
-      "latitude": 44.820362
-    },
-    {
-      "id": "_19",
-      "label": "Пристаниште",
-      "longitude": 20.449341,
-      "latitude": 44.819278
+      "label": "Pristanište 1",
+      "longitude": 20.4492928,
+      "latitude": 44.819832,
+      "stop_code": "23597"
     }
   ]
 }

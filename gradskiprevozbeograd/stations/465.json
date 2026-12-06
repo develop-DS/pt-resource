@@ -3,130 +3,151 @@
     {
       "id": "_1",
       "label": "Sopot AS",
-      "longitude": 20.5770034790039,
-      "latitude": 44.5224914550781
+      "longitude": 20.5771405162,
+      "latitude": 44.5224768498,
+      "stop_code": "27093"
     },
     {
       "id": "_2",
       "label": "Pijaca",
-      "longitude": 20.5839693546295,
-      "latitude": 44.5262193409697
+      "longitude": 20.5839646356,
+      "latitude": 44.5262315288,
+      "stop_code": "27178"
     },
     {
       "id": "_3",
       "label": "Vojska",
-      "longitude": 20.5929332971573,
-      "latitude": 44.5270588022565
+      "longitude": 20.5928786736,
+      "latitude": 44.5270394609,
+      "stop_code": "28550"
     },
     {
       "id": "_4",
       "label": "Đurinci - Železnička stanica",
-      "longitude": 20.6103139858925,
-      "latitude": 44.5235478996063
+      "longitude": 20.6104538718,
+      "latitude": 44.523551509,
+      "stop_code": "28578"
     },
     {
       "id": "_5",
       "label": "Đurinci - Izlaz",
-      "longitude": 20.6236713739461,
-      "latitude": 44.5158790158857
+      "longitude": 20.6236698926,
+      "latitude": 44.5159177382,
+      "stop_code": "28577"
     },
     {
       "id": "_6",
       "label": "Trnava",
-      "longitude": 20.6455045733042,
-      "latitude": 44.4995663730619
+      "longitude": 20.6455496411,
+      "latitude": 44.4995411747,
+      "stop_code": "28722"
     },
     {
       "id": "_7",
       "label": "Mali Požarevac - Naplatna rampa",
-      "longitude": 20.6691616902011,
-      "latitude": 44.5614146999564
+      "longitude": 20.6692140663,
+      "latitude": 44.5614155446,
+      "stop_code": "29533"
     },
     {
       "id": "_8",
-      "label": "Franše D'Eperea",
-      "longitude": 20.4682170383353,
-      "latitude": 44.7908590058077
+      "label": "Franše DEperea",
+      "longitude": 20.468152,
+      "latitude": 44.79093,
+      "stop_code": "20391"
     },
     {
       "id": "_9",
       "label": "Mostar",
-      "longitude": 20.4506983085648,
-      "latitude": 44.7977835288804
+      "longitude": 20.450609,
+      "latitude": 44.797846,
+      "stop_code": "20395"
     },
     {
       "id": "_10",
       "label": "BAS",
-      "longitude": 20.413362884315,
-      "latitude": 44.8057246427
+      "longitude": 20.413308,
+      "latitude": 44.805762,
+      "stop_code": "29559"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "BAS",
-      "longitude": 20.413362884315,
-      "latitude": 44.8057246427
+      "longitude": 20.413308,
+      "latitude": 44.805762,
+      "stop_code": "29559"
     },
     {
       "id": "_2",
       "label": "Sava centar",
-      "longitude": 20.4310428058399,
-      "latitude": 44.8071624502829
+      "longitude": 20.43115,
+      "latitude": 44.807129,
+      "stop_code": "20398"
     },
     {
       "id": "_3",
       "label": "Mostar",
-      "longitude": 20.450601984349,
-      "latitude": 44.7975436797197
+      "longitude": 20.450664,
+      "latitude": 44.797491,
+      "stop_code": "20396"
     },
     {
       "id": "_4",
-      "label": "Autokomanda",
-      "longitude": 20.467342376709,
-      "latitude": 44.7908630371094
+      "label": "Beograd (Jug)",
+      "longitude": 20.4716079,
+      "latitude": 44.7880833,
+      "stop_code": "27052"
     },
     {
       "id": "_5",
       "label": "Mali Požarevac - Naplatna rampa",
-      "longitude": 20.669016822665,
-      "latitude": 44.5614758541819
+      "longitude": 20.6688884264,
+      "latitude": 44.5612917364,
+      "stop_code": "28618"
     },
     {
       "id": "_6",
       "label": "Trnava",
-      "longitude": 20.6452632515366,
-      "latitude": 44.4999183825857
+      "longitude": 20.6455885467,
+      "latitude": 44.4996220327,
+      "stop_code": "28721"
     },
     {
       "id": "_7",
       "label": "Đurinci - Izlaz",
-      "longitude": 20.6237626486645,
-      "latitude": 44.5160320209401
+      "longitude": 20.62346987,
+      "latitude": 44.5162115079,
+      "stop_code": "29771"
     },
     {
       "id": "_8",
       "label": "Đurinci - Železnička stanica",
-      "longitude": 20.6110757306847,
-      "latitude": 44.5234675823642
+      "longitude": 20.6116969228,
+      "latitude": 44.5232677513,
+      "stop_code": "28579"
     },
     {
       "id": "_9",
       "label": "Vojska",
-      "longitude": 20.5937218306539,
-      "latitude": 44.5272461974296
+      "longitude": 20.5938385331,
+      "latitude": 44.5272311756,
+      "stop_code": "28551"
     },
     {
       "id": "_10",
       "label": "Pijaca",
-      "longitude": 20.5827650016918,
-      "latitude": 44.5262040431575
+      "longitude": 20.5826934497,
+      "latitude": 44.5261950712,
+      "stop_code": "27179"
     },
     {
       "id": "_11",
       "label": "Sopot AS",
-      "longitude": 20.5768077628232,
-      "latitude": 44.5224253604906
+      "longitude": 20.5768761982,
+      "latitude": 44.5223363651,
+      "stop_code": "27094"
     }
   ]
 }

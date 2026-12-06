@@ -2,191 +2,214 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Zeleni venac",
-      "longitude": 20.4557075110311,
-      "latitude": 44.8141163572511
-    },
-    {
-      "id": "_2",
-      "label": "Brankov most",
-      "longitude": 20.4520673994809,
-      "latitude": 44.8153355656855
-    },
-    {
-      "id": "_3",
-      "label": "Šest kaplara",
-      "longitude": 20.4334922138324,
-      "latitude": 44.8152633463044
-    },
-    {
-      "id": "_4",
-      "label": "Palata Srbija",
-      "longitude": 20.4295837328162,
-      "latitude": 44.816975485622
-    },
-    {
-      "id": "_5",
-      "label": "Blok 26",
-      "longitude": 20.4265583859914,
-      "latitude": 44.8160442511434
-    },
-    {
-      "id": "_6",
-      "label": "Blok 25",
-      "longitude": 20.42368956779,
-      "latitude": 44.8128530430819
-    },
-    {
-      "id": "_7",
-      "label": "Blok 24",
-      "longitude": 20.4209005371346,
-      "latitude": 44.8098061564859
-    },
-    {
-      "id": "_8",
-      "label": "Milutina Milankovića",
-      "longitude": 20.4189697656124,
-      "latitude": 44.8086966501763
-    },
-    {
-      "id": "_9",
-      "label": "Španskih boraca",
-      "longitude": 20.4147073618939,
-      "latitude": 44.8106548758995
-    },
-    {
-      "id": "_10",
-      "label": "Bulevar umetnosti",
-      "longitude": 20.4081786018911,
-      "latitude": 44.8136506144254
-    },
-    {
-      "id": "_11",
-      "label": "Omladinskih brigada 1",
-      "longitude": 20.404120322584,
-      "latitude": 44.8143729623115
-    },
-    {
-      "id": "_12",
-      "label": "Airport City",
-      "longitude": 20.4012577009893,
-      "latitude": 44.8111992211083
-    },
-    {
-      "id": "_13",
-      "label": "Tehnička škola Novi Beograd",
-      "longitude": 20.3991193444385,
-      "latitude": 44.8081893949723
-    },
-    {
-      "id": "_14",
-      "label": "Jurija Gagarina",
-      "longitude": 20.3996501849434,
-      "latitude": 44.801591915606
-    },
-    {
-      "id": "_15",
       "label": "Blok 70A",
-      "longitude": 20.4000718982624,
-      "latitude": 44.7979637064807
-    }
-  ],
-  "direction_b": [
-    {
-      "id": "_1",
-      "label": "Blok 70A",
-      "longitude": 20.4002598318885,
-      "latitude": 44.7981248813153
+      "longitude": 20.4001878451,
+      "latitude": 44.7982656953,
+      "stop_code": "21112"
     },
     {
       "id": "_2",
       "label": "Jurija Gagarina",
-      "longitude": 20.3997797625758,
-      "latitude": 44.8017743845405
+      "longitude": 20.3997281503,
+      "latitude": 44.801818034,
+      "stop_code": "21114"
     },
     {
       "id": "_3",
       "label": "Omladinskih brigada",
-      "longitude": 20.3994128200582,
-      "latitude": 44.8054802730109
+      "longitude": 20.399407,
+      "latitude": 44.805499,
+      "stop_code": "22437"
     },
     {
       "id": "_4",
       "label": "Tehnička škola Novi Beograd",
-      "longitude": 20.3997241379568,
-      "latitude": 44.8088747264064
+      "longitude": 20.399754,
+      "latitude": 44.808918,
+      "stop_code": "20796"
     },
     {
       "id": "_5",
-      "label": "Airport City",
-      "longitude": 20.4021643034095,
-      "latitude": 44.8118015189396
+      "label": "Erport siti",
+      "longitude": 20.402188,
+      "latitude": 44.811823,
+      "stop_code": "20798"
     },
     {
       "id": "_6",
       "label": "Omladinskih brigada 1",
-      "longitude": 20.4056165137975,
-      "latitude": 44.814449122291
+      "longitude": 20.405756,
+      "latitude": 44.814372,
+      "stop_code": "22322"
     },
     {
       "id": "_7",
       "label": "Bulevar umetnosti",
-      "longitude": 20.4097194239664,
-      "latitude": 44.8125678124145
+      "longitude": 20.409823,
+      "latitude": 44.812492,
+      "stop_code": "22323"
     },
     {
       "id": "_8",
       "label": "Španskih boraca",
-      "longitude": 20.414424158055,
-      "latitude": 44.8104050434852
+      "longitude": 20.41438,
+      "latitude": 44.810395,
+      "stop_code": "21731"
     },
     {
       "id": "_9",
       "label": "Milutina Milankovića",
-      "longitude": 20.4204455155746,
-      "latitude": 44.808781511913
+      "longitude": 20.4204376098,
+      "latitude": 44.8088404709,
+      "stop_code": "21103"
     },
     {
       "id": "_10",
       "label": "Blok 24",
-      "longitude": 20.4215006697909,
-      "latitude": 44.8099711761983
+      "longitude": 20.421499,
+      "latitude": 44.810014,
+      "stop_code": "21105"
     },
     {
       "id": "_11",
       "label": "Blok 25",
-      "longitude": 20.4248142199166,
-      "latitude": 44.8136776444775
+      "longitude": 20.424799,
+      "latitude": 44.813641,
+      "stop_code": "20772"
     },
     {
       "id": "_12",
       "label": "Blok 26",
-      "longitude": 20.426689973046,
-      "latitude": 44.81577852312
+      "longitude": 20.426708,
+      "latitude": 44.815813,
+      "stop_code": "22383"
     },
     {
       "id": "_13",
       "label": "Palata Srbija",
-      "longitude": 20.4287330074861,
-      "latitude": 44.8170828462379
+      "longitude": 20.428828,
+      "latitude": 44.817054,
+      "stop_code": "20365"
     },
     {
       "id": "_14",
-      "label": "Šest kaplara",
-      "longitude": 20.4332232174972,
-      "latitude": 44.8151018261611
+      "label": "Šest Kaplara",
+      "longitude": 20.433344,
+      "latitude": 44.815076,
+      "stop_code": "22114"
     },
     {
       "id": "_15",
       "label": "Brankov most",
-      "longitude": 20.4526067155746,
-      "latitude": 44.8149925584042
+      "longitude": 20.452724,
+      "latitude": 44.815007,
+      "stop_code": "20298"
     },
     {
       "id": "_16",
       "label": "Zeleni venac",
-      "longitude": 20.457370242161,
-      "latitude": 44.8139658411018
+      "longitude": 20.456928,
+      "latitude": 44.814294,
+      "stop_code": "20360"
+    },
+    {
+      "id": "_17",
+      "label": "Brankov most",
+      "longitude": 20.452046,
+      "latitude": 44.815305,
+      "stop_code": "20297"
+    },
+    {
+      "id": "_18",
+      "label": "Šest kaplara",
+      "longitude": 20.433457,
+      "latitude": 44.815298,
+      "stop_code": "20362"
+    },
+    {
+      "id": "_19",
+      "label": "Palata Srbija",
+      "longitude": 20.429616,
+      "latitude": 44.81698,
+      "stop_code": "20364"
+    },
+    {
+      "id": "_20",
+      "label": "Blok 26",
+      "longitude": 20.426532,
+      "latitude": 44.815955,
+      "stop_code": "22382"
+    },
+    {
+      "id": "_21",
+      "label": "Blok 25",
+      "longitude": 20.423708,
+      "latitude": 44.812827,
+      "stop_code": "20844"
+    },
+    {
+      "id": "_22",
+      "label": "Blok 24",
+      "longitude": 20.4208940387,
+      "latitude": 44.8098087277,
+      "stop_code": "21106"
+    },
+    {
+      "id": "_23",
+      "label": "Milutina Milankovića",
+      "longitude": 20.418861,
+      "latitude": 44.808782,
+      "stop_code": "21104"
+    },
+    {
+      "id": "_24",
+      "label": "Španskih boraca",
+      "longitude": 20.414657,
+      "latitude": 44.810708,
+      "stop_code": "21102"
+    },
+    {
+      "id": "_25",
+      "label": "Bulevar umetnosti",
+      "longitude": 20.408237,
+      "latitude": 44.813647,
+      "stop_code": "22324"
+    },
+    {
+      "id": "_26",
+      "label": "Omladinskih brigada 1",
+      "longitude": 20.404048,
+      "latitude": 44.814317,
+      "stop_code": "20191"
+    },
+    {
+      "id": "_27",
+      "label": "Erport siti",
+      "longitude": 20.401154,
+      "latitude": 44.811133,
+      "stop_code": "20799"
+    },
+    {
+      "id": "_28",
+      "label": "Tehnička škola Novi Beograd",
+      "longitude": 20.3990918736,
+      "latitude": 44.8081264807,
+      "stop_code": "20797"
+    },
+    {
+      "id": "_29",
+      "label": "Jurija Gagarina",
+      "longitude": 20.3997198895,
+      "latitude": 44.8016019847,
+      "stop_code": "21115"
+    },
+    {
+      "id": "_30",
+      "label": "Blok 70A",
+      "longitude": 20.4001406214,
+      "latitude": 44.7979569843,
+      "stop_code": "21113"
     }
-  ]
+  ],
+  "direction_b": []
 }

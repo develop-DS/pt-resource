@@ -2,419 +2,495 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Voždovac (terminus)",
-      "longitude": 20.4835420968788,
-      "latitude": 44.7611749431476
+      "label": "Voždovac",
+      "longitude": 20.483878,
+      "latitude": 44.760845,
+      "stop_code": "21598"
     },
     {
       "id": "_2",
       "label": "Baštovanska",
-      "longitude": 20.4769166183889,
-      "latitude": 44.7563225830384
+      "longitude": 20.476894,
+      "latitude": 44.75628,
+      "stop_code": "20291"
     },
     {
       "id": "_3",
       "label": "Riste Stefanovića",
-      "longitude": 20.4793635447923,
-      "latitude": 44.7502031706088
+      "longitude": 20.479464,
+      "latitude": 44.750208,
+      "stop_code": "21601"
     },
     {
       "id": "_4",
       "label": "Jajinci (Dom zdravlja)",
-      "longitude": 20.4861169214133,
-      "latitude": 44.740265617896
+      "longitude": 20.486217,
+      "latitude": 44.740136,
+      "stop_code": "21605"
     },
     {
       "id": "_5",
       "label": "Kefalonijska",
-      "longitude": 20.4831979569665,
-      "latitude": 44.7305292944087
+      "longitude": 20.483233,
+      "latitude": 44.730462,
+      "stop_code": "21563"
     },
     {
       "id": "_6",
       "label": "Rakovica selo (spomen česma)",
-      "longitude": 20.4950647856393,
-      "latitude": 44.7265286685876
+      "longitude": 20.4950693067,
+      "latitude": 44.7265098329,
+      "stop_code": "21611"
     },
     {
       "id": "_7",
       "label": "Rakovica selo",
-      "longitude": 20.4982911274066,
-      "latitude": 44.7215840013829
+      "longitude": 20.498225,
+      "latitude": 44.72161,
+      "stop_code": "21613"
     },
     {
       "id": "_8",
       "label": "Beli potok (Kumbara)",
-      "longitude": 20.5060446317841,
-      "latitude": 44.710800016954
+      "longitude": 20.506097,
+      "latitude": 44.710782,
+      "stop_code": "21617"
     },
     {
       "id": "_9",
       "label": "Avala",
-      "longitude": 20.5018191701087,
-      "latitude": 44.6963102467437
+      "longitude": 20.501839,
+      "latitude": 44.696209,
+      "stop_code": "21621"
     },
     {
       "id": "_10",
       "label": "Šumareva kuća",
-      "longitude": 20.5180962401562,
-      "latitude": 44.6803602265222
+      "longitude": 20.518097,
+      "latitude": 44.680339,
+      "stop_code": "22033"
     },
     {
       "id": "_11",
       "label": "Put za Zuce",
-      "longitude": 20.5329492080462,
-      "latitude": 44.6805421999326
+      "longitude": 20.5330076,
+      "latitude": 44.6805435,
+      "stop_code": "22391"
     },
     {
       "id": "_12",
       "label": "Đurđevdan",
-      "longitude": 20.5395705359939,
-      "latitude": 44.6742781225901
+      "longitude": 20.539656,
+      "latitude": 44.674179,
+      "stop_code": "22734"
     },
     {
       "id": "_13",
       "label": "Kapija Šumadije",
-      "longitude": 20.5418833962195,
-      "latitude": 44.6701348896609
+      "longitude": 20.541875,
+      "latitude": 44.670089,
+      "stop_code": "22393"
     },
     {
       "id": "_14",
-      "label": "Raskrnica-Vrčin",
-      "longitude": 20.5433869682786,
-      "latitude": 44.6626746813631
+      "label": "Raskrsnica-Vrčin",
+      "longitude": 20.5434468399,
+      "latitude": 44.6626104903,
+      "stop_code": "22397"
     },
     {
       "id": "_15",
       "label": "Rasadnik",
-      "longitude": 20.5500907295608,
-      "latitude": 44.6551161348796
+      "longitude": 20.550141,
+      "latitude": 44.655132,
+      "stop_code": "22399"
     },
     {
       "id": "_16",
       "label": "Prnjavor (ulaz)",
-      "longitude": 20.5537583597234,
-      "latitude": 44.6477056257911
+      "longitude": 20.553716,
+      "latitude": 44.647526,
+      "stop_code": "22401"
     },
     {
       "id": "_17",
-      "label": "Srednji prnjavor",
-      "longitude": 20.5518285122638,
-      "latitude": 44.6412452633069
+      "label": "Srednji Prnjavor",
+      "longitude": 20.551804,
+      "latitude": 44.641178,
+      "stop_code": "22425"
     },
     {
       "id": "_18",
       "label": "Prnjavor (škola)",
-      "longitude": 20.5542056498527,
-      "latitude": 44.6323429110284
+      "longitude": 20.554246,
+      "latitude": 44.632246,
+      "stop_code": "22403"
     },
     {
       "id": "_19",
       "label": "Trešnja",
-      "longitude": 20.5552822818384,
-      "latitude": 44.6206869213394
+      "longitude": 20.5552430684,
+      "latitude": 44.6206157187,
+      "stop_code": "22405"
     },
     {
       "id": "_20",
       "label": "Avalski cvet",
-      "longitude": 20.5563664478914,
-      "latitude": 44.6149672213049
+      "longitude": 20.556402,
+      "latitude": 44.614859,
+      "stop_code": "22407"
     },
     {
       "id": "_21",
       "label": "Trešnja (okretnica)",
-      "longitude": 20.5559977762364,
-      "latitude": 44.6084139129647
+      "longitude": 20.5557731564,
+      "latitude": 44.6084945049,
+      "stop_code": "22409"
     },
     {
       "id": "_22",
       "label": "Trešnja (Koviona)",
-      "longitude": 20.5676555842814,
-      "latitude": 44.5969187660806
+      "longitude": 20.567603,
+      "latitude": 44.596915,
+      "stop_code": "22464"
     },
     {
       "id": "_23",
-      "label": "13. oktobra",
-      "longitude": 20.5647944739098,
-      "latitude": 44.5842595404062
+      "label": "13. Oktobra",
+      "longitude": 20.564828,
+      "latitude": 44.584218,
+      "stop_code": "22547"
     },
     {
       "id": "_24",
       "label": "Livnica",
-      "longitude": 20.5654212644231,
-      "latitude": 44.5771664004468
+      "longitude": 20.5653216317,
+      "latitude": 44.5771557303,
+      "stop_code": "22549"
     },
     {
       "id": "_25",
       "label": "Ralja (centar)",
-      "longitude": 20.558158278845,
-      "latitude": 44.5738249325549
+      "longitude": 20.558103,
+      "latitude": 44.573805,
+      "stop_code": "22551"
     },
     {
       "id": "_26",
-      "label": "Ralja (robna kuća)",
-      "longitude": 20.5614644553756,
-      "latitude": 44.5721726199315
+      "label": "Ralja (Robna kuća)",
+      "longitude": 20.561641,
+      "latitude": 44.572058,
+      "stop_code": "27185"
     },
     {
       "id": "_27",
       "label": "Ralja (trafo)",
-      "longitude": 20.5709268180361,
-      "latitude": 44.5698755750538
+      "longitude": 20.5707090675,
+      "latitude": 44.5699405727,
+      "stop_code": "22518"
     },
     {
       "id": "_28",
       "label": "Drumine",
-      "longitude": 20.5796831900397,
-      "latitude": 44.5616822492184
+      "longitude": 20.5795744116,
+      "latitude": 44.5617441655,
+      "stop_code": "27068"
     },
     {
       "id": "_29",
       "label": "Dese Marković",
-      "longitude": 20.5884593545436,
-      "latitude": 44.5441131175146
+      "longitude": 20.588562673,
+      "latitude": 44.5441353603,
+      "stop_code": "28560"
     },
     {
       "id": "_30",
       "label": "Karinac",
-      "longitude": 20.5986517680611,
-      "latitude": 44.5364584126411
+      "longitude": 20.598534665,
+      "latitude": 44.5367222151,
+      "stop_code": "28604"
     },
     {
       "id": "_31",
       "label": "Đurinci",
-      "longitude": 20.6140181383712,
-      "latitude": 44.523249577863
+      "longitude": 20.614039111,
+      "latitude": 44.5232454126,
+      "stop_code": "28581"
     },
     {
       "id": "_32",
       "label": "Đurinci - Železnička stanica",
-      "longitude": 20.6110757306847,
-      "latitude": 44.5234675823642
+      "longitude": 20.6116969228,
+      "latitude": 44.5232677513,
+      "stop_code": "28579"
     },
     {
       "id": "_33",
       "label": "Vojska",
-      "longitude": 20.5937218306539,
-      "latitude": 44.5272461974296
+      "longitude": 20.5938385331,
+      "latitude": 44.5272311756,
+      "stop_code": "28551"
     },
     {
       "id": "_34",
       "label": "Pijaca",
-      "longitude": 20.5827650016918,
-      "latitude": 44.5262040431575
+      "longitude": 20.5826934497,
+      "latitude": 44.5261950712,
+      "stop_code": "27179"
     },
     {
       "id": "_35",
       "label": "Sopot AS",
-      "longitude": 20.5768077628232,
-      "latitude": 44.5224253604906
+      "longitude": 20.5768761982,
+      "latitude": 44.5223363651,
+      "stop_code": "27094"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Sopot AS",
-      "longitude": 20.5770034790039,
-      "latitude": 44.5224914550781
+      "longitude": 20.5771405162,
+      "latitude": 44.5224768498,
+      "stop_code": "27093"
     },
     {
       "id": "_2",
       "label": "Pijaca",
-      "longitude": 20.5839693546295,
-      "latitude": 44.5262193409697
+      "longitude": 20.5839646356,
+      "latitude": 44.5262315288,
+      "stop_code": "27178"
     },
     {
       "id": "_3",
       "label": "Vojska",
-      "longitude": 20.5929332971573,
-      "latitude": 44.5270588022565
+      "longitude": 20.5928786736,
+      "latitude": 44.5270394609,
+      "stop_code": "28550"
     },
     {
       "id": "_4",
       "label": "Đurinci - Železnička stanica",
-      "longitude": 20.6103139858925,
-      "latitude": 44.5235478996063
+      "longitude": 20.6104538718,
+      "latitude": 44.523551509,
+      "stop_code": "28578"
     },
     {
       "id": "_5",
       "label": "Đurinci",
-      "longitude": 20.6139349988802,
-      "latitude": 44.5234790562627
+      "longitude": 20.613973962,
+      "latitude": 44.5235355365,
+      "stop_code": "28580"
     },
     {
       "id": "_6",
       "label": "Karinac",
-      "longitude": 20.5987161808834,
-      "latitude": 44.5366725439416
+      "longitude": 20.5986675509,
+      "latitude": 44.5367125684,
+      "stop_code": "28603"
     },
     {
       "id": "_7",
       "label": "Dese Marković",
-      "longitude": 20.588342666626,
-      "latitude": 44.5442848205566
+      "longitude": 20.5884184019,
+      "latitude": 44.5442027997,
+      "stop_code": "28559"
     },
     {
       "id": "_8",
       "label": "Ralja (Drumine)",
-      "longitude": 20.5796182198054,
-      "latitude": 44.5619121809182
+      "longitude": 20.579641,
+      "latitude": 44.561854,
+      "stop_code": "22568"
     },
     {
       "id": "_9",
       "label": "Ralja (trafo)",
-      "longitude": 20.5701643453732,
-      "latitude": 44.5701517220516
+      "longitude": 20.5701160932,
+      "latitude": 44.5701542676,
+      "stop_code": "22566"
     },
     {
       "id": "_10",
-      "label": "Ralja (robna kuća)",
-      "longitude": 20.5616177219424,
-      "latitude": 44.572218204434
+      "label": "Ralja (Robna kuća)",
+      "longitude": 20.5615302712,
+      "latitude": 44.5722328036,
+      "stop_code": "27184"
     },
     {
       "id": "_11",
       "label": "Ralja (centar)",
-      "longitude": 20.5585003134765,
-      "latitude": 44.5738838470156
+      "longitude": 20.558486,
+      "latitude": 44.573905,
+      "stop_code": "22552"
     },
     {
       "id": "_12",
-      "label": "13. oktobra",
-      "longitude": 20.5655043825102,
-      "latitude": 44.5860082047514
+      "label": "Livnica",
+      "longitude": 20.5658022916,
+      "latitude": 44.5771562902,
+      "stop_code": "22550"
     },
     {
       "id": "_13",
-      "label": "Trešnja (Koviona)",
-      "longitude": 20.5680040218179,
-      "latitude": 44.5964700836117
+      "label": "13. oktobra",
+      "longitude": 20.56545,
+      "latitude": 44.58596,
+      "stop_code": "22548"
     },
     {
       "id": "_14",
-      "label": "Trešnja (škola)",
-      "longitude": 20.5561326082456,
-      "latitude": 44.6089094255517
+      "label": "Trešnja (Koviona)",
+      "longitude": 20.567945,
+      "latitude": 44.59648,
+      "stop_code": "22536"
     },
     {
       "id": "_15",
-      "label": "Avalski cvet",
-      "longitude": 20.5566013046247,
-      "latitude": 44.6149015293374
+      "label": "Trešnja (škola)",
+      "longitude": 20.556133,
+      "latitude": 44.608731,
+      "stop_code": "22535"
     },
     {
       "id": "_16",
-      "label": "Trešnja",
-      "longitude": 20.5555556014075,
-      "latitude": 44.6208697757036
+      "label": "Avalski cvet",
+      "longitude": 20.55658,
+      "latitude": 44.614921,
+      "stop_code": "22408"
     },
     {
       "id": "_17",
-      "label": "Prnjavor (škola)",
-      "longitude": 20.5544229482028,
-      "latitude": 44.6322753556379
+      "label": "Trešnja",
+      "longitude": 20.555533,
+      "latitude": 44.620864,
+      "stop_code": "22406"
     },
     {
       "id": "_18",
-      "label": "Srednji prnjavor",
-      "longitude": 20.5520437249662,
-      "latitude": 44.6411255056078
+      "label": "Prnjavor (škola)",
+      "longitude": 20.55438,
+      "latitude": 44.632257,
+      "stop_code": "22404"
     },
     {
       "id": "_19",
-      "label": "Prnjavor (ulaz)",
-      "longitude": 20.5539025065363,
-      "latitude": 44.6469880029181
+      "label": "Srednji Prnjavor",
+      "longitude": 20.552003,
+      "latitude": 44.641147,
+      "stop_code": "22426"
     },
     {
       "id": "_20",
-      "label": "Rasadnik",
-      "longitude": 20.5498526324036,
-      "latitude": 44.65623657347
+      "label": "Prnjavor (ulaz)",
+      "longitude": 20.553849,
+      "latitude": 44.64694,
+      "stop_code": "22402"
     },
     {
       "id": "_21",
-      "label": "Raskrnica-Vrčin",
-      "longitude": 20.5433439187103,
-      "latitude": 44.6630201009772
+      "label": "Rasadnik",
+      "longitude": 20.549856,
+      "latitude": 44.656221,
+      "stop_code": "22400"
     },
     {
       "id": "_22",
-      "label": "Kapija Šumadije",
-      "longitude": 20.5421001733403,
-      "latitude": 44.6704759446688
+      "label": "Raskrsnica-Vrčin",
+      "longitude": 20.543366,
+      "latitude": 44.662945,
+      "stop_code": "22398"
     },
     {
       "id": "_23",
-      "label": "Đurđevdan",
-      "longitude": 20.5390251470769,
-      "latitude": 44.6749833143366
+      "label": "Kapija Šumadije",
+      "longitude": 20.5421027541,
+      "latitude": 44.670496008,
+      "stop_code": "22394"
     },
     {
       "id": "_24",
-      "label": "Put za Zuce",
-      "longitude": 20.5330315962401,
-      "latitude": 44.6806505317814
+      "label": "Đurđevdan",
+      "longitude": 20.53903,
+      "latitude": 44.67497,
+      "stop_code": "22733"
     },
     {
       "id": "_25",
-      "label": "Šumareva kuća",
-      "longitude": 20.5183758344286,
-      "latitude": 44.6804135981769
+      "label": "Put za Zuce",
+      "longitude": 20.533029,
+      "latitude": 44.680661,
+      "stop_code": "22392"
     },
     {
       "id": "_26",
-      "label": "Avala",
-      "longitude": 20.502043577643,
-      "latitude": 44.696628010097
+      "label": "Šumareva kuća",
+      "longitude": 20.518393,
+      "latitude": 44.680433,
+      "stop_code": "22034"
     },
     {
       "id": "_27",
-      "label": "Beli potok (Kumbara)",
-      "longitude": 20.5062572465612,
-      "latitude": 44.7107307340769
+      "label": "Avala",
+      "longitude": 20.502038,
+      "latitude": 44.696667,
+      "stop_code": "21622"
     },
     {
       "id": "_28",
-      "label": "Rakovica selo",
-      "longitude": 20.4975661062226,
-      "latitude": 44.7219300172401
+      "label": "Beli potok (Kumbara)",
+      "longitude": 20.5062134,
+      "latitude": 44.7108029,
+      "stop_code": "21618"
     },
     {
       "id": "_29",
-      "label": "Rakovica selo (spomen česma)",
-      "longitude": 20.4944744021448,
-      "latitude": 44.7264792717087
+      "label": "Rakovica selo",
+      "longitude": 20.497447,
+      "latitude": 44.721967,
+      "stop_code": "21614"
     },
     {
       "id": "_30",
-      "label": "Spomen park Jajinci",
-      "longitude": 20.4842999484184,
-      "latitude": 44.7295496892026
+      "label": "Rakovica selo (spomen česma)",
+      "longitude": 20.4943901979,
+      "latitude": 44.7264296865,
+      "stop_code": "21612"
     },
     {
       "id": "_31",
-      "label": "Jajinci (Dom zdravlja)",
-      "longitude": 20.4852827788957,
-      "latitude": 44.7412086418607
+      "label": "Spomen park Jajinci",
+      "longitude": 20.484277,
+      "latitude": 44.729571,
+      "stop_code": "21610"
     },
     {
       "id": "_32",
-      "label": "Riste Stefanovića",
-      "longitude": 20.4801659780458,
-      "latitude": 44.7500088163803
+      "label": "Jajinci (Dom zdravlja)",
+      "longitude": 20.485251,
+      "latitude": 44.741255,
+      "stop_code": "21606"
     },
     {
       "id": "_33",
-      "label": "Baštovanska",
-      "longitude": 20.4772006355453,
-      "latitude": 44.7570456461003
+      "label": "Riste Stefanovića",
+      "longitude": 20.480635,
+      "latitude": 44.749943,
+      "stop_code": "21602"
     },
     {
       "id": "_34",
+      "label": "Baštovanska",
+      "longitude": 20.477211,
+      "latitude": 44.757101,
+      "stop_code": "20292"
+    },
+    {
+      "id": "_35",
       "label": "Trošarina",
-      "longitude": 20.4829546641654,
-      "latitude": 44.7613177802674
+      "longitude": 20.483172,
+      "latitude": 44.761298,
+      "stop_code": "20910"
     }
   ]
 }
