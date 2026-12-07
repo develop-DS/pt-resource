@@ -6700,13 +6700,12 @@
         "id": "34",
         "title": "Aerodrom - Autobuska stanica - Železnička stanica - Aerodrom",
         "info": [
+            "Besplatna vožnja: sav gradski prevoz u Nišu je besplatan",
+            "Smer A (34A): od aerodroma do autobuske i železničke stanice i centra. Za železničku stanicu izađite na stajalištu Atina (oko 150 m pešice).",
+            "Smer B (34B): do aerodroma sa autobuske ili železničke stanice",
+            "Stajalište Aerodrom: kod putničkog terminala",
             "* - polasci u povratku na Aerodrom svraćaju ulicom Vazduhoplovaca prilaz 1 do industrijske zone",
-            "** - polasci u polasku sa Aerodroma svraćaju ulicom Vazduhoplovaca prilaz 1 do industrijske zone",
-            "Besplatna vožnja (sav gradski prevoz u Nišu je besplatan)",
-            "Od aerodroma do autobuske i železničke stanice i centra: smer A (34A)",
-            "Smer A: za železničku stanicu izađite na stajalištu Atina (oko 150 m)",
-            "Do aerodroma sa autobuske ili železničke stanice: smer B (34B)",
-            "Stajalište Aerodrom je kod putničkog terminala"
+            "** - polasci u polasku sa Aerodroma svraćaju ulicom Vazduhoplovaca prilaz 1 do industrijske zone"
         ],
         "weekday": {
             "starting_points_a": [
@@ -6940,13 +6939,12 @@
         },
         "info_translations": {
             "en": [
-                "* - departures on the way back to the Airport stop at Vazduhoplovaca Street, approach 1 to the industrial zone",
-                "** - departures departing from the Airport stop at Vazduhoplovaca street, approach 1 to the industrial zone",
-                "Free ride (all city transport in Niš is free)",
-                "From the airport to the bus station, railway station and city centre: direction A (34A)",
-                "Direction A: for the railway station, get off at Atina (about 150 m)",
-                "To the airport from the bus or railway station: direction B (34B)",
-                "The Aerodrom stop is next to the passenger terminal"
+                "Free ride: all city buses in Niš are free",
+                "Direction A (34A): from the Airport to the bus station, railway station and city centre. For the railway station, get off at the Atina stop (about 150 m walk).",
+                "Direction B (34B): to the Airport from the bus or railway station",
+                "Aerodrom stop: right at the passenger terminal",
+                "* - on the way back to the Airport, these departures take a short detour via Vazduhoplovaca Street (access road 1) to the industrial zone",
+                "** - after leaving the Airport, these departures take a short detour via Vazduhoplovaca Street (access road 1) to the industrial zone"
             ]
         }
     },

@@ -4014,20 +4014,20 @@
             ]
         },
         "info": [
-            "MDJ = DO MEDICINSKE SKOLE DJACKI",
-            "DJM = DJACKI OD MEDICINSKE SKOLE",
             "Smer A = 11A (Železnička stanica → Bolnica → Liman)",
-            "Smer B = 11B (Železnička stanica → Liman → Bolnica)"
+            "Smer B = 11B (Železnička stanica → Liman → Bolnica)",
+            "MDJ = DO MEDICINSKE SKOLE DJACKI",
+            "DJM = DJACKI OD MEDICINSKE SKOLE"
         ],
         "title_translations": {
             "en": "Railway Station - Hospital - Liman - Railway Station"
         },
         "info_translations": {
             "en": [
-                "MDJ = to the Medical School, school service",
-                "DJM = school service from the Medical School",
                 "Direction A = 11A (Railway Station → Hospital → Liman)",
-                "Direction B = 11B (Railway Station → Liman → Hospital)"
+                "Direction B = 11B (Railway Station → Liman → Hospital)",
+                "MDJ = to the Medical School, school service",
+                "DJM = school service from the Medical School"
             ]
         }
     },

@@ -4,10 +4,10 @@
         "type": "EKO",
         "title": "Trg Slavija - Aerodrom Nikola Tesla",
         "info": [
-            "Važi od: 01-09-2024",
             "Do aerodroma: smer Trg Slavija → Aerodrom",
             "Nije besplatna: 400 din, plaća se vozaču, samo gotovina",
-            "Vožnja do aerodroma traje oko 30 min"
+            "Vožnja do aerodroma traje oko 30 min",
+            "Važi od: 01-09-2024"
         ],
         "weekday": {
             "starting_points_a": [
@@ -323,10 +323,10 @@
         },
         "info_translations": {
             "en": [
-                "Valid from: 01-09-2024",
                 "To the airport: direction Trg Slavija → Airport",
                 "Not free: 400 RSD, pay the driver, cash only",
-                "The ride to the airport takes about 30 min"
+                "The ride to the airport takes about 30 min",
+                "Valid from: 01-09-2024"
             ]
         }
     },
@@ -39562,7 +39562,7 @@
     {
         "id": "59",
         "type": "BUS",
-        "title": "Slavija/Birčaninova - Petlovo brdo",
+        "title": "Slavija (Birčaninova) - Petlovo brdo",
         "info": [
             "Važi od: 01-12-2025"
         ],
@@ -43468,11 +43468,11 @@
         "type": "BUS",
         "title": "Zeleni Venac - Aerodrom Nikola Tesla",
         "info": [
-            "Važi od: 01-09-2025",
             "Do aerodroma: smer Zeleni venac → Aerodrom",
             "Besplatna vožnja",
             "Vožnja do aerodroma traje 30–40 min",
-            "Noću vozi linija 72N (Trg republike – Aerodrom)"
+            "Noću vozi linija 72N (Trg republike – Aerodrom)",
+            "Važi od: 01-09-2025"
         ],
         "weekday": {
             "starting_points_a": [
@@ -43776,11 +43776,11 @@
         },
         "info_translations": {
             "en": [
-                "Valid from: 01-09-2025",
                 "To the airport: direction Zeleni Venac → Airport",
                 "Free ride",
                 "The ride to the airport takes 30–40 min",
-                "At night, take line 72N (Trg Republike – Airport)"
+                "At night, take line 72N (Trg Republike – Airport)",
+                "Valid from: 01-09-2025"
             ]
         }
     },
@@ -43789,9 +43789,9 @@
         "type": "BUS",
         "title": "Trg republike - Aerodrom Nikola Tesla",
         "info": [
-            "Važi od: 01-09-2025",
             "Noćna linija do aerodroma: smer Trg republike → Aerodrom",
-            "Besplatna vožnja"
+            "Besplatna vožnja",
+            "Važi od: 01-09-2025"
         ],
         "weekday": {
             "starting_points_a": [
@@ -43834,9 +43834,9 @@
         },
         "info_translations": {
             "en": [
-                "Valid from: 01-09-2025",
                 "Night line to the airport: direction Trg Republike → Airport",
-                "Free ride"
+                "Free ride",
+                "Valid from: 01-09-2025"
             ]
         }
     },
@@ -77875,10 +77875,10 @@
         "type": "BUS",
         "title": "Železnička stanica Beograd (centar) - Aerodrom Nikola Tesla",
         "info": [
-            "Važi od: 01-06-2025",
             "Do aerodroma: smer Železnička stanica → Aerodrom",
             "Besplatna vožnja",
-            "Vožnja do aerodroma traje 30–40 min"
+            "Vožnja do aerodroma traje 30–40 min",
+            "Važi od: 01-06-2025"
         ],
         "weekday": {
             "starting_points_a": [
@@ -78128,10 +78128,10 @@
         },
         "info_translations": {
             "en": [
-                "Valid from: 01-06-2025",
                 "To the airport: direction Railway Station → Airport",
                 "Free ride",
-                "The ride to the airport takes 30–40 min"
+                "The ride to the airport takes 30–40 min",
+                "Valid from: 01-06-2025"
             ]
         }
     },
@@ -79995,10 +79995,10 @@
         "type": "BUS",
         "title": "Banovo Brdo - Aerodrom Nikola Tesla",
         "info": [
-            "Važi od: 01-06-2025",
             "Do aerodroma: smer Banovo brdo → Aerodrom",
             "Besplatna vožnja",
-            "Vožnja do aerodroma traje 30–40 min"
+            "Vožnja do aerodroma traje 30–40 min",
+            "Važi od: 01-06-2025"
         ],
         "weekday": {
             "starting_points_a": [
@@ -80254,10 +80254,10 @@
         },
         "info_translations": {
             "en": [
-                "Valid from: 01-06-2025",
                 "To the airport: direction Banovo Brdo → Airport",
                 "Free ride",
-                "The ride to the airport takes 30–40 min"
+                "The ride to the airport takes 30–40 min",
+                "Valid from: 01-06-2025"
             ]
         }
     },
@@ -82703,7 +82703,7 @@
     {
         "id": "705",
         "type": "BUS",
-        "title": "Zemun / Kej oslobođenja - 13 Maj",
+        "title": "Zemun (Kej oslobođenja) - 13. maj",
         "info": [
             "Važi od: 02-07-2024"
         ],
