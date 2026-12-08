@@ -1,190 +1,116 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width" />
-        <title>Gradski Prevoz Niš Support</title>
-        <style>
-            .schema-faq-code {
-                border: 1px solid #dedee0;
-                border-radius: 10px;
-                background-color: #fefbf9;
-                overflow: hidden;
-            }
-            .schema-faq-code .faq-q {
-                font-size: 14px;
-                font-weight: bold;
-                margin: 0;
-                padding: 12px 56px 12px 12px;
-                line-height: 1.4;
-                cursor: pointer;
-                position: relative;
-                border-bottom: 1px solid #dedee0;
-                -webkit-touch-callout: none;
-                -webkit-user-select: none;
-                -khtml-user-select: none;
-                -moz-user-select: none;
-                -ms-user-select: none;
-                user-select: none;
-            }
-            .faq-q:after {
-                content: "+";
-                position: absolute;
-                top: 50%;
-                right: 0;
-                width: 56px;
-                text-align: center;
-                -webkit-transform: translateY(-50%);
-                -moz-transform: translateY(-50%);
-                -ms-transform: translateY(-50%);
-                transform: translateY(-50%);
-                font-weight: bold;
-                color: #000;
-                font-size: 20px;
-            }
-            .faq-q.faq-q-open:after {
-                content: "-";
-            }
-            .faq-a {
-                margin: 0;
-                padding: 12px;
-                background-color: #fff;
-                font-size: 14px;
-                line-height: 1.4;
-                border-bottom: 1px solid #dedee0;
-                display: none;
-            }
-            .schema-faq-code .faq-question:last-child .faq-a {
-                border-bottom: 0px;
-            }
-        </style>
-        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-    </head>
-    <body>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Public Transport Niš Support</title>
+  <meta name="description" content="Help and contact for the Public Transport Niš app (Gradski Prevoz Niš)." />
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #1b1f24;
+      --muted: #5b6573;
+      --border: #d9e0ea;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111315;
+        --card: #1c1f23;
+        --text: #eef1f4;
+        --muted: #9aa4b1;
+        --border: #2e343b;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 60px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; }
+    h2 { margin: 24px 0 4px; font-size: 15px; color: var(--muted); font-weight: 600; }
+    p { margin: 0 0 16px; color: var(--muted); line-height: 1.5; }
+    details { border-bottom: 1px solid var(--border); }
+    details:last-of-type { border-bottom: none; }
+    summary {
+      padding: 12px 0;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    details p { margin: 0 0 14px; }
+    a { color: inherit; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <h1>Public Transport Niš</h1>
+      <p>Gradski Prevoz Niš · Support</p>
 
-        <h1>Gradski Prevoz Niš - FAQ</h1>
-        <div
-            class="schema-faq-code"
-            itemscope=""
-            itemtype="https://schema.org/FAQPage"
-        >
-            <div
-                itemscope=""
-                itemprop="mainEntity"
-                itemtype="https://schema.org/Question"
-                class="faq-question"
-            >
-                <h3 itemprop="name" class="faq-q">How to open bus route?</h3>
-                <div
-                    itemscope=""
-                    itemprop="acceptedAnswer"
-                    itemtype="https://schema.org/Answer"
-                >
-                    <p itemprop="text" class="faq-a">
-                        From routes tab click on the bus route and you will be
-                        presented with bus route timetable.
-                    </p>
-                </div>
-            </div>
+      <h2>Contact</h2>
+      <p>Questions, problems or a wrong timetable: email
+        <a href="mailto:info.developds@gmail.com">info.developds@gmail.com</a>
+        or use “Feedback to Developer” in the app's Settings.</p>
 
-            <div
-                itemscope=""
-                itemprop="mainEntity"
-                itemtype="https://schema.org/Question"
-                class="faq-question"
-            >
-                <h3 itemprop="name" class="faq-q">
-                    How to switch bus route direction?
-                </h3>
-                <div
-                    itemscope=""
-                    itemprop="acceptedAnswer"
-                    itemtype="https://schema.org/Answer"
-                >
-                    <p itemprop="text" class="faq-a">
-                        You can switch by clicking at switch button in bus route
-                        header.
-                    </p>
-                </div>
-            </div>
-
-            <div
-                itemscope=""
-                itemprop="mainEntity"
-                itemtype="https://schema.org/Question"
-                class="faq-question"
-            >
-                <h3 itemprop="name" class="faq-q">
-                    How to add bus route to favourites?
-                </h3>
-                <div
-                    itemscope=""
-                    itemprop="acceptedAnswer"
-                    itemtype="https://schema.org/Answer"
-                >
-                    <p itemprop="text" class="faq-a">
-                        Add bus route to favourites by clicking on heart icon in
-                        bus route screen.
-                    </p>
-                </div>
-            </div>
-
-            <div
-                itemscope=""
-                itemprop="mainEntity"
-                itemtype="https://schema.org/Question"
-                class="faq-question"
-            >
-                <h3 itemprop="name" class="faq-q">How to change language?</h3>
-                <div
-                    itemscope=""
-                    itemprop="acceptedAnswer"
-                    itemtype="https://schema.org/Answer"
-                >
-                    <p itemprop="text" class="faq-a">
-                        Navigate to settings tab and click language option and
-                        pick language.
-                    </p>
-                </div>
-            </div>
-
-            <div
-                itemscope=""
-                itemprop="mainEntity"
-                itemtype="https://schema.org/Question"
-                class="faq-question"
-            >
-                <h3 itemprop="name" class="faq-q">How to switch dark mode?</h3>
-                <div
-                    itemscope=""
-                    itemprop="acceptedAnswer"
-                    itemtype="https://schema.org/Answer"
-                >
-                    <p itemprop="text" class="faq-a">
-                        Navigate to settings tab and click switch dark mode.
-                    </p>
-                </div>
-            </div>
-        </div>
-
-        <script>
-            jQuery(".faq-q").click(function () {
-                if (jQuery(this).siblings().find(".faq-a").is(":visible")) {
-                    jQuery(this).removeClass("faq-q-open");
-                    jQuery(this)
-                        .siblings()
-                        .find(".faq-a")
-                        .removeClass("faq-a-open")
-                        .slideUp();
-                } else {
-                    jQuery(this).addClass("faq-q-open");
-                    jQuery(this)
-                        .siblings()
-                        .find(".faq-a")
-                        .addClass("faq-a-open")
-                        .slideDown();
-                }
-            });
-        </script>
-    </body>
+      <h2>Questions</h2>
+      <div itemscope itemtype="https://schema.org/FAQPage">
+        <details itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+          <summary itemprop="name">How do I open a line&#x27;s timetable?</summary>
+          <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <p itemprop="text">In Routes, tap the line. Search above the list helps to find it. The timetable has a tab for weekdays, Saturday and Sunday.</p>
+          </div>
+        </details>
+        <details itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+          <summary itemprop="name">How do I switch direction?</summary>
+          <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <p itemprop="text">On the line screen, tap the switch button next to the direction (Direction A / Direction B).</p>
+          </div>
+        </details>
+        <details itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+          <summary itemprop="name">How do I see the route on the map?</summary>
+          <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <p itemprop="text">Open the line and choose “Map”.</p>
+          </div>
+        </details>
+        <details itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+          <summary itemprop="name">How do I add a line to favourites?</summary>
+          <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <p itemprop="text">Open the line and tap the heart at the top. It then shows up in the Favourites tab.</p>
+          </div>
+        </details>
+        <details itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+          <summary itemprop="name">Does the app work offline?</summary>
+          <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <p itemprop="text">Yes. Timetables are saved on the phone the first time you are online. News and timetable updates need an internet connection.</p>
+          </div>
+        </details>
+        <details itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+          <summary itemprop="name">How do I change the language or the theme?</summary>
+          <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <p itemprop="text">Go to Settings and choose “Choose Language” or “Choose Theme”.</p>
+          </div>
+        </details>
+        <details itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+          <summary itemprop="name">Can I remove ads?</summary>
+          <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <p itemprop="text">Go to Settings and choose “Remove Ads?”. After a short video the app has no ads for 2 days. The option shows up once you have agreed to the ad consent question.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+</body>
 </html>
