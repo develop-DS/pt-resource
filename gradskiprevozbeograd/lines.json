@@ -8501,7 +8501,7 @@
         "type": "BUS",
         "title": "Zemun (Novi grad) - Zeleni venac - Zemun (Novi grad)",
         "info": [
-            "Važi od: 12-10-2026 do 13-12-2026"
+            "Važi od: 12-10-2026 do 16-12-2026"
         ],
         "weekday": {
             "starting_points_a": [
@@ -8952,7 +8952,7 @@
         },
         "info_translations": {
             "en": [
-                "Valid from 12-10-2026 to 13-12-2026"
+                "Valid from 12-10-2026 to 16-12-2026"
             ]
         }
     },
@@ -12062,7 +12062,7 @@
     {
         "id": "21",
         "type": "TRO",
-        "title": "Trg Slavija",
+        "title": "Trg Slavija - Učiteljsko naselje",
         "info": [
             "Važi od: 16-12-2025"
         ],
@@ -57592,31 +57592,42 @@
         ],
         "weekday": {
             "starting_points_a": [
+                "04:50",
                 "07:00",
                 "09:00",
                 "12:00",
                 "15:00",
+                "16:15",
                 "17:15"
             ],
             "starting_points_b": [
                 "05:40",
+                "09:15",
                 "10:00",
                 "13:40",
-                "21:15"
+                "17:15",
+                "21:15",
+                "23:30"
             ]
         },
         "saturday": {
             "starting_points_a": [
+                "04:50",
                 "07:00",
                 "08:30",
+                "12:00",
                 "15:00",
+                "16:15",
                 "17:15"
             ],
             "starting_points_b": [
                 "05:40",
+                "09:15",
                 "10:00",
                 "13:40",
-                "21:15"
+                "17:15",
+                "21:15",
+                "23:30"
             ]
         },
         "sunday": {
@@ -63210,7 +63221,7 @@
     {
         "id": "309L",
         "type": "BUS",
-        "title": "Kaluđerica (Put za institut) - Kaluđerica ((Višnjićeva)",
+        "title": "Kaluđerica (Put za institut) - Kaluđerica (Višnjićeva)",
         "info": [
             "Važi od: 01-10-2024"
         ],
@@ -65274,7 +65285,7 @@
     {
         "id": "362",
         "type": "BUS",
-        "title": "Živkovac - Šumice (autoputem)",
+        "title": "Šumice - Živkovac (autoputem)",
         "info": [
             "Važi od: 01-09-2026"
         ],
@@ -68605,7 +68616,7 @@
     {
         "id": "451A",
         "type": "BUS",
-        "title": "Voždovac - Stojnik",
+        "title": "Stojnik - Voždovac",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -73021,7 +73032,7 @@
         "type": "BUS",
         "title": "Beograd na vodi - Sremčica",
         "info": [
-            "Važi od: 10-11-2026 do 10-12-2026"
+            "Važi od: 10-11-2026 do 31-12-2026"
         ],
         "weekday": {
             "starting_points_a": [
@@ -73794,7 +73805,7 @@
         },
         "info_translations": {
             "en": [
-                "Valid from 10-11-2026 to 10-12-2026"
+                "Valid from 10-11-2026 to 31-12-2026"
             ]
         }
     },
@@ -77284,11 +77295,15 @@
         },
         "saturday": {
             "starting_points_a": [],
-            "starting_points_b": []
+            "starting_points_b": [
+                "23:00"
+            ]
         },
         "sunday": {
             "starting_points_a": [],
-            "starting_points_b": []
+            "starting_points_b": [
+                "23:00"
+            ]
         },
         "title_translations": {
             "en": "Belgrade Bus Station (BAS) - Lazarevac (ekspres)"
@@ -77339,7 +77354,7 @@
     {
         "id": "583",
         "type": "BUS",
-        "title": "BAS - Kruševica - Trbušnica",
+        "title": "Trbušnica - Kruševica - BAS",
         "info": [
             "Važi od: 01-06-2025"
         ],
@@ -77359,7 +77374,7 @@
             "starting_points_b": []
         },
         "title_translations": {
-            "en": "Belgrade Bus Station (BAS) - Kruševica - Trbušnica"
+            "en": "Trbušnica - Kruševica - Belgrade Bus Station (BAS)"
         },
         "info_translations": {
             "en": [
@@ -89909,7 +89924,7 @@
     {
         "id": "4112",
         "type": "BUS",
-        "title": "Mladenovac - Rabrovac (Šume - Simići - Joksimovića put) - Mladenovac",
+        "title": "Mladenovac - Rabrovac (Šume, Simići, Joksimovića put) - Mladenovac",
         "info": [
             "Važi od: 01-06-2025"
         ],
@@ -89941,7 +89956,7 @@
     {
         "id": "4112A",
         "type": "BUS",
-        "title": "Mladenovac - Rabrovac (Šume - Simići - Joksimovića put) - Lug - Mladenovac",
+        "title": "Mladenovac - Rabrovac (Šume, Simići, Joksimovića put) - Lug - Mladenovac",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -89968,7 +89983,7 @@
     {
         "id": "4112B",
         "type": "BUS",
-        "title": "Mladenovac - Lug - Rabrovac (Šume - Simići - Joksimovića put) - Mladenovac",
+        "title": "Mladenovac - Lug - Rabrovac (Šume, Simići, Joksimovića put) - Mladenovac",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -89995,7 +90010,7 @@
     {
         "id": "4113",
         "type": "BUS",
-        "title": "Mladenovac - Lug - Jagnjilo (Straževica - Beljakovići) - Rabrovac (Glišići - Joksimovića put - Šume) - Lug - Mladenovac",
+        "title": "Mladenovac - Lug - Jagnjilo (Straževica, Beljakovići) - Rabrovac (Glišići, Joksimovića put, Šume) - Lug - Mladenovac",
         "info": [
             "Važi od: 01-12-2025"
         ],
@@ -90033,7 +90048,7 @@
     {
         "id": "4113A",
         "type": "BUS",
-        "title": "Mladenovac - Lug - Rabrovac (Simići - Joksimovića put - Šume) - Jagnjilo (Beljakovići - Straževica) - Klenac - Mladenovac",
+        "title": "Mladenovac - Lug - Rabrovac (Simići, Joksimovića put, Šume) - Jagnjilo (Beljakovići, Straževica) - Klenac - Mladenovac",
         "info": [
             "Važi od: 01-06-2025"
         ],
@@ -90070,7 +90085,7 @@
     {
         "id": "4113B",
         "type": "BUS",
-        "title": "Mladenovac - Klenac - Jagnjilo (Straževica - Beljakovići) - Rabrovac (Simići - Joksimovića put - Šume) - Lug - Mladenovac",
+        "title": "Mladenovac - Klenac - Jagnjilo (Straževica, Beljakovići) - Rabrovac (Simići, Joksimovića put, Šume) - Lug - Mladenovac",
         "info": [
             "Važi od: 16-09-2023"
         ],
@@ -90105,7 +90120,7 @@
     {
         "id": "4113V",
         "type": "BUS",
-        "title": "Mladenovac - Klenac - Jagnjilo (Straževica - Beljakovići) - Rabrovac (Glišići - Joksimovića put - Šume) - Mladenovac",
+        "title": "Mladenovac - Klenac - Jagnjilo (Straževica, Beljakovići) - Rabrovac (Glišići, Joksimovića put, Šume) - Mladenovac",
         "info": [
             "Važi od: 01-04-2024"
         ],
@@ -90139,7 +90154,7 @@
     {
         "id": "4121",
         "type": "BUS",
-        "title": "Mladenovac - Lug - Jagnjilo (Straževica - Beljakovići) - Klenac - Mladenovac",
+        "title": "Mladenovac - Lug - Jagnjilo (Straževica, Beljakovići) - Klenac - Mladenovac",
         "info": [
             "Važi od: 01-12-2025"
         ],
@@ -92202,7 +92217,7 @@
     {
         "id": "4406A",
         "type": "BUS",
-        "title": "Sopot - Rogača - Drlupa - Sibnica",
+        "title": "Sibnica - Drlupa - Rogača - Sopot",
         "info": [
             "Važi od: 01-06-2025"
         ],
@@ -92843,7 +92858,7 @@
     {
         "id": "4415A",
         "type": "BUS",
-        "title": "Sopot - Mali Požarevac",
+        "title": "Mali Požarevac - Sopot",
         "info": [
             "Važi od: 01-06-2025"
         ],
@@ -95119,7 +95134,7 @@
     {
         "id": "44331",
         "type": "BUS",
-        "title": "Stojnik - Sopot",
+        "title": "Sopot - Stojnik",
         "info": [
             "Važi od: 01-09-2026"
         ],

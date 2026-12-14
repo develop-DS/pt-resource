@@ -1,18 +1,97 @@
 [
     {
-        "date": "25.11.2026",
-        "title": "Linije 1,11A,11B,17,21,22,23,24,30 - Povratak na redovne trase u Kisačkoj ulici ",
+        "date": "11.12.2026",
+        "title": "Promena vremena polazaka na liniji Centar-Ranžirna stanica",
         "sections": [
             {
-                "text": "Autobusi na linijama 1,11A, 11B,21,22,23,24,30 ponovo saobraćaju redovnom trasom od 25. 11. (od 17 časova) nakon završetka radova u Kisačkoj ulici.",
+                "text": "Obaveštavaju se putnici da od nedelje, 13.12.2026. godine, dolazi do izmene vremena polazaka autobusa na liniji Centar – Ranžirna stanica.",
                 "text_translations": {
-                    "en": "Buses on lines 1, 11A, 11B, 21, 22, 23, 24, 30 will operate again on the regular route from November 25 (from 5 p.m.) after the completion of the works in Kisačka Street."
+                    "en": "Passengers are informed that from Sunday, 13.12.2026. year, there is a change in the departure time of the bus on the route Center - Shunting station."
+                }
+            },
+            {
+                "text": "Izmena je uslovljena stupanjem na snagu novog Reda vožnje vozova, zbog čega je usklađen i autobuski red vožnje na navedenoj liniji.",
+                "text_translations": {
+                    "en": "The change is conditioned by the entry into force of the new train timetable, which is why the bus timetable on the mentioned line has also been harmonized."
+                }
+            },
+            {
+                "text": "Napominjemo da će autobuski red vožnje na liniji Centar – Ranžirna stanica biti jednak za sve dane saobraćanja (radnim danima, subotom, nedeljom i praznicima).",
+                "text_translations": {
+                    "en": "Please note that the bus timetable on the route Center - Shunting station will be the same for all days of traffic (working days, Saturdays, Sundays and holidays)."
+                }
+            },
+            {
+                "text": "Molimo putnike da blagovremeno obrate pažnju na nova vremena polazaka.",
+                "text_translations": {
+                    "en": "We ask passengers to pay attention to the new departure times in good time."
+                }
+            },
+            {
+                "text": "Polasci iz Centra:",
+                "text_translations": {
+                    "en": "Departures from the Center:"
+                }
+            },
+            {
+                "text": "06:50; 11:40; 13:45; 16:00; 18:55; 21:00",
+                "text_translations": {
+                    "en": "06:50; 11:40; 13:45; 16:00; 18:55; 21:00"
+                }
+            },
+            {
+                "text": "Polasci sa Ranžirne stanice:",
+                "text_translations": {
+                    "en": "Departures from the marshalling station:"
+                }
+            },
+            {
+                "text": "06:40; 10:40; 13:05; 15:20; 17:25; 19:10",
+                "text_translations": {
+                    "en": "06:40; 10:40; 13:05; 15:20; 17:25; 19:10"
                 }
             }
         ],
         "title_translations": {
-            "en": "Lines 1,11A,11B,17,21,22,23,24,30 - Return to regular routes in Kisačka street"
+            "en": "Change of departure time on the line Center-Shunting station"
         }
+    },
+    {
+        "date": "10.12.2026",
+        "title": "Linija 1 – Privremena izmena trase na Klisi (Gornje livade)",
+        "sections": [
+            {
+                "text": "U skladu sa rešenjem Gradske uprave za saobraćaj i puteve, od 11. do 31. decembra 2026. godine privremeno će biti izmenjena trasa autobuske linije broj 1 - Gornje livade, zbog izvođenja radova na kolovozu u Ulici profesora Grčića na Klisi.",
+                "text_translations": {
+                    "en": "In accordance with the decision of the City Administration for Traffic and Roads, from December 11 to 31, 2026, the route of bus line number 1 - Gornje livade will be temporarily changed, due to the performance of works on the road in Professor Grcic Street in Klisa."
+                }
+            },
+            {
+                "text": "U smeru Klisa - Centar – Liman svi polasci na liniji 1 - Gornje livade biće preusmereni na okretnicu BULEVAR EVROPE (Ulica dr Mike Stojakovića), gde će se čekati vreme do narednog polaska. Polasci će se po redu vožnje obavljati sa okretnice BULEVAR EVROPE (Ulica Dr Mike Stojakovića),",
+                "text_translations": {
+                    "en": "In the direction of Klis - Centar - Liman, all departures on line 1 - Gornje livade will be redirected to the BULEVAR EUROPE turnaround (Ulica Dr. Mika Stojakovića), where they will wait until the next departure. Departures will take place according to the schedule from the BULEVAR EUROPE turnaround (Ulica Dr Mike Stojakovića),"
+                }
+            },
+            {
+                "text": "U smeru Liman – Centar - Klisa za Gornje livade autobusi će na raskrsnici Proleterske ulice i Ulice profesora Grčića produžavati pravo Proleterskom ulicom do okretnice Bulevar Evrope.",
+                "text_translations": {
+                    "en": "In the direction of Liman - Center - Klisa for Gornje livade, buses will continue straight along Proleterska Street at the intersection of Proleterska Street and Professor Grčić Street to the Bulevar Evrope turnaround."
+                }
+            },
+            {
+                "text": "Mapu izmena pogledajte OVDE",
+                "text_translations": {
+                    "en": "See the map of changes HERE"
+                }
+            }
+        ],
+        "url": "http://www.gspns.co.rs/dokumenti/livade.jpg",
+        "title_translations": {
+            "en": "Line 1 - Temporary change of route on Klisa (Gornje livade)"
+        },
+        "lines": [
+            "1"
+        ]
     },
     {
         "date": "24.11.2026",
@@ -99,139 +178,6 @@
             "69",
             "71"
         ]
-    },
-    {
-        "date": "20.11.2026",
-        "title": "Linije 5, 11A, 11B – Privremena izmena trase od 21.11.",
-        "sections": [
-            {
-                "text": "U skladu sa rešenjem  Gradske uprave  za saobraćaj i puteve, od 21. 11. do 1. 12. 2026. godine, privremeno će biti izmenjene trase autobuskih linija broj 5, 11A i 11B zbog radova u Hajduk Veljkovoj ulici.",
-                "text_translations": {
-                    "en": "In accordance with the decision of the City Administration for Traffic and Roads, from November 21 to December 1, 2026, the routes of bus lines 5, 11A and 11B will be temporarily changed due to works in Hajduk Veljkova street."
-                }
-            },
-            {
-                "text": "LINIJA 5",
-                "text_translations": {
-                    "en": "LINE 5"
-                }
-            },
-            {
-                "text": "Smer A (Temerinski put - Centar - Avijatičarsko naselje)",
-                "text_translations": {
-                    "en": "Direction A (Temerin road - Center - Avijatičarsko naselje)"
-                }
-            },
-            {
-                "text": "Na raskrsnici Bulevar oslobođenja/Novosadskog sajma autobusi će produžavati pravo  Bulevarom oslobođenja, skretati levo na Bulevar kralja Petra I,  desno u Rumenačku ulicu i dalje nastavljati redovnom trasom kretanja.",
-                "text_translations": {
-                    "en": "At the intersection of Boulevard of Liberation/Novosad Fair, buses will continue straight along Boulevard of Liberation, turn left onto Boulevard Kralja Petar I, right into Rumenačka Street and continue along the regular route."
-                }
-            },
-            {
-                "text": "Smer B (Avijatičarsko naselje - Centar - Temerinski put)",
-                "text_translations": {
-                    "en": "Direction B (Airmen's Village - Center - Temerinski Road)"
-                }
-            },
-            {
-                "text": "Na raskrsnici Rumenačka/Bulevar kralja Petra I autobusi će skretati levo na Bulevar kralja Petra I, zatim desno na Bulevar oslobođenja i dalje pravo nastavljati redovnom trasom kretanja.",
-                "text_translations": {
-                    "en": "At the intersection of Rumenačka/Bulevar Kralja Petra I, buses will turn left onto Bulevar Kralja Petra I, then right onto Bulevar oslobođenja and continue straight along the regular route."
-                }
-            },
-            {
-                "text": "NA IZMENJENOM DELU TRASE KORISTIĆE SE SVA AUTOBUSKA STAJALIŠTA DRUGIH LINIJA.",
-                "text_translations": {
-                    "en": "ALL BUS STOPS OF OTHER LINES WILL BE USED ON THE MODIFIED PART OF THE ROUTE."
-                }
-            },
-            {
-                "text": "LINIJA 11A (Železnička stanica - Bolnica - Liman - Železnička stanica)",
-                "text_translations": {
-                    "en": "LINE 11A (Railway station - Hospital - Liman - Railway station)"
-                }
-            },
-            {
-                "text": "Na raskrsnici Rumenačka/Bulevar kralja Petra I autobusi će skretati levo na Bulevar kralja Petra I, desno na Bulevar oslobođenja, desno u Ulicu Novosadskog sajma, levo u Hajduk Veljkovu ulicu i dalje Ulicom cara Dušana nastavljati redovnom trasom.",
-                "text_translations": {
-                    "en": "At the intersection of Rumenačka/Bulevar Kralja Petra I, buses will turn left onto Bulevar Kralja Petra I, right onto Bulevar oslobođenja, right into Ulica Novosadski sajma, left into Hajduk Veljkova Ulica and continue along the regular route along Ulica Cara Dušana."
-                }
-            },
-            {
-                "text": "NA IZMENJENOM DELU TRASE KORISTIĆE SE AUTOBUSKO STAJALIŠTE   „BULEVAR KRALJA PETRA I – SAJAM“, ODAKLE ĆE AUTOBUSI SAOBRAĆATI BEZ ZAUSTAVLJANJA DO POVRATKA NA REDOVNU TRASU.",
-                "text_translations": {
-                    "en": "ON THE CHANGED PART OF THE ROUTE, THE BUS STOP \"KING PETER I BOULEVARD - FAIR\" WILL BE USED, FROM WHICH THE BUSES WILL RUN WITHOUT STOPPING UNTIL THE RETURN TO THE REGULAR ROUTE."
-                }
-            },
-            {
-                "text": "LINIJA 11B (Železnička stanica - Liman - Bolnica - Železnička stanica)",
-                "text_translations": {
-                    "en": "LINE 11B (Railway station - Liman - Hospital - Railway station)"
-                }
-            },
-            {
-                "text": "Na raskrsnici Hajduk Veljkova/Novosadskog sajma autobusi će skrećtati desno u Ulicu Novosadskog sajma, levo na Bulevar oslobođenja, levo na Bulevar kralja Petra I,  desno u Rumenačku ulicu i dalje nastavljati redovnom trasom kretanja.",
-                "text_translations": {
-                    "en": "At the intersection of Hajduk Veljkova/Novosadski sajma, buses will turn right into Novosadski sajma Street, left onto Liberation Boulevard, left onto Kralja Petar I Boulevard, right into Rumenačka Street and continue along the regular route."
-                }
-            },
-            {
-                "text": "NA IZMENJENOM DELU TRASE KORISTIĆE SE AUTOBUSKO STAJALIŠTE    „NOVOSADSKOG SAJMA – BAZENI“, ODAKLE ĆE SAOBRAĆATI BEZ ZAUSTAVLJANJA DO POVRATKA NA REDOVNU TRASU.",
-                "text_translations": {
-                    "en": "ON THE CHANGED PART OF THE ROUTE, THE \"NOVOSAD FAIR - BAZENI\" BUS STOP WILL BE USED, FROM WHICH THEY WILL RUN WITHOUT STOPPING UNTIL THE RETURN TO THE REGULAR ROUTE."
-                }
-            },
-            {
-                "text": "Mapu izmena pogledajte OVDE",
-                "text_translations": {
-                    "en": "See the map of changes HERE"
-                }
-            }
-        ],
-        "url": "http://www.gspns.co.rs/dokumenti/kisac.jpg",
-        "title_translations": {
-            "en": "Lines 5, 11A, 11B - Temporary route change from 21.11."
-        }
-    },
-    {
-        "date": "10.11.2026",
-        "title": "Linije 11A, 11B – Privremena izmena trase u Hajduk Veljkovoj ulici",
-        "sections": [
-            {
-                "text": "U skladu sa rešenjem Gradske uprave za saobraćaj i puteve, od 12. do 21. novembra privremeno se menjaju trase autobuskih linija broj 11A i 11B zbog radova u Hajduk Veljkovoj ulici.",
-                "text_translations": {
-                    "en": "In accordance with the decision of the City Administration for Traffic and Roads, the routes of bus lines 11A and 11B will be temporarily changed from November 12 to 21 due to works in Hajduk Veljkova Street."
-                }
-            },
-            {
-                "text": "Na raskrsnici Hajduk Veljkova/Novosadskog sajma autobusi će skretati levo u Ulicu Novosadskog sajma, zatim desno na Bulevar oslobođenja, desno u Futošku ulicu do Ulice cara Dušana, gde će skretati levo i dalje nastavljati redovnom trasom kretanja.",
-                "text_translations": {
-                    "en": "At the intersection of Hajduk Veljkova/Novosadski sajma, the buses will turn left into Novosadski sajma Street, then right onto Bulevar oslobodenja, right into Futoška Street to Cara Dušana Street, where they will turn left and continue along the regular route."
-                }
-            },
-            {
-                "text": "NA IZMENJENOM DELU TRASE KORISTIĆE SE AUTOBUSKO STAJALIŠTE „NOVOSADSKOG SAJMA – BAZENI“, ODAKLE ĆE AUTOBUSI SAOBRAĆATI BEZ ZAUSTAVLJANJA DO POVRATKA NA REDOVNU TRASU.",
-                "text_translations": {
-                    "en": "ON THE MODIFIED PART OF THE ROUTE, THE \"NOVOSAD FAIR - BAZENI\" BUS STOP WILL BE USED, FROM WHICH THE BUSES WILL RUN WITHOUT STOPPING UNTIL THE RETURN TO THE REGULAR ROUTE."
-                }
-            },
-            {
-                "text": "Na raskrsnici Cara Dušana/Futoška autobusi će skretati desno u Futošku ulicu, zatim levo na Bulevar oslobođenja, levo u Ulicu Novosadskog sajma,  desno u Hajduk Veljkovu ulicu i dalje nastavljati redovnom trasom.",
-                "text_translations": {
-                    "en": "At the intersection of Cara Dušana/Futoško, buses will turn right into Futoška Street, then left onto Bulevar oslobođenja, left into Novosadski Sajma Street, right into Hajduk Veljkova Street and continue along the regular route."
-                }
-            },
-            {
-                "text": "NA IZMENJENOM DELU TRASE KORISTIĆE SE AUTOBUSKO STAJALIŠTE    „FUTOŠKA - CARA DUŠANA“, ODAKLE ĆE AUTOBUSI SAOBRAĆATI BEZ ZAUSTAVLJANJA DO POVRATKA NA REDOVNU TRASU.",
-                "text_translations": {
-                    "en": "ON THE CHANGED PART OF THE ROUTE, THE \"FUTOŠKA - CARA DUSHANA\" BUS STOP WILL BE USED, FROM WHERE THE BUSES WILL RUN WITHOUT STOPPING UNTIL THE RETURN TO THE REGULAR ROUTE."
-                }
-            }
-        ],
-        "title_translations": {
-            "en": "Lines 11A, 11B – Temporary route change in Hajduk Veljkova street"
-        }
     },
     {
         "date": "09.10.2026",

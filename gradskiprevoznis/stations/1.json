@@ -2,6 +2,152 @@
   "direction_a": [
     {
       "id": "_1",
+      "label": "Niška Banja",
+      "longitude": 22.0056675285127,
+      "latitude": 43.2928607463968
+    },
+    {
+      "id": "_2",
+      "label": "Banjska rampa",
+      "longitude": 21.9981570677594,
+      "latitude": 43.3004972425215
+    },
+    {
+      "id": "_3",
+      "label": "12 borova",
+      "longitude": 21.9912805662133,
+      "latitude": 43.301007289603
+    },
+    {
+      "id": "_4",
+      "label": "Naselje Nikola Tesla",
+      "longitude": 21.9823908834615,
+      "latitude": 43.3026415015022
+    },
+    {
+      "id": "_5",
+      "label": "Brzi Brod 2",
+      "longitude": 21.9654318948423,
+      "latitude": 43.3054994310338
+    },
+    {
+      "id": "_6",
+      "label": "Brzi Brod 1",
+      "longitude": 21.9607111718618,
+      "latitude": 43.3062918371399
+    },
+    {
+      "id": "_7",
+      "label": "Elektronska industrija",
+      "longitude": 21.9507394851671,
+      "latitude": 43.3078876867236
+    },
+    {
+      "id": "_8",
+      "label": "Agrogradnja",
+      "longitude": 21.9436691226044,
+      "latitude": 43.3090122116553
+    },
+    {
+      "id": "_9",
+      "label": "Ekonomska škola",
+      "longitude": 21.933942286778,
+      "latitude": 43.3105559610188
+    },
+    {
+      "id": "_10",
+      "label": "Ćele kula",
+      "longitude": 21.9264666732397,
+      "latitude": 43.3118231681998
+    },
+    {
+      "id": "_11",
+      "label": "Vojna bolnica",
+      "longitude": 21.9213768479601,
+      "latitude": 43.3133803024156
+    },
+    {
+      "id": "_12",
+      "label": "Medicinski fakultet",
+      "longitude": 21.9161983170636,
+      "latitude": 43.3156130588459
+    },
+    {
+      "id": "_13",
+      "label": "Gradska bolnica",
+      "longitude": 21.9105455040249,
+      "latitude": 43.3181428266918
+    },
+    {
+      "id": "_14",
+      "label": "Crveni pevac",
+      "longitude": 21.9052139193894,
+      "latitude": 43.3200864481009
+    },
+    {
+      "id": "_15",
+      "label": "Trg kralja Milana (Spomenik)",
+      "longitude": 21.8958302411904,
+      "latitude": 43.3210067072558
+    },
+    {
+      "id": "_16",
+      "label": "Šivara",
+      "longitude": 21.8884782066108,
+      "latitude": 43.3197355494934
+    },
+    {
+      "id": "_17",
+      "label": "Feroks",
+      "longitude": 21.8841748009106,
+      "latitude": 43.316474327193
+    },
+    {
+      "id": "_18",
+      "label": "Železnička stanica (Glavna pošta)",
+      "longitude": 21.876359694241,
+      "latitude": 43.3156938763504
+    },
+    {
+      "id": "_19",
+      "label": "Žitopek",
+      "longitude": 21.8704436078558,
+      "latitude": 43.315451124882
+    },
+    {
+      "id": "_20",
+      "label": "Ledena stena",
+      "longitude": 21.8662988440398,
+      "latitude": 43.3152756422237
+    },
+    {
+      "id": "_21",
+      "label": "Ledena stena",
+      "longitude": 21.8589191790085,
+      "latitude": 43.3159705907125
+    },
+    {
+      "id": "_22",
+      "label": "Trafo",
+      "longitude": 21.8550521033761,
+      "latitude": 43.3153785246254
+    },
+    {
+      "id": "_23",
+      "label": "Jermenska",
+      "longitude": 21.8583680088914,
+      "latitude": 43.3111605622752
+    },
+    {
+      "id": "_24",
+      "label": "MIN-ovo naselje I",
+      "longitude": 21.8637303572165,
+      "latitude": 43.3076867757935
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
       "label": "MIN-ovo naselje I",
       "longitude": 21.8637303572165,
       "latitude": 43.3076867757935
@@ -167,152 +313,6 @@
       "label": "Niška Banja",
       "longitude": 22.0054237654496,
       "latitude": 43.2928754973678
-    }
-  ],
-  "direction_b": [
-    {
-      "id": "_1",
-      "label": "Niška Banja",
-      "longitude": 22.0056675285127,
-      "latitude": 43.2928607463968
-    },
-    {
-      "id": "_2",
-      "label": "Banjska rampa",
-      "longitude": 21.9981570677594,
-      "latitude": 43.3004972425215
-    },
-    {
-      "id": "_3",
-      "label": "12 borova",
-      "longitude": 21.9912805662133,
-      "latitude": 43.301007289603
-    },
-    {
-      "id": "_4",
-      "label": "Naselje Nikola Tesla",
-      "longitude": 21.9823908834615,
-      "latitude": 43.3026415015022
-    },
-    {
-      "id": "_5",
-      "label": "Brzi Brod 2",
-      "longitude": 21.9654318948423,
-      "latitude": 43.3054994310338
-    },
-    {
-      "id": "_6",
-      "label": "Brzi Brod 1",
-      "longitude": 21.9607111718618,
-      "latitude": 43.3062918371399
-    },
-    {
-      "id": "_7",
-      "label": "Elektronska industrija",
-      "longitude": 21.9507394851671,
-      "latitude": 43.3078876867236
-    },
-    {
-      "id": "_8",
-      "label": "Agrogradnja",
-      "longitude": 21.9436691226044,
-      "latitude": 43.3090122116553
-    },
-    {
-      "id": "_9",
-      "label": "Ekonomska škola",
-      "longitude": 21.933942286778,
-      "latitude": 43.3105559610188
-    },
-    {
-      "id": "_10",
-      "label": "Ćele kula",
-      "longitude": 21.9264666732397,
-      "latitude": 43.3118231681998
-    },
-    {
-      "id": "_11",
-      "label": "Vojna bolnica",
-      "longitude": 21.9213768479601,
-      "latitude": 43.3133803024156
-    },
-    {
-      "id": "_12",
-      "label": "Medicinski fakultet",
-      "longitude": 21.9161983170636,
-      "latitude": 43.3156130588459
-    },
-    {
-      "id": "_13",
-      "label": "Gradska bolnica",
-      "longitude": 21.9105455040249,
-      "latitude": 43.3181428266918
-    },
-    {
-      "id": "_14",
-      "label": "Crveni pevac",
-      "longitude": 21.9052139193894,
-      "latitude": 43.3200864481009
-    },
-    {
-      "id": "_15",
-      "label": "Trg kralja Milana (Spomenik)",
-      "longitude": 21.8958302411904,
-      "latitude": 43.3210067072558
-    },
-    {
-      "id": "_16",
-      "label": "Šivara",
-      "longitude": 21.8884782066108,
-      "latitude": 43.3197355494934
-    },
-    {
-      "id": "_17",
-      "label": "Feroks",
-      "longitude": 21.8841748009106,
-      "latitude": 43.316474327193
-    },
-    {
-      "id": "_18",
-      "label": "Železnička stanica (Glavna pošta)",
-      "longitude": 21.876359694241,
-      "latitude": 43.3156938763504
-    },
-    {
-      "id": "_19",
-      "label": "Žitopek",
-      "longitude": 21.8704436078558,
-      "latitude": 43.315451124882
-    },
-    {
-      "id": "_20",
-      "label": "Ledena stena",
-      "longitude": 21.8662988440398,
-      "latitude": 43.3152756422237
-    },
-    {
-      "id": "_21",
-      "label": "Ledena stena",
-      "longitude": 21.8589191790085,
-      "latitude": 43.3159705907125
-    },
-    {
-      "id": "_22",
-      "label": "Trafo",
-      "longitude": 21.8550521033761,
-      "latitude": 43.3153785246254
-    },
-    {
-      "id": "_23",
-      "label": "Jermenska",
-      "longitude": 21.8583680088914,
-      "latitude": 43.3111605622752
-    },
-    {
-      "id": "_24",
-      "label": "MIN-ovo naselje I",
-      "longitude": 21.8637303572165,
-      "latitude": 43.3076867757935
     }
   ]
 }

@@ -2,6 +2,92 @@
   "direction_a": [
     {
       "id": "_1",
+      "label": "Šumice",
+      "longitude": 20.5004567,
+      "latitude": 44.7837483,
+      "stop_code": "29735"
+    },
+    {
+      "id": "_2",
+      "label": "Umčari R AP",
+      "longitude": 20.7446841197,
+      "latitude": 44.5755696448,
+      "stop_code": "29723"
+    },
+    {
+      "id": "_3",
+      "label": "Umčari - Ambulanta",
+      "longitude": 20.7389533,
+      "latitude": 44.5794217,
+      "stop_code": "29712"
+    },
+    {
+      "id": "_4",
+      "label": "Umčari centar odlazna",
+      "longitude": 20.736558,
+      "latitude": 44.582951,
+      "stop_code": "29765"
+    },
+    {
+      "id": "_5",
+      "label": "Miloša Obrenovića",
+      "longitude": 20.7469053178,
+      "latitude": 44.5825113161,
+      "stop_code": "29442"
+    },
+    {
+      "id": "_6",
+      "label": "Prodavnica - Donji kraj",
+      "longitude": 20.7545317,
+      "latitude": 44.5838367,
+      "stop_code": "29604"
+    },
+    {
+      "id": "_7",
+      "label": "Umčari - Donji kraj - Škola",
+      "longitude": 20.7645074,
+      "latitude": 44.5847109,
+      "stop_code": "29714"
+    },
+    {
+      "id": "_8",
+      "label": "Živkovac - Ulaz",
+      "longitude": 20.7716483,
+      "latitude": 44.586055,
+      "stop_code": "29451"
+    },
+    {
+      "id": "_9",
+      "label": "Živkovac (Mač. brest)",
+      "longitude": 20.7931423,
+      "latitude": 44.58817,
+      "stop_code": "29452"
+    },
+    {
+      "id": "_10",
+      "label": "Živkovac - Prodavnica",
+      "longitude": 20.8023767,
+      "latitude": 44.5888217,
+      "stop_code": "29446"
+    },
+    {
+      "id": "_11",
+      "label": "Živkovac - Stara O",
+      "longitude": 20.8084372,
+      "latitude": 44.590327,
+      "stop_code": "29449"
+    },
+    {
+      "id": "_12",
+      "label": "Živkovac okretnica",
+      "longitude": 20.8159067,
+      "latitude": 44.59304,
+      "stop_code": "29444"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
       "label": "Živkovac okretnica",
       "longitude": 20.8159067,
       "latitude": 44.59304,
@@ -96,6 +182,5 @@
       "expected_arrival_seconds": 3180,
       "stop_code": "29735"
     }
-  ],
-  "direction_b": []
+  ]
 }
