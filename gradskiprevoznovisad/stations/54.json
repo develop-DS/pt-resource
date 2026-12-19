@@ -159,12 +159,6 @@
       "latitude": 45.2450297114
     },
     {
-      "id": "_2",
-      "label": "FUTOŠKA - CARA DUŠANA",
-      "longitude": 19.8252968807,
-      "latitude": 45.2491656314
-    },
-    {
       "id": "_3",
       "label": "FUTOG - RADE KONDIĆA - GRMEČKA",
       "longitude": 19.710492541,
@@ -267,6 +261,12 @@
       "latitude": 45.2488161894
     },
     {
+      "id": "_20",
+      "label": "FUTOŠKA - CARA DUŠANA",
+      "longitude": 19.8252968807,
+      "latitude": 45.2491656314
+    },
+    {
       "id": "_21",
       "label": "FUTOŠKA - ANTONA ČEHOVA",
       "longitude": 19.8300215701,
@@ -286,15 +286,15 @@
     },
     {
       "id": "_24",
-      "label": "ŽELEZNIČKA STANICA - DOLASCI",
-      "longitude": 19.830132455,
-      "latitude": 45.2650202834
-    },
-    {
-      "id": "_",
       "label": "DOLAZNI PERON",
       "longitude": 19.830784,
       "latitude": 45.26467
+    },
+    {
+      "id": "_25",
+      "label": "ŽELEZNIČKA STANICA - DOLASCI",
+      "longitude": 19.830132455,
+      "latitude": 45.2650202834
     }
   ]
 }
