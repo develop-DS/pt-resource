@@ -8498,7 +8498,7 @@
         "type": "BUS",
         "title": "Zemun (Novi grad) - Zeleni venac - Zemun (Novi grad)",
         "info": [
-            "Važi od: 12-10-2026 do 22-12-2026"
+            "Važi od: 12-10-2026 do 29-12-2026"
         ],
         "weekday": {
             "starting_points_a": [
@@ -8949,7 +8949,7 @@
         },
         "info_translations": {
             "en": [
-                "Valid from 12-10-2026 to 22-12-2026"
+                "Valid from 12-10-2026 to 29-12-2026"
             ]
         }
     },
@@ -73811,53 +73811,53 @@
         "type": "BUS",
         "title": "Trg republike - Sremčica",
         "info": [
-            "* polasci saobraćaju na trasi Studentski trg - Sremčica\n** polasci saobraćaju na trasi Trg Republike - Novi Železnik\nVaži od: 01-09-2025"
+            "* polasci saobraćaju na trasi Studentski trg - Sremčica\n** polasci saobraćaju na trasi Trg Republike - Novi Železnik\nVaži od: 22-12-2026"
         ],
         "weekday": {
             "starting_points_a": [
                 "00:10",
-                "01:00",
+                "01:10",
                 "02:10",
                 "03:05**"
             ],
             "starting_points_b": [
                 "01:10*",
                 "02:10",
-                "03:10",
-                "03:30**"
+                "03:10*",
+                "03:40**"
             ]
         },
         "saturday": {
             "starting_points_a": [
                 "00:10",
-                "01:00",
+                "01:10",
                 "02:10",
                 "03:05**"
             ],
             "starting_points_b": [
                 "01:10*",
                 "02:10",
-                "03:10",
-                "03:30**"
+                "03:10*",
+                "03:40**"
             ]
         },
         "sunday": {
             "starting_points_a": [
                 "00:10",
-                "01:00",
+                "01:10",
                 "02:10",
                 "03:05**"
             ],
             "starting_points_b": [
                 "01:10*",
                 "02:10",
-                "03:10",
-                "03:30**"
+                "03:10*",
+                "03:40**"
             ]
         },
         "info_translations": {
             "en": [
-                "* departures run on the route Studentski trg - Sremčica\n** departures run on the route Trg Republike - Novi Železnik\nValid from: 01-09-2025"
+                "* departures run on the route Studentski trg - Sremčica\n** departures run on the route Trg Republike - Novi Železnik\nValid from: 22-12-2026"
             ]
         }
     },
