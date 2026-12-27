@@ -5,7 +5,6 @@
       "label": "Beograd na vodi",
       "longitude": 20.444206,
       "latitude": 44.800753,
-      "expected_arrival_seconds": 0,
       "stop_code": "23117"
     },
     {
@@ -13,7 +12,6 @@
       "label": "Sajam",
       "longitude": 20.44137,
       "latitude": 44.796413,
-      "expected_arrival_seconds": 180,
       "stop_code": "20495"
     },
     {
@@ -21,7 +19,6 @@
       "label": "Čukarica",
       "longitude": 20.414389,
       "latitude": 44.786331,
-      "expected_arrival_seconds": 300,
       "stop_code": "21652"
     },
     {
@@ -29,7 +26,6 @@
       "label": "Železnik R",
       "longitude": 20.3588764227,
       "latitude": 44.7421904627,
-      "expected_arrival_seconds": 540,
       "stop_code": "20911"
     },
     {
@@ -37,7 +33,6 @@
       "label": "Ostružnica 1",
       "longitude": 20.321022,
       "latitude": 44.733631,
-      "expected_arrival_seconds": 660,
       "stop_code": "20932"
     },
     {
@@ -45,7 +40,6 @@
       "label": "Ostružnica 2",
       "longitude": 20.31451,
       "latitude": 44.723669,
-      "expected_arrival_seconds": 840,
       "stop_code": "20963"
     },
     {
@@ -53,7 +47,6 @@
       "label": "Pećani",
       "longitude": 20.316842,
       "latitude": 44.696555,
-      "expected_arrival_seconds": 1020,
       "stop_code": "20964"
     },
     {
@@ -61,7 +54,6 @@
       "label": "Zelengora",
       "longitude": 20.31158,
       "latitude": 44.689559,
-      "expected_arrival_seconds": 1200,
       "stop_code": "22361"
     },
     {
@@ -69,7 +61,6 @@
       "label": "Umka - centar",
       "longitude": 20.304793,
       "latitude": 44.679885,
-      "expected_arrival_seconds": 1380,
       "stop_code": "20965"
     },
     {
@@ -77,7 +68,6 @@
       "label": "Umka - izlaz",
       "longitude": 20.312327,
       "latitude": 44.685205,
-      "expected_arrival_seconds": 1560,
       "stop_code": "20972"
     },
     {
@@ -85,7 +75,6 @@
       "label": "Moračko brdo",
       "longitude": 20.3152686626,
       "latitude": 44.6880380416,
-      "expected_arrival_seconds": 1740,
       "stop_code": "23084"
     },
     {
@@ -93,7 +82,6 @@
       "label": "Umka - Karađorđeva",
       "longitude": 20.319186,
       "latitude": 44.690353,
-      "expected_arrival_seconds": 1860,
       "stop_code": "20973"
     },
     {
@@ -101,7 +89,6 @@
       "label": "Blagoja Rankovića",
       "longitude": 20.323894,
       "latitude": 44.697306,
-      "expected_arrival_seconds": 2040,
       "stop_code": "21083"
     },
     {
@@ -109,7 +96,6 @@
       "label": "Pećani (škola)",
       "longitude": 20.330663,
       "latitude": 44.692781,
-      "expected_arrival_seconds": 2220,
       "stop_code": "21120"
     },
     {
@@ -117,7 +103,6 @@
       "label": "Pećani (groblje)",
       "longitude": 20.336487,
       "latitude": 44.690063,
-      "expected_arrival_seconds": 2400,
       "stop_code": "22645"
     },
     {
@@ -125,7 +110,6 @@
       "label": "V. Moštanica - crkva",
       "longitude": 20.3406445,
       "latitude": 44.6840029,
-      "expected_arrival_seconds": 2580,
       "stop_code": "21121"
     },
     {
@@ -133,7 +117,6 @@
       "label": "V. Moštanica - ekonom.",
       "longitude": 20.3452863,
       "latitude": 44.6770669,
-      "expected_arrival_seconds": 2760,
       "stop_code": "21209"
     },
     {
@@ -141,7 +124,6 @@
       "label": "Dobrivoja Jovanovića",
       "longitude": 20.351644,
       "latitude": 44.67383,
-      "expected_arrival_seconds": 2940,
       "stop_code": "21225"
     },
     {
@@ -149,7 +131,6 @@
       "label": "MZ Velika Moštanica",
       "longitude": 20.3528179356,
       "latitude": 44.6695516579,
-      "expected_arrival_seconds": 3060,
       "stop_code": "22601"
     },
     {
@@ -157,7 +138,6 @@
       "label": "V. Moštanica (centar)",
       "longitude": 20.35342,
       "latitude": 44.66516,
-      "expected_arrival_seconds": 3240,
       "stop_code": "21343"
     },
     {
@@ -165,7 +145,6 @@
       "label": "Milije Marinkovića",
       "longitude": 20.357519,
       "latitude": 44.661358,
-      "expected_arrival_seconds": 3420,
       "stop_code": "22603"
     },
     {
@@ -173,7 +152,6 @@
       "label": "Stanićeva",
       "longitude": 20.360041,
       "latitude": 44.657665,
-      "expected_arrival_seconds": 3600,
       "stop_code": "21345"
     },
     {
@@ -181,7 +159,6 @@
       "label": "Lipovačka",
       "longitude": 20.365889,
       "latitude": 44.654965,
-      "expected_arrival_seconds": 3780,
       "stop_code": "21400"
     },
     {
@@ -189,7 +166,6 @@
       "label": "Radovanovićevo",
       "longitude": 20.3714866,
       "latitude": 44.6501774,
-      "expected_arrival_seconds": 3960,
       "stop_code": "21867"
     },
     {
@@ -197,7 +173,6 @@
       "label": "Veliki trafo",
       "longitude": 20.37802,
       "latitude": 44.643975,
-      "expected_arrival_seconds": 4140,
       "stop_code": "21868"
     },
     {
@@ -205,273 +180,211 @@
       "label": "Mali trafo",
       "longitude": 20.378215,
       "latitude": 44.6392311,
-      "expected_arrival_seconds": 4260,
       "stop_code": "21898"
     },
     {
       "id": "_27",
       "label": "Velika Moštanica - M",
-      "longitude": 20.381845,
-      "latitude": 44.63334,
-      "expected_arrival_seconds": 4440,
+      "longitude": 20.3816656,
+      "latitude": 44.6338599,
       "stop_code": "22822"
-    },
-    {
-      "id": "_28",
-      "label": "Lipovica (policija)",
-      "longitude": 20.412086,
-      "latitude": 44.637097,
-      "expected_arrival_seconds": 4620,
-      "stop_code": "22824"
-    },
-    {
-      "id": "_29",
-      "label": "Sremčica",
-      "longitude": 20.403843,
-      "latitude": 44.650649,
-      "expected_arrival_seconds": 4800,
-      "stop_code": "21689"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
-      "label": "Sremčica",
-      "longitude": 20.404361,
-      "latitude": 44.650125,
-      "expected_arrival_seconds": 0,
-      "stop_code": "20309"
-    },
-    {
-      "id": "_2",
-      "label": "Lipovica (policija)",
-      "longitude": 20.411833,
-      "latitude": 44.636933,
-      "expected_arrival_seconds": 180,
-      "stop_code": "22823"
-    },
-    {
-      "id": "_3",
       "label": "Velika Moštanica - M",
       "longitude": 20.381661,
       "latitude": 44.634221,
-      "expected_arrival_seconds": 360,
       "stop_code": "21907"
     },
     {
-      "id": "_4",
+      "id": "_2",
       "label": "Mali trafo",
       "longitude": 20.3783658174,
       "latitude": 44.6397074932,
-      "expected_arrival_seconds": 480,
       "stop_code": "21916"
     },
     {
-      "id": "_5",
+      "id": "_3",
       "label": "Veliki trafo",
       "longitude": 20.377941,
       "latitude": 44.644272,
-      "expected_arrival_seconds": 660,
       "stop_code": "21920"
     },
     {
-      "id": "_6",
+      "id": "_4",
       "label": "Radovanovićevo",
       "longitude": 20.371364,
       "latitude": 44.650657,
-      "expected_arrival_seconds": 840,
       "stop_code": "21921"
     },
     {
-      "id": "_7",
+      "id": "_5",
       "label": "Lipovačka",
       "longitude": 20.365611,
       "latitude": 44.655141,
-      "expected_arrival_seconds": 1020,
       "stop_code": "21924"
     },
     {
-      "id": "_8",
+      "id": "_6",
       "label": "Stanićeva",
       "longitude": 20.360587,
       "latitude": 44.657383,
-      "expected_arrival_seconds": 1140,
       "stop_code": "21934"
     },
     {
-      "id": "_9",
+      "id": "_7",
       "label": "Milije Marinkovića",
       "longitude": 20.358418,
       "latitude": 44.660887,
-      "expected_arrival_seconds": 1320,
       "stop_code": "22604"
     },
     {
-      "id": "_10",
+      "id": "_8",
       "label": "V. Moštanica (centar)",
       "longitude": 20.35337,
       "latitude": 44.665891,
-      "expected_arrival_seconds": 1500,
       "stop_code": "21942"
     },
     {
-      "id": "_11",
+      "id": "_9",
       "label": "MZ Velika Moštanica",
       "longitude": 20.352875,
       "latitude": 44.669945,
-      "expected_arrival_seconds": 1680,
       "stop_code": "22602"
     },
     {
-      "id": "_12",
+      "id": "_10",
       "label": "Dobrivoja Jovanovića",
       "longitude": 20.351851,
       "latitude": 44.673703,
-      "expected_arrival_seconds": 1800,
       "stop_code": "21945"
     },
     {
-      "id": "_13",
+      "id": "_11",
       "label": "V. Moštanica - ekonom.",
       "longitude": 20.3453353878,
       "latitude": 44.6772806117,
-      "expected_arrival_seconds": 1980,
       "stop_code": "21946"
     },
     {
-      "id": "_14",
+      "id": "_12",
       "label": "V. Moštanica - crkva",
       "longitude": 20.3407398,
       "latitude": 44.6841007,
-      "expected_arrival_seconds": 2160,
       "stop_code": "21947"
     },
     {
-      "id": "_15",
+      "id": "_13",
       "label": "Pećani (groblje)",
       "longitude": 20.335928,
       "latitude": 44.690319,
-      "expected_arrival_seconds": 2340,
       "stop_code": "22646"
     },
     {
-      "id": "_16",
+      "id": "_14",
       "label": "Pećani (škola)",
       "longitude": 20.331197,
       "latitude": 44.69255,
-      "expected_arrival_seconds": 2460,
       "stop_code": "21956"
     },
     {
-      "id": "_17",
+      "id": "_15",
       "label": "Blagoja Rankovića",
       "longitude": 20.3236711,
       "latitude": 44.6976693,
-      "expected_arrival_seconds": 2640,
       "stop_code": "21957"
     },
     {
-      "id": "_18",
+      "id": "_16",
       "label": "Umka - Karađorđeva",
       "longitude": 20.319405,
       "latitude": 44.6907521,
-      "expected_arrival_seconds": 2820,
       "stop_code": "21958"
     },
     {
-      "id": "_19",
+      "id": "_17",
       "label": "Moračko brdo",
       "longitude": 20.315054,
       "latitude": 44.687977,
-      "expected_arrival_seconds": 3000,
       "stop_code": "23085"
     },
     {
-      "id": "_20",
+      "id": "_18",
       "label": "Umka-izlaz",
       "longitude": 20.3123408,
       "latitude": 44.6854683,
-      "expected_arrival_seconds": 3120,
       "stop_code": "21959"
     },
     {
-      "id": "_21",
+      "id": "_19",
       "label": "Umka-centar",
       "longitude": 20.3053639767,
       "latitude": 44.6811913,
-      "expected_arrival_seconds": 3300,
       "stop_code": "21960"
     },
     {
-      "id": "_22",
+      "id": "_20",
       "label": "Zelengora",
       "longitude": 20.312035,
       "latitude": 44.689759,
-      "expected_arrival_seconds": 3480,
       "stop_code": "22367"
     },
     {
-      "id": "_23",
+      "id": "_21",
       "label": "Pećani",
       "longitude": 20.317679,
       "latitude": 44.697749,
-      "expected_arrival_seconds": 3660,
       "stop_code": "21981"
     },
     {
-      "id": "_24",
+      "id": "_22",
       "label": "Ostružnica 2",
       "longitude": 20.314713,
       "latitude": 44.722565,
-      "expected_arrival_seconds": 3780,
       "stop_code": "21982"
     },
     {
-      "id": "_25",
+      "id": "_23",
       "label": "Ostružnica 1",
       "longitude": 20.32102,
       "latitude": 44.733404,
-      "expected_arrival_seconds": 3960,
       "stop_code": "21967"
     },
     {
-      "id": "_26",
+      "id": "_24",
       "label": "Železnik R",
       "longitude": 20.361323,
       "latitude": 44.742796,
-      "expected_arrival_seconds": 4080,
       "stop_code": "21980"
     },
     {
-      "id": "_27",
+      "id": "_25",
       "label": "Čukarica",
       "longitude": 20.415076,
       "latitude": 44.786426,
-      "expected_arrival_seconds": 4320,
       "stop_code": "21653"
     },
     {
-      "id": "_28",
+      "id": "_26",
       "label": "Sajam",
       "longitude": 20.4421144469,
       "latitude": 44.7963526039,
-      "expected_arrival_seconds": 4440,
       "stop_code": "20496"
     },
     {
-      "id": "_29",
+      "id": "_27",
       "label": "Kula Beograd",
       "longitude": 20.448056,
       "latitude": 44.80299,
-      "expected_arrival_seconds": 4620,
       "stop_code": "23106"
     },
     {
-      "id": "_30",
+      "id": "_28",
       "label": "TC Galerija",
       "longitude": 20.445412,
       "latitude": 44.801245,
-      "expected_arrival_seconds": 4800,
       "stop_code": "23108"
     }
   ]

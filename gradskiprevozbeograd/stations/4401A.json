@@ -21,7 +21,7 @@
       "label": "Aminac",
       "longitude": 20.5611696184,
       "latitude": 44.5303412637,
-      "expected_arrival_seconds": 180,
+      "expected_arrival_seconds": 240,
       "stop_code": "27025"
     },
     {
@@ -29,7 +29,7 @@
       "label": "Žuto brdo",
       "longitude": 20.558504889,
       "latitude": 44.53608515,
-      "expected_arrival_seconds": 300,
+      "expected_arrival_seconds": 360,
       "stop_code": "28586"
     },
     {
@@ -37,7 +37,7 @@
       "label": "Babe - raskrsnica",
       "longitude": 20.543249,
       "latitude": 44.538196,
-      "expected_arrival_seconds": 420,
+      "expected_arrival_seconds": 540,
       "stop_code": "27001"
     },
     {
@@ -45,24 +45,24 @@
       "label": "Babe - Bazen",
       "longitude": 20.537009,
       "latitude": 44.5487,
-      "expected_arrival_seconds": 540,
+      "expected_arrival_seconds": 660,
       "stop_code": "29670"
     },
     {
       "id": "_7",
       "label": "Groblje (Parcani)",
-      "longitude": 20.5183734203,
-      "latitude": 44.5631406366,
-      "expected_arrival_seconds": 660,
+      "longitude": 20.51838,
+      "latitude": 44.56323,
+      "expected_arrival_seconds": 780,
       "stop_code": "27039"
     },
     {
       "id": "_8",
-      "label": "Parcani - Brđani - Okretnica",
-      "longitude": 20.5132852,
-      "latitude": 44.5651552,
-      "expected_arrival_seconds": 780,
-      "stop_code": "28074"
+      "label": "Parcani - Okretnica",
+      "longitude": 20.513407,
+      "latitude": 44.565087,
+      "expected_arrival_seconds": 900,
+      "stop_code": "29586"
     }
   ],
   "direction_b": []

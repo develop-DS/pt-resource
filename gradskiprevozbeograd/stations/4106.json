@@ -6,7 +6,6 @@
       "label": "Kovačevac (Čot)",
       "longitude": 20.757808,
       "latitude": 44.445663,
-      "expected_arrival_seconds": 0,
       "stop_code": "28188"
     },
     {
@@ -14,7 +13,6 @@
       "label": "Torovi",
       "longitude": 20.7544472809,
       "latitude": 44.4469142776,
-      "expected_arrival_seconds": 60,
       "stop_code": "28200"
     },
     {
@@ -22,7 +20,6 @@
       "label": "Živanovića sokak",
       "longitude": 20.7503096883,
       "latitude": 44.4472888334,
-      "expected_arrival_seconds": 120,
       "stop_code": "28191"
     },
     {
@@ -30,7 +27,6 @@
       "label": "Đermine",
       "longitude": 20.7460855976,
       "latitude": 44.4475958519,
-      "expected_arrival_seconds": 180,
       "stop_code": "28163"
     },
     {
@@ -38,7 +34,6 @@
       "label": "Kovačevac (Marići)",
       "longitude": 20.7415981,
       "latitude": 44.4543443,
-      "expected_arrival_seconds": 300,
       "stop_code": "28254"
     },
     {
@@ -46,7 +41,6 @@
       "label": "Macina - Kafana",
       "longitude": 20.740901,
       "latitude": 44.442679,
-      "expected_arrival_seconds": 360,
       "stop_code": "28331"
     },
     {
@@ -54,7 +48,6 @@
       "label": "Kovačevac - Dom",
       "longitude": 20.7402656031,
       "latitude": 44.4371421606,
-      "expected_arrival_seconds": 420,
       "stop_code": "28252"
     },
     {
@@ -62,7 +55,6 @@
       "label": "Novići",
       "longitude": 20.732065,
       "latitude": 44.43354,
-      "expected_arrival_seconds": 480,
       "stop_code": "28360"
     },
     {
@@ -70,7 +62,6 @@
       "label": "Debeljak",
       "longitude": 20.7260934454,
       "latitude": 44.4307112863,
-      "expected_arrival_seconds": 540,
       "stop_code": "28059"
     },
     {
@@ -78,23 +69,20 @@
       "label": "Bataševo",
       "longitude": 20.7078086442,
       "latitude": 44.4268723562,
-      "expected_arrival_seconds": 660,
       "stop_code": "28053"
     },
     {
       "id": "_11",
-      "label": "Crkvenac",
-      "longitude": 20.6982267528,
-      "latitude": 44.4329448644,
-      "expected_arrival_seconds": 720,
-      "stop_code": "28512"
+      "label": "Bogdana Popovića",
+      "longitude": 20.699376,
+      "latitude": 44.428823,
+      "stop_code": "28473"
     },
     {
       "id": "_12",
       "label": "Mladenovac AS",
       "longitude": 20.6927721715,
       "latitude": 44.4389660336,
-      "expected_arrival_seconds": 780,
       "stop_code": "29209"
     }
   ]

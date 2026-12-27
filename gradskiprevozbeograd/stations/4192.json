@@ -5,6 +5,7 @@
       "label": "Razvitak",
       "longitude": 20.68578,
       "latitude": 44.451725,
+      "expected_arrival_seconds": 0,
       "stop_code": "28043"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Petar Drapšin",
       "longitude": 20.6866908896,
       "latitude": 44.4481184029,
+      "expected_arrival_seconds": 60,
       "stop_code": "29591"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Vladimira Ćorovića",
       "longitude": 20.6898417,
       "latitude": 44.4451617,
+      "expected_arrival_seconds": 120,
       "stop_code": "28245"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Crkvena",
       "longitude": 20.6921517,
       "latitude": 44.4418603199,
+      "expected_arrival_seconds": 240,
       "stop_code": "28515"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Ulica Nikole Pašića",
       "longitude": 20.6935183,
       "latitude": 44.4378817,
+      "expected_arrival_seconds": 300,
       "stop_code": "28357"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Minel",
       "longitude": 20.6918665104,
       "latitude": 44.4339584102,
+      "expected_arrival_seconds": 420,
       "stop_code": "28336"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Selters",
       "longitude": 20.6877811172,
       "latitude": 44.4298843578,
+      "expected_arrival_seconds": 480,
       "stop_code": "28446"
     },
     {
@@ -54,230 +61,255 @@
       "label": "Veterinarska",
       "longitude": 20.6825876969,
       "latitude": 44.4243871425,
+      "expected_arrival_seconds": 720,
       "stop_code": "28104"
     },
     {
       "id": "_9",
       "label": "Karaula",
-      "longitude": 20.6793531815,
-      "latitude": 44.4150241632,
-      "stop_code": "28235"
+      "longitude": 20.6797504941,
+      "latitude": 44.415707682,
+      "expected_arrival_seconds": 840,
+      "stop_code": "28236"
     },
     {
       "id": "_10",
-      "label": "Međuluški put II",
-      "longitude": 20.6762752828,
-      "latitude": 44.409253186,
-      "stop_code": "28320"
+      "label": "Prodavnica",
+      "longitude": 20.6851383,
+      "latitude": 44.4121083,
+      "expected_arrival_seconds": 960,
+      "stop_code": "28403"
     },
     {
       "id": "_11",
-      "label": "Pavlovići",
-      "longitude": 20.6826471957,
-      "latitude": 44.4075747552,
-      "stop_code": "28376"
+      "label": "Škola - Međulužje",
+      "longitude": 20.688835,
+      "latitude": 44.409625,
+      "expected_arrival_seconds": 1020,
+      "stop_code": "28526"
     },
     {
       "id": "_12",
-      "label": "Međulužje - Dom",
-      "longitude": 20.6877974288,
-      "latitude": 44.4077674325,
-      "stop_code": "28318"
-    },
-    {
-      "id": "_13",
       "label": "Blažići",
       "longitude": 20.691283,
       "latitude": 44.4129943,
+      "expected_arrival_seconds": 1140,
       "stop_code": "28377"
     },
     {
-      "id": "_14",
+      "id": "_13",
       "label": "Mali prolaz",
       "longitude": 20.6892654527,
       "latitude": 44.41628866,
+      "expected_arrival_seconds": 1200,
       "stop_code": "28307"
     },
     {
-      "id": "_15",
+      "id": "_14",
       "label": "Međuluški put",
       "longitude": 20.6822033,
       "latitude": 44.41902,
+      "expected_arrival_seconds": 1320,
       "stop_code": "28324"
     },
     {
-      "id": "_16",
+      "id": "_15",
       "label": "Veterinarska",
       "longitude": 20.6830995245,
       "latitude": 44.4247830535,
+      "expected_arrival_seconds": 1440,
       "stop_code": "28106"
     },
     {
-      "id": "_17",
+      "id": "_16",
       "label": "Selters",
       "longitude": 20.688242808,
       "latitude": 44.4299531846,
+      "expected_arrival_seconds": 1560,
       "stop_code": "28447"
     },
     {
-      "id": "_18",
+      "id": "_17",
       "label": "Minel",
       "longitude": 20.6920717,
       "latitude": 44.433945,
+      "expected_arrival_seconds": 1620,
       "stop_code": "28338"
     },
     {
-      "id": "_19",
+      "id": "_18",
       "label": "Tržni centar",
       "longitude": 20.6942017,
       "latitude": 44.437515,
+      "expected_arrival_seconds": 1740,
       "stop_code": "28488"
     },
     {
-      "id": "_20",
+      "id": "_19",
       "label": "Opština",
       "longitude": 20.6941052534,
       "latitude": 44.4398030969,
+      "expected_arrival_seconds": 1800,
       "stop_code": "28368"
     },
     {
-      "id": "_21",
+      "id": "_20",
       "label": "Mladenovac (centar)",
       "longitude": 20.695695,
       "latitude": 44.4402983,
+      "expected_arrival_seconds": 1860,
       "stop_code": "28284"
     },
     {
-      "id": "_22",
+      "id": "_21",
       "label": "Obdanište",
       "longitude": 20.6998229,
       "latitude": 44.4391927,
+      "expected_arrival_seconds": 1920,
       "stop_code": "28361"
     },
     {
-      "id": "_23",
+      "id": "_22",
       "label": "Dragoslava Andrića",
       "longitude": 20.699465,
       "latitude": 44.437325,
+      "expected_arrival_seconds": 1980,
       "stop_code": "28455"
     },
     {
-      "id": "_24",
+      "id": "_23",
       "label": "Groblje",
       "longitude": 20.698885,
       "latitude": 44.4353467,
+      "expected_arrival_seconds": 2040,
       "stop_code": "28528"
     },
     {
-      "id": "_25",
+      "id": "_24",
       "label": "Crkvenac",
       "longitude": 20.6982253994,
       "latitude": 44.4324773423,
+      "expected_arrival_seconds": 2100,
       "stop_code": "28502"
     },
     {
-      "id": "_26",
+      "id": "_25",
       "label": "Bogdana Popovića",
       "longitude": 20.699023,
       "latitude": 44.429038,
+      "expected_arrival_seconds": 2160,
       "stop_code": "28472"
     },
     {
-      "id": "_27",
+      "id": "_26",
       "label": "Stočni pijac",
       "longitude": 20.701975,
       "latitude": 44.4251483,
+      "expected_arrival_seconds": 2220,
       "stop_code": "28459"
     },
     {
-      "id": "_28",
+      "id": "_27",
       "label": "Bataševo",
       "longitude": 20.7079437552,
       "latitude": 44.4268053337,
+      "expected_arrival_seconds": 2280,
       "stop_code": "28052"
     },
     {
-      "id": "_29",
+      "id": "_28",
       "label": "Okretnica gradskog",
       "longitude": 20.7123767,
       "latitude": 44.4268833,
+      "expected_arrival_seconds": 2340,
       "stop_code": "28365"
     },
     {
-      "id": "_30",
+      "id": "_29",
       "label": "Bataševo",
       "longitude": 20.7078086442,
       "latitude": 44.4268723562,
+      "expected_arrival_seconds": 2400,
       "stop_code": "28053"
     },
     {
-      "id": "_31",
+      "id": "_30",
       "label": "Stočni pijac",
       "longitude": 20.701975,
       "latitude": 44.4253867,
+      "expected_arrival_seconds": 2460,
       "stop_code": "28460"
     },
     {
-      "id": "_32",
+      "id": "_31",
       "label": "Bogdana Popovića",
       "longitude": 20.699376,
       "latitude": 44.428823,
+      "expected_arrival_seconds": 2580,
       "stop_code": "28473"
     },
     {
-      "id": "_33",
+      "id": "_32",
       "label": "Groblje",
       "longitude": 20.6987997871,
       "latitude": 44.435518728,
+      "expected_arrival_seconds": 2700,
       "stop_code": "28529"
     },
     {
-      "id": "_34",
+      "id": "_33",
       "label": "Dragoslava Andrića",
       "longitude": 20.6995333,
       "latitude": 44.4375283,
+      "expected_arrival_seconds": 2760,
       "stop_code": "28456"
     },
     {
-      "id": "_35",
+      "id": "_34",
       "label": "Obdanište",
       "longitude": 20.7000042,
       "latitude": 44.4393619,
+      "expected_arrival_seconds": 2820,
       "stop_code": "28362"
     },
     {
-      "id": "_36",
+      "id": "_35",
       "label": "Pijaca",
       "longitude": 20.6946569,
       "latitude": 44.4403761,
+      "expected_arrival_seconds": 2880,
       "stop_code": "28264"
     },
     {
-      "id": "_37",
+      "id": "_36",
       "label": "Crkvena",
       "longitude": 20.692087327,
       "latitude": 44.4418248926,
+      "expected_arrival_seconds": 2940,
       "stop_code": "28516"
     },
     {
-      "id": "_38",
+      "id": "_37",
       "label": "Vladimira Ćorovića",
       "longitude": 20.690042,
       "latitude": 44.445209,
+      "expected_arrival_seconds": 3000,
       "stop_code": "28246"
     },
     {
-      "id": "_39",
+      "id": "_38",
       "label": "Petar Drapšin",
       "longitude": 20.686711443,
       "latitude": 44.448419155,
+      "expected_arrival_seconds": 3060,
       "stop_code": "28390"
     },
     {
-      "id": "_40",
+      "id": "_39",
       "label": "Razvitak",
       "longitude": 20.6860129,
       "latitude": 44.4517825,
+      "expected_arrival_seconds": 3120,
       "stop_code": "28044"
     }
   ],

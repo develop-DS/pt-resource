@@ -95,7 +95,7 @@
       "label": "Mislođin - r",
       "longitude": 20.2250640625,
       "latitude": 44.6513275923,
-      "expected_arrival_seconds": 180,
+      "expected_arrival_seconds": 240,
       "stop_code": "29062"
     },
     {
@@ -103,7 +103,7 @@
       "label": "Barič - Kolonija",
       "longitude": 20.2476490288,
       "latitude": 44.6510582647,
-      "expected_arrival_seconds": 300,
+      "expected_arrival_seconds": 420,
       "stop_code": "28764"
     },
     {
@@ -111,7 +111,7 @@
       "label": "Barič - Rampa",
       "longitude": 20.2600094,
       "latitude": 44.6522668,
-      "expected_arrival_seconds": 420,
+      "expected_arrival_seconds": 480,
       "stop_code": "28768"
     },
     {
@@ -119,7 +119,7 @@
       "label": "Umka-centar",
       "longitude": 20.3053639767,
       "latitude": 44.6811913,
-      "expected_arrival_seconds": 600,
+      "expected_arrival_seconds": 960,
       "stop_code": "21960"
     },
     {
@@ -127,7 +127,7 @@
       "label": "Čukarica",
       "longitude": 20.415076,
       "latitude": 44.786426,
-      "expected_arrival_seconds": 1200,
+      "expected_arrival_seconds": 2340,
       "stop_code": "21653"
     },
     {
@@ -135,7 +135,7 @@
       "label": "Sajam",
       "longitude": 20.4421144469,
       "latitude": 44.7963526039,
-      "expected_arrival_seconds": 1380,
+      "expected_arrival_seconds": 2520,
       "stop_code": "20496"
     },
     {
@@ -143,7 +143,7 @@
       "label": "Kula Beograd",
       "longitude": 20.448056,
       "latitude": 44.80299,
-      "expected_arrival_seconds": 1500,
+      "expected_arrival_seconds": 2640,
       "stop_code": "23106"
     },
     {
@@ -151,7 +151,7 @@
       "label": "TC Galerija",
       "longitude": 20.445412,
       "latitude": 44.801245,
-      "expected_arrival_seconds": 1560,
+      "expected_arrival_seconds": 2700,
       "stop_code": "23108"
     }
   ]

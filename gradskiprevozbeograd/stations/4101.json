@@ -5,23 +5,20 @@
       "label": "Mladenovac AS",
       "longitude": 20.6928965449,
       "latitude": 44.4393496306,
-      "expected_arrival_seconds": 0,
       "stop_code": "29208"
     },
     {
       "id": "_2",
-      "label": "Crkvenac",
-      "longitude": 20.6982253994,
-      "latitude": 44.4324773423,
-      "expected_arrival_seconds": 180,
-      "stop_code": "28502"
+      "label": "Bogdana Popovića",
+      "longitude": 20.699023,
+      "latitude": 44.429038,
+      "stop_code": "28472"
     },
     {
       "id": "_3",
       "label": "Bataševo",
       "longitude": 20.7079437552,
       "latitude": 44.4268053337,
-      "expected_arrival_seconds": 360,
       "stop_code": "28052"
     },
     {
@@ -29,7 +26,6 @@
       "label": "Debeljak",
       "longitude": 20.7260934454,
       "latitude": 44.4307112863,
-      "expected_arrival_seconds": 480,
       "stop_code": "28059"
     },
     {
@@ -37,7 +33,6 @@
       "label": "Novići",
       "longitude": 20.7321517988,
       "latitude": 44.4334700432,
-      "expected_arrival_seconds": 660,
       "stop_code": "28359"
     },
     {
@@ -45,7 +40,6 @@
       "label": "Kovačevac - Dom",
       "longitude": 20.7402009392,
       "latitude": 44.4368273026,
-      "expected_arrival_seconds": 840,
       "stop_code": "28251"
     },
     {
@@ -53,7 +47,6 @@
       "label": "Macina - Kafana",
       "longitude": 20.7410458399,
       "latitude": 44.442605851,
-      "expected_arrival_seconds": 1020,
       "stop_code": "28315"
     },
     {
@@ -61,7 +54,6 @@
       "label": "Đermine",
       "longitude": 20.7461204663,
       "latitude": 44.4474862779,
-      "expected_arrival_seconds": 1200,
       "stop_code": "28162"
     },
     {
@@ -69,7 +61,6 @@
       "label": "Baraka",
       "longitude": 20.7629570552,
       "latitude": 44.4663130861,
-      "expected_arrival_seconds": 1320,
       "stop_code": "28049"
     },
     {
@@ -77,7 +68,6 @@
       "label": "Valjak",
       "longitude": 20.7724428074,
       "latitude": 44.4859867349,
-      "expected_arrival_seconds": 1500,
       "stop_code": "28086"
     },
     {
@@ -85,7 +75,6 @@
       "label": "Ovča",
       "longitude": 20.783781711,
       "latitude": 44.4833157682,
-      "expected_arrival_seconds": 1680,
       "stop_code": "28363"
     },
     {
@@ -93,7 +82,6 @@
       "label": "Arilje",
       "longitude": 20.7929933466,
       "latitude": 44.4820743402,
-      "expected_arrival_seconds": 1860,
       "stop_code": "28039"
     },
     {
@@ -101,7 +89,6 @@
       "label": "Velika krsna - Dom",
       "longitude": 20.8009623043,
       "latitude": 44.4778842957,
-      "expected_arrival_seconds": 2040,
       "stop_code": "28096"
     },
     {
@@ -109,7 +96,6 @@
       "label": "Velika krsna - Most",
       "longitude": 20.8085771865,
       "latitude": 44.4789220347,
-      "expected_arrival_seconds": 2160,
       "stop_code": "28100"
     },
     {
@@ -117,7 +103,6 @@
       "label": "Velika krsna - Dud",
       "longitude": 20.8125887245,
       "latitude": 44.4782274036,
-      "expected_arrival_seconds": 2340,
       "stop_code": "28098"
     },
     {
@@ -125,7 +110,6 @@
       "label": "Okretnica",
       "longitude": 20.8161014424,
       "latitude": 44.4717702758,
-      "expected_arrival_seconds": 2520,
       "stop_code": "27864"
     }
   ],
@@ -135,7 +119,6 @@
       "label": "Okretnica",
       "longitude": 20.8161014424,
       "latitude": 44.4717702758,
-      "expected_arrival_seconds": 0,
       "stop_code": "27864"
     },
     {
@@ -143,7 +126,6 @@
       "label": "Velika krsna - Dud",
       "longitude": 20.8128435344,
       "latitude": 44.4780704717,
-      "expected_arrival_seconds": 180,
       "stop_code": "28099"
     },
     {
@@ -151,7 +133,6 @@
       "label": "Velika krsna - Most",
       "longitude": 20.8088167,
       "latitude": 44.4790867,
-      "expected_arrival_seconds": 300,
       "stop_code": "28101"
     },
     {
@@ -159,7 +140,6 @@
       "label": "Velika krsna - Dom",
       "longitude": 20.80096,
       "latitude": 44.4780867,
-      "expected_arrival_seconds": 480,
       "stop_code": "28097"
     },
     {
@@ -167,7 +147,6 @@
       "label": "Arilje",
       "longitude": 20.7929483,
       "latitude": 44.4821917,
-      "expected_arrival_seconds": 660,
       "stop_code": "28040"
     },
     {
@@ -175,7 +154,6 @@
       "label": "Ovča",
       "longitude": 20.7837316908,
       "latitude": 44.4833878682,
-      "expected_arrival_seconds": 780,
       "stop_code": "28364"
     },
     {
@@ -183,7 +161,6 @@
       "label": "Valjak",
       "longitude": 20.7714976123,
       "latitude": 44.4859213084,
-      "expected_arrival_seconds": 960,
       "stop_code": "28087"
     },
     {
@@ -191,7 +168,6 @@
       "label": "Baraka",
       "longitude": 20.7627694024,
       "latitude": 44.4663072277,
-      "expected_arrival_seconds": 1140,
       "stop_code": "28050"
     },
     {
@@ -199,7 +175,6 @@
       "label": "Đermine",
       "longitude": 20.7460855976,
       "latitude": 44.4475958519,
-      "expected_arrival_seconds": 1260,
       "stop_code": "28163"
     },
     {
@@ -207,7 +182,6 @@
       "label": "Macina - Kafana",
       "longitude": 20.7409785221,
       "latitude": 44.4426905364,
-      "expected_arrival_seconds": 1440,
       "stop_code": "28316"
     },
     {
@@ -215,7 +189,6 @@
       "label": "Kovačevac - Dom",
       "longitude": 20.7402656031,
       "latitude": 44.4371421606,
-      "expected_arrival_seconds": 1620,
       "stop_code": "28252"
     },
     {
@@ -223,7 +196,6 @@
       "label": "Novići",
       "longitude": 20.732065,
       "latitude": 44.43354,
-      "expected_arrival_seconds": 1740,
       "stop_code": "28360"
     },
     {
@@ -231,7 +203,6 @@
       "label": "Debeljak",
       "longitude": 20.7260934454,
       "latitude": 44.4307112863,
-      "expected_arrival_seconds": 1920,
       "stop_code": "28059"
     },
     {
@@ -239,23 +210,20 @@
       "label": "Bataševo",
       "longitude": 20.7078086442,
       "latitude": 44.4268723562,
-      "expected_arrival_seconds": 2100,
       "stop_code": "28053"
     },
     {
       "id": "_15",
-      "label": "Crkvenac",
-      "longitude": 20.6982267528,
-      "latitude": 44.4329448644,
-      "expected_arrival_seconds": 2220,
-      "stop_code": "28512"
+      "label": "Bogdana Popovića",
+      "longitude": 20.699376,
+      "latitude": 44.428823,
+      "stop_code": "28473"
     },
     {
       "id": "_16",
       "label": "Mladenovac AS",
       "longitude": 20.6927721715,
       "latitude": 44.4389660336,
-      "expected_arrival_seconds": 2400,
       "stop_code": "29209"
     }
   ]

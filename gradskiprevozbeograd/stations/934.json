@@ -13,7 +13,7 @@
       "label": "Naselje Dudovi",
       "longitude": 20.2077243325,
       "latitude": 44.6587786123,
-      "expected_arrival_seconds": 60,
+      "expected_arrival_seconds": 120,
       "stop_code": "28873"
     },
     {
@@ -29,7 +29,7 @@
       "label": "Mislođin - r",
       "longitude": 20.2250640625,
       "latitude": 44.6513275923,
-      "expected_arrival_seconds": 240,
+      "expected_arrival_seconds": 300,
       "stop_code": "29062"
     },
     {
@@ -37,7 +37,7 @@
       "label": "Mislođin (ulaz)",
       "longitude": 20.2234661048,
       "latitude": 44.6456079169,
-      "expected_arrival_seconds": 360,
+      "expected_arrival_seconds": 480,
       "stop_code": "28685"
     },
     {
@@ -45,7 +45,7 @@
       "label": "Mislođin (vojska)",
       "longitude": 20.2189542859,
       "latitude": 44.640762215,
-      "expected_arrival_seconds": 420,
+      "expected_arrival_seconds": 540,
       "stop_code": "29055"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Mislođin - Bačevački put",
       "longitude": 20.2151419828,
       "latitude": 44.6362014113,
-      "expected_arrival_seconds": 540,
+      "expected_arrival_seconds": 600,
       "stop_code": "28773"
     },
     {
@@ -61,7 +61,7 @@
       "label": "Mislođin - Dom",
       "longitude": 20.2193337012,
       "latitude": 44.6315958984,
-      "expected_arrival_seconds": 600,
+      "expected_arrival_seconds": 660,
       "stop_code": "29057"
     },
     {
@@ -69,7 +69,7 @@
       "label": "Mislođin - Maričića potok",
       "longitude": 20.2255499945,
       "latitude": 44.6223458459,
-      "expected_arrival_seconds": 720,
+      "expected_arrival_seconds": 780,
       "stop_code": "29043"
     },
     {
@@ -77,7 +77,7 @@
       "label": "Jasenak (raskrsnica)",
       "longitude": 20.2339046589,
       "latitude": 44.6163073156,
-      "expected_arrival_seconds": 780,
+      "expected_arrival_seconds": 900,
       "stop_code": "28969"
     },
     {
@@ -85,7 +85,7 @@
       "label": "Mislođin - Jovanovac",
       "longitude": 20.2234067,
       "latitude": 44.6147083,
-      "expected_arrival_seconds": 900,
+      "expected_arrival_seconds": 960,
       "stop_code": "29060"
     },
     {
@@ -93,7 +93,7 @@
       "label": "Draževac - Groblje",
       "longitude": 20.223161589,
       "latitude": 44.603365158,
-      "expected_arrival_seconds": 960,
+      "expected_arrival_seconds": 1140,
       "stop_code": "28874"
     },
     {
@@ -101,7 +101,7 @@
       "label": "Put za Veliko polje",
       "longitude": 20.2235858601,
       "latitude": 44.5954151009,
-      "expected_arrival_seconds": 1080,
+      "expected_arrival_seconds": 1200,
       "stop_code": "28881"
     },
     {
@@ -109,7 +109,7 @@
       "label": "Draževac - Todorovići",
       "longitude": 20.2243227933,
       "latitude": 44.5862758257,
-      "expected_arrival_seconds": 1140,
+      "expected_arrival_seconds": 1320,
       "stop_code": "28886"
     },
     {
@@ -117,7 +117,7 @@
       "label": "Draževac - Dom",
       "longitude": 20.231002819,
       "latitude": 44.5748899643,
-      "expected_arrival_seconds": 1200,
+      "expected_arrival_seconds": 1440,
       "stop_code": "28877"
     },
     {
@@ -125,7 +125,7 @@
       "label": "Rankovići",
       "longitude": 20.2344971663,
       "latitude": 44.5699161937,
-      "expected_arrival_seconds": 1320,
+      "expected_arrival_seconds": 1500,
       "stop_code": "28883"
     },
     {
@@ -133,7 +133,7 @@
       "label": "Vinogradi",
       "longitude": 20.2388738675,
       "latitude": 44.5677845075,
-      "expected_arrival_seconds": 1380,
+      "expected_arrival_seconds": 1560,
       "stop_code": "28664"
     },
     {
@@ -141,7 +141,7 @@
       "label": "Draževac - Lukići",
       "longitude": 20.2427680705,
       "latitude": 44.567434725,
-      "expected_arrival_seconds": 1500,
+      "expected_arrival_seconds": 1620,
       "stop_code": "28879"
     },
     {
@@ -149,7 +149,7 @@
       "label": "Baljevac (Osredak)",
       "longitude": 20.2502689884,
       "latitude": 44.5669900464,
-      "expected_arrival_seconds": 1560,
+      "expected_arrival_seconds": 1680,
       "stop_code": "28752"
     },
     {
@@ -157,7 +157,7 @@
       "label": "Mijatovića kraj",
       "longitude": 20.257733762,
       "latitude": 44.5671895146,
-      "expected_arrival_seconds": 1680,
+      "expected_arrival_seconds": 1740,
       "stop_code": "28973"
     },
     {
@@ -165,7 +165,7 @@
       "label": "Baljevac (Dom)",
       "longitude": 20.2688917,
       "latitude": 44.5680533,
-      "expected_arrival_seconds": 1740,
+      "expected_arrival_seconds": 1800,
       "stop_code": "28747"
     },
     {
@@ -178,14 +178,22 @@
     },
     {
       "id": "_23",
-      "label": "Baljevac (Živanovići)",
-      "longitude": 20.2906288565,
-      "latitude": 44.5651220189,
+      "label": "Baljevac (Drenje)",
+      "longitude": 20.284364,
+      "latitude": 44.563483,
       "expected_arrival_seconds": 1920,
-      "stop_code": "28749"
+      "stop_code": "28605"
     },
     {
       "id": "_24",
+      "label": "Baljevac (Živanovići)",
+      "longitude": 20.2906288565,
+      "latitude": 44.5651220189,
+      "expected_arrival_seconds": 1980,
+      "stop_code": "28749"
+    },
+    {
+      "id": "_25",
       "label": "Baljevac (Božurova)",
       "longitude": 20.29568,
       "latitude": 44.566216,
@@ -193,7 +201,7 @@
       "stop_code": "28745"
     },
     {
-      "id": "_25",
+      "id": "_26",
       "label": "Baljevac (Ibarska magistrala)",
       "longitude": 20.3006777036,
       "latitude": 44.567915061,
@@ -223,11 +231,19 @@
       "label": "Baljevac (Živanovići)",
       "longitude": 20.29016,
       "latitude": 44.5650783,
-      "expected_arrival_seconds": 180,
+      "expected_arrival_seconds": 120,
       "stop_code": "28750"
     },
     {
       "id": "_4",
+      "label": "Baljevac (Drenje)",
+      "longitude": 20.284459,
+      "latitude": 44.56356,
+      "expected_arrival_seconds": 180,
+      "stop_code": "28606"
+    },
+    {
+      "id": "_5",
       "label": "Baljevac (Potok)",
       "longitude": 20.2783591344,
       "latitude": 44.5666483644,
@@ -235,167 +251,167 @@
       "stop_code": "28755"
     },
     {
-      "id": "_5",
+      "id": "_6",
       "label": "Baljevac (Dom)",
       "longitude": 20.2688043877,
       "latitude": 44.5681417519,
-      "expected_arrival_seconds": 360,
+      "expected_arrival_seconds": 300,
       "stop_code": "28748"
     },
     {
-      "id": "_6",
+      "id": "_7",
       "label": "Mijatovića kraj",
       "longitude": 20.2575026135,
       "latitude": 44.5672959331,
-      "expected_arrival_seconds": 420,
+      "expected_arrival_seconds": 360,
       "stop_code": "28976"
     },
     {
-      "id": "_7",
+      "id": "_8",
       "label": "Baljevac (Osredak)",
       "longitude": 20.2502567,
       "latitude": 44.5670383,
-      "expected_arrival_seconds": 540,
+      "expected_arrival_seconds": 420,
       "stop_code": "28753"
     },
     {
-      "id": "_8",
+      "id": "_9",
       "label": "Draževac - Lukići",
       "longitude": 20.2428685423,
       "latitude": 44.5674811902,
-      "expected_arrival_seconds": 600,
+      "expected_arrival_seconds": 480,
       "stop_code": "28880"
     },
     {
-      "id": "_9",
+      "id": "_10",
       "label": "Vinogradi",
       "longitude": 20.238759411,
       "latitude": 44.5678426686,
-      "expected_arrival_seconds": 720,
+      "expected_arrival_seconds": 540,
       "stop_code": "28665"
     },
     {
-      "id": "_10",
+      "id": "_11",
       "label": "Rankovići",
       "longitude": 20.2341948656,
       "latitude": 44.5707434384,
-      "expected_arrival_seconds": 780,
+      "expected_arrival_seconds": 600,
       "stop_code": "28884"
     },
     {
-      "id": "_11",
+      "id": "_12",
       "label": "Draževac - Dom",
       "longitude": 20.2311456031,
       "latitude": 44.575103873,
-      "expected_arrival_seconds": 900,
+      "expected_arrival_seconds": 660,
       "stop_code": "28878"
     },
     {
-      "id": "_12",
+      "id": "_13",
       "label": "Draževac - Todorovići",
       "longitude": 20.2243235423,
       "latitude": 44.5864728795,
-      "expected_arrival_seconds": 960,
+      "expected_arrival_seconds": 780,
       "stop_code": "28887"
     },
     {
-      "id": "_13",
+      "id": "_14",
       "label": "Put za Veliko polje",
       "longitude": 20.2237079098,
       "latitude": 44.5953757299,
-      "expected_arrival_seconds": 1080,
+      "expected_arrival_seconds": 840,
       "stop_code": "28882"
     },
     {
-      "id": "_14",
+      "id": "_15",
       "label": "Draževac - Groblje",
       "longitude": 20.2232325509,
       "latitude": 44.6036445484,
-      "expected_arrival_seconds": 1140,
+      "expected_arrival_seconds": 960,
       "stop_code": "28875"
     },
     {
-      "id": "_15",
+      "id": "_16",
       "label": "Mislođin - Jovanovac",
       "longitude": 20.2238120699,
       "latitude": 44.6147894031,
-      "expected_arrival_seconds": 1200,
+      "expected_arrival_seconds": 1140,
       "stop_code": "29061"
     },
     {
-      "id": "_16",
+      "id": "_17",
       "label": "Jasenak (raskrsnica)",
       "longitude": 20.2337778135,
       "latitude": 44.6161178341,
-      "expected_arrival_seconds": 1320,
+      "expected_arrival_seconds": 1200,
       "stop_code": "28970"
     },
     {
-      "id": "_17",
+      "id": "_18",
       "label": "Mislođin - Maričića potok",
       "longitude": 20.2252426877,
       "latitude": 44.622723136,
-      "expected_arrival_seconds": 1380,
+      "expected_arrival_seconds": 1320,
       "stop_code": "29044"
     },
     {
-      "id": "_18",
+      "id": "_19",
       "label": "Mislođin - Dom",
       "longitude": 20.2197913172,
       "latitude": 44.6313587641,
-      "expected_arrival_seconds": 1500,
+      "expected_arrival_seconds": 1440,
       "stop_code": "29058"
     },
     {
-      "id": "_19",
+      "id": "_20",
       "label": "Mislođin - Bačevački put",
       "longitude": 20.2150811749,
       "latitude": 44.6363477179,
-      "expected_arrival_seconds": 1560,
+      "expected_arrival_seconds": 1500,
       "stop_code": "28774"
     },
     {
-      "id": "_20",
+      "id": "_21",
       "label": "Mislođin (vojska)",
       "longitude": 20.2189028773,
       "latitude": 44.6406021389,
-      "expected_arrival_seconds": 1680,
+      "expected_arrival_seconds": 1560,
       "stop_code": "29056"
     },
     {
-      "id": "_21",
+      "id": "_22",
       "label": "Mislođin (ulaz)",
       "longitude": 20.223736,
       "latitude": 44.646005,
-      "expected_arrival_seconds": 1740,
+      "expected_arrival_seconds": 1620,
       "stop_code": "28686"
     },
     {
-      "id": "_22",
+      "id": "_23",
       "label": "Mislođin r",
       "longitude": 20.2242826675,
       "latitude": 44.651623127,
-      "expected_arrival_seconds": 1860,
+      "expected_arrival_seconds": 1800,
       "stop_code": "29064"
     },
     {
-      "id": "_23",
+      "id": "_24",
       "label": "Bazeni",
       "longitude": 20.216426589,
       "latitude": 44.6551809201,
-      "expected_arrival_seconds": 1920,
+      "expected_arrival_seconds": 1860,
       "stop_code": "28848"
     },
     {
-      "id": "_24",
+      "id": "_25",
       "label": "Naselje Dudovi",
       "longitude": 20.2087930638,
       "latitude": 44.6586813358,
-      "expected_arrival_seconds": 2040,
+      "expected_arrival_seconds": 1980,
       "stop_code": "28876"
     },
     {
-      "id": "_25",
+      "id": "_26",
       "label": "Obrenovac AS",
       "longitude": 20.1957961137,
       "latitude": 44.6552555931,

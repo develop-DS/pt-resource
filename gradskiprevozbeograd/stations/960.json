@@ -1,0 +1,310 @@
+{
+  "direction_a": [
+    {
+      "id": "_1",
+      "label": "Obrenovac AS",
+      "longitude": 20.1980820281,
+      "latitude": 44.656226339,
+      "expected_arrival_seconds": 0,
+      "stop_code": "29086"
+    },
+    {
+      "id": "_2",
+      "label": "Cara Lazara",
+      "longitude": 20.1890833,
+      "latitude": 44.6481917,
+      "expected_arrival_seconds": 120,
+      "stop_code": "29081"
+    },
+    {
+      "id": "_3",
+      "label": "Filipovića kraj",
+      "longitude": 20.184765,
+      "latitude": 44.644315,
+      "expected_arrival_seconds": 240,
+      "stop_code": "29246"
+    },
+    {
+      "id": "_4",
+      "label": "Cveja puškara",
+      "longitude": 20.1823533,
+      "latitude": 44.6361667,
+      "expected_arrival_seconds": 360,
+      "stop_code": "29250"
+    },
+    {
+      "id": "_5",
+      "label": "Zvečka - Čivija",
+      "longitude": 20.1785383,
+      "latitude": 44.6280066,
+      "expected_arrival_seconds": 480,
+      "stop_code": "29255"
+    },
+    {
+      "id": "_6",
+      "label": "Zvečka - rampa",
+      "longitude": 20.1732286534,
+      "latitude": 44.6223490272,
+      "expected_arrival_seconds": 600,
+      "stop_code": "28935"
+    },
+    {
+      "id": "_7",
+      "label": "Stubline - Magacin",
+      "longitude": 20.1625483,
+      "latitude": 44.614285,
+      "expected_arrival_seconds": 720,
+      "stop_code": "29199"
+    },
+    {
+      "id": "_8",
+      "label": "Stubline - Sremčevići",
+      "longitude": 20.148225,
+      "latitude": 44.6010833,
+      "expected_arrival_seconds": 840,
+      "stop_code": "29180"
+    },
+    {
+      "id": "_9",
+      "label": "Stubline - Jadrani",
+      "longitude": 20.1472878,
+      "latitude": 44.5919659,
+      "expected_arrival_seconds": 960,
+      "stop_code": "28946"
+    },
+    {
+      "id": "_10",
+      "label": "Stubline - Vojna ekonomija",
+      "longitude": 20.1497433,
+      "latitude": 44.5865883,
+      "expected_arrival_seconds": 1080,
+      "stop_code": "29195"
+    },
+    {
+      "id": "_11",
+      "label": "Stubline - Ekonomija",
+      "longitude": 20.1526583,
+      "latitude": 44.5791233,
+      "expected_arrival_seconds": 1140,
+      "stop_code": "29197"
+    },
+    {
+      "id": "_12",
+      "label": "Stubline - Centar",
+      "longitude": 20.1509902,
+      "latitude": 44.57186,
+      "expected_arrival_seconds": 1260,
+      "stop_code": "29204"
+    },
+    {
+      "id": "_13",
+      "label": "Stubline - Radio stanica",
+      "longitude": 20.1478067,
+      "latitude": 44.5623033,
+      "expected_arrival_seconds": 1380,
+      "stop_code": "29202"
+    },
+    {
+      "id": "_14",
+      "label": "Piroman - Keserovići",
+      "longitude": 20.1451617,
+      "latitude": 44.553075,
+      "expected_arrival_seconds": 1500,
+      "stop_code": "28984"
+    },
+    {
+      "id": "_15",
+      "label": "Piroman (Tomići - Stevanovići)",
+      "longitude": 20.1568333,
+      "latitude": 44.549485,
+      "expected_arrival_seconds": 1620,
+      "stop_code": "29118"
+    },
+    {
+      "id": "_16",
+      "label": "Piroman - Pavlovići",
+      "longitude": 20.1630517,
+      "latitude": 44.5450833,
+      "expected_arrival_seconds": 1740,
+      "stop_code": "29117"
+    },
+    {
+      "id": "_17",
+      "label": "Piroman - Erakovići",
+      "longitude": 20.1586117,
+      "latitude": 44.5415633,
+      "expected_arrival_seconds": 1860,
+      "stop_code": "29115"
+    },
+    {
+      "id": "_18",
+      "label": "Piroman - Nikolići",
+      "longitude": 20.149865,
+      "latitude": 44.5423017,
+      "expected_arrival_seconds": 1980,
+      "stop_code": "29116"
+    },
+    {
+      "id": "_19",
+      "label": "Piroman - centar",
+      "longitude": 20.1386839597,
+      "latitude": 44.5486541842,
+      "expected_arrival_seconds": 2100,
+      "stop_code": "29114"
+    }
+  ],
+  "direction_b": [
+    {
+      "id": "_1",
+      "label": "Piroman - centar",
+      "longitude": 20.1386839597,
+      "latitude": 44.5486541842,
+      "expected_arrival_seconds": 0,
+      "stop_code": "29114"
+    },
+    {
+      "id": "_2",
+      "label": "Piroman - Keserovići",
+      "longitude": 20.14607,
+      "latitude": 44.553665,
+      "expected_arrival_seconds": 120,
+      "stop_code": "28985"
+    },
+    {
+      "id": "_3",
+      "label": "Stubline - Radio stanica",
+      "longitude": 20.1480066,
+      "latitude": 44.5629166,
+      "expected_arrival_seconds": 240,
+      "stop_code": "29203"
+    },
+    {
+      "id": "_4",
+      "label": "Stubline (Izlaz)",
+      "longitude": 20.1508583,
+      "latitude": 44.5717313,
+      "expected_arrival_seconds": 360,
+      "stop_code": "29207"
+    },
+    {
+      "id": "_5",
+      "label": "Stubline - Đođino brdo",
+      "longitude": 20.1387683,
+      "latitude": 44.57323,
+      "expected_arrival_seconds": 480,
+      "stop_code": "28915"
+    },
+    {
+      "id": "_6",
+      "label": "Stubline - Simeunovići",
+      "longitude": 20.1320683,
+      "latitude": 44.5737417,
+      "expected_arrival_seconds": 600,
+      "stop_code": "29165"
+    },
+    {
+      "id": "_7",
+      "label": "Stubline - Grčići",
+      "longitude": 20.1321533,
+      "latitude": 44.5812117,
+      "expected_arrival_seconds": 720,
+      "stop_code": "28864"
+    },
+    {
+      "id": "_8",
+      "label": "Stubline – Lazarevići",
+      "longitude": 20.132029,
+      "latitude": 44.588913,
+      "expected_arrival_seconds": 840,
+      "stop_code": "28519"
+    },
+    {
+      "id": "_9",
+      "label": "Stubline - Lazići",
+      "longitude": 20.137925,
+      "latitude": 44.5901483,
+      "expected_arrival_seconds": 960,
+      "stop_code": "29018"
+    },
+    {
+      "id": "_10",
+      "label": "Jadrani",
+      "longitude": 20.1446893,
+      "latitude": 44.5931466,
+      "expected_arrival_seconds": 1080,
+      "stop_code": "28486"
+    },
+    {
+      "id": "_11",
+      "label": "Stubline - Sremčevići",
+      "longitude": 20.1487433,
+      "latitude": 44.60189,
+      "expected_arrival_seconds": 1140,
+      "stop_code": "29181"
+    },
+    {
+      "id": "_12",
+      "label": "Stubline - Magacin",
+      "longitude": 20.1616329245,
+      "latitude": 44.6136075237,
+      "expected_arrival_seconds": 1260,
+      "stop_code": "29201"
+    },
+    {
+      "id": "_13",
+      "label": "Zvečka - rampa",
+      "longitude": 20.1743476822,
+      "latitude": 44.6232008912,
+      "expected_arrival_seconds": 1380,
+      "stop_code": "28936"
+    },
+    {
+      "id": "_14",
+      "label": "Zvečka - Čivija",
+      "longitude": 20.1791574288,
+      "latitude": 44.6286744823,
+      "expected_arrival_seconds": 1500,
+      "stop_code": "29256"
+    },
+    {
+      "id": "_15",
+      "label": "Cveja puškara",
+      "longitude": 20.182227587,
+      "latitude": 44.635314001,
+      "expected_arrival_seconds": 1620,
+      "stop_code": "29251"
+    },
+    {
+      "id": "_16",
+      "label": "Filipovića kraj",
+      "longitude": 20.1860181632,
+      "latitude": 44.6451497335,
+      "expected_arrival_seconds": 1740,
+      "stop_code": "29247"
+    },
+    {
+      "id": "_17",
+      "label": "Cara Lazara",
+      "longitude": 20.1891742509,
+      "latitude": 44.6480795527,
+      "expected_arrival_seconds": 1860,
+      "stop_code": "29082"
+    },
+    {
+      "id": "_18",
+      "label": "Stočna pijaca",
+      "longitude": 20.1913741875,
+      "latitude": 44.649685718,
+      "expected_arrival_seconds": 1980,
+      "stop_code": "29193"
+    },
+    {
+      "id": "_19",
+      "label": "Obrenovac AS",
+      "longitude": 20.1957961137,
+      "latitude": 44.6552555931,
+      "expected_arrival_seconds": 2100,
+      "stop_code": "29087"
+    }
+  ]
+}

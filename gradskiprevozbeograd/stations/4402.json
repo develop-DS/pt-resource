@@ -123,289 +123,297 @@
     {
       "id": "_16",
       "label": "Groblje (Parcani)",
-      "longitude": 20.5183734203,
-      "latitude": 44.5631406366,
+      "longitude": 20.51838,
+      "latitude": 44.56323,
       "expected_arrival_seconds": 1560,
       "stop_code": "27039"
     },
     {
       "id": "_17",
-      "label": "Parcani - Brđani - Okretnica",
-      "longitude": 20.5132852,
-      "latitude": 44.5651552,
+      "label": "Parcani - Okretnica",
+      "longitude": 20.513407,
+      "latitude": 44.565087,
       "expected_arrival_seconds": 1620,
-      "stop_code": "28074"
+      "stop_code": "29586"
     },
     {
       "id": "_18",
-      "label": "Groblje (Parcani)",
-      "longitude": 20.5184478688,
-      "latitude": 44.56319263,
+      "label": "Parcani - Okretnica",
+      "longitude": 20.513369,
+      "latitude": 44.565059,
       "expected_arrival_seconds": 1740,
-      "stop_code": "27040"
+      "stop_code": "29587"
     },
     {
       "id": "_19",
-      "label": "Parcani (Braće Jovanović)",
-      "longitude": 20.5208123031,
-      "latitude": 44.5650742022,
+      "label": "Groblje (Parcani)",
+      "longitude": 20.518448,
+      "latitude": 44.563078,
       "expected_arrival_seconds": 1860,
-      "stop_code": "27155"
+      "stop_code": "27040"
     },
     {
       "id": "_20",
-      "label": "Parcani - Dom",
-      "longitude": 20.5263161399,
-      "latitude": 44.5676234076,
+      "label": "Parcani (Braće Jovanović)",
+      "longitude": 20.5208123031,
+      "latitude": 44.5650742022,
       "expected_arrival_seconds": 1920,
-      "stop_code": "27160"
+      "stop_code": "27155"
     },
     {
       "id": "_21",
-      "label": "Parcani - Raskrsnica",
-      "longitude": 20.5329276528,
-      "latitude": 44.5692990892,
+      "label": "Parcani - Dom",
+      "longitude": 20.5263161399,
+      "latitude": 44.5676234076,
       "expected_arrival_seconds": 2040,
-      "stop_code": "27168"
+      "stop_code": "27160"
     },
     {
       "id": "_22",
-      "label": "Parcani - Most",
-      "longitude": 20.5418762767,
-      "latitude": 44.572799515,
+      "label": "Parcani - Raskrsnica",
+      "longitude": 20.5329276528,
+      "latitude": 44.5692990892,
       "expected_arrival_seconds": 2160,
-      "stop_code": "27164"
+      "stop_code": "27168"
     },
     {
       "id": "_23",
-      "label": "Ralja - Centar",
-      "longitude": 20.557933289,
-      "latitude": 44.5736998487,
-      "expected_arrival_seconds": 2220,
-      "stop_code": "29622"
+      "label": "Parcani - Most",
+      "longitude": 20.5418762767,
+      "latitude": 44.572799515,
+      "expected_arrival_seconds": 2280,
+      "stop_code": "27164"
     },
     {
       "id": "_24",
-      "label": "Ralja - Železnička stanica.",
-      "longitude": 20.560107,
-      "latitude": 44.567489,
+      "label": "Ralja - Centar",
+      "longitude": 20.557933289,
+      "latitude": 44.5736998487,
       "expected_arrival_seconds": 2340,
-      "stop_code": "27183"
+      "stop_code": "29622"
     },
     {
       "id": "_25",
-      "label": "Ralja (Vojvođanska)",
-      "longitude": 20.557539,
-      "latitude": 44.5644365,
+      "label": "Ralja - Železnička stanica.",
+      "longitude": 20.560107,
+      "latitude": 44.567489,
       "expected_arrival_seconds": 2460,
-      "stop_code": "27174"
+      "stop_code": "27183"
     },
     {
       "id": "_26",
-      "label": "Babe - Duboko",
-      "longitude": 20.543887,
-      "latitude": 44.557692,
+      "label": "Ralja (Vojvođanska)",
+      "longitude": 20.557539,
+      "latitude": 44.5644365,
       "expected_arrival_seconds": 2580,
-      "stop_code": "27004"
+      "stop_code": "27174"
     },
     {
       "id": "_27",
-      "label": "Babe - Bazen",
-      "longitude": 20.5373340436,
-      "latitude": 44.5497388229,
+      "label": "Babe - Duboko",
+      "longitude": 20.543887,
+      "latitude": 44.557692,
       "expected_arrival_seconds": 2640,
-      "stop_code": "29673"
+      "stop_code": "27004"
     },
     {
       "id": "_28",
-      "label": "Babe - Raskrsnica",
-      "longitude": 20.5427283,
-      "latitude": 44.5366683,
+      "label": "Babe - Bazen",
+      "longitude": 20.5373340436,
+      "latitude": 44.5497388229,
       "expected_arrival_seconds": 2760,
-      "stop_code": "27008"
+      "stop_code": "29673"
     },
     {
       "id": "_29",
-      "label": "Babe (groblje)",
-      "longitude": 20.5376724516,
-      "latitude": 44.5357302694,
+      "label": "Babe - Raskrsnica",
+      "longitude": 20.5427283,
+      "latitude": 44.5366683,
       "expected_arrival_seconds": 2880,
-      "stop_code": "27032"
+      "stop_code": "27008"
     },
     {
       "id": "_30",
-      "label": "Babe - Selo",
-      "longitude": 20.5268107447,
-      "latitude": 44.5296635224,
+      "label": "Babe (groblje)",
+      "longitude": 20.5376724516,
+      "latitude": 44.5357302694,
       "expected_arrival_seconds": 2940,
-      "stop_code": "27006"
+      "stop_code": "27032"
     },
     {
       "id": "_31",
-      "label": "Babe (groblje)",
-      "longitude": 20.537954,
-      "latitude": 44.535757,
+      "label": "Babe - Selo",
+      "longitude": 20.5268107447,
+      "latitude": 44.5296635224,
       "expected_arrival_seconds": 3060,
-      "stop_code": "27033"
+      "stop_code": "27006"
     },
     {
       "id": "_32",
-      "label": "Babe - Raskrsnica",
-      "longitude": 20.54293,
-      "latitude": 44.536385,
+      "label": "Babe (groblje)",
+      "longitude": 20.537954,
+      "latitude": 44.535757,
       "expected_arrival_seconds": 3180,
-      "stop_code": "27011"
+      "stop_code": "27033"
     },
     {
       "id": "_33",
-      "label": "Babe - Novičići",
-      "longitude": 20.5380398926,
-      "latitude": 44.5234865345,
-      "expected_arrival_seconds": 3240,
-      "stop_code": "27145"
+      "label": "Babe - Raskrsnica",
+      "longitude": 20.54293,
+      "latitude": 44.536385,
+      "expected_arrival_seconds": 3300,
+      "stop_code": "27011"
     },
     {
       "id": "_34",
-      "label": "Morak",
-      "longitude": 20.5283001221,
-      "latitude": 44.5211194017,
+      "label": "Babe - Novičići",
+      "longitude": 20.5380398926,
+      "latitude": 44.5234865345,
       "expected_arrival_seconds": 3360,
-      "stop_code": "27114"
+      "stop_code": "27145"
     },
     {
       "id": "_35",
-      "label": "Moračka kapija",
-      "longitude": 20.5141211135,
-      "latitude": 44.5208532481,
+      "label": "Morak",
+      "longitude": 20.5283001221,
+      "latitude": 44.5211194017,
       "expected_arrival_seconds": 3480,
-      "stop_code": "27116"
+      "stop_code": "27114"
     },
     {
       "id": "_36",
-      "label": "Stojnik R - Staro selo",
-      "longitude": 20.507589,
-      "latitude": 44.520171,
+      "label": "Moračka kapija",
+      "longitude": 20.5141211135,
+      "latitude": 44.5208532481,
       "expected_arrival_seconds": 3600,
-      "stop_code": "29683"
+      "stop_code": "27116"
     },
     {
       "id": "_37",
-      "label": "Staro selo (Uroševići)",
-      "longitude": 20.505279,
-      "latitude": 44.515249,
+      "label": "Stojnik R - Staro selo",
+      "longitude": 20.507589,
+      "latitude": 44.520171,
       "expected_arrival_seconds": 3660,
-      "stop_code": "28703"
+      "stop_code": "29683"
     },
     {
       "id": "_38",
-      "label": "Staro selo - Mlekara",
-      "longitude": 20.4966417,
-      "latitude": 44.5078883,
+      "label": "Staro selo (Uroševići)",
+      "longitude": 20.505279,
+      "latitude": 44.515249,
       "expected_arrival_seconds": 3780,
-      "stop_code": "27091"
+      "stop_code": "28703"
     },
     {
       "id": "_39",
-      "label": "Staro selo - trafo",
-      "longitude": 20.492795,
-      "latitude": 44.504734,
+      "label": "Staro selo - Mlekara",
+      "longitude": 20.4966417,
+      "latitude": 44.5078883,
       "expected_arrival_seconds": 3900,
-      "stop_code": "28705"
+      "stop_code": "27091"
     },
     {
       "id": "_40",
-      "label": "Stojnik - Staro selo",
-      "longitude": 20.4919863492,
-      "latitude": 44.5001988887,
-      "expected_arrival_seconds": 3960,
-      "stop_code": "28715"
+      "label": "Staro selo - trafo",
+      "longitude": 20.492795,
+      "latitude": 44.504734,
+      "expected_arrival_seconds": 4020,
+      "stop_code": "28705"
     },
     {
       "id": "_41",
-      "label": "Stevanovića kraj",
-      "longitude": 20.498060111,
-      "latitude": 44.4944688612,
+      "label": "Stojnik - Staro selo",
+      "longitude": 20.4919863492,
+      "latitude": 44.5001988887,
       "expected_arrival_seconds": 4080,
-      "stop_code": "28710"
+      "stop_code": "28715"
     },
     {
       "id": "_42",
-      "label": "Dučina spomenik - Okretnica",
-      "longitude": 20.5084186239,
-      "latitude": 44.4927016101,
+      "label": "Stevanovića kraj",
+      "longitude": 20.498060111,
+      "latitude": 44.4944688612,
       "expected_arrival_seconds": 4200,
-      "stop_code": "27176"
+      "stop_code": "28710"
     },
     {
       "id": "_43",
-      "label": "Stevanovića kraj",
-      "longitude": 20.4981265742,
-      "latitude": 44.4945525796,
-      "expected_arrival_seconds": 4260,
-      "stop_code": "28711"
+      "label": "Dučina spomenik - Okretnica",
+      "longitude": 20.5084186239,
+      "latitude": 44.4927016101,
+      "expected_arrival_seconds": 4320,
+      "stop_code": "27176"
     },
     {
       "id": "_44",
-      "label": "Stojnik - Staro selo",
-      "longitude": 20.4919914561,
-      "latitude": 44.5002859798,
+      "label": "Stevanovića kraj",
+      "longitude": 20.4981265742,
+      "latitude": 44.4945525796,
       "expected_arrival_seconds": 4380,
-      "stop_code": "28716"
+      "stop_code": "28711"
     },
     {
       "id": "_45",
-      "label": "Staro selo - trafo",
-      "longitude": 20.493001,
-      "latitude": 44.504909,
+      "label": "Stojnik - Staro selo",
+      "longitude": 20.4919914561,
+      "latitude": 44.5002859798,
       "expected_arrival_seconds": 4500,
-      "stop_code": "28706"
+      "stop_code": "28716"
     },
     {
       "id": "_46",
-      "label": "Staro selo - Mlekara",
-      "longitude": 20.4966803589,
-      "latitude": 44.5078166587,
+      "label": "Staro selo - trafo",
+      "longitude": 20.493001,
+      "latitude": 44.504909,
       "expected_arrival_seconds": 4620,
-      "stop_code": "27092"
+      "stop_code": "28706"
     },
     {
       "id": "_47",
-      "label": "Staro selo (Uroševići)",
-      "longitude": 20.5055102859,
-      "latitude": 44.5156255189,
+      "label": "Staro selo - Mlekara",
+      "longitude": 20.4966803589,
+      "latitude": 44.5078166587,
       "expected_arrival_seconds": 4680,
-      "stop_code": "28704"
+      "stop_code": "27092"
     },
     {
       "id": "_48",
-      "label": "Stojnik R - Staro selo",
-      "longitude": 20.5073086453,
-      "latitude": 44.520407234,
+      "label": "Staro selo (Uroševići)",
+      "longitude": 20.5055102859,
+      "latitude": 44.5156255189,
       "expected_arrival_seconds": 4800,
-      "stop_code": "29684"
+      "stop_code": "28704"
     },
     {
       "id": "_49",
-      "label": "Stojnik - Jaruga",
-      "longitude": 20.5008823619,
-      "latitude": 44.5213632122,
+      "label": "Stojnik R - Staro selo",
+      "longitude": 20.5073086453,
+      "latitude": 44.520407234,
       "expected_arrival_seconds": 4920,
-      "stop_code": "28712"
+      "stop_code": "29684"
     },
     {
       "id": "_50",
-      "label": "Stojnik (Hajdukovački put)",
-      "longitude": 20.4967918368,
-      "latitude": 44.5172295626,
-      "expected_arrival_seconds": 4980,
-      "stop_code": "28708"
+      "label": "Stojnik - Jaruga",
+      "longitude": 20.5008823619,
+      "latitude": 44.5213632122,
+      "expected_arrival_seconds": 5040,
+      "stop_code": "28712"
     },
     {
       "id": "_51",
+      "label": "Stojnik (Hajdukovački put)",
+      "longitude": 20.4967918368,
+      "latitude": 44.5172295626,
+      "expected_arrival_seconds": 5100,
+      "stop_code": "28708"
+    },
+    {
+      "id": "_52",
       "label": "Stojnik - Okretnica",
       "longitude": 20.493032784,
       "latitude": 44.5155612331,
-      "expected_arrival_seconds": 5100,
+      "expected_arrival_seconds": 5220,
       "stop_code": "28714"
     }
   ],

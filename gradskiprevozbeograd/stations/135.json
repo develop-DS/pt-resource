@@ -21,7 +21,7 @@
       "label": "Lazarevac - Rampa",
       "longitude": 20.254381565,
       "latitude": 44.386220208,
-      "expected_arrival_seconds": 240,
+      "expected_arrival_seconds": 180,
       "stop_code": "27465"
     },
     {
@@ -29,7 +29,7 @@
       "label": "Šopić - Dom",
       "longitude": 20.2523124196,
       "latitude": 44.391760709,
-      "expected_arrival_seconds": 360,
+      "expected_arrival_seconds": 240,
       "stop_code": "27622"
     },
     {
@@ -37,7 +37,7 @@
       "label": "Šopić - Krivaja",
       "longitude": 20.2580818507,
       "latitude": 44.4031772219,
-      "expected_arrival_seconds": 540,
+      "expected_arrival_seconds": 480,
       "stop_code": "27624"
     },
     {
@@ -61,7 +61,7 @@
       "label": "Vreoci - Zavod",
       "longitude": 20.2792848541,
       "latitude": 44.4287325129,
-      "expected_arrival_seconds": 900,
+      "expected_arrival_seconds": 960,
       "stop_code": "27422"
     },
     {
@@ -85,7 +85,7 @@
       "label": "Vreoci - Stara toplana",
       "longitude": 20.2816602332,
       "latitude": 44.4485882995,
-      "expected_arrival_seconds": 1260,
+      "expected_arrival_seconds": 1200,
       "stop_code": "27375"
     },
     {
@@ -93,7 +93,7 @@
       "label": "Vreoci - Vaga",
       "longitude": 20.2827408157,
       "latitude": 44.4536148889,
-      "expected_arrival_seconds": 1440,
+      "expected_arrival_seconds": 1260,
       "stop_code": "29754"
     },
     {
@@ -101,7 +101,7 @@
       "label": "Veliki crljeni - Dom",
       "longitude": 20.2841670497,
       "latitude": 44.4673020134,
-      "expected_arrival_seconds": 1560,
+      "expected_arrival_seconds": 1500,
       "stop_code": "27353"
     },
     {
@@ -133,7 +133,7 @@
       "label": "Sokolovo - Jag. kuća",
       "longitude": 20.3311017,
       "latitude": 44.484845,
-      "expected_arrival_seconds": 2040,
+      "expected_arrival_seconds": 2220,
       "stop_code": "27572"
     },
     {
@@ -141,7 +141,7 @@
       "label": "Sokolovo",
       "longitude": 20.3369954663,
       "latitude": 44.4859333,
-      "expected_arrival_seconds": 2160,
+      "expected_arrival_seconds": 2280,
       "stop_code": "27574"
     },
     {
@@ -149,7 +149,7 @@
       "label": "Arnajevo - N. kuća",
       "longitude": 20.3452906178,
       "latitude": 44.4914763322,
-      "expected_arrival_seconds": 2340,
+      "expected_arrival_seconds": 2400,
       "stop_code": "27281"
     },
     {
@@ -165,11 +165,19 @@
       "label": "Arnajevo - Mlekara",
       "longitude": 20.3576818073,
       "latitude": 44.4935349069,
-      "expected_arrival_seconds": 2580,
+      "expected_arrival_seconds": 2520,
       "stop_code": "29756"
     },
     {
       "id": "_22",
+      "label": "Arnajevo - Božidara Anđelkovića",
+      "longitude": 20.363543,
+      "latitude": 44.490828,
+      "expected_arrival_seconds": 2640,
+      "stop_code": "27628"
+    },
+    {
+      "id": "_23",
       "label": "Arnajevo - Škola",
       "longitude": 20.3702662043,
       "latitude": 44.4895706119,
@@ -188,22 +196,30 @@
     },
     {
       "id": "_2",
-      "label": "Arnajevo - Mlekara",
-      "longitude": 20.357552662,
-      "latitude": 44.4936214832,
-      "expected_arrival_seconds": 120,
-      "stop_code": "27626"
+      "label": "Arnajevo - Božidara Anđelkovića",
+      "longitude": 20.363596,
+      "latitude": 44.49093,
+      "expected_arrival_seconds": 60,
+      "stop_code": "27627"
     },
     {
       "id": "_3",
-      "label": "Arnajevo - okretnica",
-      "longitude": 20.3491745187,
-      "latitude": 44.4926846876,
-      "expected_arrival_seconds": 240,
-      "stop_code": "27284"
+      "label": "Arnajevo - Mlekara",
+      "longitude": 20.357552662,
+      "latitude": 44.4936214832,
+      "expected_arrival_seconds": 180,
+      "stop_code": "27626"
     },
     {
       "id": "_4",
+      "label": "Arnajevo - okretnica",
+      "longitude": 20.3491745187,
+      "latitude": 44.4926846876,
+      "expected_arrival_seconds": 300,
+      "stop_code": "27284"
+    },
+    {
+      "id": "_5",
       "label": "Arnajevo - N. kuća",
       "longitude": 20.3450713503,
       "latitude": 44.4915255267,
@@ -211,23 +227,23 @@
       "stop_code": "27282"
     },
     {
-      "id": "_5",
+      "id": "_6",
       "label": "Sokolovo",
       "longitude": 20.3368687902,
       "latitude": 44.4859631813,
-      "expected_arrival_seconds": 540,
+      "expected_arrival_seconds": 420,
       "stop_code": "27575"
     },
     {
-      "id": "_6",
+      "id": "_7",
       "label": "Sokolovo - Jag. kuća",
       "longitude": 20.3313795245,
       "latitude": 44.4849886173,
-      "expected_arrival_seconds": 660,
+      "expected_arrival_seconds": 480,
       "stop_code": "27573"
     },
     {
-      "id": "_7",
+      "id": "_8",
       "label": "Sokolovački put",
       "longitude": 20.3094815606,
       "latitude": 44.4727812599,
@@ -235,7 +251,7 @@
       "stop_code": "27571"
     },
     {
-      "id": "_8",
+      "id": "_9",
       "label": "Veliki Crljeni - Mar. kuća",
       "longitude": 20.302722819,
       "latitude": 44.47607,
@@ -243,7 +259,7 @@
       "stop_code": "27513"
     },
     {
-      "id": "_9",
+      "id": "_10",
       "label": "Veliki crljeni - Vaga",
       "longitude": 20.2904374491,
       "latitude": 44.4777276569,
@@ -251,31 +267,31 @@
       "stop_code": "27352"
     },
     {
-      "id": "_10",
+      "id": "_11",
       "label": "Veliki crljeni - Dom",
       "longitude": 20.2840488104,
       "latitude": 44.4673963694,
-      "expected_arrival_seconds": 1140,
+      "expected_arrival_seconds": 1200,
       "stop_code": "27354"
     },
     {
-      "id": "_11",
+      "id": "_12",
       "label": "Vreoci - Vaga",
       "longitude": 20.2824132276,
       "latitude": 44.4528881768,
-      "expected_arrival_seconds": 1260,
+      "expected_arrival_seconds": 1440,
       "stop_code": "29755"
     },
     {
-      "id": "_12",
+      "id": "_13",
       "label": "Vreoci - Stara toplana",
       "longitude": 20.2815353699,
       "latitude": 44.4483640443,
-      "expected_arrival_seconds": 1440,
+      "expected_arrival_seconds": 1500,
       "stop_code": "27376"
     },
     {
-      "id": "_13",
+      "id": "_14",
       "label": "Vreoci - Dom",
       "longitude": 20.2823367258,
       "latitude": 44.4434397851,
@@ -283,7 +299,7 @@
       "stop_code": "27374"
     },
     {
-      "id": "_14",
+      "id": "_15",
       "label": "Vreoci - Sušara",
       "longitude": 20.2796255601,
       "latitude": 44.4341790673,
@@ -291,7 +307,7 @@
       "stop_code": "27380"
     },
     {
-      "id": "_15",
+      "id": "_16",
       "label": "Vreoci - Zavod",
       "longitude": 20.2790811748,
       "latitude": 44.4286475662,
@@ -299,7 +315,7 @@
       "stop_code": "27423"
     },
     {
-      "id": "_16",
+      "id": "_17",
       "label": "Peštan",
       "longitude": 20.2771203938,
       "latitude": 44.4204614892,
@@ -307,7 +323,7 @@
       "stop_code": "27545"
     },
     {
-      "id": "_17",
+      "id": "_18",
       "label": "Staklenik",
       "longitude": 20.2715513503,
       "latitude": 44.4133868287,
@@ -315,39 +331,39 @@
       "stop_code": "27579"
     },
     {
-      "id": "_18",
+      "id": "_19",
       "label": "Šopić - Krivaja",
       "longitude": 20.2565871435,
       "latitude": 44.4020199963,
-      "expected_arrival_seconds": 2160,
+      "expected_arrival_seconds": 2280,
       "stop_code": "27625"
     },
     {
-      "id": "_19",
+      "id": "_20",
       "label": "Šopić - Dom",
       "longitude": 20.252092538,
       "latitude": 44.3923601276,
-      "expected_arrival_seconds": 2340,
+      "expected_arrival_seconds": 2460,
       "stop_code": "27623"
     },
     {
-      "id": "_20",
+      "id": "_21",
       "label": "Lazarevac - Rampa",
       "longitude": 20.253844408,
       "latitude": 44.3866537072,
-      "expected_arrival_seconds": 2460,
+      "expected_arrival_seconds": 2520,
       "stop_code": "27466"
     },
     {
-      "id": "_21",
+      "id": "_22",
       "label": "Lazarevac (centar)",
       "longitude": 20.2594535951,
       "latitude": 44.3803917215,
-      "expected_arrival_seconds": 2580,
+      "expected_arrival_seconds": 2640,
       "stop_code": "27452"
     },
     {
-      "id": "_22",
+      "id": "_23",
       "label": "Lazarevac AS",
       "longitude": 20.2645948393,
       "latitude": 44.3790981385,

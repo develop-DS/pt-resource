@@ -183,7 +183,7 @@
       "label": "Radisava Ignjatovića",
       "longitude": 20.552268311,
       "latitude": 44.7567161359,
-      "expected_arrival_seconds": 360,
+      "expected_arrival_seconds": 300,
       "stop_code": "21590"
     },
     {
@@ -191,7 +191,7 @@
       "label": "Željka Milivojevića",
       "longitude": 20.5511941282,
       "latitude": 44.7593123423,
-      "expected_arrival_seconds": 480,
+      "expected_arrival_seconds": 420,
       "stop_code": "21588"
     },
     {
@@ -223,7 +223,7 @@
       "label": "Put za Kaluđericu",
       "longitude": 20.560477,
       "latitude": 44.767904,
-      "expected_arrival_seconds": 900,
+      "expected_arrival_seconds": 840,
       "stop_code": "21439"
     },
     {
@@ -231,7 +231,7 @@
       "label": "Ilije Guteše",
       "longitude": 20.5574634693,
       "latitude": 44.7707890315,
-      "expected_arrival_seconds": 1020,
+      "expected_arrival_seconds": 960,
       "stop_code": "23194"
     },
     {
@@ -239,7 +239,7 @@
       "label": "Novo naselje",
       "longitude": 20.553302,
       "latitude": 44.773062,
-      "expected_arrival_seconds": 1140,
+      "expected_arrival_seconds": 1080,
       "stop_code": "21437"
     },
     {
@@ -247,7 +247,7 @@
       "label": "Nine Kirsanove",
       "longitude": 20.548135,
       "latitude": 44.776373,
-      "expected_arrival_seconds": 1260,
+      "expected_arrival_seconds": 1200,
       "stop_code": "21435"
     },
     {
@@ -255,7 +255,7 @@
       "label": "Pirandelova",
       "longitude": 20.53924,
       "latitude": 44.776841,
-      "expected_arrival_seconds": 1380,
+      "expected_arrival_seconds": 1260,
       "stop_code": "21580"
     },
     {
@@ -263,7 +263,7 @@
       "label": "OŠ Dragojlo Dudić",
       "longitude": 20.533443,
       "latitude": 44.776263,
-      "expected_arrival_seconds": 1500,
+      "expected_arrival_seconds": 1380,
       "stop_code": "21433"
     },
     {
@@ -271,7 +271,7 @@
       "label": "Mirijevska",
       "longitude": 20.528981,
       "latitude": 44.778206,
-      "expected_arrival_seconds": 1560,
+      "expected_arrival_seconds": 1500,
       "stop_code": "21431"
     },
     {
@@ -279,7 +279,7 @@
       "label": "Bajdina",
       "longitude": 20.5234715337,
       "latitude": 44.7811524631,
-      "expected_arrival_seconds": 1680,
+      "expected_arrival_seconds": 1620,
       "stop_code": "21429"
     },
     {
@@ -287,7 +287,7 @@
       "label": "Prvomajska",
       "longitude": 20.520689,
       "latitude": 44.78401,
-      "expected_arrival_seconds": 1800,
+      "expected_arrival_seconds": 1740,
       "stop_code": "21565"
     },
     {
@@ -295,11 +295,19 @@
       "label": "Koste Trifkovića",
       "longitude": 20.515827,
       "latitude": 44.789333,
-      "expected_arrival_seconds": 1920,
+      "expected_arrival_seconds": 1800,
       "stop_code": "20105"
     },
     {
       "id": "_19",
+      "label": "dr Velizara Kosanovića",
+      "longitude": 20.510842,
+      "latitude": 44.791955,
+      "expected_arrival_seconds": 1920,
+      "stop_code": "20101"
+    },
+    {
+      "id": "_20",
       "label": "Zvezdara (pijaca)",
       "longitude": 20.504438,
       "latitude": 44.793897,

@@ -2,16 +2,18 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Dorćol (Dunavska) 1",
-      "longitude": 20.462332,
-      "latitude": 44.827437,
-      "stop_code": "24178"
+      "label": "Dorćol (Dunavska)",
+      "longitude": 20.461457,
+      "latitude": 44.828079,
+      "expected_arrival_seconds": 0,
+      "stop_code": "22110"
     },
     {
       "id": "_2",
       "label": "Despota Đurđa",
       "longitude": 20.461719,
       "latitude": 44.826115,
+      "expected_arrival_seconds": 180,
       "stop_code": "22112"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Kralja Petra",
       "longitude": 20.46043,
       "latitude": 44.823107,
+      "expected_arrival_seconds": 300,
       "stop_code": "20073"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Dorćol (Kneginje Ljubice)",
       "longitude": 20.464221,
       "latitude": 44.821037,
+      "expected_arrival_seconds": 480,
       "stop_code": "20052"
     },
     {
@@ -33,6 +37,7 @@
       "label": "Dušanova",
       "longitude": 20.465293,
       "latitude": 44.819445,
+      "expected_arrival_seconds": 600,
       "stop_code": "20530"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Trg Republike",
       "longitude": 20.460349,
       "latitude": 44.815173,
+      "expected_arrival_seconds": 780,
       "stop_code": "20532"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Pionirski park",
       "longitude": 20.465131,
       "latitude": 44.810936,
+      "expected_arrival_seconds": 900,
       "stop_code": "20703"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Resavska",
       "longitude": 20.468167,
       "latitude": 44.809038,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20534"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Pravni fakultet",
       "longitude": 20.472104,
       "latitude": 44.806724,
+      "expected_arrival_seconds": 1200,
       "stop_code": "20582"
     },
     {
@@ -68,6 +77,7 @@
       "label": "Tehnički fakulteti",
       "longitude": 20.475601,
       "latitude": 44.805251,
+      "expected_arrival_seconds": 1380,
       "stop_code": "20584"
     },
     {
@@ -75,6 +85,7 @@
       "label": "GO Vračar",
       "longitude": 20.475719,
       "latitude": 44.801228,
+      "expected_arrival_seconds": 1500,
       "stop_code": "20586"
     },
     {
@@ -82,6 +93,7 @@
       "label": "Pijaca Kalenić",
       "longitude": 20.476487,
       "latitude": 44.798966,
+      "expected_arrival_seconds": 1680,
       "stop_code": "20555"
     },
     {
@@ -89,6 +101,7 @@
       "label": "Južni bulevar",
       "longitude": 20.478204,
       "latitude": 44.793773,
+      "expected_arrival_seconds": 1860,
       "stop_code": "20557"
     },
     {
@@ -96,6 +109,7 @@
       "label": "Tetovska",
       "longitude": 20.48052,
       "latitude": 44.789437,
+      "expected_arrival_seconds": 1980,
       "stop_code": "20559"
     },
     {
@@ -103,6 +117,7 @@
       "label": "Dušanovac (pošta)",
       "longitude": 20.482219,
       "latitude": 44.785891,
+      "expected_arrival_seconds": 2160,
       "stop_code": "20561"
     },
     {
@@ -110,6 +125,7 @@
       "label": "Miška Jovanovića",
       "longitude": 20.481833,
       "latitude": 44.782719,
+      "expected_arrival_seconds": 2280,
       "stop_code": "20587"
     },
     {
@@ -117,6 +133,7 @@
       "label": "Peke Pavlovića",
       "longitude": 20.4863204644,
       "latitude": 44.7808992251,
+      "expected_arrival_seconds": 2460,
       "stop_code": "20589"
     },
     {
@@ -124,6 +141,7 @@
       "label": "MZ Milunke Savić",
       "longitude": 20.4885738215,
       "latitude": 44.7770856375,
+      "expected_arrival_seconds": 2580,
       "stop_code": "20591"
     },
     {
@@ -131,6 +149,7 @@
       "label": "Centralno groblje",
       "longitude": 20.491767,
       "latitude": 44.774326,
+      "expected_arrival_seconds": 2760,
       "stop_code": "20593"
     },
     {
@@ -138,6 +157,7 @@
       "label": "Jovana Bijelića",
       "longitude": 20.493763,
       "latitude": 44.770872,
+      "expected_arrival_seconds": 2880,
       "stop_code": "20595"
     },
     {
@@ -145,6 +165,7 @@
       "label": "Dragice Končar 1",
       "longitude": 20.496332,
       "latitude": 44.769853,
+      "expected_arrival_seconds": 3060,
       "stop_code": "20597"
     },
     {
@@ -152,6 +173,7 @@
       "label": "Dragice Končar",
       "longitude": 20.499809,
       "latitude": 44.76813,
+      "expected_arrival_seconds": 3180,
       "stop_code": "20599"
     },
     {
@@ -159,6 +181,7 @@
       "label": "Naselje Braće Jerković",
       "longitude": 20.499893,
       "latitude": 44.765272,
+      "expected_arrival_seconds": 3360,
       "stop_code": "20601"
     }
   ],
@@ -168,6 +191,7 @@
       "label": "Naselje Braće Jerković",
       "longitude": 20.500237,
       "latitude": 44.765385,
+      "expected_arrival_seconds": 0,
       "stop_code": "20602"
     },
     {
@@ -175,6 +199,7 @@
       "label": "Dragice Končar",
       "longitude": 20.499408,
       "latitude": 44.768411,
+      "expected_arrival_seconds": 180,
       "stop_code": "20600"
     },
     {
@@ -182,6 +207,7 @@
       "label": "Dragice Končar 1",
       "longitude": 20.496608,
       "latitude": 44.769823,
+      "expected_arrival_seconds": 300,
       "stop_code": "20598"
     },
     {
@@ -189,6 +215,7 @@
       "label": "Jovana Bijelića",
       "longitude": 20.493296,
       "latitude": 44.77197,
+      "expected_arrival_seconds": 480,
       "stop_code": "20596"
     },
     {
@@ -196,6 +223,7 @@
       "label": "Centralno groblje",
       "longitude": 20.490876,
       "latitude": 44.775238,
+      "expected_arrival_seconds": 660,
       "stop_code": "20594"
     },
     {
@@ -203,6 +231,7 @@
       "label": "MZ Milunke Savić",
       "longitude": 20.488279,
       "latitude": 44.777574,
+      "expected_arrival_seconds": 780,
       "stop_code": "20592"
     },
     {
@@ -210,6 +239,7 @@
       "label": "Peke Pavlovića",
       "longitude": 20.4859098706,
       "latitude": 44.7810975941,
+      "expected_arrival_seconds": 960,
       "stop_code": "20590"
     },
     {
@@ -217,6 +247,7 @@
       "label": "Miška Jovanovića",
       "longitude": 20.482361,
       "latitude": 44.78246,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20588"
     },
     {
@@ -224,6 +255,7 @@
       "label": "Dušanovac (pošta)",
       "longitude": 20.48246,
       "latitude": 44.786001,
+      "expected_arrival_seconds": 1260,
       "stop_code": "20562"
     },
     {
@@ -231,6 +263,7 @@
       "label": "Tetovska",
       "longitude": 20.479981,
       "latitude": 44.790167,
+      "expected_arrival_seconds": 1440,
       "stop_code": "20560"
     },
     {
@@ -238,6 +271,7 @@
       "label": "Južni bulevar",
       "longitude": 20.478371,
       "latitude": 44.793097,
+      "expected_arrival_seconds": 1560,
       "stop_code": "20558"
     },
     {
@@ -245,6 +279,7 @@
       "label": "Pijaca Kalenić",
       "longitude": 20.476998,
       "latitude": 44.80082,
+      "expected_arrival_seconds": 1740,
       "stop_code": "20556"
     },
     {
@@ -252,6 +287,7 @@
       "label": "Tehnički fakulteti",
       "longitude": 20.476285,
       "latitude": 44.805207,
+      "expected_arrival_seconds": 1920,
       "stop_code": "20585"
     },
     {
@@ -259,6 +295,7 @@
       "label": "Pravni fakultet",
       "longitude": 20.472248,
       "latitude": 44.806965,
+      "expected_arrival_seconds": 2040,
       "stop_code": "20583"
     },
     {
@@ -266,6 +303,7 @@
       "label": "Glavna pošta",
       "longitude": 20.467128,
       "latitude": 44.809988,
+      "expected_arrival_seconds": 2220,
       "stop_code": "20535"
     },
     {
@@ -273,6 +311,7 @@
       "label": "Terazije",
       "longitude": 20.4610353,
       "latitude": 44.8133684,
+      "expected_arrival_seconds": 2400,
       "stop_code": "20196"
     },
     {
@@ -280,6 +319,7 @@
       "label": "Trg Republike",
       "longitude": 20.460703,
       "latitude": 44.815517,
+      "expected_arrival_seconds": 2520,
       "stop_code": "20533"
     },
     {
@@ -287,6 +327,7 @@
       "label": "Dušanova",
       "longitude": 20.464787,
       "latitude": 44.818965,
+      "expected_arrival_seconds": 2700,
       "stop_code": "20531"
     },
     {
@@ -294,6 +335,7 @@
       "label": "Dorćol (Kneginje Ljubice)",
       "longitude": 20.463999,
       "latitude": 44.821395,
+      "expected_arrival_seconds": 2820,
       "stop_code": "20053"
     },
     {
@@ -301,6 +343,7 @@
       "label": "Kralja Petra",
       "longitude": 20.46019,
       "latitude": 44.823421,
+      "expected_arrival_seconds": 3000,
       "stop_code": "20074"
     },
     {
@@ -308,6 +351,7 @@
       "label": "Braće Baruh",
       "longitude": 20.457045,
       "latitude": 44.825144,
+      "expected_arrival_seconds": 3180,
       "stop_code": "20072"
     },
     {
@@ -315,14 +359,16 @@
       "label": "Solunska",
       "longitude": 20.45602,
       "latitude": 44.826948,
+      "expected_arrival_seconds": 3300,
       "stop_code": "22111"
     },
     {
       "id": "_23",
-      "label": "Dorćol (Dunavska) 1",
-      "longitude": 20.462332,
-      "latitude": 44.827437,
-      "stop_code": "24178"
+      "label": "Dorćol (Dunavska)",
+      "longitude": 20.461457,
+      "latitude": 44.828079,
+      "expected_arrival_seconds": 3480,
+      "stop_code": "22110"
     }
   ]
 }

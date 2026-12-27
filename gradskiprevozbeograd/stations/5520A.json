@@ -27,8 +27,8 @@
     {
       "id": "_4",
       "label": "Baćevac - Dom",
-      "longitude": 20.3756489978,
-      "latitude": 44.5853880272,
+      "longitude": 20.37524,
+      "latitude": 44.585495,
       "expected_arrival_seconds": 300,
       "stop_code": "27659"
     },
@@ -37,7 +37,7 @@
       "label": "Baćevac - Ekonomija",
       "longitude": 20.3752995947,
       "latitude": 44.5903345726,
-      "expected_arrival_seconds": 360,
+      "expected_arrival_seconds": 420,
       "stop_code": "27661"
     },
     {
@@ -51,21 +51,13 @@
     {
       "id": "_7",
       "label": "Baćevac - Igralište",
-      "longitude": 20.3704523664,
-      "latitude": 44.5979899853,
-      "expected_arrival_seconds": 540,
-      "stop_code": "27663"
-    },
-    {
-      "id": "_8",
-      "label": "Baćevac - Igralište",
-      "longitude": 20.3706148109,
-      "latitude": 44.5978558414,
-      "expected_arrival_seconds": 660,
+      "longitude": 20.370471,
+      "latitude": 44.597932,
+      "expected_arrival_seconds": 600,
       "stop_code": "27664"
     },
     {
-      "id": "_9",
+      "id": "_8",
       "label": "Baćevac - Skojevska",
       "longitude": 20.3736049149,
       "latitude": 44.5941214499,
@@ -73,15 +65,15 @@
       "stop_code": "27666"
     },
     {
-      "id": "_10",
+      "id": "_9",
       "label": "Baćevac - Ekonomija",
       "longitude": 20.3750324435,
       "latitude": 44.5901488348,
-      "expected_arrival_seconds": 840,
+      "expected_arrival_seconds": 780,
       "stop_code": "27662"
     },
     {
-      "id": "_11",
+      "id": "_10",
       "label": "Baćevac - Dom",
       "longitude": 20.3753674626,
       "latitude": 44.5853556149,
@@ -89,7 +81,7 @@
       "stop_code": "27660"
     },
     {
-      "id": "_12",
+      "id": "_11",
       "label": "Janković kraj",
       "longitude": 20.3697672761,
       "latitude": 44.5755386402,
@@ -97,15 +89,15 @@
       "stop_code": "27675"
     },
     {
-      "id": "_13",
+      "id": "_12",
       "label": "Bučije",
       "longitude": 20.3663387971,
       "latitude": 44.56732069,
-      "expected_arrival_seconds": 1080,
+      "expected_arrival_seconds": 1140,
       "stop_code": "27708"
     },
     {
-      "id": "_14",
+      "id": "_13",
       "label": "Boždarevac - Ulaz",
       "longitude": 20.3720450385,
       "latitude": 44.5621521532,
@@ -113,59 +105,59 @@
       "stop_code": "27704"
     },
     {
-      "id": "_15",
+      "id": "_14",
       "label": "Staro selo",
       "longitude": 20.3763111857,
       "latitude": 44.5600107126,
-      "expected_arrival_seconds": 1260,
+      "expected_arrival_seconds": 1320,
       "stop_code": "27737"
     },
     {
-      "id": "_16",
+      "id": "_15",
       "label": "Boždarevac - Prodavnica",
       "longitude": 20.3820517,
       "latitude": 44.5596683,
-      "expected_arrival_seconds": 1380,
+      "expected_arrival_seconds": 1440,
       "stop_code": "27700"
     },
     {
-      "id": "_17",
+      "id": "_16",
       "label": "Boždarevac - Mlin",
       "longitude": 20.3869,
       "latitude": 44.55637,
-      "expected_arrival_seconds": 1440,
+      "expected_arrival_seconds": 1500,
       "stop_code": "27698"
     },
     {
-      "id": "_18",
+      "id": "_17",
       "label": "Boždarevac - Dom",
       "longitude": 20.3959477063,
       "latitude": 44.5557398751,
-      "expected_arrival_seconds": 1560,
+      "expected_arrival_seconds": 1620,
       "stop_code": "27695"
     },
     {
-      "id": "_19",
+      "id": "_18",
       "label": "Boždarevac - Trafo",
       "longitude": 20.3997271174,
       "latitude": 44.5640562304,
-      "expected_arrival_seconds": 1620,
+      "expected_arrival_seconds": 1740,
       "stop_code": "27703"
     },
     {
-      "id": "_20",
+      "id": "_19",
       "label": "Boždarevac - Voće",
       "longitude": 20.4020271777,
       "latitude": 44.5705976222,
-      "expected_arrival_seconds": 1740,
+      "expected_arrival_seconds": 1800,
       "stop_code": "27693"
     },
     {
-      "id": "_21",
+      "id": "_20",
       "label": "Barajevo AS",
       "longitude": 20.4133623218,
       "latitude": 44.5799487351,
-      "expected_arrival_seconds": 1800,
+      "expected_arrival_seconds": 1920,
       "stop_code": "27656"
     }
   ],

@@ -13,7 +13,7 @@
       "label": "Sopot (spomenik)",
       "longitude": 20.574495,
       "latitude": 44.520173,
-      "expected_arrival_seconds": 120,
+      "expected_arrival_seconds": 60,
       "stop_code": "28540"
     },
     {
@@ -21,7 +21,7 @@
       "label": "Dom zdravlja",
       "longitude": 20.5805087396,
       "latitude": 44.5206674792,
-      "expected_arrival_seconds": 180,
+      "expected_arrival_seconds": 120,
       "stop_code": "27036"
     },
     {
@@ -29,7 +29,7 @@
       "label": "Svetlo polje (ulaz)",
       "longitude": 20.5835888049,
       "latitude": 44.5213092417,
-      "expected_arrival_seconds": 300,
+      "expected_arrival_seconds": 240,
       "stop_code": "27097"
     },
     {
@@ -37,7 +37,7 @@
       "label": "Svetlo polje (izlaz)",
       "longitude": 20.5894968221,
       "latitude": 44.5217736649,
-      "expected_arrival_seconds": 360,
+      "expected_arrival_seconds": 300,
       "stop_code": "27099"
     },
     {
@@ -45,7 +45,7 @@
       "label": "Radojevići",
       "longitude": 20.5936768515,
       "latitude": 44.5216513144,
-      "expected_arrival_seconds": 480,
+      "expected_arrival_seconds": 360,
       "stop_code": "27101"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Senja",
       "longitude": 20.6024380761,
       "latitude": 44.5239489647,
-      "expected_arrival_seconds": 540,
+      "expected_arrival_seconds": 480,
       "stop_code": "27103"
     },
     {
@@ -61,7 +61,7 @@
       "label": "Đurinci - Železnička stanica",
       "longitude": 20.6104538718,
       "latitude": 44.523551509,
-      "expected_arrival_seconds": 660,
+      "expected_arrival_seconds": 600,
       "stop_code": "28578"
     },
     {
@@ -69,7 +69,7 @@
       "label": "Đurinci – žel. pruga",
       "longitude": 20.615583,
       "latitude": 44.522405,
-      "expected_arrival_seconds": 720,
+      "expected_arrival_seconds": 660,
       "stop_code": "27161"
     },
     {
@@ -77,7 +77,7 @@
       "label": "Ćirića kraj",
       "longitude": 20.62228,
       "latitude": 44.52211,
-      "expected_arrival_seconds": 840,
+      "expected_arrival_seconds": 780,
       "stop_code": "27149"
     },
     {
@@ -85,7 +85,7 @@
       "label": "Đurinci (škola)",
       "longitude": 20.62546,
       "latitude": 44.52442,
-      "expected_arrival_seconds": 900,
+      "expected_arrival_seconds": 840,
       "stop_code": "27151"
     },
     {
@@ -93,7 +93,7 @@
       "label": "Mahala",
       "longitude": 20.6315750147,
       "latitude": 44.525577649,
-      "expected_arrival_seconds": 1020,
+      "expected_arrival_seconds": 960,
       "stop_code": "27153"
     },
     {
@@ -141,7 +141,7 @@
       "label": "Đurinci",
       "longitude": 20.61406,
       "latitude": 44.52351,
-      "expected_arrival_seconds": 1560,
+      "expected_arrival_seconds": 1500,
       "stop_code": "27135"
     },
     {
@@ -149,7 +149,7 @@
       "label": "Đurinci - Železnička stanica",
       "longitude": 20.6116969228,
       "latitude": 44.5232677513,
-      "expected_arrival_seconds": 1680,
+      "expected_arrival_seconds": 1620,
       "stop_code": "28579"
     },
     {
@@ -181,7 +181,7 @@
       "label": "Svetlo polje (ulaz)",
       "longitude": 20.58321,
       "latitude": 44.5212832266,
-      "expected_arrival_seconds": 2040,
+      "expected_arrival_seconds": 1980,
       "stop_code": "27098"
     },
     {
@@ -197,7 +197,7 @@
       "label": "Robna kuća",
       "longitude": 20.575164034,
       "latitude": 44.5198783954,
-      "expected_arrival_seconds": 2220,
+      "expected_arrival_seconds": 2160,
       "stop_code": "27029"
     },
     {
@@ -205,7 +205,7 @@
       "label": "Crveni krst",
       "longitude": 20.5750040516,
       "latitude": 44.5225241037,
-      "expected_arrival_seconds": 2280,
+      "expected_arrival_seconds": 2220,
       "stop_code": "27064"
     },
     {
@@ -213,7 +213,7 @@
       "label": "Veterinarska stanica",
       "longitude": 20.5758,
       "latitude": 44.52474,
-      "expected_arrival_seconds": 2400,
+      "expected_arrival_seconds": 2280,
       "stop_code": "27105"
     },
     {
@@ -221,7 +221,7 @@
       "label": "Groblje",
       "longitude": 20.5750858601,
       "latitude": 44.5273549856,
-      "expected_arrival_seconds": 2460,
+      "expected_arrival_seconds": 2340,
       "stop_code": "27062"
     },
     {
@@ -229,7 +229,7 @@
       "label": "Most",
       "longitude": 20.5711286185,
       "latitude": 44.5332113855,
-      "expected_arrival_seconds": 2580,
+      "expected_arrival_seconds": 2400,
       "stop_code": "27073"
     },
     {
@@ -237,7 +237,7 @@
       "label": "Ropočevo venac",
       "longitude": 20.572554411,
       "latitude": 44.5349524716,
-      "expected_arrival_seconds": 2640,
+      "expected_arrival_seconds": 2520,
       "stop_code": "27075"
     },
     {
@@ -245,7 +245,7 @@
       "label": "Slavkovića put",
       "longitude": 20.57114,
       "latitude": 44.538618,
-      "expected_arrival_seconds": 2760,
+      "expected_arrival_seconds": 2580,
       "stop_code": "27077"
     },
     {
@@ -253,7 +253,7 @@
       "label": "Janića kuće",
       "longitude": 20.55954,
       "latitude": 44.53944,
-      "expected_arrival_seconds": 2820,
+      "expected_arrival_seconds": 2760,
       "stop_code": "27143"
     },
     {
@@ -261,7 +261,7 @@
       "label": "Žuto brdo",
       "longitude": 20.5587,
       "latitude": 44.5362,
-      "expected_arrival_seconds": 2940,
+      "expected_arrival_seconds": 2880,
       "stop_code": "27144"
     },
     {
@@ -269,7 +269,7 @@
       "label": "Aminac",
       "longitude": 20.5608056796,
       "latitude": 44.5299320778,
-      "expected_arrival_seconds": 3000,
+      "expected_arrival_seconds": 2940,
       "stop_code": "27026"
     },
     {
@@ -277,7 +277,7 @@
       "label": "Ropočevo",
       "longitude": 20.5631836687,
       "latitude": 44.5252498341,
-      "expected_arrival_seconds": 3120,
+      "expected_arrival_seconds": 3060,
       "stop_code": "27208"
     },
     {

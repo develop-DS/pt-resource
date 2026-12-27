@@ -13,7 +13,7 @@
       "label": "Lazarevac (centar)",
       "longitude": 20.2594119184,
       "latitude": 44.380584447,
-      "expected_arrival_seconds": 120,
+      "expected_arrival_seconds": 60,
       "stop_code": "27451"
     },
     {
@@ -21,7 +21,7 @@
       "label": "Lazarevac - Rampa",
       "longitude": 20.254381565,
       "latitude": 44.386220208,
-      "expected_arrival_seconds": 240,
+      "expected_arrival_seconds": 180,
       "stop_code": "27465"
     },
     {
@@ -29,7 +29,7 @@
       "label": "Šopić - Dom",
       "longitude": 20.2523124196,
       "latitude": 44.391760709,
-      "expected_arrival_seconds": 360,
+      "expected_arrival_seconds": 240,
       "stop_code": "27622"
     },
     {
@@ -37,7 +37,7 @@
       "label": "Šopić - Krivaja",
       "longitude": 20.2580818507,
       "latitude": 44.4031772219,
-      "expected_arrival_seconds": 480,
+      "expected_arrival_seconds": 420,
       "stop_code": "27624"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Peštan",
       "longitude": 20.2772172843,
       "latitude": 44.4202790936,
-      "expected_arrival_seconds": 660,
+      "expected_arrival_seconds": 720,
       "stop_code": "27544"
     },
     {
@@ -61,7 +61,7 @@
       "label": "Vreoci - Zavod",
       "longitude": 20.2792848541,
       "latitude": 44.4287325129,
-      "expected_arrival_seconds": 780,
+      "expected_arrival_seconds": 840,
       "stop_code": "27422"
     },
     {
@@ -93,7 +93,7 @@
       "label": "Vreoci - Vaga",
       "longitude": 20.2827408157,
       "latitude": 44.4536148889,
-      "expected_arrival_seconds": 1260,
+      "expected_arrival_seconds": 1200,
       "stop_code": "29754"
     },
     {
@@ -109,7 +109,7 @@
       "label": "Veliki Crljeni - Vaga",
       "longitude": 20.2901601313,
       "latitude": 44.4772366968,
-      "expected_arrival_seconds": 1500,
+      "expected_arrival_seconds": 1560,
       "stop_code": "27723"
     },
     {
@@ -125,7 +125,7 @@
       "label": "Veliki Crljeni - Matića kuća",
       "longitude": 20.2913442509,
       "latitude": 44.4884088912,
-      "expected_arrival_seconds": 1740,
+      "expected_arrival_seconds": 1680,
       "stop_code": "27347"
     },
     {
@@ -149,7 +149,7 @@
       "label": "Žel. st. Stepojevac",
       "longitude": 20.310715,
       "latitude": 44.496937,
-      "expected_arrival_seconds": 2040,
+      "expected_arrival_seconds": 1980,
       "stop_code": "27577"
     },
     {
@@ -157,7 +157,7 @@
       "label": "Karađorđeva",
       "longitude": 20.304375,
       "latitude": 44.496534,
-      "expected_arrival_seconds": 2160,
+      "expected_arrival_seconds": 2040,
       "stop_code": "27593"
     },
     {
@@ -165,7 +165,7 @@
       "label": "Put za Žel. st. Stepojevac",
       "longitude": 20.293009,
       "latitude": 44.496776,
-      "expected_arrival_seconds": 2280,
+      "expected_arrival_seconds": 2160,
       "stop_code": "27594"
     },
     {
@@ -189,7 +189,7 @@
       "label": "Leskovac - Lipovica",
       "longitude": 20.3154544964,
       "latitude": 44.5164382423,
-      "expected_arrival_seconds": 2640,
+      "expected_arrival_seconds": 2580,
       "stop_code": "27477"
     },
     {
@@ -197,7 +197,7 @@
       "label": "Leskovac - Trafostanica",
       "longitude": 20.3243032724,
       "latitude": 44.5199653561,
-      "expected_arrival_seconds": 2760,
+      "expected_arrival_seconds": 2640,
       "stop_code": "27483"
     },
     {
@@ -205,7 +205,7 @@
       "label": "Leskovac - Prodavnica",
       "longitude": 20.3254326546,
       "latitude": 44.522857951,
-      "expected_arrival_seconds": 2880,
+      "expected_arrival_seconds": 2760,
       "stop_code": "27481"
     },
     {
@@ -213,7 +213,7 @@
       "label": "Leskovac - F. kuća",
       "longitude": 20.3266052184,
       "latitude": 44.5282618286,
-      "expected_arrival_seconds": 3000,
+      "expected_arrival_seconds": 2820,
       "stop_code": "27489"
     },
     {
@@ -221,7 +221,7 @@
       "label": "Leskovac - Dom",
       "longitude": 20.3316633,
       "latitude": 44.52368,
-      "expected_arrival_seconds": 3060,
+      "expected_arrival_seconds": 2940,
       "stop_code": "27471"
     },
     {
@@ -229,7 +229,7 @@
       "label": "Leskovac - Prljuša",
       "longitude": 20.3371980558,
       "latitude": 44.5205059628,
-      "expected_arrival_seconds": 3180,
+      "expected_arrival_seconds": 3000,
       "stop_code": "27495"
     },
     {
@@ -237,7 +237,7 @@
       "label": "Leskovac - Crkva",
       "longitude": 20.343474262,
       "latitude": 44.5104470699,
-      "expected_arrival_seconds": 3300,
+      "expected_arrival_seconds": 3240,
       "stop_code": "27491"
     },
     {
@@ -245,7 +245,7 @@
       "label": "Veliki Borak - Milisava Bogdanovića",
       "longitude": 20.354851,
       "latitude": 44.5305626,
-      "expected_arrival_seconds": 3420,
+      "expected_arrival_seconds": 3540,
       "stop_code": "27792"
     },
     {
@@ -253,7 +253,7 @@
       "label": "Igralište",
       "longitude": 20.352883,
       "latitude": 44.536303,
-      "expected_arrival_seconds": 3540,
+      "expected_arrival_seconds": 3600,
       "stop_code": "27793"
     },
     {
@@ -266,6 +266,14 @@
     },
     {
       "id": "_34",
+      "label": "Veliki Borak - Skojevska",
+      "longitude": 20.347556,
+      "latitude": 44.543672,
+      "expected_arrival_seconds": 3720,
+      "stop_code": "27725"
+    },
+    {
+      "id": "_35",
       "label": "Šiljakovac - R",
       "longitude": 20.3481843033,
       "latitude": 44.5470867244,
@@ -273,7 +281,7 @@
       "stop_code": "28010"
     },
     {
-      "id": "_35",
+      "id": "_36",
       "label": "Veliki Borak - Okretnica",
       "longitude": 20.3521534379,
       "latitude": 44.5536409388,
@@ -281,55 +289,55 @@
       "stop_code": "27719"
     },
     {
-      "id": "_36",
+      "id": "_37",
       "label": "Veliki Borak 1",
       "longitude": 20.3574573856,
       "latitude": 44.5584516605,
-      "expected_arrival_seconds": 4020,
+      "expected_arrival_seconds": 3960,
       "stop_code": "27721"
     },
     {
-      "id": "_37",
+      "id": "_38",
       "label": "Veliki Borak - Vis",
       "longitude": 20.3634064,
       "latitude": 44.563544,
-      "expected_arrival_seconds": 4140,
+      "expected_arrival_seconds": 4080,
       "stop_code": "27713"
     },
     {
-      "id": "_38",
+      "id": "_39",
       "label": "Boždarevac R",
       "longitude": 20.3663784386,
       "latitude": 44.5676008153,
-      "expected_arrival_seconds": 4200,
+      "expected_arrival_seconds": 4140,
       "stop_code": "27706"
     },
     {
-      "id": "_39",
+      "id": "_40",
       "label": "Janković kraj",
       "longitude": 20.369865,
       "latitude": 44.5755517,
-      "expected_arrival_seconds": 4320,
+      "expected_arrival_seconds": 4260,
       "stop_code": "27797"
     },
     {
-      "id": "_40",
+      "id": "_41",
       "label": "Baćevac - Dom",
       "longitude": 20.3753674626,
       "latitude": 44.5853556149,
-      "expected_arrival_seconds": 4440,
+      "expected_arrival_seconds": 4380,
       "stop_code": "27660"
     },
     {
-      "id": "_41",
+      "id": "_42",
       "label": "Baćevac R",
       "longitude": 20.3827143838,
       "latitude": 44.5848765095,
-      "expected_arrival_seconds": 4560,
+      "expected_arrival_seconds": 4440,
       "stop_code": "27674"
     },
     {
-      "id": "_42",
+      "id": "_43",
       "label": "Barajevo (Prokića kraj)",
       "longitude": 20.4059761724,
       "latitude": 44.5819574871,
@@ -337,7 +345,7 @@
       "stop_code": "27650"
     },
     {
-      "id": "_43",
+      "id": "_44",
       "label": "Barajevo AS",
       "longitude": 20.4133623218,
       "latitude": 44.5799487351,
@@ -367,15 +375,15 @@
       "label": "Baćevac R",
       "longitude": 20.3827662518,
       "latitude": 44.5849605026,
-      "expected_arrival_seconds": 240,
+      "expected_arrival_seconds": 360,
       "stop_code": "27673"
     },
     {
       "id": "_4",
       "label": "Baćevac - Dom",
-      "longitude": 20.3756489978,
-      "latitude": 44.5853880272,
-      "expected_arrival_seconds": 300,
+      "longitude": 20.37524,
+      "latitude": 44.585495,
+      "expected_arrival_seconds": 420,
       "stop_code": "27659"
     },
     {
@@ -383,7 +391,7 @@
       "label": "Janković kraj",
       "longitude": 20.3697672761,
       "latitude": 44.5755386402,
-      "expected_arrival_seconds": 420,
+      "expected_arrival_seconds": 540,
       "stop_code": "27675"
     },
     {
@@ -391,7 +399,7 @@
       "label": "Boždarevac R",
       "longitude": 20.3663784386,
       "latitude": 44.5676008153,
-      "expected_arrival_seconds": 540,
+      "expected_arrival_seconds": 660,
       "stop_code": "27706"
     },
     {
@@ -399,7 +407,7 @@
       "label": "Veliki Borak - Vis",
       "longitude": 20.3633067,
       "latitude": 44.5633933,
-      "expected_arrival_seconds": 660,
+      "expected_arrival_seconds": 780,
       "stop_code": "27714"
     },
     {
@@ -407,7 +415,7 @@
       "label": "Veliki Borak 1",
       "longitude": 20.3574133,
       "latitude": 44.5584183,
-      "expected_arrival_seconds": 720,
+      "expected_arrival_seconds": 840,
       "stop_code": "27722"
     },
     {
@@ -415,7 +423,7 @@
       "label": "Veliki Borak - Okretnica",
       "longitude": 20.3519071125,
       "latitude": 44.55357809,
-      "expected_arrival_seconds": 840,
+      "expected_arrival_seconds": 960,
       "stop_code": "27720"
     },
     {
@@ -423,27 +431,35 @@
       "label": "Šiljakovac - R",
       "longitude": 20.3479457205,
       "latitude": 44.5471115323,
-      "expected_arrival_seconds": 960,
+      "expected_arrival_seconds": 1020,
       "stop_code": "28011"
     },
     {
       "id": "_11",
-      "label": "Veliki Borak - Dom",
-      "longitude": 20.3501783,
-      "latitude": 44.53901,
+      "label": "Veliki Borak - Skojevska",
+      "longitude": 20.34753,
+      "latitude": 44.542953,
       "expected_arrival_seconds": 1080,
-      "stop_code": "27716"
+      "stop_code": "27726"
     },
     {
       "id": "_12",
-      "label": "Igralište",
-      "longitude": 20.353125,
-      "latitude": 44.536264,
+      "label": "Veliki Borak - Dom",
+      "longitude": 20.3501783,
+      "latitude": 44.53901,
       "expected_arrival_seconds": 1140,
-      "stop_code": "27794"
+      "stop_code": "27716"
     },
     {
       "id": "_13",
+      "label": "Igralište",
+      "longitude": 20.353125,
+      "latitude": 44.536264,
+      "expected_arrival_seconds": 1200,
+      "stop_code": "27794"
+    },
+    {
+      "id": "_14",
       "label": "Veliki Borak - Milisava Bogdanovića",
       "longitude": 20.3548339,
       "latitude": 44.5302755,
@@ -451,251 +467,251 @@
       "stop_code": "27791"
     },
     {
-      "id": "_14",
+      "id": "_15",
       "label": "Leskovac - Crkva",
       "longitude": 20.3433697889,
       "latitude": 44.5105225517,
-      "expected_arrival_seconds": 1380,
+      "expected_arrival_seconds": 1620,
       "stop_code": "27492"
     },
     {
-      "id": "_15",
+      "id": "_16",
       "label": "Leskovac - Prljuša",
       "longitude": 20.3372366963,
       "latitude": 44.5206138183,
-      "expected_arrival_seconds": 1500,
+      "expected_arrival_seconds": 1800,
       "stop_code": "27496"
     },
     {
-      "id": "_16",
+      "id": "_17",
       "label": "Leskovac - Dom",
       "longitude": 20.3313428631,
       "latitude": 44.5237900254,
-      "expected_arrival_seconds": 1620,
+      "expected_arrival_seconds": 1860,
       "stop_code": "27472"
     },
     {
-      "id": "_17",
+      "id": "_18",
       "label": "Leskovac - F. kuća",
       "longitude": 20.3266937699,
       "latitude": 44.5282952871,
-      "expected_arrival_seconds": 1680,
+      "expected_arrival_seconds": 1980,
       "stop_code": "27490"
     },
     {
-      "id": "_18",
+      "id": "_19",
       "label": "Leskovac - Prodavnica",
       "longitude": 20.325383927,
       "latitude": 44.5227492698,
-      "expected_arrival_seconds": 1800,
+      "expected_arrival_seconds": 2040,
       "stop_code": "27482"
     },
     {
-      "id": "_19",
+      "id": "_20",
       "label": "Leskovac - Trafostanica",
       "longitude": 20.3244797136,
       "latitude": 44.5200347231,
-      "expected_arrival_seconds": 1920,
+      "expected_arrival_seconds": 2220,
       "stop_code": "27484"
     },
     {
-      "id": "_20",
+      "id": "_21",
       "label": "Leskovac - Lipovica",
       "longitude": 20.3152117,
       "latitude": 44.5164,
-      "expected_arrival_seconds": 2040,
+      "expected_arrival_seconds": 2280,
       "stop_code": "27478"
     },
     {
-      "id": "_21",
+      "id": "_22",
       "label": "Stepojevac - Dubrava",
       "longitude": 20.3086798687,
       "latitude": 44.5158230874,
-      "expected_arrival_seconds": 2100,
+      "expected_arrival_seconds": 2340,
       "stop_code": "27584"
     },
     {
-      "id": "_22",
+      "id": "_23",
       "label": "Stepojevac - pijaca",
       "longitude": 20.2947691399,
       "latitude": 44.5136607322,
-      "expected_arrival_seconds": 2220,
+      "expected_arrival_seconds": 2400,
       "stop_code": "27582"
     },
     {
-      "id": "_23",
+      "id": "_24",
       "label": "Stepojevac",
       "longitude": 20.2945661827,
       "latitude": 44.5129989159,
-      "expected_arrival_seconds": 2340,
+      "expected_arrival_seconds": 2460,
       "stop_code": "29268"
     },
     {
-      "id": "_24",
+      "id": "_25",
       "label": "Put za Žel. st. Stepojevac",
       "longitude": 20.2928143002,
       "latitude": 44.4968047545,
-      "expected_arrival_seconds": 2460,
+      "expected_arrival_seconds": 2640,
       "stop_code": "27588"
     },
     {
-      "id": "_25",
+      "id": "_26",
       "label": "Karađorđeva",
       "longitude": 20.304216,
       "latitude": 44.496487,
-      "expected_arrival_seconds": 2520,
+      "expected_arrival_seconds": 2760,
       "stop_code": "27576"
     },
     {
-      "id": "_26",
+      "id": "_27",
       "label": "Žel. st. Stepojevac",
       "longitude": 20.310715,
       "latitude": 44.496937,
-      "expected_arrival_seconds": 2640,
+      "expected_arrival_seconds": 2820,
       "stop_code": "27577"
     },
     {
-      "id": "_27",
+      "id": "_28",
       "label": "Karađorđeva",
       "longitude": 20.304375,
       "latitude": 44.496534,
-      "expected_arrival_seconds": 2760,
+      "expected_arrival_seconds": 2880,
       "stop_code": "27593"
     },
     {
-      "id": "_28",
+      "id": "_29",
       "label": "Put za Žel. st. Stepojevac",
       "longitude": 20.293009,
       "latitude": 44.496776,
-      "expected_arrival_seconds": 2880,
+      "expected_arrival_seconds": 3000,
       "stop_code": "27594"
     },
     {
-      "id": "_29",
+      "id": "_30",
       "label": "Veliki Crljeni - Matića kuća",
       "longitude": 20.2912999073,
       "latitude": 44.4887183942,
-      "expected_arrival_seconds": 2940,
+      "expected_arrival_seconds": 3120,
       "stop_code": "27348"
     },
     {
-      "id": "_30",
+      "id": "_31",
       "label": "Termoelektrana",
       "longitude": 20.2899180796,
       "latitude": 44.4805064454,
-      "expected_arrival_seconds": 3060,
+      "expected_arrival_seconds": 3240,
       "stop_code": "27350"
     },
     {
-      "id": "_31",
+      "id": "_32",
       "label": "Veliki Crljeni - Vaga",
       "longitude": 20.290012954,
       "latitude": 44.4770752138,
-      "expected_arrival_seconds": 3180,
+      "expected_arrival_seconds": 3300,
       "stop_code": "27724"
     },
     {
-      "id": "_32",
+      "id": "_33",
       "label": "Veliki crljeni - Dom",
       "longitude": 20.2840488104,
       "latitude": 44.4673963694,
-      "expected_arrival_seconds": 3300,
+      "expected_arrival_seconds": 3420,
       "stop_code": "27354"
     },
     {
-      "id": "_33",
+      "id": "_34",
       "label": "Vreoci - Vaga",
       "longitude": 20.2824132276,
       "latitude": 44.4528881768,
-      "expected_arrival_seconds": 3420,
+      "expected_arrival_seconds": 3660,
       "stop_code": "29755"
     },
     {
-      "id": "_34",
+      "id": "_35",
       "label": "Vreoci - Stara toplana",
       "longitude": 20.2815353699,
       "latitude": 44.4483640443,
-      "expected_arrival_seconds": 3480,
+      "expected_arrival_seconds": 3720,
       "stop_code": "27376"
     },
     {
-      "id": "_35",
+      "id": "_36",
       "label": "Vreoci - Dom",
       "longitude": 20.2823367258,
       "latitude": 44.4434397851,
-      "expected_arrival_seconds": 3600,
+      "expected_arrival_seconds": 3780,
       "stop_code": "27374"
     },
     {
-      "id": "_36",
+      "id": "_37",
       "label": "Vreoci - Sušara",
       "longitude": 20.2796255601,
       "latitude": 44.4341790673,
-      "expected_arrival_seconds": 3720,
+      "expected_arrival_seconds": 3900,
       "stop_code": "27380"
     },
     {
-      "id": "_37",
+      "id": "_38",
       "label": "Vreoci - Zavod",
       "longitude": 20.2790811748,
       "latitude": 44.4286475662,
-      "expected_arrival_seconds": 3840,
+      "expected_arrival_seconds": 3960,
       "stop_code": "27423"
     },
     {
-      "id": "_38",
+      "id": "_39",
       "label": "Peštan",
       "longitude": 20.2771203938,
       "latitude": 44.4204614892,
-      "expected_arrival_seconds": 3900,
+      "expected_arrival_seconds": 4080,
       "stop_code": "27545"
     },
     {
-      "id": "_39",
+      "id": "_40",
       "label": "Staklenik",
       "longitude": 20.2715513503,
       "latitude": 44.4133868287,
-      "expected_arrival_seconds": 4020,
+      "expected_arrival_seconds": 4200,
       "stop_code": "27579"
     },
     {
-      "id": "_40",
+      "id": "_41",
       "label": "Šopić - Krivaja",
       "longitude": 20.2565871435,
       "latitude": 44.4020199963,
-      "expected_arrival_seconds": 4140,
+      "expected_arrival_seconds": 4380,
       "stop_code": "27625"
     },
     {
-      "id": "_41",
+      "id": "_42",
       "label": "Šopić - Dom",
       "longitude": 20.252092538,
       "latitude": 44.3923601276,
-      "expected_arrival_seconds": 4260,
+      "expected_arrival_seconds": 4560,
       "stop_code": "27623"
     },
     {
-      "id": "_42",
+      "id": "_43",
       "label": "Lazarevac - Rampa",
       "longitude": 20.253844408,
       "latitude": 44.3866537072,
-      "expected_arrival_seconds": 4320,
+      "expected_arrival_seconds": 4620,
       "stop_code": "27466"
     },
     {
-      "id": "_43",
+      "id": "_44",
       "label": "Lazarevac (centar)",
       "longitude": 20.2594535951,
       "latitude": 44.3803917215,
-      "expected_arrival_seconds": 4440,
+      "expected_arrival_seconds": 4740,
       "stop_code": "27452"
     },
     {
-      "id": "_44",
+      "id": "_45",
       "label": "Lazarevac AS",
       "longitude": 20.2645948393,
       "latitude": 44.3790981385,
-      "expected_arrival_seconds": 4560,
+      "expected_arrival_seconds": 4800,
       "stop_code": "27468"
     }
   ]

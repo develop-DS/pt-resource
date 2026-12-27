@@ -13,7 +13,7 @@
       "label": "Tranšped",
       "longitude": 20.576232,
       "latitude": 44.703874,
-      "expected_arrival_seconds": 960,
+      "expected_arrival_seconds": 1320,
       "stop_code": "22914"
     },
     {
@@ -21,7 +21,7 @@
       "label": "Vrčin (Ivo Lola Ribar)",
       "longitude": 20.599173,
       "latitude": 44.67324,
-      "expected_arrival_seconds": 1320,
+      "expected_arrival_seconds": 1800,
       "stop_code": "22817"
     },
     {
@@ -29,7 +29,7 @@
       "label": "Vrčin (pijaca)",
       "longitude": 20.5959564577,
       "latitude": 44.671649533,
-      "expected_arrival_seconds": 1380,
+      "expected_arrival_seconds": 1860,
       "stop_code": "29388"
     },
     {
@@ -37,7 +37,7 @@
       "label": "Save Kovačevića",
       "longitude": 20.5942722012,
       "latitude": 44.6675674227,
-      "expected_arrival_seconds": 1440,
+      "expected_arrival_seconds": 1920,
       "stop_code": "29380"
     },
     {
@@ -45,7 +45,7 @@
       "label": "Vrčin - Centar",
       "longitude": 20.5917596,
       "latitude": 44.6634691,
-      "expected_arrival_seconds": 1560,
+      "expected_arrival_seconds": 1980,
       "stop_code": "29378"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Stadion",
       "longitude": 20.58555,
       "latitude": 44.664995,
-      "expected_arrival_seconds": 1680,
+      "expected_arrival_seconds": 2040,
       "stop_code": "29661"
     },
     {
@@ -61,7 +61,7 @@
       "label": "Jaričište (pruga)",
       "longitude": 20.5774357491,
       "latitude": 44.6630351684,
-      "expected_arrival_seconds": 1740,
+      "expected_arrival_seconds": 2100,
       "stop_code": "29371"
     },
     {
@@ -69,7 +69,7 @@
       "label": "Jaričište (Petra Kočića)",
       "longitude": 20.5701817993,
       "latitude": 44.6624435535,
-      "expected_arrival_seconds": 1800,
+      "expected_arrival_seconds": 2160,
       "stop_code": "29602"
     },
     {
@@ -77,7 +77,7 @@
       "label": "Feroplast",
       "longitude": 20.5651215798,
       "latitude": 44.6624789919,
-      "expected_arrival_seconds": 1860,
+      "expected_arrival_seconds": 2220,
       "stop_code": "29726"
     },
     {
@@ -85,7 +85,7 @@
       "label": "Jaričište (Stepe Stepanovića)",
       "longitude": 20.5576549944,
       "latitude": 44.6608994844,
-      "expected_arrival_seconds": 1920,
+      "expected_arrival_seconds": 2280,
       "stop_code": "29549"
     },
     {
@@ -93,7 +93,7 @@
       "label": "Solinska bara",
       "longitude": 20.5509854717,
       "latitude": 44.6617356373,
-      "expected_arrival_seconds": 2040,
+      "expected_arrival_seconds": 2340,
       "stop_code": "29563"
     },
     {
@@ -101,7 +101,7 @@
       "label": "Vrčin (Avalski put)",
       "longitude": 20.5434163503,
       "latitude": 44.6629483,
-      "expected_arrival_seconds": 2100,
+      "expected_arrival_seconds": 2400,
       "stop_code": "29496"
     }
   ],
@@ -119,7 +119,7 @@
       "label": "Solinska bara",
       "longitude": 20.5514211552,
       "latitude": 44.6616052402,
-      "expected_arrival_seconds": 240,
+      "expected_arrival_seconds": 60,
       "stop_code": "29564"
     },
     {
@@ -127,7 +127,7 @@
       "label": "Jaričište (Stepe Stepanovića)",
       "longitude": 20.5579899761,
       "latitude": 44.6608824553,
-      "expected_arrival_seconds": 420,
+      "expected_arrival_seconds": 120,
       "stop_code": "29548"
     },
     {
@@ -135,7 +135,7 @@
       "label": "Feroplast",
       "longitude": 20.5651093822,
       "latitude": 44.6623980295,
-      "expected_arrival_seconds": 660,
+      "expected_arrival_seconds": 180,
       "stop_code": "29727"
     },
     {
@@ -143,7 +143,7 @@
       "label": "Jaričište (Petra Kočića)",
       "longitude": 20.5701994466,
       "latitude": 44.6623842055,
-      "expected_arrival_seconds": 840,
+      "expected_arrival_seconds": 240,
       "stop_code": "29770"
     },
     {
@@ -151,7 +151,7 @@
       "label": "Jaričište (pruga)",
       "longitude": 20.5772217,
       "latitude": 44.6629133,
-      "expected_arrival_seconds": 1080,
+      "expected_arrival_seconds": 300,
       "stop_code": "29372"
     },
     {
@@ -159,7 +159,7 @@
       "label": "Stadion",
       "longitude": 20.5851174601,
       "latitude": 44.6650236471,
-      "expected_arrival_seconds": 1320,
+      "expected_arrival_seconds": 360,
       "stop_code": "29382"
     },
     {
@@ -167,7 +167,7 @@
       "label": "Vrčin - Centar",
       "longitude": 20.5918118019,
       "latitude": 44.6632859132,
-      "expected_arrival_seconds": 1500,
+      "expected_arrival_seconds": 480,
       "stop_code": "29379"
     },
     {
@@ -175,7 +175,7 @@
       "label": "Save Kovačevića",
       "longitude": 20.5944544988,
       "latitude": 44.6678604386,
-      "expected_arrival_seconds": 1740,
+      "expected_arrival_seconds": 540,
       "stop_code": "29381"
     },
     {
@@ -183,7 +183,7 @@
       "label": "Vrčin",
       "longitude": 20.596047,
       "latitude": 44.671607,
-      "expected_arrival_seconds": 1920,
+      "expected_arrival_seconds": 600,
       "stop_code": "22818"
     },
     {
@@ -191,7 +191,7 @@
       "label": "Vrčin - Nadvožnjak",
       "longitude": 20.6021233,
       "latitude": 44.6742333,
-      "expected_arrival_seconds": 2100,
+      "expected_arrival_seconds": 660,
       "stop_code": "29377"
     },
     {
@@ -199,7 +199,7 @@
       "label": "Tranšped",
       "longitude": 20.576232,
       "latitude": 44.703874,
-      "expected_arrival_seconds": 2280,
+      "expected_arrival_seconds": 1140,
       "stop_code": "22914"
     },
     {
@@ -207,7 +207,7 @@
       "label": "Šumice",
       "longitude": 20.5005673411,
       "latitude": 44.783790704,
-      "expected_arrival_seconds": 2820,
+      "expected_arrival_seconds": 2400,
       "stop_code": "29734"
     }
   ]

@@ -1,5 +1,20 @@
 [
     {
+        "date": "25.12.2026",
+        "title": "Linije 12, 60, 61, 62, 63, 64, 69 i 71vmč - Povratak na redovne trase u Ulici Maksima Gorkog",
+        "sections": [
+            {
+                "text": "Završeni su radovi u Ulici Maksima Gorkog, čime su se stekli uslovi za povratak NA REDOVNE TRASE autobusa na linijama broj 12, 60, 61, 62, 63, 64, 69 i 71vmč.",
+                "text_translations": {
+                    "en": "The works in Maksima Gorki Street have been completed, which created conditions for the return to REGULAR bus routes on lines 12, 60, 61, 62, 63, 64, 69 and 71vmč."
+                }
+            }
+        ],
+        "title_translations": {
+            "en": "Lines 12, 60, 61, 62, 63, 64, 69 and 71vmč - Return to regular routes in Maksima Gorki Street"
+        }
+    },
+    {
         "date": "21.12.2026",
         "title": "Privremeno ukidanje đačkih polazaka",
         "sections": [
@@ -10,12 +25,12 @@
                 }
             }
         ],
-        "lines": [
-            "6A"
-        ],
         "title_translations": {
             "en": "Temporary suspension of school departures"
-        }
+        },
+        "lines": [
+            "6A"
+        ]
     },
     {
         "date": "11.12.2026",
@@ -185,17 +200,7 @@
         "url": "http://www.gspns.co.rs/dokumenti/gorkog.jpg",
         "title_translations": {
             "en": "Lines 12, 60, 61, 62, 63, 64, 69, 71vmč – Temporary change of route from 25.11."
-        },
-        "lines": [
-            "12",
-            "60",
-            "61",
-            "62",
-            "63",
-            "64",
-            "69",
-            "71"
-        ]
+        }
     },
     {
         "date": "09.10.2026",

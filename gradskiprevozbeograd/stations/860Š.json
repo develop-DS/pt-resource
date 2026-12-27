@@ -2,545 +2,677 @@
   "direction_a": [
     {
       "id": "_1",
-      "label": "Sremčica",
-      "longitude": 20.4039412301242,
-      "latitude": 44.650650421652
+      "label": "Velika Moštanica - M",
+      "longitude": 20.3816656,
+      "latitude": 44.6338599,
+      "stop_code": "22822"
     },
     {
       "id": "_2",
-      "label": "Lipovica (policija)",
-      "longitude": 20.4119476014656,
-      "latitude": 44.6370678711624
+      "label": "Velika Moštanica (r)",
+      "longitude": 20.3798607755,
+      "latitude": 44.6306236808,
+      "stop_code": "29352"
     },
     {
       "id": "_3",
-      "label": "Velika Moštanica (r)",
-      "longitude": 20.3798427581787,
-      "latitude": 44.630615234375
+      "label": "Meljak",
+      "longitude": 20.3722586736,
+      "latitude": 44.6249901575,
+      "stop_code": "29545"
     },
     {
       "id": "_4",
-      "label": "Meljak",
-      "longitude": 20.372314453125,
-      "latitude": 44.6250419616699
+      "label": "Baćevac R Ibarska",
+      "longitude": 20.3598259779,
+      "latitude": 44.6108219114,
+      "stop_code": "27010"
     },
     {
       "id": "_5",
-      "label": "Baćevac R Ibarska",
-      "longitude": 20.3598278632504,
-      "latitude": 44.6108101755115
+      "label": "Vranić R",
+      "longitude": 20.3553495,
+      "latitude": 44.6070179,
+      "stop_code": "27732"
     },
     {
       "id": "_6",
-      "label": "Vranić R",
-      "longitude": 20.3553485870361,
-      "latitude": 44.6070175170898
+      "label": "Jozića kraj",
+      "longitude": 20.3482192914,
+      "latitude": 44.6047209035,
+      "stop_code": "27798"
     },
     {
       "id": "_7",
-      "label": "Jozića kraj",
-      "longitude": 20.3482621831144,
-      "latitude": 44.6047607314072
+      "label": "Male Gunjice",
+      "longitude": 20.3429117,
+      "latitude": 44.6012633,
+      "stop_code": "27835"
     },
     {
       "id": "_8",
-      "label": "Male Gunjice",
-      "longitude": 20.3429107666016,
-      "latitude": 44.6012649536133
+      "label": "Velike Gunjice",
+      "longitude": 20.332588289,
+      "latitude": 44.5998431724,
+      "stop_code": "27711"
     },
     {
       "id": "_9",
-      "label": "Velike Gunjice",
-      "longitude": 20.3326034545898,
-      "latitude": 44.599879470693
+      "label": "Dom Zdravlja",
+      "longitude": 20.3246031724,
+      "latitude": 44.6004910592,
+      "stop_code": "27769"
     },
     {
       "id": "_10",
-      "label": "Dom Zdravlja",
-      "longitude": 20.3246641287464,
-      "latitude": 44.6005211621808
+      "label": "Đoinčevića kuće",
+      "longitude": 20.3182233,
+      "latitude": 44.5980817,
+      "stop_code": "27788"
     },
     {
       "id": "_11",
-      "label": "Đoinčevića kuće",
-      "longitude": 20.3181785139627,
-      "latitude": 44.5980804049846
+      "label": "Vranić centar",
+      "longitude": 20.3095993,
+      "latitude": 44.5944597,
+      "stop_code": "27734"
     },
     {
       "id": "_12",
-      "label": "Vranić centar",
-      "longitude": 20.3096061970643,
-      "latitude": 44.5944859264218
+      "label": "Rašića kraj",
+      "longitude": 20.2973460841,
+      "latitude": 44.5915556319,
+      "stop_code": "27905"
     },
     {
       "id": "_13",
-      "label": "Rašića kraj",
-      "longitude": 20.2972519320692,
-      "latitude": 44.5915100952867
+      "label": "Klupice",
+      "longitude": 20.2967333,
+      "latitude": 44.5962433,
+      "stop_code": "27806"
     },
     {
       "id": "_14",
-      "label": "Klupice",
-      "longitude": 20.2967476921831,
-      "latitude": 44.5962392652083
+      "label": "Stara škola",
+      "longitude": 20.3010243969,
+      "latitude": 44.6006819782,
+      "stop_code": "27971"
     },
     {
       "id": "_15",
-      "label": "Stara škola",
-      "longitude": 20.3010768890381,
-      "latitude": 44.6006660461426
+      "label": "Taraiš - Ulaz",
+      "longitude": 20.2945841227,
+      "latitude": 44.6054385423,
+      "stop_code": "27986"
     },
     {
       "id": "_16",
-      "label": "Taraiš - Ulaz",
-      "longitude": 20.295749959224,
-      "latitude": 44.6053909112308
+      "label": "Žuto brdo",
+      "longitude": 20.28905,
+      "latitude": 44.60764,
+      "stop_code": "27929"
     },
     {
       "id": "_17",
       "label": "Aleksića kuća",
-      "longitude": 20.2845656,
-      "latitude": 44.6091558
+      "longitude": 20.2845816933,
+      "latitude": 44.6091462525,
+      "stop_code": "29757"
     },
     {
       "id": "_18",
-      "label": "Vukove njive",
-      "longitude": 20.2763977050781,
-      "latitude": 44.6060523986816
+      "label": "Braće Mitrović",
+      "longitude": 20.282311481,
+      "latitude": 44.6078026332,
+      "stop_code": "28674"
     },
     {
       "id": "_19",
-      "label": "Deonice",
-      "longitude": 20.2711111872132,
-      "latitude": 44.6051923098423
+      "label": "Vukove njive",
+      "longitude": 20.276372619,
+      "latitude": 44.6060129531,
+      "stop_code": "28105"
     },
     {
       "id": "_20",
-      "label": "Đurđević sokak",
-      "longitude": 20.2653999328613,
-      "latitude": 44.6025848388672
+      "label": "Deonice",
+      "longitude": 20.2711143583,
+      "latitude": 44.6051709941,
+      "stop_code": "28687"
     },
     {
       "id": "_21",
-      "label": "Jasenak - okretnica",
-      "longitude": 20.2605110689369,
-      "latitude": 44.6000169766084
+      "label": "Đurđević sokak",
+      "longitude": 20.265414111,
+      "latitude": 44.6025601737,
+      "stop_code": "29426"
     },
     {
       "id": "_22",
-      "label": "Jasenak - reka",
-      "longitude": 20.2539405822754,
-      "latitude": 44.6027336120605
+      "label": "Jasenak - okretnica",
+      "longitude": 20.260299073,
+      "latitude": 44.5998510058,
+      "stop_code": "28959"
     },
     {
       "id": "_23",
-      "label": "Jasenak - Dom",
-      "longitude": 20.2514505643165,
-      "latitude": 44.6111538750109
+      "label": "Jasenak - reka",
+      "longitude": 20.2539074724,
+      "latitude": 44.6027167223,
+      "stop_code": "28940"
     },
     {
       "id": "_24",
-      "label": "Mihajla Desančića",
-      "longitude": 20.25387,
-      "latitude": 44.61848
+      "label": "Jasenak (groblje)",
+      "longitude": 20.252253038,
+      "latitude": 44.6081624523,
+      "stop_code": "29469"
     },
     {
       "id": "_25",
-      "label": "Trafo-Šumadija",
-      "longitude": 20.260792,
-      "latitude": 44.617333
+      "label": "Jasenak - Dom",
+      "longitude": 20.2514103699,
+      "latitude": 44.6112289491,
+      "stop_code": "28957"
     },
     {
       "id": "_26",
-      "label": "Čolakovići",
-      "longitude": 20.26943,
-      "latitude": 44.61857
+      "label": "Mihajla Desančića",
+      "longitude": 20.25387,
+      "latitude": 44.61848,
+      "stop_code": "28612"
     },
     {
       "id": "_27",
-      "label": "Jasenak - Šumadija",
-      "longitude": 20.2794483,
-      "latitude": 44.6183983
+      "label": "Trafo - Šumadija",
+      "longitude": 20.260792,
+      "latitude": 44.617333,
+      "stop_code": "28614"
     },
     {
       "id": "_28",
       "label": "Čolakovići",
-      "longitude": 20.26896,
-      "latitude": 44.61871
+      "longitude": 20.26943,
+      "latitude": 44.61857,
+      "stop_code": "28616"
     },
     {
       "id": "_29",
-      "label": "Trafo-Šumadija",
-      "longitude": 20.26025,
-      "latitude": 44.61764
+      "label": "Jasenak - Šumadija",
+      "longitude": 20.2794483,
+      "latitude": 44.6183983,
+      "stop_code": "28967"
     },
     {
       "id": "_30",
-      "label": "Mihajla Desančića",
-      "longitude": 20.25441,
-      "latitude": 44.61894
+      "label": "Čolakovići",
+      "longitude": 20.26896,
+      "latitude": 44.61871,
+      "stop_code": "28615"
     },
     {
       "id": "_31",
-      "label": "Jasenak - Škola",
-      "longitude": 20.2504956902028,
-      "latitude": 44.6191844076173
+      "label": "Trafo - Šumadija",
+      "longitude": 20.2630099931,
+      "latitude": 44.6180695735,
+      "stop_code": "28613"
     },
     {
       "id": "_32",
-      "label": "Jezero vis",
-      "longitude": 20.2485644894396,
-      "latitude": 44.6240678641531
+      "label": "Mihajla Desančića",
+      "longitude": 20.25441,
+      "latitude": 44.61894,
+      "stop_code": "28611"
     },
     {
       "id": "_33",
-      "label": "Jezerski put",
-      "longitude": 20.24272,
-      "latitude": 44.63072
+      "label": "Jasenak - Škola",
+      "longitude": 20.251018,
+      "latitude": 44.616086,
+      "stop_code": "29008"
     },
     {
       "id": "_34",
-      "label": "Voćnjak",
-      "longitude": 20.23785,
-      "latitude": 44.63407
+      "label": "Jasenak (Topolska)",
+      "longitude": 20.2504473123,
+      "latitude": 44.6192537301,
+      "stop_code": "28965"
     },
     {
       "id": "_35",
-      "label": "Trafo",
-      "longitude": 20.23405,
-      "latitude": 44.63438
+      "label": "Jezero vis",
+      "longitude": 20.24855,
+      "latitude": 44.62408,
+      "stop_code": "28724"
     },
     {
       "id": "_36",
-      "label": "Kik",
-      "longitude": 20.2296790023678,
-      "latitude": 44.6331597733574
+      "label": "Jezerski put",
+      "longitude": 20.24272,
+      "latitude": 44.63072,
+      "stop_code": "28741"
     },
     {
       "id": "_37",
-      "label": "Groblje",
-      "longitude": 20.22628,
-      "latitude": 44.63028
+      "label": "Voćnjak",
+      "longitude": 20.23785,
+      "latitude": 44.63407,
+      "stop_code": "28777"
     },
     {
       "id": "_38",
-      "label": "Mislođinska",
-      "longitude": 20.22422,
-      "latitude": 44.62851
+      "label": "Trafo",
+      "longitude": 20.23405,
+      "latitude": 44.63438,
+      "stop_code": "28841"
     },
     {
       "id": "_39",
-      "label": "Mislođin - Dom",
-      "longitude": 20.2194538116455,
-      "latitude": 44.6316833496094
+      "label": "Kik",
+      "longitude": 20.22976,
+      "latitude": 44.63316,
+      "stop_code": "28861"
     },
     {
       "id": "_40",
-      "label": "Mislođin - Baćevački put",
-      "longitude": 20.215160369873,
-      "latitude": 44.6363105773926
+      "label": "Groblje",
+      "longitude": 20.22628,
+      "latitude": 44.63028,
+      "stop_code": "28890"
     },
     {
       "id": "_41",
-      "label": "Mislođin (vojska)",
-      "longitude": 20.2188295228686,
-      "latitude": 44.6405288439904
+      "label": "Mislođinska",
+      "longitude": 20.22422,
+      "latitude": 44.62851,
+      "stop_code": "28912"
     },
     {
       "id": "_42",
-      "label": "Mislođin (ulaz)",
-      "longitude": 20.2237358093262,
-      "latitude": 44.6460037231445
+      "label": "Mislođin - Dom",
+      "longitude": 20.2197913172,
+      "latitude": 44.6313587641,
+      "stop_code": "29058"
     },
     {
       "id": "_43",
-      "label": "Barič - Izlaz",
-      "longitude": 20.2355251312256,
-      "latitude": 44.6498985290527
+      "label": "Mislođin - Bačevački put",
+      "longitude": 20.2150811749,
+      "latitude": 44.6363477179,
+      "stop_code": "28774"
     },
     {
       "id": "_44",
-      "label": "Mislođinski kanal",
-      "longitude": 20.2439296014444,
-      "latitude": 44.6514404492605
+      "label": "Mislođin (vojska)",
+      "longitude": 20.2189028773,
+      "latitude": 44.6406021389,
+      "stop_code": "29056"
     },
     {
       "id": "_45",
+      "label": "Mislođin (ulaz)",
+      "longitude": 20.223736,
+      "latitude": 44.646005,
+      "stop_code": "28686"
+    },
+    {
+      "id": "_46",
+      "label": "Barič - Izlaz",
+      "longitude": 20.2355276822,
+      "latitude": 44.6499143112,
+      "stop_code": "28760"
+    },
+    {
+      "id": "_47",
+      "label": "Mislođinski kanal",
+      "longitude": 20.24398,
+      "latitude": 44.651441,
+      "stop_code": "28758"
+    },
+    {
+      "id": "_48",
       "label": "Industrijska zona Barič",
-      "longitude": 20.2494066953659,
-      "latitude": 44.6552450979009
+      "longitude": 20.2493736135,
+      "latitude": 44.6552768837,
+      "stop_code": "28762"
     }
   ],
   "direction_b": [
     {
       "id": "_1",
       "label": "Industrijska zona Barič",
-      "longitude": 20.2486664056778,
-      "latitude": 44.6553214172857
+      "longitude": 20.2486636356,
+      "latitude": 44.655344276,
+      "stop_code": "28763"
     },
     {
       "id": "_2",
       "label": "Mislođinski kanal",
-      "longitude": 20.2436238604342,
-      "latitude": 44.6522113210033
+      "longitude": 20.2436492331,
+      "latitude": 44.6522068162,
+      "stop_code": "28729"
     },
     {
       "id": "_3",
       "label": "Barič - Izlaz",
-      "longitude": 20.2348583988054,
-      "latitude": 44.6498986750362
+      "longitude": 20.2348513411,
+      "latitude": 44.6499098632,
+      "stop_code": "28761"
     },
     {
       "id": "_4",
       "label": "Mislođin (ulaz)",
-      "longitude": 20.2234590053558,
-      "latitude": 44.6455708026668
+      "longitude": 20.2234661048,
+      "latitude": 44.6456079169,
+      "stop_code": "28685"
     },
     {
       "id": "_5",
       "label": "Mislođin (vojska)",
-      "longitude": 20.2189689309661,
-      "latitude": 44.6407845784084
+      "longitude": 20.2189542859,
+      "latitude": 44.640762215,
+      "stop_code": "29055"
     },
     {
       "id": "_6",
-      "label": "Mislođin - Baćevački put",
-      "longitude": 20.2151333669386,
-      "latitude": 44.6361621002862
+      "label": "Mislođin - Bačevački put",
+      "longitude": 20.2151419828,
+      "latitude": 44.6362014113,
+      "stop_code": "28773"
     },
     {
       "id": "_7",
       "label": "Mislođin - Dom",
-      "longitude": 20.2193069226877,
-      "latitude": 44.6316385096424
+      "longitude": 20.2193337012,
+      "latitude": 44.6315958984,
+      "stop_code": "29057"
     },
     {
       "id": "_8",
       "label": "Mislođinska",
       "longitude": 20.2246,
-      "latitude": 44.62824
+      "latitude": 44.62824,
+      "stop_code": "28913"
     },
     {
       "id": "_9",
       "label": "Groblje",
       "longitude": 20.22637,
-      "latitude": 44.63021
+      "latitude": 44.63021,
+      "stop_code": "28903"
     },
     {
       "id": "_10",
       "label": "Kik",
       "longitude": 20.22983,
-      "latitude": 44.63322
+      "latitude": 44.63322,
+      "stop_code": "28868"
     },
     {
       "id": "_11",
       "label": "Trafo",
       "longitude": 20.23431,
-      "latitude": 44.63435
+      "latitude": 44.63435,
+      "stop_code": "28855"
     },
     {
       "id": "_12",
       "label": "Voćnjak",
       "longitude": 20.23844,
-      "latitude": 44.63381
+      "latitude": 44.63381,
+      "stop_code": "28797"
     },
     {
       "id": "_13",
       "label": "Jezerski put",
-      "longitude": 20.2428191717479,
-      "latitude": 44.6305505048618
+      "longitude": 20.24285,
+      "latitude": 44.6306,
+      "stop_code": "28751"
     },
     {
       "id": "_14",
       "label": "Jezero vis",
-      "longitude": 20.2484249863214,
-      "latitude": 44.6242244028766
+      "longitude": 20.2484901166,
+      "latitude": 44.6242033185,
+      "stop_code": "28723"
     },
     {
       "id": "_15",
-      "label": "Jasenak - Škola",
-      "longitude": 20.2502488524978,
-      "latitude": 44.6192149543609
+      "label": "Jasenak (Topolska)",
+      "longitude": 20.250365,
+      "latitude": 44.6192133,
+      "stop_code": "28966"
     },
     {
       "id": "_16",
-      "label": "Mihajla Desančića",
-      "longitude": 20.25387,
-      "latitude": 44.61848
+      "label": "Jasenak - Škola",
+      "longitude": 20.250854,
+      "latitude": 44.615677,
+      "stop_code": "29007"
     },
     {
       "id": "_17",
-      "label": "Trafo-Šumadija",
-      "longitude": 20.260792,
-      "latitude": 44.617333
+      "label": "Mihajla Desančića",
+      "longitude": 20.25387,
+      "latitude": 44.61848,
+      "stop_code": "28612"
     },
     {
       "id": "_18",
-      "label": "Čolakovići",
-      "longitude": 20.26943,
-      "latitude": 44.61857
+      "label": "Trafo - Šumadija",
+      "longitude": 20.260792,
+      "latitude": 44.617333,
+      "stop_code": "28614"
     },
     {
       "id": "_19",
-      "label": "Jasenak - Šumadija",
-      "longitude": 20.2794483,
-      "latitude": 44.6183983
+      "label": "Čolakovići",
+      "longitude": 20.26943,
+      "latitude": 44.61857,
+      "stop_code": "28616"
     },
     {
       "id": "_20",
-      "label": "Čolakovići",
-      "longitude": 20.26896,
-      "latitude": 44.61871
+      "label": "Jasenak - Šumadija",
+      "longitude": 20.2794483,
+      "latitude": 44.6183983,
+      "stop_code": "28967"
     },
     {
       "id": "_21",
-      "label": "Trafo-Šumadija",
-      "longitude": 20.26025,
-      "latitude": 44.61764
+      "label": "Čolakovići",
+      "longitude": 20.26896,
+      "latitude": 44.61871,
+      "stop_code": "28615"
     },
     {
       "id": "_22",
-      "label": "Mihajla Desančića",
-      "longitude": 20.25441,
-      "latitude": 44.61894
+      "label": "Trafo - Šumadija",
+      "longitude": 20.2630099931,
+      "latitude": 44.6180695735,
+      "stop_code": "28613"
     },
     {
       "id": "_23",
-      "label": "Jasenak - Dom",
-      "longitude": 20.2512787925102,
-      "latitude": 44.6111767882385
+      "label": "Mihajla Desančića",
+      "longitude": 20.25441,
+      "latitude": 44.61894,
+      "stop_code": "28611"
     },
     {
       "id": "_24",
-      "label": "Jasenak - reka",
-      "longitude": 20.2540951556339,
-      "latitude": 44.6024500135663
+      "label": "Jasenak - Dom",
+      "longitude": 20.2514033,
+      "latitude": 44.611165,
+      "stop_code": "28958"
     },
     {
       "id": "_25",
-      "label": "Veverički kraj",
-      "longitude": 20.2603017949988,
-      "latitude": 44.6000207962125
+      "label": "Jasenak (groblje)",
+      "longitude": 20.252215,
+      "latitude": 44.607952,
+      "stop_code": "29467"
     },
     {
       "id": "_26",
-      "label": "Đurđević sokak",
-      "longitude": 20.2658110702922,
-      "latitude": 44.6025989717027
+      "label": "Jasenak - reka",
+      "longitude": 20.25418,
+      "latitude": 44.602452,
+      "stop_code": "28963"
     },
     {
       "id": "_27",
-      "label": "Deonice",
-      "longitude": 20.2713096013409,
-      "latitude": 44.6051082859736
+      "label": "Veverički kraj",
+      "longitude": 20.260375,
+      "latitude": 44.600033,
+      "stop_code": "28684"
     },
     {
       "id": "_28",
-      "label": "Vukove njive",
-      "longitude": 20.276668703747,
-      "latitude": 44.6059867113222
+      "label": "Đurđević sokak",
+      "longitude": 20.2658553288,
+      "latitude": 44.6026565611,
+      "stop_code": "29427"
     },
     {
       "id": "_29",
-      "label": "Aleksića kuća",
-      "longitude": 20.2850103378296,
-      "latitude": 44.6092329506155
+      "label": "Deonice",
+      "longitude": 20.271337,
+      "latitude": 44.60515,
+      "stop_code": "28688"
     },
     {
       "id": "_30",
-      "label": "Taraiš - Ulaz",
-      "longitude": 20.2954656681815,
-      "latitude": 44.6054443807193
+      "label": "Vukove njive",
+      "longitude": 20.276609611,
+      "latitude": 44.6060000011,
+      "stop_code": "29364"
     },
     {
       "id": "_31",
-      "label": "Stara škola",
-      "longitude": 20.3010231115238,
-      "latitude": 44.6005459893877
+      "label": "Braće Mitrović",
+      "longitude": 20.282147,
+      "latitude": 44.607663,
+      "stop_code": "28675"
     },
     {
       "id": "_32",
-      "label": "Klupice",
-      "longitude": 20.2966779547487,
-      "latitude": 44.5961132099364
+      "label": "Aleksića kuća",
+      "longitude": 20.2850086,
+      "latitude": 44.6093143,
+      "stop_code": "29758"
     },
     {
       "id": "_33",
-      "label": "Rašića kraj",
-      "longitude": 20.2974799365283,
-      "latitude": 44.5915444767476
+      "label": "Žuto brdo",
+      "longitude": 20.28911,
+      "latitude": 44.60753,
+      "stop_code": "27930"
     },
     {
       "id": "_34",
-      "label": "Vranić centar",
-      "longitude": 20.3099334496772,
-      "latitude": 44.5944591866408
+      "label": "Taraiš - Ulaz",
+      "longitude": 20.295296,
+      "latitude": 44.60502,
+      "stop_code": "27995"
     },
     {
       "id": "_35",
-      "label": "Đoinčevića kuće",
-      "longitude": 20.3184789444855,
-      "latitude": 44.5980956839088
+      "label": "Stara škola",
+      "longitude": 20.3010517,
+      "latitude": 44.6006083,
+      "stop_code": "27972"
     },
     {
       "id": "_36",
-      "label": "Dom Zdravlja",
-      "longitude": 20.3250825533527,
-      "latitude": 44.6004562294359
+      "label": "Klupice",
+      "longitude": 20.2966483,
+      "latitude": 44.5960833,
+      "stop_code": "27807"
     },
     {
       "id": "_37",
-      "label": "Velike Gunjice",
-      "longitude": 20.3327804983617,
-      "latitude": 44.5997763410428
+      "label": "Rašića kraj",
+      "longitude": 20.29746,
+      "latitude": 44.5915433,
+      "stop_code": "27906"
     },
     {
       "id": "_38",
-      "label": "Male Gunjice",
-      "longitude": 20.3432196353027,
-      "latitude": 44.6013118080182
+      "label": "Vranić centar",
+      "longitude": 20.3097881871,
+      "latitude": 44.5944256255,
+      "stop_code": "27735"
     },
     {
       "id": "_39",
-      "label": "Jozića kraj",
-      "longitude": 20.3487343520579,
-      "latitude": 44.6047378156485
+      "label": "Đoinčevića kuće",
+      "longitude": 20.3185031632,
+      "latitude": 44.5981030211,
+      "stop_code": "27789"
     },
     {
       "id": "_40",
-      "label": "Vranić R",
-      "longitude": 20.3554666016647,
-      "latitude": 44.6069185915192
+      "label": "Dom Zdravlja",
+      "longitude": 20.3251153497,
+      "latitude": 44.6004812847,
+      "stop_code": "27770"
     },
     {
       "id": "_41",
-      "label": "Baćevac R Ibarska",
-      "longitude": 20.3599244690012,
-      "latitude": 44.6105619468303
+      "label": "Velike Gunjice",
+      "longitude": 20.3327526877,
+      "latitude": 44.5997692019,
+      "stop_code": "27712"
     },
     {
       "id": "_42",
-      "label": "Meljak",
-      "longitude": 20.3716993485997,
-      "latitude": 44.6244343931842
+      "label": "Male Gunjice",
+      "longitude": 20.3432048834,
+      "latitude": 44.601339444,
+      "stop_code": "27836"
     },
     {
       "id": "_43",
-      "label": "Velika Moštanica (r)",
-      "longitude": 20.3810012160777,
-      "latitude": 44.631926732053
+      "label": "Jozića kraj",
+      "longitude": 20.3485940031,
+      "latitude": 44.604740333,
+      "stop_code": "27799"
     },
     {
       "id": "_44",
-      "label": "Lipovica (policija)",
-      "longitude": 20.4121497106517,
-      "latitude": 44.6372519084437
+      "label": "Vranić R",
+      "longitude": 20.3554180147,
+      "latitude": 44.6069527356,
+      "stop_code": "27733"
     },
     {
       "id": "_45",
-      "label": "Sremčica",
-      "longitude": 20.4039412301242,
-      "latitude": 44.650650421652
+      "label": "Baćevac R Ibarska",
+      "longitude": 20.3599032244,
+      "latitude": 44.6105684697,
+      "stop_code": "27672"
+    },
+    {
+      "id": "_46",
+      "label": "Meljak",
+      "longitude": 20.3724924204,
+      "latitude": 44.6249659164,
+      "stop_code": "29546"
+    },
+    {
+      "id": "_47",
+      "label": "Velika Moštanica (r)",
+      "longitude": 20.3809732859,
+      "latitude": 44.6317494327,
+      "stop_code": "29353"
+    },
+    {
+      "id": "_48",
+      "label": "Velika Moštanica - M",
+      "longitude": 20.3816656,
+      "latitude": 44.6338599,
+      "stop_code": "22822"
     }
   ]
 }

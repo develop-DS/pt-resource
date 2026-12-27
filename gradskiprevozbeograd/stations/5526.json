@@ -13,7 +13,7 @@
       "label": "Barajevo - Centar",
       "longitude": 20.4156100056,
       "latitude": 44.5780039369,
-      "expected_arrival_seconds": 300,
+      "expected_arrival_seconds": 60,
       "stop_code": "27651"
     },
     {
@@ -21,7 +21,7 @@
       "label": "Guberevac R",
       "longitude": 20.4233175657,
       "latitude": 44.57052226,
-      "expected_arrival_seconds": 600,
+      "expected_arrival_seconds": 180,
       "stop_code": "27756"
     },
     {
@@ -29,7 +29,7 @@
       "label": "Servis",
       "longitude": 20.4175875712,
       "latitude": 44.5688399166,
-      "expected_arrival_seconds": 840,
+      "expected_arrival_seconds": 240,
       "stop_code": "27931"
     },
     {
@@ -37,7 +37,7 @@
       "label": "Lisović - Trafo",
       "longitude": 20.4174289583,
       "latitude": 44.5647954984,
-      "expected_arrival_seconds": 1140,
+      "expected_arrival_seconds": 300,
       "stop_code": "27828"
     },
     {
@@ -45,7 +45,7 @@
       "label": "Turske njive",
       "longitude": 20.417942338,
       "latitude": 44.5591657224,
-      "expected_arrival_seconds": 1440,
+      "expected_arrival_seconds": 360,
       "stop_code": "28002"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Lisović - Barake",
       "longitude": 20.4140869479,
       "latitude": 44.5538474132,
-      "expected_arrival_seconds": 1740,
+      "expected_arrival_seconds": 420,
       "stop_code": "27817"
     },
     {
@@ -61,7 +61,7 @@
       "label": "Lisović - Spomenik",
       "longitude": 20.4095167405,
       "latitude": 44.5477436018,
-      "expected_arrival_seconds": 1980,
+      "expected_arrival_seconds": 480,
       "stop_code": "27826"
     },
     {
@@ -69,7 +69,7 @@
       "label": "Mioljica",
       "longitude": 20.397616941,
       "latitude": 44.5246307756,
-      "expected_arrival_seconds": 2280,
+      "expected_arrival_seconds": 720,
       "stop_code": "27848"
     },
     {
@@ -77,7 +77,7 @@
       "label": "Beljina - Centar",
       "longitude": 20.3954662209,
       "latitude": 44.5201486776,
-      "expected_arrival_seconds": 2580,
+      "expected_arrival_seconds": 780,
       "stop_code": "27687"
     },
     {
@@ -85,7 +85,7 @@
       "label": "Belo brdo",
       "longitude": 20.3902933,
       "latitude": 44.5129267,
-      "expected_arrival_seconds": 2880,
+      "expected_arrival_seconds": 840,
       "stop_code": "27678"
     },
     {
@@ -93,47 +93,63 @@
       "label": "Beljina - Karaula",
       "longitude": 20.3869996301,
       "latitude": 44.5079592564,
-      "expected_arrival_seconds": 3120,
+      "expected_arrival_seconds": 900,
       "stop_code": "27682"
     },
     {
       "id": "_13",
-      "label": "Arnajevo - Ulaz",
-      "longitude": 20.3759367,
-      "latitude": 44.5014387348,
-      "expected_arrival_seconds": 3420,
-      "stop_code": "27638"
+      "label": "Beljina - Iriška",
+      "longitude": 20.383529,
+      "latitude": 44.505037,
+      "expected_arrival_seconds": 960,
+      "stop_code": "27634"
     },
     {
       "id": "_14",
-      "label": "Arnajevo - Selo",
-      "longitude": 20.3713491601,
-      "latitude": 44.4963645698,
-      "expected_arrival_seconds": 3720,
-      "stop_code": "27636"
+      "label": "Arnajevo - Ulaz",
+      "longitude": 20.3759367,
+      "latitude": 44.5014387348,
+      "expected_arrival_seconds": 1020,
+      "stop_code": "27638"
     },
     {
       "id": "_15",
-      "label": "Arnajevo - Škola",
-      "longitude": 20.3699780705,
-      "latitude": 44.4895188583,
-      "expected_arrival_seconds": 4020,
-      "stop_code": "27640"
+      "label": "Arnajevo - Selo",
+      "longitude": 20.3713491601,
+      "latitude": 44.4963645698,
+      "expected_arrival_seconds": 1080,
+      "stop_code": "27636"
     },
     {
       "id": "_16",
-      "label": "Arnajevo - Mlekara",
-      "longitude": 20.357552662,
-      "latitude": 44.4936214832,
-      "expected_arrival_seconds": 4260,
-      "stop_code": "27626"
+      "label": "Arnajevo - Škola",
+      "longitude": 20.3699780705,
+      "latitude": 44.4895188583,
+      "expected_arrival_seconds": 1140,
+      "stop_code": "27640"
     },
     {
       "id": "_17",
+      "label": "Arnajevo - Božidara Anđelkovića",
+      "longitude": 20.363596,
+      "latitude": 44.49093,
+      "expected_arrival_seconds": 1200,
+      "stop_code": "27627"
+    },
+    {
+      "id": "_18",
+      "label": "Arnajevo - Mlekara",
+      "longitude": 20.357552662,
+      "latitude": 44.4936214832,
+      "expected_arrival_seconds": 1260,
+      "stop_code": "27626"
+    },
+    {
+      "id": "_19",
       "label": "Arnajevo - okretnica",
       "longitude": 20.3491745187,
       "latitude": 44.4926846876,
-      "expected_arrival_seconds": 4560,
+      "expected_arrival_seconds": 1320,
       "stop_code": "27284"
     }
   ],

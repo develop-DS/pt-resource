@@ -13,7 +13,7 @@
       "label": "Trbušnica - Dom",
       "longitude": 20.3729559572,
       "latitude": 44.3532771878,
-      "expected_arrival_seconds": 300,
+      "expected_arrival_seconds": 180,
       "stop_code": "27612"
     },
     {
@@ -21,7 +21,7 @@
       "label": "Lipar",
       "longitude": 20.3830332597,
       "latitude": 44.3500601979,
-      "expected_arrival_seconds": 540,
+      "expected_arrival_seconds": 240,
       "stop_code": "27493"
     },
     {
@@ -29,143 +29,151 @@
       "label": "Kruševica",
       "longitude": 20.3993499874,
       "latitude": 44.3488647707,
-      "expected_arrival_seconds": 840,
+      "expected_arrival_seconds": 360,
       "stop_code": "27449"
     },
     {
       "id": "_5",
-      "label": "Rudovci",
-      "longitude": 20.4088183681,
-      "latitude": 44.3697037768,
-      "expected_arrival_seconds": 1080,
-      "stop_code": "29386"
+      "label": "Rudovci I",
+      "longitude": 20.409275592,
+      "latitude": 44.3693647934,
+      "expected_arrival_seconds": 660,
+      "stop_code": "27562"
     },
     {
       "id": "_6",
-      "label": "Mali Crljeni",
-      "longitude": 20.3939208399,
-      "latitude": 44.3890198434,
-      "expected_arrival_seconds": 1380,
-      "stop_code": "27510"
+      "label": "Rudovci (centar)",
+      "longitude": 20.4027983,
+      "latitude": 44.3817733,
+      "expected_arrival_seconds": 780,
+      "stop_code": "27392"
     },
     {
       "id": "_7",
-      "label": "Baroševac",
-      "longitude": 20.36912567,
-      "latitude": 44.3993564983,
-      "expected_arrival_seconds": 1620,
-      "stop_code": "27296"
+      "label": "Mali Crljeni",
+      "longitude": 20.3939208399,
+      "latitude": 44.3890198434,
+      "expected_arrival_seconds": 900,
+      "stop_code": "27510"
     },
     {
       "id": "_8",
-      "label": "Put za Bistricu",
-      "longitude": 20.3535584211,
-      "latitude": 44.3977795402,
-      "expected_arrival_seconds": 1920,
-      "stop_code": "28024"
+      "label": "Baroševac",
+      "longitude": 20.36912567,
+      "latitude": 44.3993564983,
+      "expected_arrival_seconds": 1140,
+      "stop_code": "27296"
     },
     {
       "id": "_9",
-      "label": "Zeoke",
-      "longitude": 20.330482,
-      "latitude": 44.40446,
-      "expected_arrival_seconds": 2160,
-      "stop_code": "27441"
+      "label": "Put za Bistricu",
+      "longitude": 20.3535584211,
+      "latitude": 44.3977795402,
+      "expected_arrival_seconds": 1260,
+      "stop_code": "28024"
     },
     {
       "id": "_10",
-      "label": "Medoševac - Vodovod",
-      "longitude": 20.3100620994,
-      "latitude": 44.4160053045,
-      "expected_arrival_seconds": 2460,
-      "stop_code": "27517"
+      "label": "Zeoke",
+      "longitude": 20.330482,
+      "latitude": 44.40446,
+      "expected_arrival_seconds": 1440,
+      "stop_code": "27441"
     },
     {
       "id": "_11",
-      "label": "Vreoci - Zavod",
-      "longitude": 20.279908,
-      "latitude": 44.429262,
-      "expected_arrival_seconds": 2700,
-      "stop_code": "27485"
+      "label": "Medoševac - Vodovod",
+      "longitude": 20.3100620994,
+      "latitude": 44.4160053045,
+      "expected_arrival_seconds": 1680,
+      "stop_code": "27517"
     },
     {
       "id": "_12",
-      "label": "Vreoci - Dom",
-      "longitude": 20.2825566949,
-      "latitude": 44.4428187551,
-      "expected_arrival_seconds": 3000,
-      "stop_code": "27373"
+      "label": "Vreoci - Zavod",
+      "longitude": 20.279908,
+      "latitude": 44.429262,
+      "expected_arrival_seconds": 1980,
+      "stop_code": "27485"
     },
     {
       "id": "_13",
-      "label": "Veliki crljeni - Dom",
-      "longitude": 20.2841670497,
-      "latitude": 44.4673020134,
-      "expected_arrival_seconds": 3240,
-      "stop_code": "27353"
+      "label": "Vreoci - Dom",
+      "longitude": 20.2825566949,
+      "latitude": 44.4428187551,
+      "expected_arrival_seconds": 2100,
+      "stop_code": "27373"
     },
     {
       "id": "_14",
-      "label": "Stepojevac",
-      "longitude": 20.2943103264,
-      "latitude": 44.5143020535,
-      "expected_arrival_seconds": 3480,
-      "stop_code": "29271"
+      "label": "Veliki crljeni - Dom",
+      "longitude": 20.2841670497,
+      "latitude": 44.4673020134,
+      "expected_arrival_seconds": 2400,
+      "stop_code": "27353"
     },
     {
       "id": "_15",
-      "label": "Baćevac R Ibarska",
-      "longitude": 20.3599032244,
-      "latitude": 44.6105684697,
-      "expected_arrival_seconds": 3960,
-      "stop_code": "27672"
+      "label": "Stepojevac",
+      "longitude": 20.2943103264,
+      "latitude": 44.5143020535,
+      "expected_arrival_seconds": 2940,
+      "stop_code": "29271"
     },
     {
       "id": "_16",
-      "label": "Meljak",
-      "longitude": 20.3724924204,
-      "latitude": 44.6249659164,
-      "expected_arrival_seconds": 4080,
-      "stop_code": "29546"
+      "label": "Baćevac R Ibarska",
+      "longitude": 20.3599032244,
+      "latitude": 44.6105684697,
+      "expected_arrival_seconds": 4200,
+      "stop_code": "27672"
     },
     {
       "id": "_17",
-      "label": "Lipovica (policija)",
-      "longitude": 20.412086,
-      "latitude": 44.637097,
-      "expected_arrival_seconds": 4200,
-      "stop_code": "22824"
+      "label": "Meljak",
+      "longitude": 20.3724924204,
+      "latitude": 44.6249659164,
+      "expected_arrival_seconds": 4380,
+      "stop_code": "29546"
     },
     {
       "id": "_18",
-      "label": "Kneževac",
-      "longitude": 20.419357,
-      "latitude": 44.735228,
+      "label": "Lipovica (policija)",
+      "longitude": 20.412086,
+      "latitude": 44.637097,
       "expected_arrival_seconds": 4740,
-      "stop_code": "21012"
+      "stop_code": "22824"
     },
     {
       "id": "_19",
-      "label": "Žarkovo",
-      "longitude": 20.415476,
-      "latitude": 44.759554,
-      "expected_arrival_seconds": 4860,
-      "stop_code": "20725"
+      "label": "Kneževac",
+      "longitude": 20.419357,
+      "latitude": 44.735228,
+      "expected_arrival_seconds": 5940,
+      "stop_code": "21012"
     },
     {
       "id": "_20",
-      "label": "Ada Ciganlija",
-      "longitude": 20.4200184945,
-      "latitude": 44.7884938958,
-      "expected_arrival_seconds": 5160,
-      "stop_code": "20503"
+      "label": "Žarkovo",
+      "longitude": 20.415476,
+      "latitude": 44.759554,
+      "expected_arrival_seconds": 6180,
+      "stop_code": "20725"
     },
     {
       "id": "_21",
+      "label": "Ada Ciganlija",
+      "longitude": 20.4200184945,
+      "latitude": 44.7884938958,
+      "expected_arrival_seconds": 6600,
+      "stop_code": "20503"
+    },
+    {
+      "id": "_22",
       "label": "BAS",
       "longitude": 20.413308,
       "latitude": 44.805762,
-      "expected_arrival_seconds": 5400,
+      "expected_arrival_seconds": 6900,
       "stop_code": "29559"
     }
   ],

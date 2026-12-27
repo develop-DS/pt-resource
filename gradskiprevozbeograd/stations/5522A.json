@@ -22,15 +22,15 @@
       "label": "Baćevac R",
       "longitude": 20.3827662518,
       "latitude": 44.5849605026,
-      "expected_arrival_seconds": 180,
+      "expected_arrival_seconds": 360,
       "stop_code": "27673"
     },
     {
       "id": "_4",
       "label": "Baćevac - Dom",
-      "longitude": 20.3756489978,
-      "latitude": 44.5853880272,
-      "expected_arrival_seconds": 300,
+      "longitude": 20.37524,
+      "latitude": 44.585495,
+      "expected_arrival_seconds": 420,
       "stop_code": "27659"
     },
     {
@@ -38,7 +38,7 @@
       "label": "Baćevac - Ekonomija",
       "longitude": 20.3752995947,
       "latitude": 44.5903345726,
-      "expected_arrival_seconds": 360,
+      "expected_arrival_seconds": 480,
       "stop_code": "27661"
     },
     {
@@ -46,27 +46,19 @@
       "label": "Baćevac - Skojevska",
       "longitude": 20.3736644461,
       "latitude": 44.5941894238,
-      "expected_arrival_seconds": 480,
+      "expected_arrival_seconds": 540,
       "stop_code": "27665"
     },
     {
       "id": "_7",
       "label": "Baćevac - Igralište",
-      "longitude": 20.3704523664,
-      "latitude": 44.5979899853,
-      "expected_arrival_seconds": 540,
-      "stop_code": "27663"
-    },
-    {
-      "id": "_8",
-      "label": "Baćevac - Igralište",
-      "longitude": 20.3706148109,
-      "latitude": 44.5978558414,
+      "longitude": 20.370471,
+      "latitude": 44.597932,
       "expected_arrival_seconds": 660,
       "stop_code": "27664"
     },
     {
-      "id": "_9",
+      "id": "_8",
       "label": "Baćevac - Skojevska",
       "longitude": 20.3736049149,
       "latitude": 44.5941214499,
@@ -74,67 +66,75 @@
       "stop_code": "27666"
     },
     {
-      "id": "_10",
+      "id": "_9",
       "label": "Baćevac - Ekonomija",
       "longitude": 20.3750324435,
       "latitude": 44.5901488348,
-      "expected_arrival_seconds": 840,
+      "expected_arrival_seconds": 780,
       "stop_code": "27662"
     },
     {
-      "id": "_11",
+      "id": "_10",
       "label": "Baćevac - Dom",
       "longitude": 20.3753674626,
       "latitude": 44.5853556149,
-      "expected_arrival_seconds": 900,
+      "expected_arrival_seconds": 840,
       "stop_code": "27660"
     },
     {
-      "id": "_12",
+      "id": "_11",
       "label": "Baćevac R",
       "longitude": 20.3827143838,
       "latitude": 44.5848765095,
-      "expected_arrival_seconds": 1020,
+      "expected_arrival_seconds": 900,
       "stop_code": "27674"
     },
     {
-      "id": "_13",
+      "id": "_12",
       "label": "Baćevac - Crkva",
       "longitude": 20.3862189159,
       "latitude": 44.586913081,
-      "expected_arrival_seconds": 1080,
+      "expected_arrival_seconds": 960,
       "stop_code": "27668"
     },
     {
-      "id": "_14",
+      "id": "_13",
       "label": "Guncati - Reka",
       "longitude": 20.3967829245,
       "latitude": 44.592744886,
-      "expected_arrival_seconds": 1200,
+      "expected_arrival_seconds": 1140,
       "stop_code": "27761"
     },
     {
-      "id": "_15",
+      "id": "_14",
       "label": "Guncati - Okretnica",
       "longitude": 20.4021969681,
       "latitude": 44.5965559293,
-      "expected_arrival_seconds": 1260,
+      "expected_arrival_seconds": 1200,
       "stop_code": "27759"
     },
     {
-      "id": "_16",
+      "id": "_15",
       "label": "Guncati dom",
       "longitude": 20.4001990233,
       "latitude": 44.6000608863,
-      "expected_arrival_seconds": 1380,
+      "expected_arrival_seconds": 1260,
       "stop_code": "27765"
+    },
+    {
+      "id": "_16",
+      "label": "Guncati (Kosmajska)",
+      "longitude": 20.400942,
+      "latitude": 44.604266,
+      "expected_arrival_seconds": 1320,
+      "stop_code": "27772"
     },
     {
       "id": "_17",
       "label": "Guncati - Lecina bara",
       "longitude": 20.4020577988,
       "latitude": 44.6077852764,
-      "expected_arrival_seconds": 1440,
+      "expected_arrival_seconds": 1380,
       "stop_code": "27813"
     },
     {
@@ -142,7 +142,7 @@
       "label": "Guncati - Ulaz",
       "longitude": 20.4045132945,
       "latitude": 44.6123842237,
-      "expected_arrival_seconds": 1560,
+      "expected_arrival_seconds": 1440,
       "stop_code": "27763"
     },
     {
@@ -150,7 +150,7 @@
       "label": "Guncati R",
       "longitude": 20.4099975606,
       "latitude": 44.6180525409,
-      "expected_arrival_seconds": 1620,
+      "expected_arrival_seconds": 1560,
       "stop_code": "27768"
     },
     {
@@ -158,7 +158,7 @@
       "label": "Preduzeće Kolektor Etra",
       "longitude": 20.4110874724,
       "latitude": 44.6145078187,
-      "expected_arrival_seconds": 1740,
+      "expected_arrival_seconds": 1620,
       "stop_code": "27748"
     },
     {
@@ -166,7 +166,7 @@
       "label": "Vrelinska",
       "longitude": 20.4130924491,
       "latitude": 44.6073759044,
-      "expected_arrival_seconds": 1800,
+      "expected_arrival_seconds": 1680,
       "stop_code": "27648"
     },
     {
@@ -174,7 +174,7 @@
       "label": "Svetosavska (Beli Labud)",
       "longitude": 20.4137346503,
       "latitude": 44.601475939,
-      "expected_arrival_seconds": 1920,
+      "expected_arrival_seconds": 1800,
       "stop_code": "27811"
     },
     {
@@ -182,11 +182,19 @@
       "label": "Barajevo IKL",
       "longitude": 20.4133643613,
       "latitude": 44.5934470246,
-      "expected_arrival_seconds": 1980,
+      "expected_arrival_seconds": 1920,
       "stop_code": "27658"
     },
     {
       "id": "_24",
+      "label": "Dom Zdravlja - Barajevo",
+      "longitude": 20.4166986043,
+      "latitude": 44.581930604,
+      "expected_arrival_seconds": 2040,
+      "stop_code": "29541"
+    },
+    {
+      "id": "_25",
       "label": "Barajevo AS",
       "longitude": 20.4133623218,
       "latitude": 44.5799487351,

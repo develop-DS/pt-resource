@@ -5,6 +5,7 @@
       "label": "Mirijevo 3",
       "longitude": 20.536946,
       "latitude": 44.793439,
+      "expected_arrival_seconds": 0,
       "stop_code": "20464"
     },
     {
@@ -12,6 +13,7 @@
       "label": "Semjuela Beketa",
       "longitude": 20.540544,
       "latitude": 44.790558,
+      "expected_arrival_seconds": 120,
       "stop_code": "20468"
     },
     {
@@ -19,6 +21,7 @@
       "label": "Matice Srpske",
       "longitude": 20.538148,
       "latitude": 44.7899,
+      "expected_arrival_seconds": 240,
       "stop_code": "20470"
     },
     {
@@ -26,6 +29,7 @@
       "label": "Branka Ćopića",
       "longitude": 20.5367041,
       "latitude": 44.7874241,
+      "expected_arrival_seconds": 360,
       "stop_code": "20472"
     },
     {
@@ -33,6 +37,7 @@
       "label": "16. oktobra",
       "longitude": 20.530562,
       "latitude": 44.786517,
+      "expected_arrival_seconds": 480,
       "stop_code": "20474"
     },
     {
@@ -40,6 +45,7 @@
       "label": "Vitezova Karađorđeve zvezde",
       "longitude": 20.524053,
       "latitude": 44.791063,
+      "expected_arrival_seconds": 600,
       "stop_code": "20476"
     },
     {
@@ -47,6 +53,7 @@
       "label": "Milana Rakića",
       "longitude": 20.5180126448,
       "latitude": 44.7914128125,
+      "expected_arrival_seconds": 720,
       "stop_code": "22283"
     },
     {
@@ -54,6 +61,7 @@
       "label": "Mite Ružića",
       "longitude": 20.5136410012,
       "latitude": 44.7904603882,
+      "expected_arrival_seconds": 840,
       "stop_code": "20102"
     },
     {
@@ -61,6 +69,7 @@
       "label": "Koste Trifkovića",
       "longitude": 20.516323,
       "latitude": 44.788606,
+      "expected_arrival_seconds": 960,
       "stop_code": "20104"
     },
     {
@@ -68,90 +77,127 @@
       "label": "Bulevar kralja Aleksandra",
       "longitude": 20.517534,
       "latitude": 44.78396,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20480"
     },
     {
       "id": "_11",
-      "label": "Konjarnik",
-      "longitude": 20.51051,
-      "latitude": 44.782361,
-      "stop_code": "20222"
+      "label": "Rudo",
+      "longitude": 20.513977,
+      "latitude": 44.785612,
+      "expected_arrival_seconds": 1200,
+      "stop_code": "20483"
     },
     {
       "id": "_12",
-      "label": "Petrinjska",
-      "longitude": 20.505603,
-      "latitude": 44.782976,
-      "stop_code": "20220"
+      "label": "Budvanska",
+      "longitude": 20.511294,
+      "latitude": 44.785822,
+      "expected_arrival_seconds": 1320,
+      "stop_code": "20485"
     },
     {
       "id": "_13",
-      "label": "Šumice",
-      "longitude": 20.501421,
-      "latitude": 44.782861,
-      "stop_code": "20258"
+      "label": "Učiteljsko naselje",
+      "longitude": 20.507214,
+      "latitude": 44.785045,
+      "expected_arrival_seconds": 1440,
+      "stop_code": "20487"
     },
     {
       "id": "_14",
-      "label": "Medaković 2",
-      "longitude": 20.499771,
-      "latitude": 44.774867,
-      "stop_code": "20260"
+      "label": "dr Velizara Kosanovića",
+      "longitude": 20.505346,
+      "latitude": 44.78821,
+      "expected_arrival_seconds": 1560,
+      "stop_code": "20489"
     },
     {
       "id": "_15",
-      "label": "Svetozara Radojčića",
-      "longitude": 20.5022641693,
-      "latitude": 44.7721651268,
-      "stop_code": "20262"
+      "label": "Rimska",
+      "longitude": 20.5013,
+      "latitude": 44.786927,
+      "expected_arrival_seconds": 1680,
+      "stop_code": "20224"
     },
     {
       "id": "_16",
-      "label": "Veselina Čajkanovića",
-      "longitude": 20.504959,
-      "latitude": 44.771901,
-      "stop_code": "23097"
+      "label": "Šumice",
+      "longitude": 20.501421,
+      "latitude": 44.782861,
+      "expected_arrival_seconds": 1800,
+      "stop_code": "20258"
     },
     {
       "id": "_17",
-      "label": "Medaković 3",
-      "longitude": 20.508289,
-      "latitude": 44.772233,
-      "stop_code": "22083"
+      "label": "Medaković 2",
+      "longitude": 20.499771,
+      "latitude": 44.774867,
+      "expected_arrival_seconds": 1920,
+      "stop_code": "20260"
     },
     {
       "id": "_18",
-      "label": "Braće Srnić",
-      "longitude": 20.5117548,
-      "latitude": 44.7716544,
-      "stop_code": "22151"
+      "label": "Svetozara Radojčića",
+      "longitude": 20.5022641693,
+      "latitude": 44.7721651268,
+      "expected_arrival_seconds": 2040,
+      "stop_code": "20262"
     },
     {
       "id": "_19",
-      "label": "Veliki mokri lug (ulaz)",
-      "longitude": 20.513691,
-      "latitude": 44.767438,
-      "stop_code": "22255"
+      "label": "Veselina Čajkanovića",
+      "longitude": 20.504959,
+      "latitude": 44.771901,
+      "expected_arrival_seconds": 2160,
+      "stop_code": "23097"
     },
     {
       "id": "_20",
-      "label": "Stari vinogradi",
-      "longitude": 20.5162387,
-      "latitude": 44.7638965,
-      "stop_code": "22077"
+      "label": "Medaković 3",
+      "longitude": 20.508289,
+      "latitude": 44.772233,
+      "expected_arrival_seconds": 2280,
+      "stop_code": "22083"
     },
     {
       "id": "_21",
-      "label": "Buljubašine vode",
-      "longitude": 20.51843,
-      "latitude": 44.759949,
-      "stop_code": "22079"
+      "label": "Braće Srnić",
+      "longitude": 20.5117548,
+      "latitude": 44.7716544,
+      "expected_arrival_seconds": 2400,
+      "stop_code": "22151"
     },
     {
       "id": "_22",
+      "label": "Veliki mokri lug (ulaz)",
+      "longitude": 20.513691,
+      "latitude": 44.767438,
+      "expected_arrival_seconds": 2520,
+      "stop_code": "22255"
+    },
+    {
+      "id": "_23",
+      "label": "Stari vinogradi",
+      "longitude": 20.5162387,
+      "latitude": 44.7638965,
+      "expected_arrival_seconds": 2640,
+      "stop_code": "22077"
+    },
+    {
+      "id": "_24",
+      "label": "Buljubašine vode",
+      "longitude": 20.51843,
+      "latitude": 44.759949,
+      "expected_arrival_seconds": 2760,
+      "stop_code": "22079"
+    },
+    {
+      "id": "_25",
       "label": "Veliki mokri lug",
       "longitude": 20.51923,
       "latitude": 44.75697,
+      "expected_arrival_seconds": 2880,
       "stop_code": "22081"
     }
   ],
@@ -161,6 +207,7 @@
       "label": "Veliki mokri lug",
       "longitude": 20.519246,
       "latitude": 44.7572577,
+      "expected_arrival_seconds": 0,
       "stop_code": "22082"
     },
     {
@@ -168,6 +215,7 @@
       "label": "Buljubašine vode",
       "longitude": 20.51856,
       "latitude": 44.759798,
+      "expected_arrival_seconds": 120,
       "stop_code": "22080"
     },
     {
@@ -175,6 +223,7 @@
       "label": "Stari vinogradi",
       "longitude": 20.516245,
       "latitude": 44.764059,
+      "expected_arrival_seconds": 240,
       "stop_code": "22078"
     },
     {
@@ -182,6 +231,7 @@
       "label": "Veliki mokri lug (Izlaz)",
       "longitude": 20.513372,
       "latitude": 44.768349,
+      "expected_arrival_seconds": 360,
       "stop_code": "22247"
     },
     {
@@ -189,6 +239,7 @@
       "label": "Braće Srnić",
       "longitude": 20.512072,
       "latitude": 44.771641,
+      "expected_arrival_seconds": 420,
       "stop_code": "22152"
     },
     {
@@ -196,6 +247,7 @@
       "label": "Medaković 3",
       "longitude": 20.507802,
       "latitude": 44.772199,
+      "expected_arrival_seconds": 540,
       "stop_code": "20265"
     },
     {
@@ -203,6 +255,7 @@
       "label": "Svetozara Radojčića",
       "longitude": 20.50274,
       "latitude": 44.77209,
+      "expected_arrival_seconds": 660,
       "stop_code": "20263"
     },
     {
@@ -210,6 +263,7 @@
       "label": "Medaković 2",
       "longitude": 20.500228,
       "latitude": 44.77572,
+      "expected_arrival_seconds": 780,
       "stop_code": "20261"
     },
     {
@@ -217,97 +271,135 @@
       "label": "Vladimira Tomanovića",
       "longitude": 20.50207,
       "latitude": 44.781869,
+      "expected_arrival_seconds": 900,
       "stop_code": "20259"
     },
     {
       "id": "_10",
       "label": "Šumice",
-      "longitude": 20.502294,
-      "latitude": 44.783154,
-      "stop_code": "20217"
+      "longitude": 20.501297,
+      "latitude": 44.783979,
+      "expected_arrival_seconds": 1020,
+      "stop_code": "20218"
     },
     {
       "id": "_11",
-      "label": "Petrinjska",
-      "longitude": 20.507253,
-      "latitude": 44.782565,
-      "stop_code": "20219"
+      "label": "Rimska",
+      "longitude": 20.501615,
+      "latitude": 44.786973,
+      "expected_arrival_seconds": 1080,
+      "stop_code": "20223"
     },
     {
       "id": "_12",
-      "label": "Konjarnik",
-      "longitude": 20.511325,
-      "latitude": 44.782079,
-      "stop_code": "20221"
+      "label": "dr Velizara Kosanovića",
+      "longitude": 20.5046576,
+      "latitude": 44.788128,
+      "expected_arrival_seconds": 1200,
+      "stop_code": "20226"
     },
     {
       "id": "_13",
-      "label": "Bulevar kralja Aleksandra",
-      "longitude": 20.517485,
-      "latitude": 44.783777,
-      "stop_code": "20481"
+      "label": "Učiteljsko naselje",
+      "longitude": 20.50768,
+      "latitude": 44.785052,
+      "expected_arrival_seconds": 1320,
+      "stop_code": "20488"
     },
     {
       "id": "_14",
-      "label": "Koste Trifkovića",
-      "longitude": 20.515827,
-      "latitude": 44.789333,
-      "stop_code": "20105"
+      "label": "Budvanska",
+      "longitude": 20.510861,
+      "latitude": 44.785655,
+      "expected_arrival_seconds": 1440,
+      "stop_code": "20486"
     },
     {
       "id": "_15",
-      "label": "Mite Ružića",
-      "longitude": 20.5144382933,
-      "latitude": 44.7913495335,
-      "stop_code": "20479"
+      "label": "Rudo",
+      "longitude": 20.5138534,
+      "latitude": 44.7842267,
+      "expected_arrival_seconds": 1560,
+      "stop_code": "20484"
     },
     {
       "id": "_16",
-      "label": "Milana Rakića",
-      "longitude": 20.518501,
-      "latitude": 44.791051,
-      "stop_code": "22284"
+      "label": "Bulevar kralja Aleksandra",
+      "longitude": 20.517485,
+      "latitude": 44.783777,
+      "expected_arrival_seconds": 1680,
+      "stop_code": "20481"
     },
     {
       "id": "_17",
-      "label": "Vitezova Karađorđeve zvezde",
-      "longitude": 20.525363,
-      "latitude": 44.790845,
-      "stop_code": "20477"
+      "label": "Koste Trifkovića",
+      "longitude": 20.515827,
+      "latitude": 44.789333,
+      "expected_arrival_seconds": 1740,
+      "stop_code": "20105"
     },
     {
       "id": "_18",
-      "label": "16. oktobra",
-      "longitude": 20.531047,
-      "latitude": 44.786465,
-      "stop_code": "20475"
+      "label": "Mite Ružića",
+      "longitude": 20.5144382933,
+      "latitude": 44.7913495335,
+      "expected_arrival_seconds": 1860,
+      "stop_code": "20479"
     },
     {
       "id": "_19",
-      "label": "Branka Ćopića",
-      "longitude": 20.5370552,
-      "latitude": 44.7877091,
-      "stop_code": "20473"
+      "label": "Milana Rakića",
+      "longitude": 20.518501,
+      "latitude": 44.791051,
+      "expected_arrival_seconds": 1980,
+      "stop_code": "22284"
     },
     {
       "id": "_20",
-      "label": "Matice Srpske",
-      "longitude": 20.538654,
-      "latitude": 44.789921,
-      "stop_code": "20471"
+      "label": "Vitezova Karađorđeve zvezde",
+      "longitude": 20.525363,
+      "latitude": 44.790845,
+      "expected_arrival_seconds": 2100,
+      "stop_code": "20477"
     },
     {
       "id": "_21",
-      "label": "Semjuela Beketa",
-      "longitude": 20.540554,
-      "latitude": 44.791014,
-      "stop_code": "20469"
+      "label": "16. oktobra",
+      "longitude": 20.531047,
+      "latitude": 44.786465,
+      "expected_arrival_seconds": 2220,
+      "stop_code": "20475"
     },
     {
       "id": "_22",
+      "label": "Branka Ćopića",
+      "longitude": 20.5370552,
+      "latitude": 44.7877091,
+      "expected_arrival_seconds": 2340,
+      "stop_code": "20473"
+    },
+    {
+      "id": "_23",
+      "label": "Matice Srpske",
+      "longitude": 20.538654,
+      "latitude": 44.789921,
+      "expected_arrival_seconds": 2400,
+      "stop_code": "20471"
+    },
+    {
+      "id": "_24",
+      "label": "Semjuela Beketa",
+      "longitude": 20.540554,
+      "latitude": 44.791014,
+      "expected_arrival_seconds": 2520,
+      "stop_code": "20469"
+    },
+    {
+      "id": "_25",
       "label": "Mirijevo 3",
       "longitude": 20.536869,
       "latitude": 44.793912,
+      "expected_arrival_seconds": 2640,
       "stop_code": "20465"
     }
   ]

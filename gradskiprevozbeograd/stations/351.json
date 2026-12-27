@@ -13,7 +13,7 @@
       "label": "Boleč (pumpa)",
       "longitude": 20.606811,
       "latitude": 44.741734,
-      "expected_arrival_seconds": 1260,
+      "expected_arrival_seconds": 1860,
       "stop_code": "22103"
     },
     {
@@ -21,7 +21,7 @@
       "label": "Boleč raskršće",
       "longitude": 20.611579,
       "latitude": 44.735662,
-      "expected_arrival_seconds": 1320,
+      "expected_arrival_seconds": 1920,
       "stop_code": "21456"
     },
     {
@@ -29,7 +29,7 @@
       "label": "Hladnjača PKB",
       "longitude": 20.630999,
       "latitude": 44.721911,
-      "expected_arrival_seconds": 1440,
+      "expected_arrival_seconds": 2160,
       "stop_code": "21458"
     },
     {
@@ -37,7 +37,7 @@
       "label": "Put za Zaklopaču",
       "longitude": 20.6691591412,
       "latitude": 44.6974350664,
-      "expected_arrival_seconds": 1740,
+      "expected_arrival_seconds": 2700,
       "stop_code": "21466"
     },
     {
@@ -45,7 +45,7 @@
       "label": "Šumadijska",
       "longitude": 20.7162556411,
       "latitude": 44.6736039315,
-      "expected_arrival_seconds": 2100,
+      "expected_arrival_seconds": 3180,
       "stop_code": "21478"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Alaska koliba",
       "longitude": 20.7350708,
       "latitude": 44.6622188,
-      "expected_arrival_seconds": 2340,
+      "expected_arrival_seconds": 3420,
       "stop_code": "29304"
     },
     {
@@ -61,7 +61,7 @@
       "label": "Brestovik - Vikend naselje",
       "longitude": 20.7457883,
       "latitude": 44.6559417,
-      "expected_arrival_seconds": 2460,
+      "expected_arrival_seconds": 3540,
       "stop_code": "29326"
     },
     {
@@ -69,7 +69,7 @@
       "label": "Brestovik R",
       "longitude": 20.7584983,
       "latitude": 44.6475017,
-      "expected_arrival_seconds": 2640,
+      "expected_arrival_seconds": 3660,
       "stop_code": "29334"
     },
     {
@@ -77,7 +77,7 @@
       "label": "Brestovik - Ulaz",
       "longitude": 20.763075,
       "latitude": 44.6450966,
-      "expected_arrival_seconds": 2700,
+      "expected_arrival_seconds": 3720,
       "stop_code": "29328"
     },
     {
@@ -85,7 +85,7 @@
       "label": "Brestovik centar - Okretnica",
       "longitude": 20.7670044,
       "latitude": 44.6451567,
-      "expected_arrival_seconds": 2760,
+      "expected_arrival_seconds": 3780,
       "stop_code": "29336"
     },
     {
@@ -93,7 +93,7 @@
       "label": "Brestovik - Izlaz",
       "longitude": 20.76311407,
       "latitude": 44.6451594365,
-      "expected_arrival_seconds": 2820,
+      "expected_arrival_seconds": 3840,
       "stop_code": "29329"
     },
     {
@@ -101,7 +101,7 @@
       "label": "Brestovik R",
       "longitude": 20.7585983,
       "latitude": 44.647475,
-      "expected_arrival_seconds": 2880,
+      "expected_arrival_seconds": 3900,
       "stop_code": "29335"
     },
     {
@@ -109,7 +109,7 @@
       "label": "Institut",
       "longitude": 20.7512583,
       "latitude": 44.64224,
-      "expected_arrival_seconds": 2940,
+      "expected_arrival_seconds": 3960,
       "stop_code": "29489"
     },
     {
@@ -117,7 +117,7 @@
       "label": "Bukovača 2",
       "longitude": 20.74198,
       "latitude": 44.62155,
-      "expected_arrival_seconds": 3120,
+      "expected_arrival_seconds": 4200,
       "stop_code": "29339"
     },
     {
@@ -125,7 +125,7 @@
       "label": "Kamendol R",
       "longitude": 20.72847,
       "latitude": 44.615155,
-      "expected_arrival_seconds": 3240,
+      "expected_arrival_seconds": 4380,
       "stop_code": "29504"
     },
     {
@@ -133,7 +133,7 @@
       "label": "Pudarci - Trafo",
       "longitude": 20.7240033,
       "latitude": 44.61313,
-      "expected_arrival_seconds": 3300,
+      "expected_arrival_seconds": 4440,
       "stop_code": "29608"
     },
     {
@@ -141,7 +141,7 @@
       "label": "Pudarci - Prodavnica",
       "longitude": 20.7248633,
       "latitude": 44.6077917,
-      "expected_arrival_seconds": 3360,
+      "expected_arrival_seconds": 4500,
       "stop_code": "29605"
     },
     {
@@ -149,7 +149,7 @@
       "label": "Pudarci čokanj",
       "longitude": 20.72566,
       "latitude": 44.5995417,
-      "expected_arrival_seconds": 3480,
+      "expected_arrival_seconds": 4560,
       "stop_code": "29610"
     },
     {
@@ -157,7 +157,7 @@
       "label": "Umčari - Čekerac",
       "longitude": 20.7279317,
       "latitude": 44.59271,
-      "expected_arrival_seconds": 3540,
+      "expected_arrival_seconds": 4620,
       "stop_code": "29718"
     },
     {
@@ -165,7 +165,7 @@
       "label": "Umčari centar odlazna",
       "longitude": 20.7360830652,
       "latitude": 44.5830609857,
-      "expected_arrival_seconds": 3720,
+      "expected_arrival_seconds": 4800,
       "stop_code": "29725"
     },
     {
@@ -173,7 +173,7 @@
       "label": "Umčari - Crkva",
       "longitude": 20.7287409902,
       "latitude": 44.5835774034,
-      "expected_arrival_seconds": 4080,
+      "expected_arrival_seconds": 4860,
       "stop_code": "29715"
     },
     {
@@ -181,7 +181,7 @@
       "label": "Umčari izlaz",
       "longitude": 20.7228646558,
       "latitude": 44.5791325517,
-      "expected_arrival_seconds": 4140,
+      "expected_arrival_seconds": 4920,
       "stop_code": "29721"
     },
     {
@@ -189,7 +189,7 @@
       "label": "Umčari - Šefkać",
       "longitude": 20.7154467,
       "latitude": 44.5785883,
-      "expected_arrival_seconds": 4260,
+      "expected_arrival_seconds": 4980,
       "stop_code": "29719"
     },
     {
@@ -197,7 +197,7 @@
       "label": "Dražanj - Izlaz",
       "longitude": 20.7010283,
       "latitude": 44.5789483,
-      "expected_arrival_seconds": 4320,
+      "expected_arrival_seconds": 5100,
       "stop_code": "29407"
     },
     {
@@ -205,7 +205,7 @@
       "label": "Dražanj - Ulaz",
       "longitude": 20.69474,
       "latitude": 44.58158,
-      "expected_arrival_seconds": 4380,
+      "expected_arrival_seconds": 5160,
       "stop_code": "29412"
     },
     {
@@ -213,7 +213,7 @@
       "label": "Dražanj - Centar",
       "longitude": 20.689065,
       "latitude": 44.5849483,
-      "expected_arrival_seconds": 4500,
+      "expected_arrival_seconds": 5220,
       "stop_code": "29766"
     },
     {
@@ -221,7 +221,7 @@
       "label": "Dražanj - Škola",
       "longitude": 20.6821033,
       "latitude": 44.5848833,
-      "expected_arrival_seconds": 4860,
+      "expected_arrival_seconds": 5340,
       "stop_code": "29414"
     },
     {
@@ -229,7 +229,7 @@
       "label": "Dražanj - Okretnica",
       "longitude": 20.6719492,
       "latitude": 44.5846174,
-      "expected_arrival_seconds": 4980,
+      "expected_arrival_seconds": 5400,
       "stop_code": "29409"
     }
   ],
@@ -247,7 +247,7 @@
       "label": "Dražanj - Škola",
       "longitude": 20.6820831834,
       "latitude": 44.5848279013,
-      "expected_arrival_seconds": 120,
+      "expected_arrival_seconds": 60,
       "stop_code": "29415"
     },
     {
@@ -255,7 +255,7 @@
       "label": "Dražanj - Centar",
       "longitude": 20.689005,
       "latitude": 44.5848417,
-      "expected_arrival_seconds": 180,
+      "expected_arrival_seconds": 120,
       "stop_code": "29767"
     },
     {
@@ -263,7 +263,7 @@
       "label": "Dražanj - Ulaz",
       "longitude": 20.69466,
       "latitude": 44.5816,
-      "expected_arrival_seconds": 300,
+      "expected_arrival_seconds": 240,
       "stop_code": "29413"
     },
     {
@@ -271,7 +271,7 @@
       "label": "Dražanj - Izlaz",
       "longitude": 20.7012833,
       "latitude": 44.5788833,
-      "expected_arrival_seconds": 360,
+      "expected_arrival_seconds": 300,
       "stop_code": "29406"
     },
     {
@@ -303,7 +303,7 @@
       "label": "Umčari centar odlazna",
       "longitude": 20.7361644896,
       "latitude": 44.5830968378,
-      "expected_arrival_seconds": 660,
+      "expected_arrival_seconds": 600,
       "stop_code": "29724"
     },
     {
@@ -311,7 +311,7 @@
       "label": "Umčari - Čekerac",
       "longitude": 20.727675,
       "latitude": 44.5931133,
-      "expected_arrival_seconds": 960,
+      "expected_arrival_seconds": 780,
       "stop_code": "29717"
     },
     {
@@ -319,7 +319,7 @@
       "label": "Pudarci čokanj",
       "longitude": 20.7258116,
       "latitude": 44.5997666,
-      "expected_arrival_seconds": 1080,
+      "expected_arrival_seconds": 840,
       "stop_code": "29609"
     },
     {
@@ -327,7 +327,7 @@
       "label": "Pudarci - Prodavnica",
       "longitude": 20.7248856994,
       "latitude": 44.6080050668,
-      "expected_arrival_seconds": 1200,
+      "expected_arrival_seconds": 960,
       "stop_code": "29606"
     },
     {
@@ -335,7 +335,7 @@
       "label": "Pudarci - Trafo",
       "longitude": 20.7241467,
       "latitude": 44.6134667,
-      "expected_arrival_seconds": 1260,
+      "expected_arrival_seconds": 1020,
       "stop_code": "29607"
     },
     {
@@ -343,7 +343,7 @@
       "label": "Kamendol R",
       "longitude": 20.728255,
       "latitude": 44.61492,
-      "expected_arrival_seconds": 1320,
+      "expected_arrival_seconds": 1080,
       "stop_code": "29503"
     },
     {
@@ -351,7 +351,7 @@
       "label": "Bukovača",
       "longitude": 20.7421333,
       "latitude": 44.62187,
-      "expected_arrival_seconds": 1440,
+      "expected_arrival_seconds": 1200,
       "stop_code": "29337"
     },
     {
@@ -359,7 +359,7 @@
       "label": "Institut",
       "longitude": 20.751345,
       "latitude": 44.64232,
-      "expected_arrival_seconds": 1560,
+      "expected_arrival_seconds": 1500,
       "stop_code": "29491"
     },
     {
@@ -367,7 +367,7 @@
       "label": "Brestovik R",
       "longitude": 20.7584983,
       "latitude": 44.6475017,
-      "expected_arrival_seconds": 1680,
+      "expected_arrival_seconds": 1560,
       "stop_code": "29334"
     },
     {
@@ -375,7 +375,7 @@
       "label": "Brestovik - Ulaz",
       "longitude": 20.763075,
       "latitude": 44.6450966,
-      "expected_arrival_seconds": 1740,
+      "expected_arrival_seconds": 1620,
       "stop_code": "29328"
     },
     {
@@ -383,7 +383,7 @@
       "label": "Brestovik centar - Okretnica",
       "longitude": 20.7670044,
       "latitude": 44.6451567,
-      "expected_arrival_seconds": 1800,
+      "expected_arrival_seconds": 1680,
       "stop_code": "29336"
     },
     {
@@ -391,7 +391,7 @@
       "label": "Brestovik - Izlaz",
       "longitude": 20.76311407,
       "latitude": 44.6451594365,
-      "expected_arrival_seconds": 1860,
+      "expected_arrival_seconds": 1740,
       "stop_code": "29329"
     },
     {
@@ -399,7 +399,7 @@
       "label": "Brestovik R",
       "longitude": 20.7585983,
       "latitude": 44.647475,
-      "expected_arrival_seconds": 1920,
+      "expected_arrival_seconds": 1800,
       "stop_code": "29335"
     },
     {
@@ -407,7 +407,7 @@
       "label": "Brestovik - Vikend naselje",
       "longitude": 20.7456067,
       "latitude": 44.6562467,
-      "expected_arrival_seconds": 2040,
+      "expected_arrival_seconds": 1920,
       "stop_code": "29327"
     },
     {
@@ -415,7 +415,7 @@
       "label": "Alaska koliba",
       "longitude": 20.7349417,
       "latitude": 44.6623383,
-      "expected_arrival_seconds": 2100,
+      "expected_arrival_seconds": 2040,
       "stop_code": "29305"
     },
     {
@@ -431,7 +431,7 @@
       "label": "Put za Zaklopaču",
       "longitude": 20.6692145227,
       "latitude": 44.6975702297,
-      "expected_arrival_seconds": 2640,
+      "expected_arrival_seconds": 2760,
       "stop_code": "21467"
     },
     {
@@ -439,7 +439,7 @@
       "label": "Hladnjača PKB",
       "longitude": 20.631752565,
       "latitude": 44.72196098,
-      "expected_arrival_seconds": 2940,
+      "expected_arrival_seconds": 3180,
       "stop_code": "21459"
     },
     {
@@ -447,7 +447,7 @@
       "label": "Boleč raskršće",
       "longitude": 20.6111147509,
       "latitude": 44.7359539242,
-      "expected_arrival_seconds": 3060,
+      "expected_arrival_seconds": 3540,
       "stop_code": "21457"
     },
     {
@@ -455,7 +455,7 @@
       "label": "Boleč (pumpa)",
       "longitude": 20.60584,
       "latitude": 44.742897,
-      "expected_arrival_seconds": 3180,
+      "expected_arrival_seconds": 3660,
       "stop_code": "22134"
     },
     {
@@ -463,7 +463,7 @@
       "label": "Šumice",
       "longitude": 20.5004567,
       "latitude": 44.7837483,
-      "expected_arrival_seconds": 4440,
+      "expected_arrival_seconds": 5400,
       "stop_code": "29735"
     }
   ]

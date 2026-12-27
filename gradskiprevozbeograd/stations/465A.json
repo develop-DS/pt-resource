@@ -5,7 +5,6 @@
       "label": "BAS",
       "longitude": 20.413308,
       "latitude": 44.805762,
-      "expected_arrival_seconds": 0,
       "stop_code": "29559"
     },
     {
@@ -13,7 +12,6 @@
       "label": "Sava centar",
       "longitude": 20.43115,
       "latitude": 44.807129,
-      "expected_arrival_seconds": 240,
       "stop_code": "20398"
     },
     {
@@ -21,7 +19,6 @@
       "label": "Mostar",
       "longitude": 20.450664,
       "latitude": 44.797491,
-      "expected_arrival_seconds": 480,
       "stop_code": "20396"
     },
     {
@@ -29,7 +26,6 @@
       "label": "Beograd (Jug)",
       "longitude": 20.4716079,
       "latitude": 44.7880833,
-      "expected_arrival_seconds": 600,
       "stop_code": "27052"
     },
     {
@@ -37,7 +33,6 @@
       "label": "Pogon Kosmaj",
       "longitude": 20.517979,
       "latitude": 44.771656,
-      "expected_arrival_seconds": 960,
       "stop_code": "20745"
     },
     {
@@ -45,7 +40,6 @@
       "label": "Mali Požarevac - Naplatna rampa",
       "longitude": 20.6688884264,
       "latitude": 44.5612917364,
-      "expected_arrival_seconds": 1980,
       "stop_code": "28618"
     },
     {
@@ -53,7 +47,6 @@
       "label": "Trnava",
       "longitude": 20.6455885467,
       "latitude": 44.4996220327,
-      "expected_arrival_seconds": 2340,
       "stop_code": "28721"
     },
     {
@@ -61,7 +54,6 @@
       "label": "Đurinci - Izlaz",
       "longitude": 20.62346987,
       "latitude": 44.5162115079,
-      "expected_arrival_seconds": 2760,
       "stop_code": "29771"
     },
     {
@@ -69,7 +61,6 @@
       "label": "Đurinci - Železnička stanica",
       "longitude": 20.6116969228,
       "latitude": 44.5232677513,
-      "expected_arrival_seconds": 3120,
       "stop_code": "28579"
     },
     {
@@ -77,7 +68,6 @@
       "label": "Vojska",
       "longitude": 20.5938385331,
       "latitude": 44.5272311756,
-      "expected_arrival_seconds": 3540,
       "stop_code": "28551"
     },
     {
@@ -85,7 +75,6 @@
       "label": "Pijaca",
       "longitude": 20.5826934497,
       "latitude": 44.5261950712,
-      "expected_arrival_seconds": 3900,
       "stop_code": "27179"
     },
     {
@@ -93,7 +82,6 @@
       "label": "Sopot AS",
       "longitude": 20.5768761982,
       "latitude": 44.5223363651,
-      "expected_arrival_seconds": 4320,
       "stop_code": "27094"
     }
   ],

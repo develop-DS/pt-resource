@@ -13,7 +13,7 @@
       "label": "Bulevar despota Stefana",
       "longitude": 20.469422,
       "latitude": 44.816322,
-      "expected_arrival_seconds": 60,
+      "expected_arrival_seconds": 120,
       "stop_code": "20056"
     },
     {
@@ -29,7 +29,7 @@
       "label": "Palilulska pijaca",
       "longitude": 20.474561,
       "latitude": 44.810392,
-      "expected_arrival_seconds": 240,
+      "expected_arrival_seconds": 300,
       "stop_code": "20743"
     },
     {
@@ -37,7 +37,7 @@
       "label": "Mašinski fakultet",
       "longitude": 20.476978,
       "latitude": 44.807686,
-      "expected_arrival_seconds": 300,
+      "expected_arrival_seconds": 360,
       "stop_code": "20085"
     },
     {
@@ -45,7 +45,7 @@
       "label": "Dalmatinska",
       "longitude": 20.480231,
       "latitude": 44.806754,
-      "expected_arrival_seconds": 420,
+      "expected_arrival_seconds": 480,
       "stop_code": "20553"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Novo groblje",
       "longitude": 20.486763,
       "latitude": 44.810889,
-      "expected_arrival_seconds": 480,
+      "expected_arrival_seconds": 540,
       "stop_code": "20080"
     },
     {
@@ -61,7 +61,7 @@
       "label": "Vatrogasna komanda",
       "longitude": 20.489438,
       "latitude": 44.813133,
-      "expected_arrival_seconds": 540,
+      "expected_arrival_seconds": 660,
       "stop_code": "20078"
     },
     {
@@ -69,7 +69,7 @@
       "label": "Omladinski stadion",
       "longitude": 20.490999,
       "latitude": 44.814525,
-      "expected_arrival_seconds": 600,
+      "expected_arrival_seconds": 720,
       "stop_code": "20076"
     },
     {
@@ -77,7 +77,7 @@
       "label": "Vuka Vrčevića",
       "longitude": 20.49554,
       "latitude": 44.817657,
-      "expected_arrival_seconds": 720,
+      "expected_arrival_seconds": 840,
       "stop_code": "20347"
     },
     {
@@ -85,7 +85,7 @@
       "label": "Vojvode Micka Krstića",
       "longitude": 20.5010671576,
       "latitude": 44.8176428127,
-      "expected_arrival_seconds": 780,
+      "expected_arrival_seconds": 900,
       "stop_code": "20345"
     },
     {
@@ -93,7 +93,7 @@
       "label": "Patrisa Lumumbe",
       "longitude": 20.506258,
       "latitude": 44.814659,
-      "expected_arrival_seconds": 840,
+      "expected_arrival_seconds": 1020,
       "stop_code": "20344"
     },
     {
@@ -101,7 +101,7 @@
       "label": "Diljska",
       "longitude": 20.511018,
       "latitude": 44.813068,
-      "expected_arrival_seconds": 960,
+      "expected_arrival_seconds": 1080,
       "stop_code": "20342"
     },
     {
@@ -109,7 +109,7 @@
       "label": "Stevana Hristića",
       "longitude": 20.5135430928,
       "latitude": 44.8129566294,
-      "expected_arrival_seconds": 1020,
+      "expected_arrival_seconds": 1200,
       "stop_code": "20340"
     },
     {
@@ -117,7 +117,7 @@
       "label": "Husinjskih rudara",
       "longitude": 20.518083,
       "latitude": 44.812711,
-      "expected_arrival_seconds": 1080,
+      "expected_arrival_seconds": 1260,
       "stop_code": "20338"
     },
     {
@@ -125,7 +125,7 @@
       "label": "Salvadora Aljendea",
       "longitude": 20.521879,
       "latitude": 44.81047,
-      "expected_arrival_seconds": 1200,
+      "expected_arrival_seconds": 1380,
       "stop_code": "20336"
     },
     {
@@ -133,7 +133,7 @@
       "label": "Karaburma 2",
       "longitude": 20.522193,
       "latitude": 44.807081,
-      "expected_arrival_seconds": 1260,
+      "expected_arrival_seconds": 1440,
       "stop_code": "20547"
     },
     {
@@ -141,7 +141,7 @@
       "label": "Rospi ćuprija",
       "longitude": 20.523704,
       "latitude": 44.81809,
-      "expected_arrival_seconds": 1320,
+      "expected_arrival_seconds": 1560,
       "stop_code": "20663"
     },
     {
@@ -149,7 +149,7 @@
       "label": "Marina",
       "longitude": 20.526555,
       "latitude": 44.818765,
-      "expected_arrival_seconds": 1380,
+      "expected_arrival_seconds": 1620,
       "stop_code": "20665"
     },
     {
@@ -157,7 +157,7 @@
       "label": "FK Banja",
       "longitude": 20.531497,
       "latitude": 44.819933,
-      "expected_arrival_seconds": 1500,
+      "expected_arrival_seconds": 1740,
       "stop_code": "22473"
     },
     {
@@ -165,7 +165,7 @@
       "label": "Višnjička banja",
       "longitude": 20.536769,
       "latitude": 44.821515,
-      "expected_arrival_seconds": 1560,
+      "expected_arrival_seconds": 1800,
       "stop_code": "20667"
     },
     {
@@ -173,7 +173,7 @@
       "label": "Despotovačka",
       "longitude": 20.541343,
       "latitude": 44.82464,
-      "expected_arrival_seconds": 1620,
+      "expected_arrival_seconds": 1920,
       "stop_code": "20669"
     },
     {
@@ -181,7 +181,7 @@
       "label": "Lovačka",
       "longitude": 20.54399,
       "latitude": 44.827213,
-      "expected_arrival_seconds": 1740,
+      "expected_arrival_seconds": 1980,
       "stop_code": "20671"
     },
     {
@@ -189,7 +189,7 @@
       "label": "Višnjica",
       "longitude": 20.548288,
       "latitude": 44.83086,
-      "expected_arrival_seconds": 1800,
+      "expected_arrival_seconds": 2100,
       "stop_code": "20673"
     }
   ],
