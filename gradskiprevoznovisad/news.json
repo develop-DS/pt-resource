@@ -1,5 +1,59 @@
 [
     {
+        "date": "28.12.2026",
+        "title": "Red vožnje za praznike",
+        "sections": [
+            {
+                "text": "31.decembar – red vožnje za RADNI DAN (na liniji 17 poslednji   polazak iz „BIG“ tržnog centra u 18:55)",
+                "text_translations": {
+                    "en": "December 31 - timetable for WORKING DAY (on line 17, the last departure from \"BIG\" shopping center at 18:55)"
+                }
+            },
+            {
+                "text": "1.januar – red vožnje za PRAZNIK (linija17 ne saobraća)",
+                "text_translations": {
+                    "en": "January 1 - timetable for the HOLIDAY (line 17 does not run)"
+                }
+            },
+            {
+                "text": "2.januar – red vožnje za PRAZNIK",
+                "text_translations": {
+                    "en": "January 2 - timetable for the HOLIDAY"
+                }
+            },
+            {
+                "text": "3.januar – red vožnje za NEDELJU",
+                "text_translations": {
+                    "en": "January 3 - timetable for the SUNDAY"
+                }
+            },
+            {
+                "text": "6.januar – red vožnje za PRAZNIK (na liniji 17 poslednji   polazak iz „BIG“ tržnog centra u 18:55)",
+                "text_translations": {
+                    "en": "January 6 - timetable for the HOLIDAY (on line 17, the last departure from \"BIG\" shopping center at 18:55)"
+                }
+            },
+            {
+                "text": "7.januar – red vožnje za PRAZNIK (linija 17 ne saobraća)",
+                "text_translations": {
+                    "en": "January 7 - timetable for the HOLIDAY (line 17 does not run)"
+                }
+            },
+            {
+                "text": "TOKOM NOVOGODIŠNJE NOĆI VOZNI KAPACITETI BIĆE POJAČANI ZGLOBNIM AUTOBUSIMA NA LINIJAMA BROJ 18A I 18B (NOĆNE LINIJE), NA PRIGRADSKIM POLASCIMA U 01:15 ČASOVA PREMA KOVILJU, BEGEČU I STEPANOVIĆEVU, TE NA MEĐUMESNIM LINIJAMA ZA BEOČIN U 01:00 I TEMERIN U 01:15 ČASOVA.",
+                "text_translations": {
+                    "en": "DURING NEW YEAR'S EVE, VEHICLE CAPACITIES WILL BE INCREASED BY ARTICULATED BUSES ON LINES 18A AND 18B (NIGHT LINES), ON SUBURBAN DEPARTURES AT 01:15 A.M. TO KOVILIJE, BEGEČ AND STEPANOVIĆEV, AND ON INTERCITY LINES TO BEOCIN AT 01:00 A.M. AND TEMERIN IN 01:15 HOURS."
+                }
+            }
+        ],
+        "title_translations": {
+            "en": "Timetable for holidays"
+        },
+        "lines": [
+            "17"
+        ]
+    },
+    {
         "date": "25.12.2026",
         "title": "Linije 12, 60, 61, 62, 63, 64, 69 i 71vmč - Povratak na redovne trase u Ulici Maksima Gorkog",
         "sections": [
